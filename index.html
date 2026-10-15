@@ -497,8 +497,14 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       else if (e.key === 'End' && !menu.hidden) { e.preventDefault(); options[options.length - 1].focus(); }
     });
     document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) close(); });
-    window.addEventListener('resize', function () { close(); });
-    wrap.addEventListener('focusout', function (e) { if (!wrap.contains(e.relatedTarget)) close(); });
+    // Close on a real width change only: phones fire resize as the address bar
+    // slides, which would shut the list the moment it opens.
+    var lastW = window.innerWidth;
+    window.addEventListener('resize', function () { if (window.innerWidth !== lastW) { lastW = window.innerWidth; close(); } });
+    // Close when focus moves to something else (keyboard). Safari leaves focus
+    // nowhere when an option is tapped, so a null target is not "leaving";
+    // taps outside are handled by the document click listener.
+    wrap.addEventListener('focusout', function (e) { if (e.relatedTarget && !wrap.contains(e.relatedTarget)) close(); });
     var activeIdx = function () { return items.findIndex(function (el) { return el.classList.contains('active'); }); };
     var sync = function () {
       options.forEach(function (o, k) { o.firstChild.textContent = getName(items[k]); });
