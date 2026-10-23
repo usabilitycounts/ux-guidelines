@@ -115,7 +115,6 @@
     "Conway's Law": ["Loi de Conway", "Conways Gesetz", "Ley de Conway", "コンウェイの法則", "康威定律"],
     "Jakob's Law": ["Loi de Jakob", "Jakobs Gesetz", "Ley de Jakob", "ヤコブの法則", "雅各布定律"],
     "Microsoft’s 18 AI Guidelines": ["Les 18 règles d’IA de Microsoft", "Microsofts 18 KI-Richtlinien", "Las 18 directrices de IA de Microsoft", "マイクロソフトの18のAIガイドライン", "微软的 18 条 AI 准则"],
-    "UI Tenets and Traps": ["Principes et pièges de l'UI", "UI-Grundsätze und -Fallen", "Principios y trampas de la UI", "UIの原則と落とし穴", "UI 原则与陷阱"],
     "Ebbinghaus Illusion": ["Illusion d'Ebbinghaus", "Ebbinghaus-Täuschung", "Ilusión de Ebbinghaus", "エビングハウス錯視", "艾宾浩斯错觉"],
     "Survivorship Bias": ["Biais du survivant", "Survivorship Bias", "Sesgo de supervivencia", "生存者バイアス", "幸存者偏差"],
     "Change Blindness": ["Cécité au changement", "Veränderungsblindheit", "Ceguera al cambio", "変化盲", "变化盲视"],
@@ -194,11 +193,11 @@
   // per-page tagline and subtitle: PAGE[data-page or filename] = { tag: {...}, sub: {...} }
   const HEAD = {
     "index": { sub: {
-      fr: "Une bibliothèque grandissante de 85 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
-      de: "Eine wachsende Bibliothek von 85 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
-      es: "Una biblioteca creciente de 85 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
-      ja: "研究に裏付けられた85件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
-      zh: "一个不断成长的资料库，收录85篇以研究为依据的UX参考，为设计师、研究者和工程师而建。" } },
+      fr: "Une bibliothèque grandissante de 84 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
+      de: "Eine wachsende Bibliothek von 84 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
+      es: "Una biblioteca creciente de 84 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
+      ja: "研究に裏付けられた84件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
+      zh: "一个不断成长的资料库，收录84篇以研究为依据的UX参考，为设计师、研究者和工程师而建。" } },
     "hick": { tag: {
       fr: "Plus de choix, des décisions plus longues.", de: "Mehr Auswahl, längere Entscheidungen.", es: "Más opciones, decisiones más largas.", ja: "選択肢が増えるほど、決定は遅くなる。", zh: "选择越多，决定越慢。" }, sub: {
       fr: "Plus vous présentez de choix, plus chaque décision prend du temps. La loi de Hick façonne les menus, les réglages et l'onboarding — ainsi que les techniques pour la contourner.",
@@ -416,13 +415,6 @@
       es: "Dieciocho directrices para diseñar productos con IA, agrupadas según cuándo aprietan: lo que prometes de entrada, cómo te comportas durante el uso, qué pasa cuando el sistema se equivoca y cómo cambia con el tiempo. El cuarto grupo es el que casi todos los equipos se saltan.",
       ja: "AIを組み込んだプロダクトを設計するための18のガイドライン。効いてくるタイミングごとに分けてある。最初に何を約束するか、利用中にどう振る舞うか、システムが間違ったときに何が起きるか、そして時間とともにどう変わるか。4つ目のグループは、多くのチームが飛ばすところだ。",
       zh: "设计 AI 驱动产品的十八条指南，按它们发挥作用的时机分组：你在一开始作出什么承诺，使用过程中如何表现，系统出错时会发生什么，以及它随时间如何变化。第四组是大多数团队会跳过的一组。" } },
-    "ui-tenets-and-traps": { tag: {
-      fr: "Nommer le problème, puis le rattacher à la qualité qu'il abîme.", de: "Das Problem benennen, dann auf die Qualität zurückführen, der es schadet.", es: "Nombra el problema y luego vincúlalo a la cualidad que daña.", ja: "問題に名前を付け、それが損なう品質までたどる。", zh: "先给问题命名，再追溯到它损害的品质。" }, sub: {
-      fr: "Un cadre d'évaluation heuristique composé de neuf principes et des pièges qui les enfreignent. Chaque piège est un problème de conception précis et repérable, rattaché à un seul principe, si bien qu'une équipe peut dire exactement ce qui ne va pas et s'accorder sur la raison pour laquelle cela compte.",
-      de: "Ein Framework für die heuristische Evaluation aus neun Grundsätzen und den Fallen, die sie brechen. Jede Falle ist ein konkretes, erkennbares Designproblem, das genau einem Grundsatz zugeordnet ist, sodass ein Team präzise sagen kann, was falsch ist, und sich darauf einigen kann, warum es zählt.",
-      es: "Un marco de evaluación heurística formado por nueve principios y las trampas que los rompen. Cada trampa es un problema de diseño concreto y detectable que corresponde a un único principio, de modo que un equipo puede decir con precisión qué falla y ponerse de acuerdo sobre por qué importa.",
-      ja: "9つの原則と、それを破る落とし穴からなるヒューリスティック評価のフレームワーク。落とし穴はそれぞれ、検出できる具体的な設計上の問題で、ちょうど1つの原則に対応する。だからチームは何が悪いのかを正確に言え、なぜそれが重要なのかについて合意できる。",
-      zh: "一套启发式评估框架，由九条原则和破坏它们的陷阱组成。每个陷阱都是一个具体、可发现的设计问题，恰好对应一条原则，因此团队能准确说出哪里不对，并就它为何重要达成一致。" } },
     "ebbinghaus-illusion": { tag: {
       fr: "Une taille se juge à ce qui l'entoure.", de: "Größe wird an ihrer Umgebung gemessen.", es: "Un tamaño se juzga por lo que lo rodea.", ja: "大きさは周りにあるもので判断される。", zh: "大小取决于周围的参照。" }, sub: {
       fr: "Deux cercles identiques semblent de tailles différentes quand l'un est entouré de grands cercles et l'autre de petits. Chaque taille à l'écran se lit par rapport à son entourage : un bouton, une icône ou une bulle de graphique peut paraître plus grand ou plus petit qu'il ne l'est.",
@@ -759,7 +751,7 @@
     // Whatever happens, let the text show again: the skeletons are a stand-in
     // for this fetch, not a state the page should be able to get stuck in.
     const done = () => document.documentElement.classList.remove('i18n-wait');
-    fetch('i18n/' + lang + '/' + page + '.json?v=44')
+    fetch('i18n/' + lang + '/' + page + '.json?v=45')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);

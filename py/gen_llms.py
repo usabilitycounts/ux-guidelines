@@ -13,7 +13,7 @@ GROUPS = [
  ("Design Controls", ['fitts-law','steering-law','contour-bias','stroop-effect','zipfs-law','navigation-patterns','cognitive-models-of-information-retrieval','doherty-threshold','change-blindness','alarm-fatigue','power-law-of-practice','yerkes-dodson-law']),
  ("Retain Users", ['aesthetic-usability-effect','peak-end-rule','uncanny-valley','zeigarnik-effect','fogg-behavior-model','hook-model','ikea-effect']),
  ("Build Systems", ['teslers-law','galls-law','conways-law','postels-law','goodharts-law','survivorship-bias','lindy-effect','hofstadters-law','human-in-the-loop','out-of-the-loop-problem','explainability','principle-of-least-privilege','pareto-principle']),
- ("Apply Standards", ['nielsens-heuristics','normans-principles','rams-principles','shneiderman-eight-golden-rules','tognazzinis-first-principles','wcag-pour','curb-cut-effect','microsoft-ai-guidelines','ui-tenets-and-traps','chestertons-fence']),
+ ("Apply Standards", ['nielsens-heuristics','normans-principles','rams-principles','shneiderman-eight-golden-rules','tognazzinis-first-principles','wcag-pour','curb-cut-effect','microsoft-ai-guidelines','chestertons-fence']),
 ]
 
 
