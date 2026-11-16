@@ -141,6 +141,11 @@ def upload_with_lftp():
             print("="*50)
             print("Upload complete!")
             print("="*50)
+            # Ask the live server for every page in every language, so a missing
+            # rewrite or file shows up now rather than as a visitor's 404.
+            live = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'check_live.py')
+            if subprocess.run([sys.executable, live]).returncode != 0:
+                print("The upload finished, but the live check above found pages that don't load.")
         else:
             print(f"Upload failed with return code: {result.returncode}")
 

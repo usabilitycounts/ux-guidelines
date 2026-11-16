@@ -12,6 +12,10 @@ guards an invariant that has silently broken at least once:
   5. the home subtitle's collection count matches the number of law cards,
      in English and in every translation
   6. the hamburger menu is identical on every page (modulo the active link)
+  7. every public page exists in every language: an overlay file, a share
+     stub, a sitemap entry, and (for fr/de/es) the .htaccess rules that map
+     its localized address to the page. py/check_live.py tests the running
+     server the same way.
 
 Exit code 0 = clean; 1 = failures printed to stdout.
 """
@@ -178,11 +182,43 @@ def check_preload_versions():
                  f'i18n.js fetches v{want_ov.group(1)}')
 
 
+def check_language_coverage():
+    """A page that is missing any one piece for a language 404s or falls back
+    to English there, while the English page looks fine, so nothing in a
+    normal review would notice."""
+    from slugs import TRANSLATED, build
+    slugs = build()
+    pages = ['index'] + sorted(slugs['fr'])
+    sitemap = open(f'{SITE}/sitemap.xml').read()
+    htaccess = open(f'{SITE}/.htaccess').read()
+    base = 'https://www.ux-guidelines.com/'
+    for en in pages:
+        if not os.path.exists(f'{SITE}/{en}.html'):
+            fail(f'languages: {en}.html is in the menu but the file is missing')
+            continue
+        if f'<loc>{base}{"" if en == "index" else en + ".html"}</loc>' not in sitemap:
+            fail(f'languages: {en} is missing from sitemap.xml')
+        for lang in LANGS:
+            local = slugs[lang].get(en, en)
+            if not os.path.exists(f'{SITE}/i18n/{lang}/{en}.json'):
+                fail(f'languages: i18n/{lang}/{en}.json is missing (the page shows in English)')
+            stub = 'index' if en == 'index' else local
+            if not os.path.exists(f'{SITE}/share/{lang}/{stub}.html'):
+                fail(f'languages: share/{lang}/{stub}.html is missing (link previews break)')
+            if f'<loc>{base}{lang}/{"" if en == "index" else local + ".html"}</loc>' not in sitemap:
+                fail(f'languages: {lang}/{local} is missing from sitemap.xml')
+            if lang in TRANSLATED and local != en:
+                if f'RewriteRule ^{lang}/{re.escape(local)}\\.html$ {en}.html [L]' not in htaccess:
+                    fail(f'languages: .htaccess does not serve /{lang}/{local}.html (it would 404)')
+                if f'RewriteRule ^{lang}/{re.escape(en)}\\.html$ /{lang}/{local}.html [R=301,L]' not in htaccess:
+                    fail(f'languages: .htaccess does not redirect /{lang}/{en}.html to /{lang}/{local}.html')
+
+
 def main():
     for check in (check_div_balance, check_overlay_counts,
                   check_related_bidirectional, check_people_anchors,
                   check_home_count, check_menu_consistency,
-                  check_preload_versions):
+                  check_preload_versions, check_language_coverage):
         check()
     if failures:
         print(f'PREFLIGHT FAILED — {len(failures)} problem(s):')
@@ -191,7 +227,7 @@ def main():
         sys.exit(1)
     print('Preflight clean: divs balanced, overlays aligned, related links '
           'bidirectional, anchors resolve, counts agree, menus consistent, '
-          'preload versions match.')
+          'preload versions match, every page present in every language.')
 
 
 if __name__ == '__main__':
