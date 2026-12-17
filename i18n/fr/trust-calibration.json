@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "<em>Calibration de la confiance</em>"
+ ],
+ "header .tagline": [
+  "S'y fier <em>exactement autant qu'il le mérite</em>."
+ ],
+ "header .subtitle": [
+  "On se repose bien sur l'automatisation quand sa confiance correspond à ses capacités réelles. Trop de confiance, et on rate ses erreurs ; trop peu, et on se prive de son aide."
+ ],
+ ".law-origin .body-text": [
+  "L'ingénieure Bonnie Muir a soutenu à la fin des années 1980 que la confiance envers les machines devait suivre leur fiabilité réelle, et que la confiance des opérateurs pouvait être bien ou mal calibrée. En 1997, Raja Parasuraman et Victoria Riley ont classé les échecs en deux catégories : le mésusage, qui consiste à trop se reposer sur l'automatisation, et le non-usage, qui consiste à l'ignorer quand elle serait utile.",
+  "<a href=\"people.html#p-john-d-lee\">John D. Lee</a> et Katrina See ont réuni ces idées en 2004. Ils ont défini la calibration comme l'adéquation entre la confiance d'une personne et les capacités du système, et soutenu que les designers devaient viser un recours approprié plutôt qu'une confiance accrue, en montrant comment le système se comporte, comment il fonctionne et à quoi il sert."
+ ],
+ ".law-content .law-desc": [
+  "Le recours à l'automatisation fonctionne le mieux quand la confiance des gens correspond à ce que le système sait réellement faire. L'excès de confiance mène au mésusage, quand on accepte des erreurs qu'on devrait repérer ; la défiance mène au non-usage, quand on ignore une aide qu'on devrait accepter. Le design doit viser une confiance calibrée, pas une confiance maximale."
+ ],
+ ".law-meta .label": [
+  "Formulé par",
+  "Aussi appelée",
+  "En pratique"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-john-d-lee\">Lee</a> et See (2004)",
+  "Recours approprié",
+  "Montrer quand se fier et quand vérifier"
+ ],
+ ".apply-list li": [
+  "Vous concevez un système qui recommande, prédit ou agit au nom des gens.",
+  "Les gens valident les résultats d'un système sans les examiner, ou refusent de s'en servir.",
+  "Le système est fiable dans certaines situations et pas dans d'autres.",
+  "Montrez le niveau de certitude et l'incertitude, pour que les gens distinguent une réponse solide d'une supposition.",
+  "Expliquez tôt et en contexte ce que le système fait bien et là où il échoue.",
+  "Rendez les erreurs visibles et faciles à corriger, pour que la confiance s'ajuste peu à peu aux performances réelles."
+ ],
+ ".card .tag": [
+  "Le classique",
+  "Certitude",
+  "Limites",
+  "Feedback",
+  "Processus",
+  "Erreurs",
+  "Contexte",
+  "Excès de confiance",
+  "✦ Ère de l'IA",
+  "✦ Ère de l'IA"
+ ],
+ ".card h3": [
+  "Mésusage et non-usage",
+  "Montrer son degré de certitude",
+  "Dire où il échoue",
+  "Laisser les résultats éduquer la confiance",
+  "Montrer comment il fonctionne",
+  "Se rattraper visiblement de ses erreurs",
+  "La confiance varie selon la tâche",
+  "Les systèmes fiables endorment la vigilance",
+  "Fluide ne veut pas dire exact",
+  "Calibrer au fil des usages"
+ ],
+ ".card .desc": [
+  "Trop de confiance pousse à accepter les erreurs de l'automatisation ; trop peu pousse à ignorer une aide qui aurait été juste. Dans les deux cas, c'est la calibration qui échoue, pas les personnes.",
+  "Un niveau de certitude, une fourchette ou une mention comme « probable » ou « incertain » indique quand vérifier. Sans cela, toutes les réponses paraissent aussi sûres les unes que les autres, et on se fie à toutes de la même façon.",
+  "On calibre plus vite quand on connaît d'emblée les limites d'un système, par exemple les entrées, les conditions ou les questions qu'il gère mal. Des limites annoncées tôt coûtent moins de confiance que des limites découvertes par l'échec.",
+  "Quand on peut voir ce que sont devenues les prédictions passées, la confiance se rapproche de la précision réelle du système. Si les résultats restent cachés, la confiance reste bloquée là où l'a placée la première impression.",
+  "Lee et See ont montré que la confiance repose sur la performance, le processus et la finalité. Montrer les étapes suivies par un système, ou les données qu'il a utilisées, donne une raison de s'y fier qui ne dépend pas d'une série chanceuse.",
+  "Un système qui reconnaît une erreur et la rend facile à corriger maintient une confiance plus juste qu'un système qui la cache. Les échecs silencieux enseignent soit la confiance aveugle, soit la défiance totale.",
+  "Un même système peut mériter la confiance pour une tâche et pas pour une autre, comme une carte fiable pour les routes mais pas pour les horaires d'ouverture. Calibrez tâche par tâche plutôt que de demander aux gens de se fier au produit entier.",
+  "Plus un système a souvent raison, moins on le surveille, et ses rares erreurs passent inaperçues. Une automatisation très fiable a besoin de rappels qui maintiennent l'attention quand cela compte.",
+  "Les modèles de langage rédigent des réponses bien tournées même quand les faits sont faux : la forme cesse d'être un signe de qualité. Ajoutez des sources, des indications d'incertitude et des étapes de vérification qui permettent de juger le fond, pas le style.",
+  "La confiance envers un assistant d'IA se forme au fil de dizaines d'interactions, pas d'une seule. Suivez si les gens repèrent ses erreurs et acceptent ses bonnes réponses, et concevez pour les deux."
+ ],
+ ".meta .label": [
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Évolution",
+  "À utiliser quand",
+  "À surveiller",
+  "Évolution",
+  "À utiliser quand",
+  "À surveiller"
+ ],
+ ".meta .value": [
+  "Expliquer l'idée",
+  "Diagnostiquer un excès ou un manque de recours",
+  "Faire d'une confiance accrue l'objectif",
+  "Prédictions et recommandations",
+  "La précision varie d'un cas à l'autre",
+  "Les chiffres n'ont pas de sens réel",
+  "Onboarding et aide",
+  "Les performances baissent dans des conditions connues",
+  "Lister des limites dont personne ne peut tenir compte",
+  "Produits utilisés dans la durée",
+  "Les résultats ne sont connus que plus tard",
+  "Les résultats ne sont pas mesurables",
+  "Recommandations complexes",
+  "Les gens doivent juger une réponse",
+  "L'explication est inventée",
+  "États d'erreur",
+  "Le système peut détecter ses propres erreurs",
+  "S'excuser sans corriger",
+  "Systèmes polyvalents",
+  "La fiabilité diffère selon la fonctionnalité",
+  "Un message de confiance unique pour tout",
+  "Tâches de surveillance et de conduite",
+  "L'automatisation a presque toujours raison",
+  "Des alertes incessantes qui épuisent",
+  "Confiance par le style → confiance par les preuves",
+  "L'IA répond à des questions factuelles",
+  "Une confiance gagnée par le seul ton",
+  "Confiance ponctuelle → confiance évolutive",
+  "Les gens utilisent l'IA de façon répétée",
+  "Ne mesurer que la satisfaction"
+ ],
+ ".ai-divider h3": [
+  "La calibration de la confiance à l'ère de l'IA"
+ ],
+ ".ai-divider p": [
+  "L'IA générative paraît aussi sûre d'elle quand elle a raison que quand elle a tort, ce qui rend la calibration plus difficile et plus importante qu'avec l'automatisation d'avant."
+ ]
+}

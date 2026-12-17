@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "<em>Algorithm Aversion</em>"
+ ],
+ "header .tagline": [
+  "One error, and <em>the machine is out</em>."
+ ],
+ "header .subtitle": [
+  "People lose confidence in an algorithm faster than in a person who makes the same mistake, and often choose worse human judgment instead. Giving them some control brings them back."
+ ],
+ ".law-origin .body-text": [
+  "Paul Meehl showed in 1954 that simple statistical rules usually predict outcomes as well as or better than expert judgment, yet professionals kept preferring their own judgment for decades.",
+  "<a href=\"people.html#p-berkeley-dietvorst\">Berkeley Dietvorst</a>, <a href=\"people.html#p-joseph-simmons\">Joseph Simmons</a> and <a href=\"people.html#p-cade-massey\">Cade Massey</a> named the effect in 2015. Across five studies, people who watched an algorithm forecast and make mistakes were less likely to choose it over a human, even after seeing it outperform the human. In 2018 they found a remedy: people used an imperfect algorithm far more when they could adjust its forecasts, even slightly."
+ ],
+ ".law-content .law-desc": [
+  "After seeing an algorithm make a mistake, people lose confidence in it more quickly than in a human who makes the same mistake, and often choose the less accurate human. They hold algorithms to a standard of perfection they don’t apply to people."
+ ],
+ ".law-meta .label": [
+  "Coined by",
+  "Source",
+  "In practice"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-berkeley-dietvorst\">Dietvorst</a>, <a href=\"people.html#p-joseph-simmons\">Simmons</a> and <a href=\"people.html#p-cade-massey\">Massey</a> (2015)",
+  "Journal of Experimental Psychology",
+  "Let people adjust the output"
+ ],
+ ".apply-list li": [
+  "People can choose between an algorithm’s recommendation and their own judgment.",
+  "Launching a forecast, score, or recommendation that will sometimes be wrong.",
+  "People stop using an automated feature after a visible mistake.",
+  "Let people adjust or override the output, even within limits, so they keep a sense of control.",
+  "Set expectations that the system will sometimes be wrong, and show its track record against people.",
+  "Present errors alongside overall accuracy, so one mistake isn’t the only thing people remember."
+ ],
+ ".card .tag": [
+  "The classic",
+  "Control",
+  "Standards",
+  "Track record",
+  "Appreciation",
+  "Personal",
+  "Expectations",
+  "Recovery",
+  "✦ AI Era",
+  "✦ AI Era"
+ ],
+ ".card h3": [
+  "Seeing It Err Is Enough",
+  "A Little Control Goes a Long Way",
+  "Machines Are Held to Perfection",
+  "Show Accuracy Over Time",
+  "It Isn’t Universal",
+  "Subjective Tasks Raise Resistance",
+  "Promise Less, Show More",
+  "Make Mistakes Easy to Fix",
+  "Editing Beats Accepting",
+  "Aversion and Overtrust Together"
+ ],
+ ".card .desc": [
+  "People who saw an algorithm make forecasting mistakes chose a human forecaster instead, even when they had just seen the algorithm beat the human. Watching it fail mattered more than how often it succeeded.",
+  "People were far more willing to use an imperfect algorithm when they could adjust its forecasts, even by a small amount. The size of the adjustment mattered less than having one at all.",
+  "People forgive human mistakes as part of the job but treat an algorithm’s mistake as proof it can’t be trusted. Expect a higher bar, and plan for how the product handles its first public error.",
+  "A single error looms large when nothing else is visible. Showing how often the system is right, and how that compares with the alternative, puts the mistake in proportion.",
+  "Later studies found that laypeople often prefer algorithmic advice to human advice, a pattern called algorithm appreciation. Aversion is strongest among experts and after visible errors.",
+  "People resist algorithms most for tasks that feel personal or subjective, such as taste, hiring, or medical care. Frame the algorithm as support for their judgment rather than a replacement.",
+  "Marketing a system as perfect sets up the very disappointment that drives people away. Describe it as good but fallible, and let its results build confidence.",
+  "When people can quickly correct an algorithm’s mistake, the error costs less and they keep using the system. The fix itself becomes a form of control.",
+  "People keep using AI drafts, summaries, and suggestions when they can edit them easily. Offer the output as a starting point people shape, not a verdict they take or leave.",
+  "The same product can face aversion from people burned by an early error and overtrust from people who never saw one. Design for both groups, not an average user."
+ ],
+ ".meta .label": [
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Shift",
+  "Use when",
+  "Watch for",
+  "Shift",
+  "Use when",
+  "Watch for"
+ ],
+ ".meta .value": [
+  "Explaining the effect",
+  "Launching predictive features",
+  "Assuming accuracy wins on its own",
+  "Recommendations and forecasts",
+  "People resist automated decisions",
+  "Adjustments would cause harm",
+  "Launch planning",
+  "Errors are visible to users",
+  "Promising an error-free system",
+  "Dashboards and reports",
+  "Overall accuracy is strong",
+  "The record is cherry-picked",
+  "Audience research",
+  "Designing for experts",
+  "Assuming everyone distrusts algorithms",
+  "Personal and sensitive decisions",
+  "Tasks involve taste or values",
+  "Hiding the algorithm’s role",
+  "Product copy",
+  "Introducing an automated feature",
+  "Overstating accuracy",
+  "Corrections and feedback",
+  "Errors are expected",
+  "Corrections disappear without effect",
+  "Accept or reject → adjust",
+  "AI produces drafts or recommendations",
+  "Edits that are ignored next time",
+  "One trust level → many",
+  "AI reaches a broad audience",
+  "Fixing one by worsening the other"
+ ],
+ ".ai-divider h3": [
+  "Algorithm Aversion in the Age of AI"
+ ],
+ ".ai-divider p": [
+  "AI features fail in public and in surprising ways, so aversion can set in quickly, often after a single screenshot of a wrong answer."
+ ]
+}

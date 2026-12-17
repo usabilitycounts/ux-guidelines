@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "<em>Trust Calibration</em>"
+ ],
+ "header .tagline": [
+  "Trust it <em>exactly as much as it deserves</em>."
+ ],
+ "header .subtitle": [
+  "People rely on automation well when their trust matches its real abilities. Trust too much and they miss its mistakes; trust too little and they throw away its help."
+ ],
+ ".law-origin .body-text": [
+  "Engineer Bonnie Muir argued in the late 1980s that trust in machines should track how trustworthy they actually are, and that operators’ trust can be well or badly calibrated. In 1997, Raja Parasuraman and Victoria Riley sorted the failures into misuse, relying on automation too much, and disuse, ignoring it when it would help.",
+  "<a href=\"people.html#p-john-d-lee\">John D. Lee</a> and Katrina See brought the ideas together in 2004. They defined calibration as the match between a person’s trust and the system’s capabilities, and argued that designers should aim for appropriate reliance rather than more trust, by showing how a system performs, how it works, and what it is for."
+ ],
+ ".law-content .law-desc": [
+  "Reliance on automation works best when people’s trust matches what the system can actually do. Overtrust leads to misuse, when people accept errors they should catch; distrust leads to disuse, when people ignore help they should take. Design should aim for calibrated trust, not maximum trust."
+ ],
+ ".law-meta .label": [
+  "Coined by",
+  "Also called",
+  "In practice"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-john-d-lee\">Lee</a> and See (2004)",
+  "Appropriate reliance",
+  "Show when to trust and when to check"
+ ],
+ ".apply-list li": [
+  "Designing any system that recommends, predicts, or acts on people’s behalf.",
+  "People either rubber-stamp a system’s output or refuse to use it at all.",
+  "The system is reliable in some situations and unreliable in others.",
+  "Show confidence and uncertainty, so people can tell a strong answer from a guess.",
+  "Explain what the system is good at and where it fails, early and in context.",
+  "Make errors visible and easy to correct, so trust adjusts to real performance over time."
+ ],
+ ".card .tag": [
+  "The classic",
+  "Confidence",
+  "Boundaries",
+  "Feedback",
+  "Process",
+  "Errors",
+  "Context",
+  "Overtrust",
+  "✦ AI Era",
+  "✦ AI Era"
+ ],
+ ".card h3": [
+  "Misuse and Disuse",
+  "Show How Sure It Is",
+  "Say Where It Fails",
+  "Let Trust Learn From Results",
+  "Show How It Works",
+  "Recover Visibly From Mistakes",
+  "Trust Varies by Task",
+  "Reliable Systems Breed Complacency",
+  "Fluent Isn’t Accurate",
+  "Calibrate Over Many Uses"
+ ],
+ ".card .desc": [
+  "Too much trust leads people to accept automation’s mistakes; too little leads them to ignore help that would have been right. Both are failures of calibration, not of the people involved.",
+  "A confidence level, a range, or a label such as likely or uncertain tells people when to double-check. Without it, every answer looks equally certain and people trust them all the same.",
+  "People calibrate faster when they know a system’s limits up front, such as which inputs, conditions, or questions it handles poorly. Limits stated early cost less trust than limits discovered through failure.",
+  "When people can see how past predictions turned out, their trust moves toward the system’s real accuracy. Hidden outcomes leave trust stuck wherever the first impression put it.",
+  "Lee and See found that trust rests on performance, process, and purpose. Showing the steps a system took, or the data it used, gives people a reason to trust it that doesn’t depend on a lucky streak.",
+  "A system that admits an error and makes it easy to fix keeps trust closer to accurate than one that hides it. Silent failures teach people either to trust blindly or not at all.",
+  "The same system can deserve trust for one job and not another, like a map that is right about roads and wrong about opening hours. Calibrate per task rather than asking people to trust the whole product.",
+  "The more often a system is right, the less people watch it, so its rare errors slip through. Highly reliable automation needs prompts that keep people engaged when it matters.",
+  "Language models write well-formed answers even when the facts are wrong, so polish stops being a signal of quality. Add sources, uncertainty, and verification steps that let people judge the content, not the prose.",
+  "People form their trust in an AI assistant over dozens of interactions, not one. Track whether people catch its errors and accept its correct answers, and design for both."
+ ],
+ ".meta .label": [
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Shift",
+  "Use when",
+  "Watch for",
+  "Shift",
+  "Use when",
+  "Watch for"
+ ],
+ ".meta .value": [
+  "Explaining the idea",
+  "Diagnosing over or under reliance",
+  "Treating more trust as the goal",
+  "Predictions and recommendations",
+  "Accuracy varies from case to case",
+  "The numbers aren’t meaningful",
+  "Onboarding and help",
+  "Performance drops in known conditions",
+  "Listing limits nobody can act on",
+  "Ongoing products",
+  "Outcomes become known later",
+  "Results can’t be measured",
+  "Complex recommendations",
+  "People need to judge an answer",
+  "The explanation is invented",
+  "Error states",
+  "The system can detect its own mistakes",
+  "Apologizing without a fix",
+  "Multi-purpose systems",
+  "Reliability differs by feature",
+  "One blanket trust message",
+  "Monitoring and driving tasks",
+  "Automation is right almost always",
+  "Constant alerts that cause fatigue",
+  "Confidence from style → confidence from evidence",
+  "AI answers factual questions",
+  "Trust earned by tone alone",
+  "One-time trust → evolving trust",
+  "People use AI repeatedly",
+  "Measuring only satisfaction"
+ ],
+ ".ai-divider h3": [
+  "Trust Calibration in the Age of AI"
+ ],
+ ".ai-divider p": [
+  "Generative AI sounds equally confident whether it is right or wrong, which makes calibration harder and more important than with earlier automation."
+ ]
+}
