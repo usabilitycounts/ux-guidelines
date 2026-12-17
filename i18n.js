@@ -95,6 +95,7 @@
     "Doherty Threshold": ["Seuil de Doherty", "Doherty-Schwelle", "Umbral de Doherty", "ドハティのしきい値", "多尔蒂阈值"],
     "Serial Position Effect": ["Effet de position sérielle", "Serieller Positionseffekt", "Efecto de posición serial", "系列位置効果", "系列位置效应"],
     "IKEA Effect": ["Effet IKEA", "IKEA-Effekt", "Efecto IKEA", "イケア効果", "宜家效应"],
+    "Labor Illusion": ["Illusion du travail", "Arbeitsillusion", "Ilusión del esfuerzo", "労働の錯覚", "劳动错觉"],
     "Contour Bias": ["Biais des contours", "Kontur-Bias", "Sesgo de contorno", "輪郭バイアス", "轮廓偏好"],
     "Automation Bias": ["Biais d’automatisation", "Automation Bias", "Sesgo de automatización", "自動化バイアス", "自动化偏差"],
     "Release Log": ["Journal des versions", "Versionsverlauf", "Registro de cambios", "リリースログ", "更新日志"],
@@ -131,6 +132,7 @@
     "Social Proof": ["Preuve sociale", "Sozialer Beweis", "Prueba social", "社会的証明", "社会认同"],
     "Alarm Fatigue": ["Fatigue des alarmes", "Alarmmüdigkeit", "Fatiga de alarmas", "アラーム疲労", "警报疲劳"],
     "Anchoring Effect": ["Effet d'ancrage", "Ankereffekt", "Efecto ancla", "アンカリング効果", "锚定效应"],
+    "Decoy Effect": ["Effet de leurre", "Decoy-Effekt", "Efecto señuelo", "おとり効果", "诱饵效应"],
     "Curb Cut Effect": ["Effet bateau de trottoir", "Curb-Cut-Effekt", "Efecto rampa", "カーブカット効果", "路缘坡效应"],
     "Lindy Effect": ["Effet Lindy", "Lindy-Effekt", "Efecto Lindy", "リンディ効果", "林迪效应"],
     "Müller-Lyer Illusion": ["Illusion de Müller-Lyer", "Müller-Lyer-Täuschung", "Ilusión de Müller-Lyer", "ミュラー・リヤー錯視", "缪勒-莱尔错觉"],
@@ -145,7 +147,9 @@
     "Decision Fatigue": ["Fatigue décisionnelle", "Entscheidungsmüdigkeit", "Fatiga de decisión", "決断疲れ", "决策疲劳"],
     "Principle of Least Privilege": ["Principe du moindre privilège", "Prinzip der minimalen Rechte", "Principio de mínimo privilegio", "最小権限の原則", "最小权限原则"],
     "Cognitive Models of Information Retrieval": ["Modèles cognitifs de la recherche d’information", "Kognitive Modelle des Information Retrieval", "Modelos cognitivos de recuperación de información", "情報検索の認知モデル", "信息检索的认知模型"],
+    "Information Foraging Theory": ["Théorie du fourragement informationnel", "Information-Foraging-Theorie", "Teoría del forrajeo de información", "情報採餌理論", "信息觅食理论"],
     "Miller's Law": ["Loi de Miller", "Millers Gesetz", "Ley de Miller", "ミラーの法則", "米勒定律"],
+    "Recognition Over Recall": ["Reconnaissance plutôt que rappel", "Wiedererkennen statt Erinnern", "Reconocimiento antes que recuerdo", "想起より認識", "识别优于回忆"],
     "Gall's Law": ["Loi de Gall", "Galls Gesetz", "Ley de Gall", "ゴールの法則", "加尔定律"],
     "Goodhart's Law": ["Loi de Goodhart", "Goodharts Gesetz", "Ley de Goodhart", "グッドハートの法則", "古德哈特定律"],
     "Hofstadter's Law": ["Loi de Hofstadter", "Hofstadters Gesetz", "Ley de Hofstadter", "ホフスタッターの法則", "侯世达定律"],
@@ -193,11 +197,11 @@
   // per-page tagline and subtitle: PAGE[data-page or filename] = { tag: {...}, sub: {...} }
   const HEAD = {
     "index": { sub: {
-      fr: "Une bibliothèque grandissante de 84 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
-      de: "Eine wachsende Bibliothek von 84 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
-      es: "Una biblioteca creciente de 84 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
-      ja: "研究に裏付けられた84件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
-      zh: "一个不断成长的资料库，收录84篇以研究为依据的UX参考，为设计师、研究者和工程师而建。" } },
+      fr: "Une bibliothèque grandissante de 88 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
+      de: "Eine wachsende Bibliothek von 88 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
+      es: "Una biblioteca creciente de 88 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
+      ja: "研究に裏付けられた88件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
+      zh: "一个不断成长的资料库，收录88篇以研究为依据的UX参考，为设计师、研究者和工程师而建。" } },
     "hick": { tag: {
       fr: "Plus de choix, des décisions plus longues.", de: "Mehr Auswahl, längere Entscheidungen.", es: "Más opciones, decisiones más largas.", ja: "選択肢が増えるほど、決定は遅くなる。", zh: "选择越多，决定越慢。" }, sub: {
       fr: "Plus vous présentez de choix, plus chaque décision prend du temps. La loi de Hick façonne les menus, les réglages et l'onboarding — ainsi que les techniques pour la contourner.",
@@ -625,6 +629,34 @@
       es: "La gente rara vez escribe una consulta perfecta y obtiene una respuesta perfecta. Empieza con una necesidad vaga, aprende de lo que encuentra, cambia sus palabras y reúne piezas por el camino. El diseño de búsqueda funciona cuando acompaña ese camino.",
       ja: "人が完璧なクエリを一度入力して、完璧な答えを得ることはまれだ。漠然としたニーズから始まり、見つけたものから学び、言葉を変え、途中で断片を集めていく。検索のデザインは、その道のりを支えるときにうまく機能する。",
       zh: "人们很少输入一个完美的查询就得到一个完美的答案。他们从模糊的需求出发，从找到的内容中学习，调整用词，并在途中收集零散的信息。搜索设计只有支持这条路径，才能真正奏效。" } },
+    "information-foraging-theory": { tag: {
+      fr: "Les gens suivent le parfum de l'information.", de: "Menschen folgen dem Duft der Information.", es: "La gente sigue el rastro de la información.", ja: "人は情報の匂いをたどる。", zh: "人们追随信息的气味。" }, sub: {
+      fr: "On cherche l'information comme un animal cherche sa nourriture : on suit les indices qui promettent un gain, et on s'en va quand le rendement baisse. Donnez à chaque lien un parfum fort, et les gens trouvent ce qu'ils sont venus chercher.",
+      de: "Menschen suchen Informationen so, wie Tiere nach Nahrung suchen: Sie folgen Hinweisen, die Ertrag versprechen, und ziehen weiter, wenn der Ertrag nachlässt. Geben Sie jedem Link einen starken Duft, und Menschen finden, weswegen sie gekommen sind.",
+      es: "La gente busca información como los animales buscan comida: sigue las pistas que prometen una recompensa y se marcha cuando el rendimiento cae. Da a cada enlace un rastro fuerte y la gente encontrará lo que vino a buscar.",
+      ja: "人は、動物が餌を探すように情報を探す。見返りを約束する手がかりをたどり、収穫が減れば立ち去る。すべてのリンクに強い匂いを持たせれば、人は目当てのものを見つけられる。",
+      zh: "人们寻找信息，就像动物觅食一样：追随预示着收获的线索，收益下降时便转身离开。让每个链接都散发出强烈的气味，人们就能找到想要的东西。" } },
+    "recognition-over-recall": { tag: {
+      fr: "Montrez-le, ne les forcez pas à s'en souvenir.", de: "Zeigen Sie es, statt es merken zu lassen.", es: "Muéstralo, no obligues a recordarlo.", ja: "見せる。覚えさせない。", zh: "展示出来，别让人们去记。" }, sub: {
+      fr: "Reconnaître quelque chose est bien plus facile que le tirer de sa mémoire. Gardez options, commandes et contexte sous les yeux, pour que les gens choisissent parmi ce qu'ils voient au lieu de se rappeler ce qu'ils ont appris un jour.",
+      de: "Etwas wiederzuerkennen ist weit leichter, als es aus dem Gedächtnis abzurufen. Halten Sie Optionen, Befehle und Kontext sichtbar, damit Menschen aus dem wählen, was sie sehen, statt sich an das zu erinnern, was sie einmal gelernt haben.",
+      es: "Reconocer algo es mucho más fácil que sacarlo de la memoria. Mantén a la vista las opciones, los comandos y el contexto, para que la gente elija entre lo que ve en lugar de recordar lo que aprendió en su día.",
+      ja: "何かを見て分かるのは、記憶から引き出すよりはるかに易しい。選択肢、コマンド、文脈を見える場所に置き、かつて覚えたことを思い出すのではなく、目の前にあるものから選べるようにしよう。",
+      zh: "认出一样东西，远比从记忆中把它想出来容易。让选项、命令和上下文保持在视野之中，让人们从眼前所见中选择，而不是回想曾经学过的东西。" } },
+    "labor-illusion": { tag: {
+      fr: "Montrez le travail, et l'attente en vaut la peine.", de: "Zeigen Sie die Arbeit, und das Warten scheint sich zu lohnen.", es: "Muestra el trabajo y la espera parecerá valer la pena.", ja: "働く姿を見せれば、待つ価値があると感じる。", zh: "展示工作过程，等待就显得值得。" }, sub: {
+      fr: "On accorde plus de valeur à un résultat quand on voit l'effort qu'il a demandé. Montrer le travail pendant une attente peut rendre un service plus lent préférable à un service instantané, à condition que ce travail soit réel.",
+      de: "Menschen schätzen ein Ergebnis höher, wenn sie den Aufwand sehen, der darin steckt. Die Arbeit während einer Wartezeit zu zeigen, kann einen langsameren Dienst besser wirken lassen als einen sofortigen, solange die Arbeit echt ist.",
+      es: "La gente valora más un resultado cuando ve el esfuerzo que hay detrás. Mostrar el trabajo durante una espera puede hacer que un servicio más lento parezca mejor que uno instantáneo, siempre que el trabajo sea real.",
+      ja: "人は、結果にかけられた手間が見えると、その結果をより高く評価する。待ち時間に作業の様子を見せると、遅いサービスのほうが即座に終わるサービスより良く感じられることがある。ただし、その作業が本物である限りにおいてだ。",
+      zh: "当人们能看到结果背后付出的努力时，会更看重这个结果。在等待期间展示工作过程，能让较慢的服务感觉比即时的服务更好，前提是这些工作是真实的。" } },
+    "decoy-effect": { tag: {
+      fr: "Une option moins bonne en fait paraître une autre meilleure.", de: "Eine schlechtere Option lässt eine andere besser aussehen.", es: "Una opción peor hace que otra parezca mejor.", ja: "劣った選択肢が別の選択肢を良く見せる。", zh: "一个更差的选项，让另一个显得更好。" }, sub: {
+      fr: "Ajouter une option dont personne ne veut peut changer celle que les gens choisissent parmi les autres. Quand un leurre est nettement moins bon qu'une option mais pas que l'autre, il fait de cette option le choix évident.",
+      de: "Eine Option hinzuzufügen, die niemand will, kann verändern, welche der anderen Menschen wählen. Ist ein Köder klar schlechter als die eine Option, aber nicht als die andere, lässt er diese eine Option wie die offensichtliche Wahl aussehen.",
+      es: "Añadir una opción que nadie quiere puede cambiar cuál de las otras elige la gente. Cuando un señuelo es claramente peor que una opción pero no que la otra, hace que esa opción parezca la elección obvia.",
+      ja: "誰も欲しがらない選択肢を加えると、ほかのどれが選ばれるかが変わることがある。おとりが一方の選択肢より明らかに劣り、もう一方よりはそうでないとき、その一方が当然の選択に見えるようになる。",
+      zh: "加入一个没人想要的选项，可能改变人们在其他选项中的选择。当诱饵明显不如其中一个选项、却不明显差于另一个时，它会让前者显得是不二之选。" } },
     "navigation": { tag: {
       fr: "Aidez les gens à savoir où ils sont, où ils peuvent aller et comment revenir.", de: "Hilf Menschen zu wissen, wo sie sind, wohin sie können und wie sie zurückkommen.", es: "Ayuda a la gente a saber dónde está, adónde puede ir y cómo volver.", ja: "今どこにいて、どこへ行けて、どう戻れるかを伝える。", zh: "让人们知道自己在哪、能去哪、怎么回来。" }, sub: {
       fr: "La navigation est le tissu conjonctif d'un produit. Chaque couche a un rôle différent — donnez-leur le bon poids et la structure devient invisible.",
@@ -689,12 +721,17 @@
   const LANG_IDX = { fr: 0, de: 1, es: 2, ja: 3, zh: 4 };
   const lang = localStorage.getItem('ux-lang');
   if (!lang || !LANG_IDX.hasOwnProperty(lang)) return;
-  const D = CHROME[lang];
   const idx = LANG_IDX[lang];
-  const norm = s => s.replace(/\s+/g, ' ').trim();
+  // Lookup keys fold whitespace and apostrophes: the pages print titles with a
+  // curly apostrophe (Jakob’s Law) while many table rows were typed with a
+  // straight one (Jakob's Law), and either spelling must find the same row.
+  const norm = s => s.replace(/\s+/g, ' ').trim().replace(/[‘’ʼ]/g, "'");
+  const fold = o => { const m = {}; for (const k in o) m[norm(k)] = o[k]; return m; };
+  const D = fold(CHROME[lang]);
+  const TI = fold(TITLES);
   const t = s => D[norm(s)];
   window.uxT = s => t(s);
-  const title = s => { const row = TITLES[norm(s)]; return row ? row[idx] : undefined; };
+  const title = s => { const row = TI[norm(s)]; return row ? row[idx] : undefined; };
   window.uxTitle = s => title(s);
 
   const apply = () => {
@@ -751,7 +788,7 @@
     // Whatever happens, let the text show again: the skeletons are a stand-in
     // for this fetch, not a state the page should be able to get stuck in.
     const done = () => document.documentElement.classList.remove('i18n-wait');
-    fetch('i18n/' + lang + '/' + page + '.json?v=45')
+    fetch('i18n/' + lang + '/' + page + '.json?v=46')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);

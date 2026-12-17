@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "<em>Reconnaissance plutôt que rappel</em>"
+ ],
+ "header .tagline": [
+  "Montrez-le, <em>ne les forcez pas à s'en souvenir</em>."
+ ],
+ "header .subtitle": [
+  "Reconnaître quelque chose est bien plus facile que le tirer de sa mémoire. Gardez options, commandes et contexte sous les yeux, pour que les gens choisissent parmi ce qu'ils voient au lieu de se rappeler ce qu'ils ont appris un jour."
+ ],
+ ".law-origin .body-text": [
+  "La recherche sur la mémoire montre depuis longtemps que la reconnaissance l'emporte sur le rappel : des personnes qui peinent à citer des éléments de mémoire parviennent pourtant à les repérer quand elles les voient, car un indice visible fait une grande partie du travail de mémoire. Dans des études de 1967 et 1973, des personnes reconnaissaient des centaines, puis des milliers d'images qu'elles n'avaient vues qu'une seule fois.",
+  "<a href=\"people.html#p-jakob-nielsen\">Jakob Nielsen</a> et <a href=\"people.html#p-rolf-molich\">Rolf Molich</a> ont introduit l'idée dans la conception d'interfaces avec leurs heuristiques de 1990, sous la forme de la réduction de la charge mémorielle de l'utilisateur, et la révision de Nielsen en 1994 l'a nommée reconnaissance plutôt que rappel. L'interface graphique en est en grande partie une application : les menus montrent les commandes qu'une ligne de commande obligeait à mémoriser."
+ ],
+ ".law-content .law-desc": [
+  "Réduisez la charge mémorielle de l'utilisateur en rendant visibles les éléments, les actions et les options. On ne devrait pas avoir à retenir une information d'une partie de l'interface pour s'en servir dans une autre, et l'aide doit être visible ou facile à trouver au besoin."
+ ],
+ ".law-meta .label": [
+  "Formulé par",
+  "Source",
+  "En pratique"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-jakob-nielsen\">Nielsen</a> (1994)",
+  "Les 10 heuristiques d'utilisabilité de Nielsen",
+  "Rendre les options visibles, pas mémorables"
+ ],
+ ".apply-list li": [
+  "Les gens doivent retenir des codes, des noms ou des réglages d'un écran pour s'en servir sur un autre.",
+  "Une fonctionnalité repose sur des commandes saisies, une syntaxe ou des raccourcis que les nouveaux utilisateurs ne connaissent pas.",
+  "Les demandes au support montrent que les gens ne trouvent pas des fonctionnalités qui existent déjà.",
+  "Remplacez les champs de texte vides par des menus, des sélecteurs ou de l'autocomplétion partout où les réponses valides sont connues.",
+  "Reportez le contexte : montrez l'article, la commande ou le choix fait plus tôt au lieu de demander aux gens de s'en souvenir.",
+  "Mettez en avant les éléments récents, l'historique et les suggestions, et gardez les raccourcis comme des accélérateurs plutôt que comme seule voie d'accès."
+ ],
+ ".card .tag": [
+  "Le classique",
+  "Mémoire",
+  "Autocomplétion",
+  "Contexte",
+  "Historique",
+  "Libellés",
+  "Raccourcis",
+  "États vides",
+  "✦ Ère de l'IA",
+  "✦ Ère de l'IA"
+ ],
+ ".card h3": [
+  "Les menus battent les commandes mémorisées",
+  "On reconnaît ce qu'on ne sait pas rappeler",
+  "Suggérer pendant la saisie",
+  "Reporter le contexte",
+  "Éléments récents et historique",
+  "Les libellés rendent les icônes reconnaissables",
+  "Les raccourcis relèvent du rappel : gardez-les facultatifs",
+  "Les champs vides exigent le rappel",
+  "Le problème du prompt vide",
+  "L'IA peut se souvenir à la place des gens"
+ ],
+ ".card .desc": [
+  "Une ligne de commande demande de se rappeler les mots exacts que le système comprend. Un menu les montre, et il suffit alors de reconnaître celui dont on a besoin, ce qui explique en bonne partie pourquoi les interfaces graphiques se sont diffusées au-delà des experts.",
+  "Dans une étude de 1967, des personnes à qui l'on avait montré 612 images reconnaissaient celles qu'elles avaient vues environ 97 % du temps. Quand on leur demande au contraire de citer des éléments de mémoire, les gens n'en retrouvent qu'une fraction. Les indices visibles font l'essentiel du travail de mémoire.",
+  "L'autocomplétion transforme une tâche de rappel en tâche de reconnaissance : on tape quelques lettres et on choisit la bonne correspondance. Elle prévient aussi les fautes de frappe et les saisies invalides avant qu'elles ne se produisent.",
+  "Demander de se souvenir d'un numéro de commande ou d'un choix fait trois écrans plus tôt sollicite la mémoire de travail. Affichez l'information antérieure là où se prend la décision suivante.",
+  "Fichiers récents, recherches récentes et couleurs récemment utilisées permettent de reprendre là où l'on s'était arrêté sans se souvenir de noms ni de chemins. Ce sont parmi les aides à la reconnaissance les moins coûteuses à construire.",
+  "La plupart des icônes doivent être apprises, et une icône sans libellé demande de se rappeler ce qu'elle signifie. Un libellé texte visible permet de la reconnaître dès la première fois, et à chaque fois ensuite.",
+  "Les raccourcis clavier et les gestes sont rapides pour qui s'en souvient, et invisibles pour tous les autres. Affichez-les à côté des éléments de menu qu'ils déclenchent, pour que reconnaître l'élément enseigne peu à peu le raccourci.",
+  "Une case vide sans exemples, indications ni options demande de produire une réponse à partir de rien. Exemples indicatifs, modèles et points de départ donnent quelque chose à reconnaître et à adapter.",
+  "Un champ de prompt vide cache chaque capacité derrière des mots qu'il faut inventer. Les prompts suggérés, les exemples et les actions visibles montrent ce qui est possible avant que quiconque ne tape quoi que ce soit.",
+  "L'IA peut garder le contexte d'une session à l'autre, se rappeler les choix passés et compléter des détails que les gens devraient sinon retenir. Montrez ce qu'elle a retenu, pour qu'on puisse le reconnaître et le corriger."
+ ],
+ ".meta .label": [
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Idéal pour",
+  "À utiliser quand",
+  "À éviter quand",
+  "Évolution",
+  "À utiliser quand",
+  "À surveiller",
+  "Évolution",
+  "À utiliser quand",
+  "À surveiller"
+ ],
+ ".meta .value": [
+  "Expliquer le principe",
+  "Des fonctionnalités se cachent derrière une syntaxe",
+  "Les experts ont avant tout besoin de vitesse",
+  "Convaincre les parties prenantes",
+  "Débattre d'options cachées ou visibles",
+  "Les options se comptent par milliers",
+  "Champs de recherche et d'adresse",
+  "Les réponses valides sont connues",
+  "Les suggestions exposeraient des données privées",
+  "Formulaires en plusieurs étapes et paiements",
+  "Les étapes suivantes dépendent des précédentes",
+  "Le répéter encombrerait un parcours court",
+  "Outils de productivité",
+  "Les gens répètent les mêmes tâches",
+  "Sur un appareil partagé, l'historique menace la vie privée",
+  "Barres d'outils et navigation",
+  "Les icônes ne sont pas universelles",
+  "La place n'admet que quelques icônes universelles",
+  "Fonctionnalités pour utilisateurs avancés",
+  "Ajouter des raccourcis ou des gestes",
+  "Un raccourci est le seul accès à une action",
+  "Parcours de recherche, de configuration et de création",
+  "Les gens bloquent devant un écran vide",
+  "Les exemples biaiseraient la réponse",
+  "Menus → un prompt vide",
+  "Lancer un chat ou une fonctionnalité d'IA",
+  "Des capacités que personne ne découvre",
+  "Mémoire de l'utilisateur → mémoire du système",
+  "Les tâches s'étendent sur plusieurs sessions",
+  "Une mémoire que les gens ne peuvent ni voir ni modifier"
+ ],
+ ".ai-divider h3": [
+  "La reconnaissance plutôt que le rappel à l'ère de l'IA"
+ ],
+ ".ai-divider p": [
+  "Une zone de chat vide est l'interface de rappel la plus pure qui soit : il faut se souvenir de ce que le système sait faire et de la façon de le lui demander. Une bonne conception de l'IA remet la reconnaissance au premier plan."
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "<em>Recognition Over Recall</em>"
+ ],
+ "header .tagline": [
+  "Show it, <em>don’t make them remember it</em>."
+ ],
+ "header .subtitle": [
+  "Recognizing something is far easier than pulling it from memory. Keep options, commands, and context in view, so people choose from what they see instead of recalling what they once learned."
+ ],
+ ".law-origin .body-text": [
+  "Memory research has long shown that recognition beats recall: people who struggle to list items from memory can still pick them out when they see them, because a visible cue does much of the work of remembering. In 1967 and 1973 studies, people recognized hundreds, then thousands, of pictures they had seen only once.",
+  "<a href=\"people.html#p-jakob-nielsen\">Jakob Nielsen</a> and <a href=\"people.html#p-rolf-molich\">Rolf Molich</a> brought the idea into interface design in their 1990 heuristics as minimizing the user’s memory load, and Nielsen’s 1994 revision named it recognition rather than recall. The graphical interface is largely an application of it: menus show the commands that a command line made people memorize."
+ ],
+ ".law-content .law-desc": [
+  "Minimize the user’s memory load by making elements, actions, and options visible. People should not have to remember information from one part of the interface to use it in another, and help should be visible or easy to find when needed."
+ ],
+ ".law-meta .label": [
+  "Coined by",
+  "Source",
+  "In practice"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-jakob-nielsen\">Nielsen</a> (1994)",
+  "Nielsen’s 10 usability heuristics",
+  "Make options visible, not memorable"
+ ],
+ ".apply-list li": [
+  "People must remember codes, names, or settings from one screen to use on another.",
+  "A feature depends on typed commands, syntax, or shortcuts that new users don’t know.",
+  "Support requests show people can’t find features that already exist.",
+  "Replace empty text fields with menus, pickers, or autocomplete wherever the valid answers are known.",
+  "Carry context forward: show the item, order, or choice someone made earlier instead of asking them to recall it.",
+  "Surface recent items, history, and suggestions, and keep shortcuts as accelerators rather than the only way in."
+ ],
+ ".card .tag": [
+  "The classic",
+  "Memory",
+  "Autocomplete",
+  "Context",
+  "History",
+  "Labels",
+  "Shortcuts",
+  "Empty states",
+  "✦ AI Era",
+  "✦ AI Era"
+ ],
+ ".card h3": [
+  "Menus Beat Memorized Commands",
+  "People Recognize What They Can’t Recall",
+  "Suggest as People Type",
+  "Carry the Context Forward",
+  "Recent Items and History",
+  "Labels Make Icons Recognizable",
+  "Shortcuts Are Recall, So Keep Them Optional",
+  "Blank Fields Demand Recall",
+  "The Blank Prompt Problem",
+  "AI Can Remember for People"
+ ],
+ ".card .desc": [
+  "A command line asks people to recall the exact words a system understands. A menu shows them, so people only have to recognize the one they need, which is much of why graphical interfaces spread beyond experts.",
+  "In a 1967 study, people shown 612 pictures picked out the ones they had seen about 97 percent of the time. Asked to list items from memory instead, people produce only a fraction. Visible cues do most of the remembering.",
+  "Autocomplete turns a recall task into a recognition task: people type a few letters and pick the right match. It also heads off typos and invalid entries before they happen.",
+  "Asking someone to remember an order number or a choice from three screens ago taxes working memory. Show the earlier information right where the later decision is made.",
+  "Recent files, recent searches, and recently used colors let people pick up where they left off without remembering names or paths. They are among the cheapest recognition aids to build.",
+  "Most icons have to be learned, and an unlabeled icon asks people to recall what it means. A visible text label lets them recognize it the first time and every time after.",
+  "Keyboard shortcuts and gestures are fast for people who remember them and invisible to everyone else. Show them beside the menu items they trigger, so recognizing the item slowly teaches the shortcut.",
+  "An empty box with no examples, hints, or options asks people to produce an answer from nothing. Placeholder examples, templates, and starting points give them something to recognize and adapt.",
+  "An empty prompt field hides every capability behind words people have to invent. Suggested prompts, examples, and visible actions show what is possible before anyone types.",
+  "AI can carry context across sessions, recall past choices, and fill in details people would otherwise have to remember. Show what it remembered, so people can recognize it and correct it."
+ ],
+ ".meta .label": [
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Best for",
+  "Use when",
+  "Avoid when",
+  "Shift",
+  "Use when",
+  "Watch for",
+  "Shift",
+  "Use when",
+  "Watch for"
+ ],
+ ".meta .value": [
+  "Explaining the principle",
+  "Features hide behind syntax",
+  "Experts need speed above all",
+  "Making the case to stakeholders",
+  "Debating hidden versus visible options",
+  "Options run into the thousands",
+  "Search and address fields",
+  "Valid answers are known",
+  "Suggestions would expose private data",
+  "Multi-step forms and checkouts",
+  "Later steps depend on earlier ones",
+  "Repeating it clutters a short flow",
+  "Productivity tools",
+  "People repeat the same tasks",
+  "Shared devices make history a privacy risk",
+  "Toolbars and navigation",
+  "Icons aren’t universal",
+  "Space allows only a few universal icons",
+  "Power-user features",
+  "Adding shortcuts or gestures",
+  "A shortcut is the only way to an action",
+  "Search, setup, and creation flows",
+  "People stall at an empty screen",
+  "Examples would bias the answer",
+  "Menus → an empty prompt",
+  "Launching a chat or AI feature",
+  "Capabilities nobody discovers",
+  "User memory → system memory",
+  "Tasks span sessions",
+  "Memory people can’t see or edit"
+ ],
+ ".ai-divider h3": [
+  "Recognition Over Recall in the Age of AI"
+ ],
+ ".ai-divider p": [
+  "A blank chat box is the purest recall interface there is: people must remember what the system can do and how to ask for it. Good AI design puts recognition back."
+ ]
+}

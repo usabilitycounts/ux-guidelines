@@ -28,6 +28,44 @@ LABELS = {
 N = lambda en, fr, de, es, ja, zh: {'en': en, 'fr': fr, 'de': de, 'es': es, 'ja': ja, 'zh': zh}
 
 NOTES = {
+    '2026-12-17': [
+        N("The navigation panel and search results open under titles as large as a page title.",
+          "Le panneau de navigation et les résultats de recherche s'ouvrent sous des titres aussi grands que celui d'une page.",
+          "Navigationsbereich und Suchergebnisse erscheinen unter Titeln, die so groß sind wie ein Seitentitel.",
+          "El panel de navegación y los resultados de búsqueda se abren bajo títulos tan grandes como el de una página.",
+          "ナビゲーションパネルと検索結果の見出しを、ページタイトルと同じ大きさにした。",
+          "导航面板和搜索结果的标题现在与页面标题一样大。"),
+        N("Portraits at the top of a page now run down to the end of its description.",
+          "Les portraits en haut d'une page descendent désormais jusqu'à la fin de sa description.",
+          "Porträts oben auf einer Seite reichen jetzt bis zum Ende ihrer Beschreibung.",
+          "Los retratos en la parte superior de una página ahora llegan hasta el final de su descripción.",
+          "ページ上部の肖像画が、説明文の終わりまで届く大きさになった。",
+          "页面顶部的人物肖像现在会延伸到简介文字的末尾。"),
+    ],
+    '2026-11-15': [
+        N("Every page is now checked in all six languages after each release, so a missing translation or a broken address can't slip through.",
+          "Chaque page est désormais vérifiée dans les six langues après chaque mise en ligne, pour qu'aucune traduction manquante ni adresse cassée ne passe inaperçue.",
+          "Jede Seite wird nach jeder Veröffentlichung in allen sechs Sprachen geprüft, damit keine fehlende Übersetzung und keine defekte Adresse durchrutscht.",
+          "Cada página se comprueba ahora en los seis idiomas tras cada publicación, para que no se cuele ninguna traducción que falte ni ninguna dirección rota.",
+          "公開のたびに全ページを6言語すべてで確認し、翻訳の抜けや壊れたアドレスを見逃さないようにした。",
+          "每次发布后都会用全部六种语言检查每个页面，缺失的翻译或失效的地址都不会被漏掉。"),
+    ],
+    '2026-10-22': [
+        N("Removed the UI Tenets and Traps page.",
+          "Suppression de la page UI Tenets and Traps.",
+          "Die Seite UI Tenets and Traps wurde entfernt.",
+          "Se retiró la página UI Tenets and Traps.",
+          "UI Tenets and Traps のページを削除した。",
+          "移除了 UI Tenets and Traps 页面。"),
+    ],
+    '2026-10-15': [
+        N("The language and theme menus on the home page work in Safari, and open as native pickers on phones.",
+          "Les menus de langue et de thème de la page d'accueil fonctionnent dans Safari et s'ouvrent comme des sélecteurs natifs sur téléphone.",
+          "Die Sprach- und Designmenüs auf der Startseite funktionieren in Safari und öffnen sich auf Smartphones als native Auswahl.",
+          "Los menús de idioma y tema de la página de inicio funcionan en Safari y se abren como selectores nativos en el móvil.",
+          "ホームページの言語とテーマのメニューがSafariで動作し、スマートフォンでは標準のピッカーで開くようになった。",
+          "首页的语言和主题菜单现在可在 Safari 中使用，在手机上则以系统原生选择器打开。"),
+    ],
     '2026-10-04': [
         N("A Release Log page, linked from the footer, and the RSS feed in all six languages.",
           "Une page Journal des versions, accessible depuis le pied de page, et le flux RSS dans les six langues.",
