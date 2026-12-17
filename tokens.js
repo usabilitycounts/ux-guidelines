@@ -205,7 +205,7 @@ window.UX_SLUGS = {"fr":{"teslers-law":"loi-de-tesler","galls-law":"loi-de-gall"
   const topnav = document.querySelector('.topnav');
   if (!topnav) return;
   const THEMES = [['light','Light'],['dark','Dark'],['beige','Beige'],['blue','Blue']];
-  const LANGS = [['en','English'],['es','Espa\u00f1ol'],['de','Deutsch'],['fr','Fran\u00e7ais'],['zh','\u4e2d\u6587'],['ja','\u65e5\u672c\u8a9e']];
+  const LANGS = [['en','English'],['de','Deutsch'],['es','Espa\u00f1ol'],['fr','Fran\u00e7ais'],['zh','\u4e2d\u6587'],['ja','\u65e5\u672c\u8a9e']];
   const cur = () => ({
     theme: localStorage.getItem('ux-theme') || 'light',
     lang: localStorage.getItem('ux-lang') || 'en',
