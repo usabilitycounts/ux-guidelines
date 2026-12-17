@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" data-page="inattentional-blindness">
+<head>
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|es|ja|zh)$/.test(l)&&!/^\/(fr|de|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html')location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=85','script');pl('i18n/'+eff+'/inattentional-blindness.json?v=47','fetch');}}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RYQWVH971M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RYQWVH971M');
+</script>
+<meta name="description" content="People focused on a task often fail to notice something unexpected right in front of them. What gets seen depends on what people are looking for, not only on what is on the screen.">
+<title>Inattentional Blindness: Why People Miss What Is in Plain View — UX Guidelines</title>
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines" href="https://www.ux-guidelines.com/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Français)" href="https://www.ux-guidelines.com/fr/feed.xml" hreflang="fr">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Deutsch)" href="https://www.ux-guidelines.com/de/feed.xml" hreflang="de">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Español)" href="https://www.ux-guidelines.com/es/feed.xml" hreflang="es">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
+<link rel="canonical" href="https://www.ux-guidelines.com/inattentional-blindness.html">
+<link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/inattentional-blindness.html">
+<link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/ceguera-por-falta-de-atencion.html">
+<link rel="alternate" hreflang="de" href="https://www.ux-guidelines.com/de/unaufmerksamkeitsblindheit.html">
+<link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/cecite-d-inattention.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/inattentional-blindness.html">
+<link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/inattentional-blindness.html">
+<link rel="alternate" hreflang="x-default" href="https://www.ux-guidelines.com/inattentional-blindness.html">
+<meta property="og:title" content="Inattentional Blindness: Why People Miss What Is in Plain View — UX Guidelines">
+<meta property="og:description" content="People focused on a task often fail to notice something unexpected right in front of them. What gets seen depends on what people are looking for, not only on what is on the screen.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.ux-guidelines.com/inattentional-blindness.html">
+<meta property="og:site_name" content="UX Guidelines">
+<meta property="og:image" content="https://www.ux-guidelines.com/og/en/inattentional-blindness.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.ux-guidelines.com/og/en/inattentional-blindness.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inattentional Blindness: Why People Miss What Is in Plain View — UX Guidelines">
+<meta name="twitter:description" content="People focused on a task often fail to notice something unexpected right in front of them. What gets seen depends on what people are looking for, not only on what is on the screen.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Inattentional Blindness: Why People Miss What Is in Plain View", "description": "People focused on a task often fail to notice something unexpected right in front of them. What gets seen depends on what people are looking for, not only on what is on the screen.", "url": "https://www.ux-guidelines.com/inattentional-blindness.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/inattentional-blindness.html", "publisher": {"@type": "Organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Design Controls"}, {"@type": "ListItem", "position": 3, "name": "Inattentional Blindness: Why People Miss What Is in Plain View", "item": "https://www.ux-guidelines.com/inattentional-blindness.html"}]}]}</script>
+<link rel="stylesheet" href="tokens.css?v=176">
+<style>
+  .gx { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 8px 14px; }
+  .gx svg { width: 100%; height: 100%; display: block; }
+  .gx .a { fill: var(--il-accent); }
+  .gx .b { fill: var(--skel-strong); opacity: 0.22; }
+  .gx .g { fill: var(--skel-strong); opacity: 0.45; }
+  .gx .gh { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; stroke-dasharray: 3 3; opacity: 0.55; }
+  .gx .ga { fill: none; stroke: var(--il-accent); stroke-width: 2; stroke-dasharray: 3 3; }
+  .gx .ax { stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.35; fill: none; }
+  .gx .ol { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.5; }
+  .gx .ln { fill: none; stroke: var(--il-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .gx .lg { fill: none; stroke: var(--skel-strong); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.45; }
+  .gx .t { fill: var(--skel-strong); opacity: 0.7; font: 600 9px/1 var(--font-sans, system-ui, sans-serif); }
+  .gx .ta { fill: var(--il-accent); font: 700 10px/1 var(--font-sans, system-ui, sans-serif); }
+</style>
+<script defer src="tokens.js?v=141"></script>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="brand-row">
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="menu-panel">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+    <a href="index.html" class="brand">UX Guidelines</a>
+  </div>
+</nav>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+<aside class="menu-panel" id="menu-panel" aria-hidden="true">
+  <button class="menu-close" aria-label="Close menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+  </button>
+  <h2 class="menu-label">Navigate</h2>
+  <div class="menu-links">
+<a href="index.html" class="menu-link">Home</a>
+<details class="menu-group">
+  <summary class="menu-group-label"><h3>Build Systems</h3></summary>
+  <a href="teslers-law.html" class="menu-link">Tesler’s Law</a>
+  <a href="galls-law.html" class="menu-link">Gall’s Law</a>
+  <a href="conways-law.html" class="menu-link">Conway’s Law</a>
+  <a href="postels-law.html" class="menu-link">Postel’s Law</a>
+  <a href="goodharts-law.html" class="menu-link">Goodhart’s Law</a>
+  <a href="survivorship-bias.html" class="menu-link">Survivorship Bias</a>
+  <a href="lindy-effect.html" class="menu-link">Lindy Effect</a>
+  <a href="hofstadters-law.html" class="menu-link">Hofstadter’s Law</a>
+  <a href="pareto-principle.html" class="menu-link">Pareto Principle</a>
+  <a href="zipfs-law.html" class="menu-link">Zipf’s Law</a>
+  <a href="human-in-the-loop.html" class="menu-link">Human-in-the-Loop</a>
+  <a href="out-of-the-loop-problem.html" class="menu-link">Out-of-the-Loop Problem</a>
+  <a href="explainability.html" class="menu-link">Explainability</a>
+  <a href="principle-of-least-privilege.html" class="menu-link">Principle of Least Privilege</a>
+</details>
+<details class="menu-group">
+  <summary class="menu-group-label"><h3>Apply Standards</h3></summary>
+  <a href="nielsens-heuristics.html" class="menu-link">Nielsen’s 10 Heuristics</a>
+  <a href="normans-principles.html" class="menu-link">Norman’s Principles</a>
+  <a href="rams-principles.html" class="menu-link">Rams’ 10 Principles</a>
+  <a href="shneiderman-eight-golden-rules.html" class="menu-link">Shneiderman’s Eight Golden Rules</a>
+  <a href="tognazzinis-first-principles.html" class="menu-link">Tognazzini’s First Principles</a>
+  <a href="wcag-pour.html" class="menu-link">WCAG and POUR</a>
+  <a href="curb-cut-effect.html" class="menu-link">Curb Cut Effect</a>
+  <a href="chestertons-fence.html" class="menu-link">Chesterton’s Fence</a>
+  <a href="microsoft-ai-guidelines.html" class="menu-link">Microsoft’s 18 AI Guidelines</a>
+</details>
+<details class="menu-group">
+  <summary class="menu-group-label"><h3>Design Controls</h3></summary>
+  <a href="fitts-law.html" class="menu-link">Fitts’s Law</a>
+  <a href="steering-law.html" class="menu-link">Steering Law</a>
+  <a href="contour-bias.html" class="menu-link">Contour Bias</a>
+  <a href="stroop-effect.html" class="menu-link">Stroop Effect</a>
+  <a href="navigation-patterns.html" class="menu-link">Navigation Patterns</a>
+  <a href="cognitive-models-of-information-retrieval.html" class="menu-link">Cognitive Models of Information Retrieval</a>
+  <a href="information-foraging-theory.html" class="menu-link">Information Foraging Theory</a>
+  <a href="doherty-threshold.html" class="menu-link">Doherty Threshold</a>
+  <a href="change-blindness.html" class="menu-link">Change Blindness</a>
+  <a href="inattentional-blindness.html" class="menu-link active">Inattentional Blindness</a>
+  <a href="alarm-fatigue.html" class="menu-link">Alarm Fatigue</a>
+  <a href="power-law-of-practice.html" class="menu-link">Power Law of Practice</a>
+  <a href="yerkes-dodson-law.html" class="menu-link">Yerkes-Dodson Law</a>
+</details>
+<details class="menu-group">
+  <summary class="menu-group-label"><h3>Retain Users</h3></summary>
+  <a href="aesthetic-usability-effect.html" class="menu-link">Aesthetic-Usability Effect</a>
+  <a href="peak-end-rule.html" class="menu-link">Peak-End Rule</a>
+  <a href="uncanny-valley.html" class="menu-link">Uncanny Valley</a>
+  <a href="zeigarnik-effect.html" class="menu-link">Zeigarnik Effect</a>
+  <a href="fogg-behavior-model.html" class="menu-link">Fogg Behavior Model</a>
+  <a href="hook-model.html" class="menu-link">Hook Model</a>
+  <a href="ikea-effect.html" class="menu-link">IKEA Effect</a>
+  <a href="labor-illusion.html" class="menu-link">Labor Illusion</a>
+  <a href="endowed-progress-effect.html" class="menu-link">Endowed Progress Effect</a>
+</details>
+<details class="menu-group">
+  <summary class="menu-group-label"><h3>Compose Pages</h3></summary>
+  <a href="eye-scanning-patterns.html" class="menu-link">Eye Scanning Patterns</a>
+  <a href="visual-search.html" class="menu-link">Visual Search</a>
+  <a href="banner-blindness.html" class="menu-link">Banner Blindness</a>
+  <a href="gutenberg-principle.html" class="menu-link">Gutenberg Principle</a>
+  <a href="grid-and-hierarchy.html" class="menu-link">Grid and Hierarchy</a>
+  <a href="golden-ratio.html" class="menu-link">Golden Ratio</a>
+  <a href="silver-ratio.html" class="menu-link">Silver Ratio</a>
+  <a href="aspect-ratio.html" class="menu-link">Aspect Ratio</a>
+  <a href="rule-of-thirds.html" class="menu-link">Rule of Thirds</a>
+  <a href="rule-of-odds.html" class="menu-link">Rule of Odds</a>
+  <a href="canons-of-page-construction.html" class="menu-link">Canons of Page Construction</a>
+  <a href="line-length.html" class="menu-link">Line Length</a>
+  <a href="gestalt-principles.html" class="menu-link">Gestalt Principles</a>
+  <a href="negative-space.html" class="menu-link">Negative Space</a>
+  <a href="von-restorff-effect.html" class="menu-link">Von Restorff Effect</a>
+  <a href="weber-fechner-law.html" class="menu-link">Weber-Fechner Law</a>
+  <a href="ebbinghaus-illusion.html" class="menu-link">Ebbinghaus Illusion</a>
+  <a href="muller-lyer-illusion.html" class="menu-link">Müller-Lyer Illusion</a>
+</details>
+<details class="menu-group">
+  <summary class="menu-group-label"><h3>Explain Data</h3></summary>
+  <a href="data-visualization.html" class="menu-link">Data Visualization</a>
+  <a href="chartjunk.html" class="menu-link">Chartjunk</a>
+  <a href="universal-icons.html" class="menu-link">Universal Icons</a>
+  <a href="picture-superiority-effect.html" class="menu-link">Picture Superiority Effect</a>
+  <a href="processing-fluency.html" class="menu-link">Processing Fluency</a>
+  <a href="progressive-disclosure.html" class="menu-link">Progressive Disclosure</a>
+  <a href="cognitive-load-theory.html" class="menu-link">Cognitive Load Theory</a>
+  <a href="millers-law.html" class="menu-link">Miller’s Law</a>
+  <a href="recognition-over-recall.html" class="menu-link">Recognition Over Recall</a>
+  <a href="serial-position-effect.html" class="menu-link">Serial Position Effect</a>
+  <a href="curse-of-knowledge.html" class="menu-link">Curse of Knowledge</a>
+  <a href="mental-models.html" class="menu-link">Mental Models</a>
+</details>
+<details class="menu-group">
+  <summary class="menu-group-label"><h3>Shape Choices</h3></summary>
+  <a href="hicks-law.html" class="menu-link">Hick’s Law</a>
+  <a href="jakobs-law.html" class="menu-link">Jakob’s Law</a>
+  <a href="principle-of-least-astonishment.html" class="menu-link">Principle of Least Astonishment</a>
+  <a href="paradox-of-choice.html" class="menu-link">Paradox of Choice</a>
+  <a href="decision-fatigue.html" class="menu-link">Decision Fatigue</a>
+  <a href="satisficing.html" class="menu-link">Satisficing</a>
+  <a href="choice-architecture.html" class="menu-link">Choice Architecture</a>
+  <a href="nudge-theory.html" class="menu-link">Nudge Theory</a>
+  <a href="default-effect.html" class="menu-link">Default Effect</a>
+  <a href="social-proof.html" class="menu-link">Social Proof</a>
+  <a href="anchoring-effect.html" class="menu-link">Anchoring Effect</a>
+  <a href="decoy-effect.html" class="menu-link">Decoy Effect</a>
+  <a href="framing-effect.html" class="menu-link">Framing Effect</a>
+  <a href="denomination-effect.html" class="menu-link">Denomination Effect</a>
+  <a href="ambiguity-effect.html" class="menu-link">Ambiguity Effect</a>
+  <a href="automation-bias.html" class="menu-link">Automation Bias</a>
+  <a href="dark-patterns.html" class="menu-link">Dark Patterns</a>
+</details>
+<a href="about.html" class="menu-link">About</a>
+<a href="glossary.html" class="menu-link">Glossary</a>
+<a href="people.html" class="menu-link">People</a>
+<a href="by-year.html" class="menu-link">By Year</a>
+<a href="release-log.html" class="menu-link">Release Log</a>
+<a href="sitemap.html" class="menu-link">Site Map</a>
+</div>
+</aside>
+
+<header>
+  <h1><em>Inattentional Blindness</em></h1>
+  <p class="tagline">Looking is <em>not the same as seeing</em>.</p>
+  <p class="subtitle">People focused on a task often fail to notice something unexpected right in front of them. What gets seen depends on what people are looking for, not only on what is on the screen.</p>
+</header>
+<section class="law-feature">
+  <div class="law-origin">
+    <div class="feature-label">Origin</div>
+    <p class="body-text"><a href="people.html#p-arien-mack">Arien Mack</a> and <a href="people.html#p-irvin-rock">Irvin Rock</a> named the effect in their 1998 book, after years of experiments in which people concentrating on a task failed to see an unexpected shape shown in plain view. Ulric Neisser had found something similar in the 1970s, when viewers counting passes missed a woman with an umbrella walking through the game.</p>
+    <p class="body-text"><a href="people.html#p-daniel-simons">Daniel Simons</a> and <a href="people.html#p-christopher-chabris">Christopher Chabris</a> made it famous in 1999: about half of the people counting basketball passes in a video failed to notice a person in a gorilla suit walk through the scene. In a 2013 study, 20 of 24 radiologists searching lung scans missed a gorilla 48 times the size of a typical nodule.</p>
+  </div>
+  <div class="law-content">
+    <div class="feature-label">The Effect</div>
+    <p class="body-text law-desc">When attention is focused on a task, people often fail to notice an unexpected object or event in plain view, even when they look directly at it. Seeing depends on attention, and attention follows what people expect and what they are trying to do.</p>
+    <div class="law-meta">
+      <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-arien-mack">Mack</a> and <a href="people.html#p-irvin-rock">Rock</a> (1998)</div></div>
+      <div><div class="label">Also called</div><div class="value">Perceptual blindness</div></div>
+      <div><div class="label">In practice</div><div class="value">Put critical information where attention already is</div></div>
+    </div>
+  </div>
+</section>
+<section class="apply-feature">
+  <div class="apply-when">
+    <div class="feature-label">When to Use</div>
+    <ul class="apply-list">
+      <li>People must notice a warning, status change, or error while busy with something else.</li>
+      <li>Designing monitoring screens, dashboards, or review tools where rare problems matter.</li>
+      <li>Testing shows people missed something that was clearly on screen.</li>
+    </ul>
+  </div>
+  <div class="apply-how">
+    <div class="feature-label">How to Use</div>
+    <ul class="apply-list">
+      <li>Put critical messages where people are already looking, such as beside the field or action in use.</li>
+      <li>Interrupt deliberately for what truly matters, and keep everything else quiet.</li>
+      <li>In testing, ask people what they noticed rather than assuming that visible means seen.</li>
+    </ul>
+  </div>
+</section>
+
+
+<main class="grid">
+
+  <!-- 1. The Gorilla in the Game -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">The classic</span>
+      <span class="num">01 / 10</span>
+      <h3>The Gorilla in the Game</h3>
+      <p class="desc">About half of the people counting passes in a video failed to notice a person in a gorilla suit walk through the middle of the scene. The harder they concentrated on the task, the less they saw.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="16" width="180" height="88" rx="8" class="b"/><circle cx="50" cy="44" r="9" class="g"/><circle cx="84" cy="70" r="9" class="g"/><circle cx="150" cy="40" r="9" class="g"/><circle cx="176" cy="74" r="9" class="g"/><circle cx="116" cy="58" r="16" class="a"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Explaining the effect</div></div>
+      <div><div class="label">Use when</div><div class="value">Arguing that visible isn’t seen</div></div>
+      <div><div class="label">Avoid when</div><div class="value">People aren’t focused on a task</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="change-blindness.html">Change Blindness</a></div>
+    </div>
+  </article>
+  <!-- 2. Experts Miss It Too -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Experts</span>
+      <span class="num">02 / 10</span>
+      <h3>Experts Miss It Too</h3>
+      <p class="desc">When radiologists searched lung scans for nodules, 20 of 24 missed a gorilla image far larger than any nodule, even though eye tracking showed most looked right at it. Expertise narrows what people look for.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="16" width="180" height="88" rx="8" class="g"/><circle cx="70" cy="50" r="6" class="b"/><circle cx="140" cy="76" r="6" class="b"/><rect x="100" y="30" width="30" height="30" rx="6" class="a"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Professional and expert tools</div></div>
+      <div><div class="label">Use when</div><div class="value">Experts scan for known problems</div></div>
+      <div><div class="label">Avoid when</div><div class="value">Assuming training removes the effect</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="alarm-fatigue.html">Alarm Fatigue</a></div>
+    </div>
+  </article>
+  <!-- 3. Busy Tasks Narrow Vision -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Focus</span>
+      <span class="num">03 / 10</span>
+      <h3>Busy Tasks Narrow Vision</h3>
+      <p class="desc">Someone filling in a form or reading results is concentrating on that, so a message elsewhere on the screen may never register. The more demanding the task, the less people notice around it.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="14" width="40" height="92" rx="6" class="b"/><rect x="70" y="30" width="80" height="16" rx="4" class="a"/><rect x="70" y="54" width="80" height="16" rx="4" class="a"/><rect x="70" y="78" width="80" height="16" rx="4" class="b"/><rect x="160" y="14" width="40" height="40" rx="6" class="b"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Forms and focused tasks</div></div>
+      <div><div class="label">Use when</div><div class="value">Placing messages near a task</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The message isn’t needed now</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="banner-blindness.html">Banner Blindness</a></div>
+    </div>
+  </article>
+  <!-- 4. Phones Shrink Awareness -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Distraction</span>
+      <span class="num">04 / 10</span>
+      <h3>Phones Shrink Awareness</h3>
+      <p class="desc">In a 2010 study, only about a quarter of people walking while talking on a phone noticed a clown riding a unicycle beside their path. Divided attention leaves even less for the unexpected.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="80" y="14" width="60" height="92" rx="10" class="b"/><rect x="88" y="26" width="44" height="62" rx="4" class="a"/><circle cx="34" cy="80" r="12" class="g"/><circle cx="186" cy="40" r="12" class="g"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Mobile and in-car design</div></div>
+      <div><div class="label">Use when</div><div class="value">People use the product while doing something else</div></div>
+      <div><div class="label">Avoid when</div><div class="value">Users have full attention</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="yerkes-dodson-law.html">Yerkes-Dodson Law</a></div>
+    </div>
+  </article>
+  <!-- 5. Put Alerts Where Attention Is -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Alerts</span>
+      <span class="num">05 / 10</span>
+      <h3>Put Alerts Where Attention Is</h3>
+      <p class="desc">An error shown at the top of a page is easy to miss when people are looking at the field they just filled in. Place messages next to the thing they are about, and make the most important ones hard to overlook.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="14" width="180" height="12" rx="4" class="g"/><rect x="40" y="40" width="140" height="18" rx="5" class="b"/><rect x="40" y="66" width="140" height="18" rx="5" class="ol"/><rect x="40" y="88" width="90" height="10" rx="5" class="a"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Errors and warnings</div></div>
+      <div><div class="label">Use when</div><div class="value">Feedback must be noticed</div></div>
+      <div><div class="label">Avoid when</div><div class="value">Messages are minor</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="von-restorff-effect.html">Von Restorff Effect</a></div>
+    </div>
+  </article>
+  <!-- 6. Quiet Changes Go Unseen -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Status</span>
+      <span class="num">06 / 10</span>
+      <h3>Quiet Changes Go Unseen</h3>
+      <p class="desc">A small icon changing color in a corner rarely gets noticed by someone focused elsewhere. For changes that require action, combine position, motion, and text, or interrupt.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="14" width="180" height="92" rx="8" class="b"/><rect x="32" y="30" width="110" height="64" rx="6" class="g"/><circle cx="178" cy="28" r="6" class="a"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Status indicators</div></div>
+      <div><div class="label">Use when</div><div class="value">State changes need a response</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The change is informational only</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="eye-scanning-patterns.html">Eye Scanning Patterns</a></div>
+    </div>
+  </article>
+  <!-- 7. People See What They Expect -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Expectation</span>
+      <span class="num">07 / 10</span>
+      <h3>People See What They Expect</h3>
+      <p class="desc">Attention is guided by expectation, so things that appear in unusual places or forms are easy to miss. Put important elements where people expect them, in a form they recognize.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="20" width="180" height="16" rx="4" class="b"/><rect x="20" y="44" width="120" height="60" rx="6" class="b"/><rect x="148" y="44" width="52" height="60" rx="6" class="b"/><rect x="160" y="56" width="28" height="10" rx="5" class="a"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Layout decisions</div></div>
+      <div><div class="label">Use when</div><div class="value">Placing new or rare elements</div></div>
+      <div><div class="label">Avoid when</div><div class="value">Novelty is the point</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="visual-search.html">Visual Search</a></div>
+    </div>
+  </article>
+  <!-- 8. Ask What People Noticed -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Testing</span>
+      <span class="num">08 / 10</span>
+      <h3>Ask What People Noticed</h3>
+      <p class="desc">Eye tracking shows where people looked, not what they saw. In testing, ask people afterward what they noticed, because looking straight at something doesn’t mean it registered.</p>
+    </div>
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="70" cy="60" r="30" class="b"/><circle cx="70" cy="60" r="12" class="a"/><rect x="124" y="34" width="76" height="16" rx="8" class="g"/><rect x="124" y="58" width="60" height="16" rx="8" class="g"/><rect x="124" y="82" width="40" height="16" rx="8" class="gh"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Usability testing</div></div>
+      <div><div class="label">Use when</div><div class="value">Checking whether messages work</div></div>
+      <div><div class="label">Avoid when</div><div class="value">Relying on gaze data alone</div></div>
+    </div>
+  </article>
+
+  <div class="ai-divider">
+    <span class="spark">✦</span>
+    <h3>Inattentional Blindness in the Age of AI</h3>
+    <p>People overseeing AI are told to watch for specific mistakes, which makes them good at spotting those and poor at spotting anything else.</p>
+  </div>
+
+  <!-- 9. Reviewers Miss the Unexpected Error -->
+  <article class="card">
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="14" width="180" height="92" rx="8" class="b"/><rect x="32" y="26" width="140" height="6" rx="3" class="g"/><rect x="32" y="40" width="120" height="6" rx="3" class="a"/><rect x="32" y="54" width="150" height="6" rx="3" class="g"/><rect x="32" y="68" width="100" height="6" rx="3" class="g"/><rect x="32" y="82" width="130" height="6" rx="3" class="gh"/></svg></div></div>
+    <div class="card-header">
+      <span class="tag ai-tag">✦ AI Era</span>
+      <span class="num">09 / 10</span>
+      <h3>Reviewers Miss the Unexpected Error</h3>
+      <p class="desc">People checking AI output for one kind of mistake, such as a wrong number, can miss an error of a different kind, such as an invented source. Vary what reviewers check for, and highlight what changed.</p>
+    </div>
+    <div class="meta">
+      <div><div class="label">Shift</div><div class="value">Doing the work → watching the work</div></div>
+      <div><div class="label">Use when</div><div class="value">People review AI output</div></div>
+      <div><div class="label">Watch for</div><div class="value">Checklists that narrow attention</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="out-of-the-loop-problem.html">Out-of-the-Loop Problem</a></div>
+    </div>
+  </article>
+  <!-- 10. AI as a Second Pair of Eyes -->
+  <article class="card">
+    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="16" width="180" height="88" rx="8" class="b"/><circle cx="60" cy="50" r="6" class="g"/><circle cx="96" cy="78" r="6" class="g"/><circle cx="160" cy="44" r="14" class="ga"/><circle cx="160" cy="44" r="6" class="a"/></svg></div></div>
+    <div class="card-header">
+      <span class="tag ai-tag">✦ AI Era</span>
+      <span class="num">10 / 10</span>
+      <h3>AI as a Second Pair of Eyes</h3>
+      <p class="desc">Software doesn’t share human attention limits, so it can flag anomalies people miss, as in screening images or logs. Show why something was flagged, so people check it rather than wave it through.</p>
+    </div>
+    <div class="meta">
+      <div><div class="label">Shift</div><div class="value">Human attention → shared attention</div></div>
+      <div><div class="label">Use when</div><div class="value">Rare problems hide in large volumes</div></div>
+      <div><div class="label">Watch for</div><div class="value">People ignoring what AI didn’t flag</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="automation-bias.html">Automation Bias</a></div>
+    </div>
+  </article>
+</main>
+
+<section class="references">
+  <div class="ref-label">Further Reading</div>
+  <div class="ref-groups">
+    <div class="ref-group">
+      <h3 class="label ref-source-label">Research</h3>
+      <ul class="ref-list">
+        <li><a href="https://doi.org/10.7551/mitpress/3707.001.0001" target="_blank" rel="noopener"><span class="title">Inattentional Blindness — Mack and Rock, 1998</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://doi.org/10.1068/p281059" target="_blank" rel="noopener"><span class="title">Gorillas in Our Midst — Simons and Chabris, 1999</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://doi.org/10.1177/0956797613479386" target="_blank" rel="noopener"><span class="title">The Invisible Gorilla Strikes Again — Drew, Võ and Wolfe, 2013</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://doi.org/10.1002/acp.1638" target="_blank" rel="noopener"><span class="title">Did You See the Unicycling Clown? — Hyman et al., 2010</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3 class="label ref-source-label">Wikipedia</h3>
+      <ul class="ref-list">
+        <li><a href="https://en.wikipedia.org/wiki/Inattentional_blindness" target="_blank" rel="noopener"><span class="title">Inattentional Blindness</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://en.wikipedia.org/wiki/The_Invisible_Gorilla" target="_blank" rel="noopener"><span class="title">The Invisible Gorilla</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Inattentional Blindness</div>
+</footer>
+
+</body>
+</html>

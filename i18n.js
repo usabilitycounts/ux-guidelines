@@ -96,6 +96,7 @@
     "Serial Position Effect": ["Effet de position sérielle", "Serieller Positionseffekt", "Efecto de posición serial", "系列位置効果", "系列位置效应"],
     "IKEA Effect": ["Effet IKEA", "IKEA-Effekt", "Efecto IKEA", "イケア効果", "宜家效应"],
     "Labor Illusion": ["Illusion du travail", "Arbeitsillusion", "Ilusión del esfuerzo", "労働の錯覚", "劳动错觉"],
+    "Endowed Progress Effect": ["Effet de progression offerte", "Endowed-Progress-Effekt", "Efecto del progreso dotado", "エンダウド・プログレス効果", "禀赋进度效应"],
     "Contour Bias": ["Biais des contours", "Kontur-Bias", "Sesgo de contorno", "輪郭バイアス", "轮廓偏好"],
     "Automation Bias": ["Biais d’automatisation", "Automation Bias", "Sesgo de automatización", "自動化バイアス", "自动化偏差"],
     "Release Log": ["Journal des versions", "Versionsverlauf", "Registro de cambios", "リリースログ", "更新日志"],
@@ -111,6 +112,7 @@
     "Cognitive Load Theory": ["Théorie de la charge cognitive", "Cognitive-Load-Theorie", "Teoría de la carga cognitiva", "認知負荷理論", "认知负荷理论"],
     "Chesterton's Fence": ["La clôture de Chesterton", "Chestertons Zaun", "La valla de Chesterton", "チェスタトンのフェンス", "切斯特顿的栅栏"],
     "Curse of Knowledge": ["Malédiction du savoir", "Fluch des Wissens", "Maldición del conocimiento", "知識の呪い", "知识的诅咒"],
+    "Mental Models": ["Modèles mentaux", "Mentale Modelle", "Modelos mentales", "メンタルモデル", "心智模型"],
     "Hick's Law": ["Loi de Hick", "Hicksches Gesetz", "Ley de Hick", "ヒックの法則", "希克定律"],
     "Fitts's Law": ["Loi de Fitts", "Fitts' Gesetz", "Ley de Fitts", "フィッツの法則", "菲茨定律"],
     "Conway's Law": ["Loi de Conway", "Conways Gesetz", "Ley de Conway", "コンウェイの法則", "康威定律"],
@@ -119,6 +121,7 @@
     "Ebbinghaus Illusion": ["Illusion d'Ebbinghaus", "Ebbinghaus-Täuschung", "Ilusión de Ebbinghaus", "エビングハウス錯視", "艾宾浩斯错觉"],
     "Survivorship Bias": ["Biais du survivant", "Survivorship Bias", "Sesgo de supervivencia", "生存者バイアス", "幸存者偏差"],
     "Change Blindness": ["Cécité au changement", "Veränderungsblindheit", "Ceguera al cambio", "変化盲", "变化盲视"],
+    "Inattentional Blindness": ["Cécité d'inattention", "Unaufmerksamkeitsblindheit", "Ceguera por falta de atención", "非注意性盲目", "非注意盲视"],
     "Principle of Least Astonishment": ["Principe de moindre surprise", "Prinzip der geringsten Überraschung", "Principio de menor sorpresa", "驚き最小の原則", "最小惊讶原则"],
     "Dark Patterns": ["Dark patterns", "Dark Patterns", "Patrones oscuros", "ダークパターン", "暗黑模式"],
     "Silver Ratio": ["Nombre d'argent", "Silberner Schnitt", "Número de plata", "白銀比", "白银比例"],
@@ -133,6 +136,7 @@
     "Alarm Fatigue": ["Fatigue des alarmes", "Alarmmüdigkeit", "Fatiga de alarmas", "アラーム疲労", "警报疲劳"],
     "Anchoring Effect": ["Effet d'ancrage", "Ankereffekt", "Efecto ancla", "アンカリング効果", "锚定效应"],
     "Decoy Effect": ["Effet de leurre", "Decoy-Effekt", "Efecto señuelo", "おとり効果", "诱饵效应"],
+    "Framing Effect": ["Effet de cadrage", "Framing-Effekt", "Efecto de encuadre", "フレーミング効果", "框架效应"],
     "Curb Cut Effect": ["Effet bateau de trottoir", "Curb-Cut-Effekt", "Efecto rampa", "カーブカット効果", "路缘坡效应"],
     "Lindy Effect": ["Effet Lindy", "Lindy-Effekt", "Efecto Lindy", "リンディ効果", "林迪效应"],
     "Müller-Lyer Illusion": ["Illusion de Müller-Lyer", "Müller-Lyer-Täuschung", "Ilusión de Müller-Lyer", "ミュラー・リヤー錯視", "缪勒-莱尔错觉"],
@@ -197,11 +201,11 @@
   // per-page tagline and subtitle: PAGE[data-page or filename] = { tag: {...}, sub: {...} }
   const HEAD = {
     "index": { sub: {
-      fr: "Une bibliothèque grandissante de 88 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
-      de: "Eine wachsende Bibliothek von 88 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
-      es: "Una biblioteca creciente de 88 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
-      ja: "研究に裏付けられた88件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
-      zh: "一个不断成长的资料库，收录88篇以研究为依据的UX参考，为设计师、研究者和工程师而建。" } },
+      fr: "Une bibliothèque grandissante de 92 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
+      de: "Eine wachsende Bibliothek von 92 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
+      es: "Una biblioteca creciente de 92 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
+      ja: "研究に裏付けられた92件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
+      zh: "一个不断成长的资料库，收录92篇以研究为依据的UX参考，为设计师、研究者和工程师而建。" } },
     "hick": { tag: {
       fr: "Plus de choix, des décisions plus longues.", de: "Mehr Auswahl, längere Entscheidungen.", es: "Más opciones, decisiones más largas.", ja: "選択肢が増えるほど、決定は遅くなる。", zh: "选择越多，决定越慢。" }, sub: {
       fr: "Plus vous présentez de choix, plus chaque décision prend du temps. La loi de Hick façonne les menus, les réglages et l'onboarding — ainsi que les techniques pour la contourner.",
@@ -629,6 +633,34 @@
       es: "La gente rara vez escribe una consulta perfecta y obtiene una respuesta perfecta. Empieza con una necesidad vaga, aprende de lo que encuentra, cambia sus palabras y reúne piezas por el camino. El diseño de búsqueda funciona cuando acompaña ese camino.",
       ja: "人が完璧なクエリを一度入力して、完璧な答えを得ることはまれだ。漠然としたニーズから始まり、見つけたものから学び、言葉を変え、途中で断片を集めていく。検索のデザインは、その道のりを支えるときにうまく機能する。",
       zh: "人们很少输入一个完美的查询就得到一个完美的答案。他们从模糊的需求出发，从找到的内容中学习，调整用词，并在途中收集零散的信息。搜索设计只有支持这条路径，才能真正奏效。" } },
+    "framing-effect": { tag: {
+      fr: "Les mêmes faits, un autre choix.", de: "Dieselben Fakten, eine andere Wahl.", es: "Mismos hechos, distinta elección.", ja: "同じ事実でも、選択は変わる。", zh: "同样的事实，不同的选择。" }, sub: {
+      fr: "On ne décide pas de la même façon selon qu'une même option est présentée comme un gain ou une perte, comme un taux de réussite ou un taux d'échec. Aucune formulation n'est neutre : choisissez donc le cadrage délibérément, et honnêtement.",
+      de: "Menschen entscheiden anders, wenn dieselbe Option als Gewinn oder als Verlust beschrieben wird, als Erfolgsquote oder als Misserfolgsquote. Neutrale Formulierungen gibt es nicht, also wählen Sie den Rahmen bewusst und ehrlich.",
+      es: "La gente decide de forma distinta cuando la misma opción se describe como una ganancia o una pérdida, como una tasa de éxito o una tasa de fracaso. No existe una redacción neutral, así que elige el encuadre de forma deliberada y honesta.",
+      ja: "同じ選択肢でも、利益として示すか損失として示すか、成功率で示すか失敗率で示すかで、人の決め方は変わる。中立な言い回しは存在しない。だからこそフレームは意図して、誠実に選ぶ。",
+      zh: "同一个选项被描述为收益还是损失、成功率还是失败率，人们会做出不同的决定。不存在中性的措辞，所以要有意识地、诚实地选择框架。" } },
+    "mental-models": { tag: {
+      fr: "On utilise le produit que l'on imagine.", de: "Menschen nutzen das Produkt, das sie sich vorstellen.", es: "La gente usa el producto que imagina.", ja: "人は頭の中に思い描いたプロダクトを使っている。", zh: "人们使用的是他们想象中的产品。" }, sub: {
+      fr: "Chacun se fait une idée du fonctionnement d'un produit, construite à partir de ce qu'il voit et de ce qu'il a déjà utilisé. Quand le produit se comporte comme ce modèle le prévoit, il paraît intuitif.",
+      de: "Jeder Mensch trägt ein Modell davon in sich, wie ein Produkt funktioniert, gebaut aus dem, was er sehen kann, und dem, was er schon genutzt hat. Verhält sich das Produkt so, wie dieses Modell es vorhersagt, wirkt es intuitiv.",
+      es: "Todo el mundo tiene un modelo de cómo funciona un producto, construido a partir de lo que ve y de lo que ha usado antes. Cuando el producto se comporta como ese modelo predice, resulta intuitivo.",
+      ja: "誰もが、プロダクトがどう動くかについてのモデルを持っている。それは目に見えるものと、以前に使ったものから作られる。プロダクトがそのモデルの予測どおりに動くと、直感的に感じられる。",
+      zh: "每个人心中都有一个关于产品如何运作的模型，它来自人们能看到的东西和以前用过的产品。当产品的行为符合这个模型的预测时，它就显得直观。" } },
+    "inattentional-blindness": { tag: {
+      fr: "Regarder, ce n'est pas voir.", de: "Hinsehen ist nicht dasselbe wie Sehen.", es: "Mirar no es lo mismo que ver.", ja: "目を向けることは、見えることと同じではない。", zh: "看了不等于看见了。" }, sub: {
+      fr: "Concentré sur une tâche, on passe souvent à côté d'un élément inattendu juste sous ses yeux. Ce que l'on voit dépend de ce que l'on cherche, pas seulement de ce qui est à l'écran.",
+      de: "Wer sich auf eine Aufgabe konzentriert, übersieht oft etwas Unerwartetes direkt vor sich. Was gesehen wird, hängt davon ab, wonach Menschen suchen, nicht nur davon, was auf dem Bildschirm ist.",
+      es: "La gente concentrada en una tarea a menudo no nota algo inesperado que tiene justo delante. Lo que se ve depende de lo que la gente busca, no solo de lo que hay en la pantalla.",
+      ja: "作業に集中している人は、目の前にある予期しないものに気づかないことが多い。何が見えるかは、画面に何があるかだけでなく、人が何を探しているかで決まる。",
+      zh: "专注于某项任务的人，常常注意不到就在眼前的意外事物。人们能看见什么，取决于他们在寻找什么，而不只是屏幕上有什么。" } },
+    "endowed-progress-effect": { tag: {
+      fr: "Une longueur d'avance porte jusqu'à l'arrivée.", de: "Ein Vorsprung zieht Menschen ins Ziel.", es: "Una ventaja inicial empuja a la gente hasta la meta.", ja: "一歩先のスタートが人をゴールへ引き寄せる。", zh: "领先一步，拉着人们走到终点。" }, sub: {
+      fr: "Les personnes à qui l'on accorde une part de progression vers un objectif sont plus susceptibles de l'atteindre, et plus vite, que celles qui partent de zéro, même quand l'effort restant est le même.",
+      de: "Wer schon etwas Fortschritt auf ein Ziel hin geschenkt bekommt, erreicht es eher, und schneller, als wer bei null beginnt, selbst wenn der verbleibende Aufwand gleich ist.",
+      es: "Las personas que reciben cierto progreso hacia un objetivo tienen más probabilidades de completarlo, y de hacerlo antes, que las que empiezan de cero, aunque el esfuerzo restante sea el mismo.",
+      ja: "目標に向けていくらかの進捗を与えられた人は、ゼロから始める人より、目標を達成する可能性が高く、達成も早い。残りの労力が同じであってもそうだ。",
+      zh: "获得了一些朝向目标的进度的人，比从零开始的人更可能完成目标，而且完成得更快，即使剩余的努力完全相同。" } },
     "information-foraging-theory": { tag: {
       fr: "Les gens suivent le parfum de l'information.", de: "Menschen folgen dem Duft der Information.", es: "La gente sigue el rastro de la información.", ja: "人は情報の匂いをたどる。", zh: "人们追随信息的气味。" }, sub: {
       fr: "On cherche l'information comme un animal cherche sa nourriture : on suit les indices qui promettent un gain, et on s'en va quand le rendement baisse. Donnez à chaque lien un parfum fort, et les gens trouvent ce qu'ils sont venus chercher.",
@@ -788,7 +820,7 @@
     // Whatever happens, let the text show again: the skeletons are a stand-in
     // for this fetch, not a state the page should be able to get stuck in.
     const done = () => document.documentElement.classList.remove('i18n-wait');
-    fetch('i18n/' + lang + '/' + page + '.json?v=46')
+    fetch('i18n/' + lang + '/' + page + '.json?v=47')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);
