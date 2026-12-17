@@ -886,8 +886,6 @@ footer { background: var(--ink); display: block; padding: 44px 32px 24px; }
 .footer-social a:hover { color: #fff; }
 .footer-social svg { width: 18px; height: 18px; fill: currentColor; display: block; }
 .nb-banner { display: flex; align-items: center; gap: 20px; padding: 20px 32px; margin: -44px -32px 36px; background: var(--surface-2); border-top: 1px solid var(--border); }
-.nb-icon { flex: 0 0 auto; width: 44px; height: 44px; background: var(--bg); color: var(--text-primary); display: flex; align-items: center; justify-content: center; }
-.nb-icon svg { width: 22px; height: 22px; }
 .nb-body { flex: 1; min-width: 0; }
 .nb-title { margin: 0 0 4px; color: var(--text-primary); font-size: var(--fs-h3); font-weight: 600; line-height: var(--lh-tight); }
 .nb-text { margin: 0; color: var(--text-secondary); font-size: var(--fs-ui); }
