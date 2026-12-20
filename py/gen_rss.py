@@ -102,7 +102,7 @@ def main():
     items, tagged = [], 0
     for f in sorted(glob.glob(f'{SITE}/*.html')):
         base = os.path.basename(f)
-        if base in SKIP:
+        if base in SKIP or base.startswith('admin-'):
             continue
         s = open(f).read()
         if '<link rel="canonical"' in s and LINK_BLOCK not in s:

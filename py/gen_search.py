@@ -27,7 +27,7 @@ def inside(node, ancestor):
 entries = []
 for f in sorted(glob.glob(f'{SITE}/*.html')):
     base = os.path.basename(f)
-    if base in SKIP: continue
+    if base in SKIP or base.startswith('admin-'): continue
     tb = TreeBuilder()
     tb.feed(open(f).read())
 

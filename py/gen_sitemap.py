@@ -24,7 +24,7 @@ SKIP = {'design-system.html', 'roadmap.html', 'admin.html', '404.html'}
 
 def main():
     pages = sorted(os.path.basename(p) for p in glob.glob(f'{SITE}/*.html')
-                   if os.path.basename(p) not in SKIP)
+                   if os.path.basename(p) not in SKIP and not os.path.basename(p).startswith('admin-'))
     pages.remove('index.html')
     pages.insert(0, 'index.html')
 

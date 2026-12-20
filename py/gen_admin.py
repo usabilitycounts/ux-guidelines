@@ -90,108 +90,106 @@ PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; g
   .ad-links a:hover { border-color: var(--text-primary); }
   .ad-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
   .ad-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
+  .ad-links a span code { font-size: 0.84em; }
+  header .tagline code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8em; background: var(--surface-2); padding: 1px 6px; border-radius: 4px; }
+  .ad-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; max-width: 80ch; }
+  .ad-pager a { display: block; padding: 14px 18px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
+  .ad-pager a:hover { border-color: var(--text-primary); }
+  .ad-pager span { display: block; font-size: var(--fs-tag); color: var(--text-secondary); margin-bottom: 2px; }
+  .ad-pager .ad-next { text-align: right; grid-column: 2; }
+  .rm-content > .rm-group:first-child { padding-top: 0; }
   @media (max-width: 980px) { .rm-layout { grid-template-columns: minmax(0, 1fr); } }
 '''
 
-NAV_SCRIPT = '''<script>
-document.addEventListener('DOMContentLoaded', function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll('.rm-nav a'));
-  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
-  var scroller = window.uxScroller || window;
-  var lock = -1, lockTimer = 0;
-  function setActive(n) { links.forEach(function (a, i) { a.classList.toggle('active', i === n); }); }
-  function sync() {
-    if (lock >= 0) { setActive(lock); return; }
-    var current = 0;
-    secs.forEach(function (sec, i) { if (sec.getBoundingClientRect().top <= 180) current = i; });
-    setActive(current);
-  }
-  links.forEach(function (a, i) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      secs[i].scrollIntoView({ behavior: 'smooth', block: 'start' });
-      history.replaceState(null, '', a.getAttribute('href'));
-      lock = i; setActive(i);
-      clearTimeout(lockTimer); lockTimer = setTimeout(function () { lock = -1; sync(); }, 1200);
-    });
-  });
-  scroller.addEventListener('scroll', sync, { passive: true });
-  window.addEventListener('resize', sync);
-  sync();
-  var target = location.hash && document.querySelector(location.hash);
-  if (target) setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 50);
-});
-</script>
-'''
+def shell(rm, page, title, desc):
+    head_end = rm.index('</head>')
+    head = rm[:head_end]
+    head = head.replace('data-page="roadmap"', f'data-page="{page}"').replace('/roadmap.json?v=', f'/{page}.json?v=')
+    head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(desc)}">', head)
+    head = re.sub(r'<title>[^<]*</title>', f'<title>{html.escape(title)} — UX Guidelines</title>', head)
+    head = head.replace('https://www.ux-guidelines.com/roadmap.html', f'https://www.ux-guidelines.com/{page}.html')
+    css = head[head.index('<style>') + 7:head.index('</style>')]
+    css = '\n'.join(l for l in css.split('\n') if '.rm-tab' not in l and '.rm-view[hidden]' not in l and '.rm-where' not in l
+                    and not re.search(r'\.rm-item( \.rm-where)? \{ grid-', l)) + PAGE_CSS
+    head = head[:head.index('<style>') + 7] + css + head[head.index('</style>'):]
+    return head + rm[head_end:rm.index('<header>')]
 
 
 def main():
     meta, title, intro, sections = parse(open(SKILL, encoding='utf-8').read())
     name = meta.get('name', 'add-guideline-page')
     rm = open(f'{SITE}/roadmap.html', encoding='utf-8').read()
-    head_end = rm.index('</head>')
-    head = rm[:head_end]
-    head = head.replace('data-page="roadmap"', 'data-page="admin"').replace('/roadmap.json?v=', '/admin.json?v=')
-    head = re.sub(r'<meta name="description" content="[^"]*">',
-                  '<meta name="description" content="Internal reference: the skill that adds a guideline page, from research to a checked page in six languages.">', head)
-    head = re.sub(r'<title>[^<]*</title>', '<title>Admin: Add a Guideline Page — UX Guidelines</title>', head)
-    head = head.replace('https://www.ux-guidelines.com/roadmap.html', 'https://www.ux-guidelines.com/admin.html')
-    css = head[head.index('<style>') + 7:head.index('</style>')]
-    css = '\n'.join(l for l in css.split('\n') if '.rm-tab' not in l and '.rm-view[hidden]' not in l and '.rm-where' not in l
-                    and not re.search(r'\.rm-item( \.rm-where)? \{ grid-', l)) + PAGE_CSS
-    head = head[:head.index('<style>') + 7] + css + head[head.index('</style>'):]
-    menu = rm[head_end:rm.index('<header>')]
+    pages = [('admin-' + slug(s['title']), s) for s in sections]
+    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Admin</div>\n</footer>\n\n</body>\n</html>\n'
 
-    ids = [slug(s['title']) for s in sections]
-    nav = '\n'.join(f'      <li><a href="#{i}">{html.escape(s["title"])}</a></li>' for i, s in zip(ids, sections))
-    nav += '\n      <li><a href="#admin-pages">Admin pages</a></li>'
-    body = f'''<header>
+    def sidebar(active):
+        items = [('admin', 'Admin home')] + [(p, s['title']) for p, s in pages]
+        on = ' class="active" aria-current="page"'
+        lis = '\n'.join(f'      <li><a href="{p}.html"{on if p == active else ""}>{html.escape(t)}</a></li>' for p, t in items)
+        return f'<nav class="rm-nav" aria-label="Admin pages">\n  <div class="rm-nav-sticky">\n    <ul>\n{lis}\n    </ul>\n  </div>\n</nav>\n'
+
+    def write(page, title_tag, desc, header, content):
+        body = f'{header}\n<main>\n<div class="rm-layout">\n{sidebar(page)}<div class="rm-content">\n{content}</div>\n</div>\n</main>\n'
+        text = re.sub(r'&(lt|gt|amp|quot|#x27);', '', re.sub(r'<[^>]+>', '', body))
+        assert '&' not in text, f'ampersand in {page}: write "and"'
+        open(f'{SITE}/{page}.html', 'w', encoding='utf-8').write(shell(rm, page, title_tag, desc) + body + footer)
+
+    # the home page: what the skill is, how to run it, and the steps
+    cards = '\n'.join(
+        f'    <a href="{p}.html"><strong>{n}. {html.escape(s["title"])}</strong><span>{inline(s["lead"][0]) if s["lead"] else ""}</span></a>'
+        for n, (p, s) in enumerate(pages, 1))
+    header = f"""<header>
   <h1>Admin</h1>
   <p class="tagline">{inline(title)}: the skill Claude runs, from research to <em>live</em>.</p>
-  <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
+  <p class="subtitle">An internal reference. These pages are not linked from the site and are hidden from search engines.</p>
 </header>
-
-<main>
-<div class="rm-layout">
-<nav class="rm-nav" aria-label="On this page">
-  <div class="rm-nav-sticky">
-    <ul>
-{nav}
-    </ul>
-  </div>
-</nav>
-<div class="rm-content">
-<div class="rm-intro">
+"""
+    content = f"""<div class="rm-intro">
   <p>{inline(meta.get("description", ""))}</p>
   <div class="ad-run"><code>/{name} Trust Calibration, Algorithm Aversion</code><span>Or ask in plain words: “add Trust Calibration.”</span></div>
 {"".join(f"  <p>{inline(p)}</p>" + chr(10) for p in intro)}</div>
-'''
-    for sid, s in zip(ids, sections):
-        lead = ''.join(f'\n  <p>{inline(p)}</p>' for p in s['lead'])
-        body += f'\n<section class="rm-group" id="{sid}">\n  <h2 class="cat-label">{html.escape(s["title"])}</h2>{lead}\n  <ul class="ad-list">\n'
-        for h, b in s['items']:
-            lead_in = f'<strong>{inline(h)}.</strong> ' if h else ''
-            body += f'    <li>{lead_in}{inline(b)}</li>\n'
-        body += '  </ul>\n</section>\n'
-    body += f'''
-<section class="rm-group" id="admin-pages">
-  <h2 class="cat-label">Admin pages</h2>
-  <p>Generated from <code>.claude/skills/{name}/SKILL.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
+
+<section class="rm-group">
+  <h2 class="cat-label">Steps</h2>
+  <div class="ad-links">
+{cards}
+  </div>
+</section>
+
+<section class="rm-group">
+  <h2 class="cat-label">Other admin pages</h2>
+  <p>These pages are generated from <code>.claude/skills/{name}/SKILL.md</code> by <code>py/gen_admin.py</code>.</p>
   <div class="ad-links">
     <a href="roadmap.html"><strong>Roadmap</strong><span>Everything the site does, where it lives, and ideas for what comes next.</span></a>
     <a href="design-system.html"><strong>Design System</strong><span>Tokens, type, and components, rendered live.</span></a>
   </div>
 </section>
-</div>
-</div>
-</main>
-'''
-    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Admin</div>\n</footer>\n\n</body>\n</html>\n'
-    out = head + menu + body + NAV_SCRIPT + footer
-    text = re.sub(r'&(lt|gt|amp|quot|#x27);', '', re.sub(r'<[^>]+>', '', body))
-    assert '&' not in text, 'ampersand in admin copy: write "and"'
-    open(f'{SITE}/admin.html', 'w', encoding='utf-8').write(out)
-    print(f'admin.html: {len(sections)} sections, {sum(len(s["items"]) for s in sections)} steps from {os.path.relpath(SKILL, SITE)}')
+"""
+    write('admin', 'Admin: Add a Guideline Page',
+          'Internal reference: the skill that adds a guideline page, from research to a checked page in six languages.', header, content)
+
+    # one page per section
+    for n, (p, s) in enumerate(pages, 1):
+        lead = s['lead'] or ['']
+        header = f"""<header>
+  <h1>{html.escape(s["title"])}</h1>
+  <p class="tagline">{inline(lead[0])}</p>
+  <p class="subtitle">Step {n} of {len(pages)} in adding a guideline page.</p>
+</header>
+"""
+        items = ''.join(f'    <li>{"<strong>" + inline(h) + ".</strong> " if h else ""}{inline(b)}</li>\n' for h, b in s['items'])
+        more = ''.join(f'  <p>{inline(x)}</p>\n' for x in lead[1:])
+        prev = f'<a href="{pages[n - 2][0]}.html" class="ad-prev"><span>Previous</span><strong>{html.escape(pages[n - 2][1]["title"])}</strong></a>' if n > 1 else '<a href="admin.html" class="ad-prev"><span>Back to</span><strong>Admin home</strong></a>'
+        nxt = f'<a href="{pages[n][0]}.html" class="ad-next"><span>Next</span><strong>{html.escape(pages[n][1]["title"])}</strong></a>' if n < len(pages) else '<a href="admin.html" class="ad-next"><span>Done?</span><strong>Admin home</strong></a>'
+        content = f'<section class="rm-group">\n{more}  <ul class="ad-list">\n{items}  </ul>\n</section>\n<nav class="ad-pager" aria-label="Steps">{prev}{nxt}</nav>\n'
+        write(p, f'Admin: {s["title"]}', f'Internal reference, step {n} of {len(pages)}: {re.sub(r"<[^>]+>", "", inline(lead[0]))}', header, content)
+
+    # remove pages for sections that no longer exist
+    keep = {f'{p}.html' for p, _ in pages}
+    for old in os.listdir(SITE):
+        if old.startswith('admin-') and old.endswith('.html') and old not in keep:
+            os.remove(f'{SITE}/{old}')
+    print(f'admin: home plus {len(pages)} pages, {sum(len(s["items"]) for s in sections)} steps, from {os.path.relpath(SKILL, SITE)}')
 
 
 if __name__ == '__main__':

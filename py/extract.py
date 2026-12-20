@@ -109,7 +109,7 @@ def main():
     total_units = 0
     for f in sorted(glob.glob(f'{SITE}/*.html')):
         base = os.path.basename(f)
-        if base in skip: continue
+        if base in skip or base.startswith('admin-'): continue
         units = extract(f)
         if not units: continue
         key = base[:-5]

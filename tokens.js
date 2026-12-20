@@ -576,7 +576,7 @@ window.UX_SLUGS = {"fr":{"teslers-law":"loi-de-tesler","galls-law":"loi-de-gall"
     const local = href => {
       if (!href || /^(https?:|mailto:|tel:|#|\/|\.\.)/.test(href)) return href;
       const mm = href.match(/^([a-z0-9-]+)\.html((?:\?[^#]*)?(?:#.*)?)$/);
-      if (!mm || /^(roadmap|design-system|admin)$/.test(mm[1])) return href;
+      if (!mm || /^(roadmap|design-system|admin(-[a-z0-9-]+)?)$/.test(mm[1])) return href;
       return '/' + lang + '/' + (S[mm[1]] || mm[1]) + '.html' + mm[2];
     };
     window.uxLocalHref = local;
