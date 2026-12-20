@@ -48,8 +48,8 @@
   .rl-wrap { max-width: 1320px; margin: 0; padding: 8px 32px 72px; }
   .rl-month h2 { font-size: calc(var(--fs-h2) + 4px); font-weight: 700; letter-spacing: -1px; margin: 32px 0 4px; }
   .rl-month:first-child h2 { margin-top: 8px; }
-  .rl-day { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 8px 32px; padding: 20px 0; scroll-margin-top: 80px; }
-  .rl-date { font-size: var(--fs-ui); color: var(--text-faint); padding-top: 2px; }
+  .rl-day { padding: 20px 0; scroll-margin-top: 80px; }
+  .rl-date { display: block; margin-bottom: 10px; font-size: var(--fs-body); font-weight: 600; color: var(--text-primary); }
   .rl-head { display: flex; align-items: center; gap: 8px; font-size: var(--fs-ui); font-weight: 600; letter-spacing: 0; color: var(--text-secondary); margin: 0 0 8px; }
   .rl-head ~ .rl-head { margin-top: 16px; }
   .rl-n { font-size: var(--fs-tag); font-weight: 500; color: var(--text-secondary); background: var(--surface-2); border-radius: 999px; padding: 1px 8px; }
@@ -76,7 +76,6 @@
   }
   @media (max-width: 600px) {
     .rl-wrap { padding: 8px 20px 48px; }
-    .rl-day { grid-template-columns: 1fr; gap: 8px; }
   }
 </style>
 <script defer src="tokens.js?v=153"></script>
