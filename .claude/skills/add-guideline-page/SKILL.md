@@ -9,7 +9,7 @@ Run this from `/Users/patrickneeman/Claude/UX Guidelines`. Use the Xcode Python 
 
 Work in batches: research and write every page in the request together, wire them in with one script, translate them in parallel, then check and commit once. Deploy only when the user asks.
 
-## Before you start
+## Start here
 
 The decisions that keep a page from duplicating or contradicting the rest of the site.
 
@@ -17,7 +17,7 @@ The decisions that keep a page from duplicating or contradicting the rest of the
 2. **Check it is new.** Search the site, the Site Map, and the menus. If the idea is already a card on another page, or a close synonym of a page, tell the user and suggest extending that page instead.
 3. **Start from the examples.** `examples/` in this skill holds the scripts from a real batch (Trust Calibration through Variable Rewards): `content.py` with the full content of seven pages, `build.py` that writes and wires them in, and `merge.py` that merges the translations. Copy them to the scratchpad, replace the content and the per-page tables, and rerun. Both scripts skip work already done, so they are safe to run again after a fix.
 
-## Research
+## Research the idea
 
 Every claim and link has to hold up. Do this before writing.
 
@@ -49,7 +49,7 @@ Sections in page order. `build.py` produces this markup from `content.py`; match
 6. **The AI section.** A divider with ✦, the heading "[Title] in the Age of AI", and one sentence on why the idea matters more, or differently, with AI. Then two cards, `09 / 10` and `10 / 10`, tagged "✦ AI Era", illustration above the text, with the meta rows Shift (written "old → new"), Use when, Watch for.
 7. **Further Reading.** The link groups from research, each link opening in a new tab with the outbound arrow.
 
-## Illustrations
+## Draw the illustrations
 
 Each of the ten cards has a small abstract drawing that follows the theme.
 
@@ -93,7 +93,7 @@ French, German, Spanish, Japanese, Chinese. A missing or misaligned translation 
 1. **Commit.** One commit for the batch, ending with the attribution line the session gives. Never amend, never force-push, and push only when asked.
 2. **Report.** Tell the user which pages were added, the new page count, anything you could not verify, and translation choices worth checking. Then ask whether to deploy; deploying is the deploy-ux-guidelines skill.
 
-## House rules
+## Follow the house rules
 
 1. **No ampersands.** Write "and" in all copy, tags, and translations.
 2. **Icons.** Every interface icon is an inline Lucide SVG; brand marks are the only exception.

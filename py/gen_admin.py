@@ -146,7 +146,7 @@ def main():
 
     ids = [slug(s['title']) for s in sections]
     nav = '\n'.join(f'      <li><a href="#{i}">{html.escape(s["title"])}</a></li>' for i, s in zip(ids, sections))
-    nav += '\n      <li><a href="#admin-pages">Admin pages</a></li>'
+    nav += '\n      <li><a href="#admin-pages">See other admin pages</a></li>'
     body = f'''<header>
   <h1>Admin</h1>
   <p class="tagline">{inline(title)}: the skill Claude runs, from research to <em>live</em>.</p>
@@ -177,7 +177,7 @@ def main():
         body += '  </ul>\n</section>\n'
     body += f'''
 <section class="rm-group" id="admin-pages">
-  <h2 class="cat-label">Admin pages</h2>
+  <h2 class="cat-label">See other admin pages</h2>
   <p>Generated from <code>.claude/skills/{name}/SKILL.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
   <div class="ad-links">
     <a href="roadmap.html"><strong>Roadmap</strong><span>Everything the site does, where it lives, and ideas for what comes next.</span></a>
