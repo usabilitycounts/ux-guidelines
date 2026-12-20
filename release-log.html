@@ -2,7 +2,7 @@
 <html lang="en" data-page="release-log">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|es|ja|zh)$/.test(l)&&!/^\/(fr|de|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=89','script');pl('i18n/'+eff+'/release-log.json?v=49','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=90','script');pl('i18n/'+eff+'/release-log.json?v=50','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -21,10 +21,12 @@
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (Español)" href="https://www.ux-guidelines.com/es/feed.xml" hreflang="es">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Svenska)" href="https://www.ux-guidelines.com/sv/feed.xml" hreflang="sv">
 <link rel="canonical" href="https://www.ux-guidelines.com/release-log.html">
 <link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/release-log.html">
 <link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/registro-de-cambios.html">
 <link rel="alternate" hreflang="de" href="https://www.ux-guidelines.com/de/versionsverlauf.html">
+<link rel="alternate" hreflang="sv" href="https://www.ux-guidelines.com/sv/versionslogg.html">
 <link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/journal-des-versions.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/release-log.html">
 <link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/release-log.html">
@@ -61,7 +63,7 @@
     .rl-day { grid-template-columns: 1fr; gap: 8px; }
   }
 </style>
-<script defer src="tokens.js?v=151"></script>
+<script defer src="tokens.js?v=152"></script>
 </head>
 <body>
 
@@ -220,11 +222,18 @@
 <main class="rl-wrap">
   <section class="rl-month">
     <h2>December 2026</h2>
+    <article class="rl-day" id="r-2026-12-20">
+      <time class="rl-date" datetime="2026-12-20">December 20</time>
+      <div class="rl-body">
+        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
+        <ul class="rl-notes"><li>UX Guidelines is now available in Swedish, listed after German in the language menus.</li></ul>
+      </div>
+    </article>
     <article class="rl-day" id="r-2026-12-17">
       <time class="rl-date" datetime="2026-12-17">December 17</time>
       <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">8</span></h3>
-        <ul class="rl-pages"><li><a href="algorithm-aversion.html">Algorithm Aversion</a></li><li><a href="hyperbolic-discounting.html">Hyperbolic Discounting</a></li><li><a href="mere-exposure-effect.html">Mere-Exposure Effect</a></li><li><a href="psychological-reactance.html">Psychological Reactance</a></li><li><a href="recognition-over-recall.html">Recognition Over Recall</a></li><li><a href="scarcity-effect.html">Scarcity Effect</a></li><li><a href="trust-calibration.html">Trust Calibration</a></li><li><a href="variable-rewards.html">Variable Rewards</a></li></ul>
+        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">1</span></h3>
+        <ul class="rl-pages"><li><a href="recognition-over-recall.html">Recognition Over Recall</a></li></ul>
         <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
         <ul class="rl-notes"><li>The navigation panel and search results open under titles as large as a page title.</li><li>Portraits at the top of a page now run down to the end of its description.</li><li>German is now the second choice in the language menus.</li><li>The site map has a copy button that copies the address of every page, in the language you choose.</li><li>A banner at the bottom of every page links to a NotebookLM notebook where you can ask questions about the guidelines.</li></ul>
       </div>
@@ -266,8 +275,8 @@
     <article class="rl-day" id="r-2026-10-04">
       <time class="rl-date" datetime="2026-10-04">October 4</time>
       <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">31</span></h3>
-        <ul class="rl-pages"><li><a href="alarm-fatigue.html">Alarm Fatigue</a></li><li><a href="ambiguity-effect.html">Ambiguity Effect</a></li><li><a href="anchoring-effect.html">Anchoring Effect</a></li><li><a href="aspect-ratio.html">Aspect Ratio</a></li><li><a href="banner-blindness.html">Banner Blindness</a></li><li><a href="change-blindness.html">Change Blindness</a></li><li><a href="chartjunk.html">Chartjunk</a></li><li><a href="choice-architecture.html">Choice Architecture</a></li><li><a href="curb-cut-effect.html">Curb Cut Effect</a></li><li><a href="dark-patterns.html">Dark Patterns</a></li><li><a href="decoy-effect.html">Decoy Effect</a></li><li><a href="default-effect.html">Default Effect</a></li><li><a href="denomination-effect.html">Denomination Effect</a></li><li><a href="endowed-progress-effect.html">Endowed Progress Effect</a></li><li><a href="explainability.html">Explainability</a></li><li><a href="framing-effect.html">Framing Effect</a></li><li><a href="inattentional-blindness.html">Inattentional Blindness</a></li><li><a href="labor-illusion.html">Labor Illusion</a></li><li><a href="lindy-effect.html">Lindy Effect</a></li><li><a href="line-length.html">Line Length</a></li><li><a href="mental-models.html">Mental Models</a></li><li><a href="muller-lyer-illusion.html">Müller-Lyer Illusion</a></li><li><a href="negative-space.html">Negative Space</a></li><li><a href="nudge-theory.html">Nudge Theory</a></li><li><a href="picture-superiority-effect.html">Picture Superiority Effect</a></li><li><a href="principle-of-least-astonishment.html">Principle of Least Astonishment</a></li><li><a href="processing-fluency.html">Processing Fluency</a></li><li><a href="satisficing.html">Satisficing</a></li><li><a href="silver-ratio.html">Silver Ratio</a></li><li><a href="social-proof.html">Social Proof</a></li><li><a href="visual-search.html">Visual Search</a></li></ul>
+        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">38</span></h3>
+        <ul class="rl-pages"><li><a href="alarm-fatigue.html">Alarm Fatigue</a></li><li><a href="algorithm-aversion.html">Algorithm Aversion</a></li><li><a href="ambiguity-effect.html">Ambiguity Effect</a></li><li><a href="anchoring-effect.html">Anchoring Effect</a></li><li><a href="aspect-ratio.html">Aspect Ratio</a></li><li><a href="banner-blindness.html">Banner Blindness</a></li><li><a href="change-blindness.html">Change Blindness</a></li><li><a href="chartjunk.html">Chartjunk</a></li><li><a href="choice-architecture.html">Choice Architecture</a></li><li><a href="curb-cut-effect.html">Curb Cut Effect</a></li><li><a href="dark-patterns.html">Dark Patterns</a></li><li><a href="decoy-effect.html">Decoy Effect</a></li><li><a href="default-effect.html">Default Effect</a></li><li><a href="denomination-effect.html">Denomination Effect</a></li><li><a href="endowed-progress-effect.html">Endowed Progress Effect</a></li><li><a href="explainability.html">Explainability</a></li><li><a href="framing-effect.html">Framing Effect</a></li><li><a href="hyperbolic-discounting.html">Hyperbolic Discounting</a></li><li><a href="inattentional-blindness.html">Inattentional Blindness</a></li><li><a href="labor-illusion.html">Labor Illusion</a></li><li><a href="lindy-effect.html">Lindy Effect</a></li><li><a href="line-length.html">Line Length</a></li><li><a href="mental-models.html">Mental Models</a></li><li><a href="mere-exposure-effect.html">Mere-Exposure Effect</a></li><li><a href="muller-lyer-illusion.html">Müller-Lyer Illusion</a></li><li><a href="negative-space.html">Negative Space</a></li><li><a href="nudge-theory.html">Nudge Theory</a></li><li><a href="picture-superiority-effect.html">Picture Superiority Effect</a></li><li><a href="principle-of-least-astonishment.html">Principle of Least Astonishment</a></li><li><a href="processing-fluency.html">Processing Fluency</a></li><li><a href="psychological-reactance.html">Psychological Reactance</a></li><li><a href="satisficing.html">Satisficing</a></li><li><a href="scarcity-effect.html">Scarcity Effect</a></li><li><a href="silver-ratio.html">Silver Ratio</a></li><li><a href="social-proof.html">Social Proof</a></li><li><a href="trust-calibration.html">Trust Calibration</a></li><li><a href="variable-rewards.html">Variable Rewards</a></li><li><a href="visual-search.html">Visual Search</a></li></ul>
         <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
         <ul class="rl-notes"><li>A Release Log page, linked from the footer, and the RSS feed in all six languages.</li><li>The home page now lists 70 references, and item titles are slightly bolder.</li><li>Ten new entries in People, from Herbert A. Simon to Harry Brignull.</li></ul>
       </div>

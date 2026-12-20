@@ -2,7 +2,7 @@
 <html lang="en" data-page="roadmap">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|es|ja|zh)$/.test(l)&&!/^\/(fr|de|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=89','script');pl('i18n/'+eff+'/roadmap.json?v=49','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=90','script');pl('i18n/'+eff+'/roadmap.json?v=50','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -53,7 +53,7 @@
   .rm-content > .rm-group { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
   .rm-content > .rm-group h2 { margin-top: 0; }
 </style>
-<script defer src="tokens.js?v=151"></script>
+<script defer src="tokens.js?v=152"></script>
 </head>
 <body>
 
@@ -241,7 +241,7 @@
     <li><strong>Top navigation.</strong> Sticky bar with the hamburger, wordmark, centered search field, and the bookmark and settings buttons. Scrolling happens in a container beneath it so the scrollbar never runs under the bar.<span class="ad-meta">All pages</span></li>
     <li><strong>Navigation panel.</strong> Full-width panel that drops from the top nav. Two views, Page Type and Task Type, in six columns on desktop (four, three, two, then one as the screen narrows), plus a Site group. The chosen view is shared with the home page.<span class="ad-meta">Hamburger menu</span></li>
     <li><strong>Search.</strong> Live results from a 706-entry index of pages, cards, people, and glossary terms. Recent searches, arrow-key navigation, combobox semantics, and a deep link (?q=) that opens with a query pre-filled.<span class="ad-meta">Top navigation · search-index.json</span></li>
-    <li><strong>Settings panel.</strong> Theme (Light, Dark, Beige, Blue), language (six), and font size (85 to 130 percent), staged until Save. Same layout and styling as the navigation panel; a language change navigates to the matching language URL.<span class="ad-meta">Settings gear</span></li>
+    <li><strong>Settings panel.</strong> Theme (Light, Dark, Beige, Blue), language (seven), and font size (85 to 130 percent), staged until Save. Same layout and styling as the navigation panel; a language change navigates to the matching language URL.<span class="ad-meta">Settings gear</span></li>
     <li><strong>Bookmarks.</strong> A bookmark icon beside every page title saves the page locally; the top-nav bookmark button opens the saved list with remove controls. Stored in the browser, no account.<span class="ad-meta">Page titles · Top navigation</span></li>
     <li><strong>Share.</strong> A share icon beside every title opens a menu for X, LinkedIn, Facebook, Bluesky, and email, plus copy link. Each network gets a summary written to its length limit, with the URL on its own line.<span class="ad-meta">Page titles</span></li>
     <li><strong>Back to top.</strong> Dark round button in the bottom-right corner, colored to the active theme, that appears after 400px of scrolling and returns focus to the top of the page.<span class="ad-meta">All pages</span></li>

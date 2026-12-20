@@ -1,6 +1,6 @@
 """Localized URL slugs for the language paths.
 
-French, German, and Spanish pages get slugs derived from their translated
+French, German, Spanish, and Swedish pages get slugs derived from their translated
 titles (/fr/loi-de-fitts.html); Japanese and Chinese keep the English slug
 under their prefix. The map is embedded into tokens.js, written into
 .htaccess, and used by the sitemap, hreflang, and share-stub generators so
@@ -12,9 +12,9 @@ import re
 import unicodedata
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['fr', 'de', 'es', 'ja', 'zh']
-TRANSLATED = ['fr', 'de', 'es']
-IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4}
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
+TRANSLATED = ['fr', 'de', 'es', 'sv']
+IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4, 'sv': 5}
 
 
 def slugify(title):

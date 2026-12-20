@@ -1,0 +1,120 @@
+{
+ "header h1": [
+  "Stegvis <em>visning</em>"
+ ],
+ "header .tagline": [
+  "Visa det som spelar roll nu. Visa resten på begäran."
+ ],
+ "header .subtitle": [
+  "Stegvis visning flyttar avancerade eller sällan använda alternativ till ett sekundärt lager, så att den första skärmen fokuserar på det som de flesta användare behöver för det mesta. Det är den fungerande kompromissen mellan kraft och enkelhet."
+ ],
+ ".law-origin .body-text": [
+  "Tekniken studerades på IBM i början av 1980-talet, där <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a>s ”stödhjulsgränssnitt” minskade nybörjarnas fel genom att dölja avancerade funktioner tills användarna var redo för dem.",
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> gjorde mönstret känt inom gränssnittsdesign och kallade stegvis visning ett av de bästa sätten att tillfredsställa både nybörjare och experter med ett och samma gränssnitt."
+ ],
+ ".law-content .law-desc": [
+  "Visa användarna bara det de behöver för den aktuella uppgiften, och erbjud en tydligt märkt väg till resten. De primära alternativen finns direkt till hands. Avancerade, sällsynta eller riskabla alternativ ligger ett medvetet steg bort – tillgängliga, men inte i vägen."
+ ],
+ ".law-meta .label": [
+  "Ursprung",
+  "Källa",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-jack-carroll\">Jack Carroll</a> (1984) · <a href=\"people.html#p-jakob-nielsen\">Jakob Nielsen</a>",
+  "Stödhjulsstudierna, IBM",
+  "Det primära nu, resten på begäran"
+ ],
+ ".card .tag": [
+  "Mönstret",
+  "Urval",
+  "Mekanik",
+  "Sekvens",
+  "Misslyckande",
+  "Detaljer",
+  "I AI-eran",
+  "I AI-eran"
+ ],
+ ".card h3": [
+  "Två lager, ett gränssnitt",
+  "Att välja den primära uppsättningen",
+  "Dragspel, lådor och ”Avancerat”",
+  "Guider är stegvis visning över tid",
+  "Göm inte det viktigaste",
+  "Detaljer på begäran",
+  "Det korta svaret först",
+  "Resonemang på begäran"
+ ],
+ ".card .desc": [
+  "Grundgreppet: en liten primär uppsättning som visas direkt, och en märkt dörr till allt annat. Nybörjare möter aldrig komplexiteten, experter når den med ett klick. Båda grupperna använder samma produkt.",
+  "Mönstret står och faller med vad som hamnar i det första lagret. Användningsdata avgör: den handfull alternativ som täcker den stora majoriteten av uppgifterna förblir synliga. Gissar du fel har du begravt produktens kärna.",
+  "Kontrollerna för stegvis visning är en liten familj: dragspelet, länken ”Visa avancerat”, överflödesmenyn och detaljlådan. Var och en behöver en ärlig etikett – användarna måste kunna förutse vad som finns bakom dörren innan de öppnar den.",
+  "En guide i flera steg visar innehållet stegvis över tid i stället för över yta: varje steg visar gränssnitt för ett enda beslut. Hela formuläret på en gång skulle skrämma, men sekvensen känns hanterbar.",
+  "Mönstrets typiska misslyckande är att dölja för mycket: när ett ofta använt alternativ hamnar i det andra lagret betalar varje användare ett extra klick för all framtid, och supportärendena lyder ”vart tog X vägen?”. Det är användningsfrekvensen, inte komplexiteten, som avgör placeringen.",
+  "Verktygstips, popovers och expanderbara rader visar djup på plats – sammanfattningen går fortfarande att skumma medan detaljerna väntar under. Shneidermans mantra gäller: överblick först, detaljer på begäran.",
+  "Ett bra modellsvar är stegvis visning i prosaform: det direkta svaret överst, härledningen expanderbar nedanför. Att vräka ut hela resonemanget över alla är misstaget med formulärväggen, fast i text.",
+  "Agentspår, verktygsanrop och tankekedjor hör hemma bakom en expanderbar kontroll: synliga nog att granska, hopfällda nog att inte vara i vägen. Förtroende kräver att dörren finns, flyt kräver att den är stängd som standard."
+ ],
+ ".meta .label": [
+  "Lager ett",
+  "Lager två",
+  "Tjänar",
+  "Avgör med",
+  "Lager ett",
+  "Fel gissning",
+  "Familj",
+  "Etiketter",
+  "Mystiska dörrar",
+  "Visar",
+  "Varje steg",
+  "Dödar",
+  "Typiskt misslyckande",
+  "Placering efter",
+  "Symtom",
+  "På plats",
+  "Sammanfattning",
+  "Mantra",
+  "Överst",
+  "Expanderbart",
+  "Granskning",
+  "Flyt"
+ ],
+ ".meta .value": [
+  "Det de flesta behöver",
+  "Ett märkt steg bort",
+  "Nybörjare och expert",
+  "Användning, inte åsikter",
+  "Täcker de flesta uppgifter",
+  "Begraver kärnan",
+  "Dragspel · låda · mer",
+  "Förutse innehållet",
+  "Öppnas aldrig",
+  "Över tid",
+  "Ett beslut",
+  "Formulärväggen",
+  "Att dölja för mycket",
+  "Användningsfrekvens",
+  "”Vart tog X vägen?”",
+  "Verktygstips · popover · rad",
+  "Går att skumma",
+  "Överblick först",
+  "Det direkta svaret",
+  "Uträkningen",
+  "Dörren finns",
+  "Stängd som standard"
+ ],
+ ".ai-divider h3": [
+  "Stegvis visning i AI-eran"
+ ],
+ ".ai-divider p": [
+  "Chattsvar och agenters resonemang är problem för stegvis visning: det korta svaret först, uträkningen för den som frågar."
+ ],
+ ".apply-list li": [
+  "En inställningsskärm har vuxit till sextio kontroller och nya användare kan inte avgöra vilka tre de faktiskt behöver röra.",
+  "Alla fält ligger på en enda skärm, och den väggen av inmatningsfält är där de flesta överger flödet helt.",
+  "Supportärenden frågar gång på gång vart ett välkänt alternativ tog vägen efter att det flyttades in i en överflödesmeny märkt Mer.",
+  "Välj det första lagret utifrån användningsdata snarare än åsikter, och låt bara de alternativ som täcker den stora majoriteten av uppgifterna vara synliga.",
+  "Märk varje expanderbar kontroll så att människor kan förutse vad som finns bakom den, för ett dragspel som heter Mer öppnas aldrig.",
+  "Dela upp ett långt formulär i en guide med ett beslut per steg, och spara verktygstips till detaljer som stannar på plats."
+ ]
+}

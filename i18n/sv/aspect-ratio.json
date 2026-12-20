@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "Bild<em>förhållande</em>"
+ ],
+ "header .tagline": [
+  "Ramens form <em>formar innehållet</em>."
+ ],
+ "header .subtitle": [
+  "En bilds bredd i förhållande till dess höjd, skrivet bredd:höjd. Förhållandet avgör vad som ryms i ramen, hur innehållet anpassas från breda skärmar till stående mobiler och om sidan hoppar medan den laddas."
+ ],
+ ".law-origin .body-text": [
+  "År 1892 bestämde William Dickson och Thomas Edison att en ruta på 35 mm-film skulle vara fyra perforeringar hög, vilket gav en bild på ungefär 4:3. Ljudfilmens Academy-format på 1,375:1 låg nära det, och televisionen valde 4:3 så att filmer kunde visas där.",
+  "När televisionen drog publik från biograferna i början av 1950-talet gick Hollywood brett med CinemaScope, VistaVision och det platta formatet 1,85:1 som debuterade 1953, och anamorfisk film landade på 2,39:1 år 1970. HDTV standardiserades på 16:9, datorskärmar gick från 4:3 via 16:10 till 16:9 runt 2010, och mobilerna gjorde kvadratisk och vertikal video till vardagsformat."
+ ],
+ ".law-content .law-desc": [
+  "Bildförhållande är proportionen mellan bredd och höjd. Varje ram har ett, och när innehållet och ramen inte stämmer överens måste något ge vika: bilden beskärs, fylls ut med svarta fält eller sträcks ut. Att i förväg bestämma vilket är själva designarbetet."
+ ],
+ ".law-meta .label": [
+  "Ursprung",
+  "Vanliga format",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "Dickson och Edison, 35 mm-film (1892)",
+  "1:1, 4:3, 3:2, 16:9, 9:16",
+  "Reservera utrymmet och beskär med avsikt"
+ ],
+ ".apply-list li": [
+  "Du placerar bilder, video eller inbäddningar vars storlek inte är känd förrän de laddats.",
+  "Du designar kort, miniatyrer eller gallerier som blandar innehåll i olika former.",
+  "Du producerar media för flera skärmar eller plattformar, från breda skärmar till stående mobiler.",
+  "Ange bredd och höjd, eller CSS-egenskapen aspect-ratio, så att webbläsaren reserverar utrymme innan media laddas.",
+  "Välj ett förhållande per komponent och beskär efter det runt en fokuspunkt i stället för att blanda former.",
+  "Välj medvetet mellan beskärning och svarta fält, och sträck aldrig ut foton, ansikten eller logotyper."
+ ],
+ ".card .tag": [
+  "Layoutförskjutning",
+  "Kort",
+  "Anpassning",
+  "Skärmar",
+  "Video",
+  "Fotografi",
+  "Storlek",
+  "Ordförråd",
+  "✦ AI-eran",
+  "✦ AI-eran"
+ ],
+ ".card h3": [
+  "Reservera utrymmet",
+  "Ett förhållande per rutnät",
+  "Beskär, fyll ut eller sträck",
+  "Brett på datorn, högt på mobilen",
+  "Vertikal video är standard",
+  "Känn till kamerans format",
+  "Diagonalen är inte storleken",
+  "Format bär en stämning",
+  "Välj ramen först",
+  "Kontrollera den smarta beskärningen"
+ ],
+ ".card .desc": [
+  "En bild utan mått laddas med noll höjd och knuffar sedan ner allt när den kommer. Attributen width och height, eller CSS-egenskapen aspect-ratio, låter webbläsaren hålla utrymmet, vilket håller Cumulative Layout Shift låg.",
+  "Miniatyrer i blandade former gör ett rutnät ojämnt och svårt att skanna. Beskär varje bild i en komponent till samma förhållande med object-fit: cover, och ange en fokuspunkt så att ansikten och produkter stannar i bild.",
+  "När innehåll och ram inte stämmer överens finns tre alternativ: beskär för att fylla, lägg till svarta fält (letterboxing eller pillarboxing) eller sträck ut. Beskär när kanterna inte spelar roll, lägg till fält när inget får skäras bort, och undvik att sträcka ut, vilket förvränger allt.",
+  "Datorskärmar är oftast 16:9 eller 16:10, medan en stående mobil ligger närmare 9:19,5. En hero komponerad för den ena blir fel för den andra, så leverera en annan beskärning vid varje brytpunkt.",
+  "Kvadratisk video spreds med Instagram och Vine, och stories, Shorts och Reels gjorde 9:16 till standard på mobilen. Filma och redigera för den ram människor faktiskt håller i handen, inte den du är van vid.",
+  "De flesta kameror fotograferar i 3:2 eller 4:3. Att beskära de fotona till heroes i 16:9 eller miniatyrer i 1:1 kastar bort en del av bilden, så planera beskärningen när du väljer bild, inte efteråt.",
+  "Skärmar säljs efter diagonalen, men vid samma diagonal har en skärm i 16:9 ungefär 11 procent mindre yta än en i 4:3, och betydligt mindre höjd. Höjden avgör hur mycket av en sida som ryms, så jämför skärmar efter deras mått.",
+  "1:1 känns stabilt, 4:3 praktiskt, 16:9 filmiskt och 2,39:1 episkt. Formatet 16:10 på många bärbara datorer är 1,6:1, nära gyllene snittets 1,618. Välj en ram efter känslan såväl som efter vad som får plats.",
+  "Bild- och videogeneratorer komponerar för det förhållande du ber om, och att beskära i efterhand slår sönder kompositionen. Välj förhållande efter var bilden ska användas innan du genererar den.",
+  "Automatisk beskärning använder saliensmodeller för att behålla den viktiga delen av en bild. Twitter slutade använda sin saliensbeskärning 2021 efter att en egen studie visat att modellen favoriserade vissa ansikten framför andra."
+ ],
+ ".meta .label": [
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Skifte",
+  "Använd när",
+  "Se upp för",
+  "Skifte",
+  "Använd när",
+  "Se upp för"
+ ],
+ ".meta .value": [
+  "Bilder, video och inbäddningar",
+  "Mediestorleken är känd i förväg",
+  "Innehållets höjd är verkligen okänd, som med användartext",
+  "Produktrutnät, gallerier och flöden",
+  "Källorna har många olika former",
+  "Formen bär betydelse, som i konstkataloger",
+  "Videospelare och inbäddningar",
+  "Källans och ramens förhållanden skiljer sig",
+  "Förvrängningen skulle märkas, vilket den nästan alltid gör",
+  "Herobilder och banners",
+  "Layouten spänner över mobil och dator",
+  "Bilden fungerar i alla beskärningar",
+  "Video för sociala medier och mobil",
+  "Tittarna ser på mobilen",
+  "Videon är gjord för tv eller presentationer",
+  "Att välja och beskära foton",
+  "Foton måste fylla fasta platser",
+  "Platsen matchar källan",
+  "Att välja målskärmar och enheter",
+  "Jämförelse av skärmar efter diagonal",
+  "Förhållandena som jämförs är desamma",
+  "Art direction och herobilder",
+  "Att sätta tonen för en sida",
+  "Plattformen bestämmer ramen",
+  "Beskär senare → komponera för ramen",
+  "Generering av bilder eller video",
+  "Att generera kvadratiskt och beskära till brett",
+  "Manuell beskärning → automatisk beskärning",
+  "Beskärning av bilder i stor skala",
+  "Att lita på automatisk beskärning av människor utan granskning"
+ ],
+ ".ai-divider h3": [
+  "Bildförhållande i AI-eran"
+ ],
+ ".ai-divider p": [
+  "AI genererar och beskär nu bilder i stor skala. Ramen måste väljas före genereringen, och automatiska beskärningar måste kontrolleras."
+ ]
+}

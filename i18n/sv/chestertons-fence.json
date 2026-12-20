@@ -1,0 +1,120 @@
+{
+ "header h1": [
+  "Chestertons <em>staket</em>"
+ ],
+ "header .tagline": [
+  "Riv inte ett staket förrän du vet varför det sattes upp."
+ ],
+ "header .subtitle": [
+  "G. K. Chestertons regel för reformivrare: staketet du tycker är meningslöst byggdes av någon som hade ett skäl. Förstå skälet först – sedan har du förtjänat rätten att ta bort det."
+ ],
+ ".law-origin .body-text": [
+  "<a href=\"https://en.wikipedia.org/wiki/G._K._Chesterton\" target=\"_blank\" rel=\"noopener\">G. K. Chesterton</a>, den engelske författaren och kritikern, formulerade liknelsen i The Thing (1929): en reformivrare hittar ett staket tvärs över en väg och föreslår att det ska röjas bort, just för att han inte ser någon nytta med det.",
+  "Chestertons svar blev principen, fritt översatt: ”Om du inte ser nyttan med det tänker jag absolut inte låta dig röja bort det. Gå härifrån och tänk efter. När du sedan kan komma tillbaka och berätta att du ser nyttan med det, kanske jag låter dig riva det.”"
+ ],
+ ".law-content .law-desc": [
+  "Ta aldrig bort något vars syfte du inte förstår. Att inte känna till en saks funktion är ett argument för att undersöka, inte för att radera – den som byggde staketet visste något, och tills du också vet det står staketet kvar."
+ ],
+ ".law-meta .label": [
+  "Ursprung",
+  "Källa",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-g-k-chesterton\">G. K. Chesterton</a> (1929)",
+  "The Thing – ”The Drift from Domesticity”",
+  "Undersök innan du raderar"
+ ],
+ ".card .tag": [
+  "Liknelsen",
+  "Produkt",
+  "Metod",
+  "Omdesign",
+  "Kod",
+  "Balans",
+  "I AI-eran",
+  "I AI-eran"
+ ],
+ ".card h3": [
+  "Staketet på vägen",
+  "Funktionen som ingen äger",
+  "Ifrågasätt, sedan skär du",
+  "Omdesignen som glömde",
+  "Att radera den udda raden",
+  "Staket är inte heliga",
+  "Modellen ser inte skälet",
+  "Låt staketet förklara sig självt"
+ ],
+ ".card .desc": [
+  "Instinkten ”jag ser inte varför det här finns, så det kan bort” vänder på logiken: saker som består gör oftast nytta på sätt som inte syns från vägen. Mystiskt är inte detsamma som oanvändbart.",
+  "Varje mogen produkt har funktioner utan förespråkare och utan uppenbart syfte – fram till den dag de tas bort, då fakturorna, revisorerna eller de två företagskunderna som är beroende av dem dyker upp. Låg användning är inte ingen användning.",
+  "Principen är en ordningsföljd, inte ett förbud: git blame, det gamla ärendet, personen som var med, analysdatan för den udda vägen. När skälet väl är känt – och visat sig vara föråldrat – är borttagningen inte bara tillåten utan försenad.",
+  "Omdesigner från grunden mejar ner staket i mängder: den konstiga marginalen som undvek en webbläsarbugg, den dubbla bekräftelsen som släckte en supportbrand. Den gamla designen är ett register över lösta problem – läs den innan du ersätter den.",
+  "Raden sleep(100), den till synes överflödiga kontrollen, det nya försöket som ingen minns att de lade till – de konstigaste raderna i produktionskod är ofta lappar över osynliga felorsaker. Radera efter att du förstått, bakom en flagga och med möjlighet att rulla tillbaka.",
+  "Principen gäller åt båda hållen: ett team som aldrig tar bort något hamstrar, det bevarar inte. Chesterton tillåter rivning – han sätter bara priset till en undersökning. Betala priset och rensa fritt.",
+  "En AI-refaktorering bedömer kod utifrån det som står skrivet, men staket motiveras av historien – driftstoppet, kunden, regleringen. Organisationens minne finns i ärenden och i huvuden, inte i filen som modellen läser.",
+  "Den hållbara lösningen: skriv ner skälet där den som vill ta bort staketet kommer att titta. Kommentarer som säger varför, ADR:er och länkade ärenden gör varje staket till ett med en skylt – läsbar för nästa utvecklare och nästa modell."
+ ],
+ ".meta .label": [
+  "Instinkt",
+  "Verklighet",
+  "Mystiskt",
+  "Låg användning",
+  "Kontrollera",
+  "Borttagningsdagen",
+  "Ordningsföljd",
+  "Källor",
+  "Förstått + föråldrat",
+  "Gammal design",
+  "Konstiga detaljer",
+  "Läs först",
+  "Udda rader",
+  "Radera",
+  "Behåll",
+  "Att aldrig ta bort",
+  "Priset",
+  "Sedan",
+  "Modellen läser",
+  "Skälet finns",
+  "Skriv ner",
+  "Läsbar för"
+ ],
+ ".meta .value": [
+  "”Värdelöst – ta bort det”",
+  "Syftet är osynligt",
+  "≠ oanvändbart",
+  "Inte ingen användning",
+  "Vem som är beroende av det",
+  "Blir upptäcktsdagen",
+  "Förstå → bedöm → skär",
+  "Historik · människor · data",
+  "Skär med självförtroende",
+  "Register över lösta problem",
+  "Ofta bärande",
+  "Ersätt sedan",
+  "Lappar över spöken",
+  "Bakom en flagga",
+  "En väg tillbaka",
+  "Är hamstring",
+  "En undersökning",
+  "Rensa fritt",
+  "Filen",
+  "I historiken",
+  "Varför, på plats",
+  "Människor och modeller"
+ ],
+ ".ai-divider h3": [
+  "Chestertons staket i AI-eran"
+ ],
+ ".ai-divider p": [
+  "Modeller refaktorerar kod och gör om skärmar utan mötesanteckningarna. Skälet till staketet finns ofta ingenstans där maskinen kan läsa det."
+ ],
+ ".apply-list li": [
+  "Vid genomgången av backloggen föreslås att en sällan använd funktion tas bort, en som ingen i det nuvarande teamet äger eller minns att någon bad om.",
+  "Du avgränsar en omdesign från grunden, och den gamla skärmen har udda bekräftelser, varningar och marginaler som ingen kan förklara.",
+  "En modellgenererad refaktorering föreslår att ett nytt försök, en sleep eller en överflödig kontroll tas bort utan att någon kommentar motiverar den.",
+  "Spåra skälet via git blame, det ursprungliga ärendet och personen som var med, innan borttagningen hamnar i en sprint.",
+  "Släpp borttagningen bakom en flagga med en väg tillbaka, så att ett osynligt beroende blir något du kan slå av snarare än en incident.",
+  "Skriv ner varför i en kodkommentar, en ADR eller ett länkat ärende när ett staket får stå kvar, så att nästa läsare hittar skylten."
+ ]
+}

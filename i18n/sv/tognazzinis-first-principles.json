@@ -1,0 +1,160 @@
+{
+ "header h1": [
+  "Tognazzinis <em>grundprinciper</em>"
+ ],
+ "header .tagline": [
+  "Nitton praktiska <em>regler</em> för att designa programvara som respekterar användaren."
+ ],
+ "header .subtitle": [
+  "Bruce ”Tog” Tognazzinis First Principles of Interaction Design, skrivna och finslipade på AskTog.com under decennier på Apple, Sun och Nielsen Norman Group. Mindre en katekes än en uppsättning arbetsregler – var och en förtjänad genom produkter som lanserats och mönster som skalats upp."
+ ],
+ ".law-origin .body-text": [
+  "Bruce ’Tog’ Tognazzini var anställd nummer 66 på Apple, skrev företagets första riktlinjer för användargränssnitt och formade Apples gränssnitt under fjorton år och åtta upplagor av riktlinjerna.",
+  "Efter Apple arbetade han på Sun och WebMD innan han gick med Nielsen och Norman som tredje delägare i Nielsen Norman Group. Hans First Principles of Interaction Design, publicerade på hans webbplats AskTog i början av 2000-talet och utökade 2014, samlar hantverket i en enda kanonisk lista."
+ ],
+ ".law-content .law-desc": [
+  "En levande checklista över grunderna i interaktionsdesign – förutseende, autonomi, konsekvens, upptäckbarhet, effektivitet, utforskningsbara gränssnitt, Fitts lag, minskad latens, lärbarhet med mera."
+ ],
+ ".law-meta .label": [
+  "Myntat av",
+  "Källa",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-bruce-tognazzini\">Bruce Tognazzini</a>",
+  "First Principles of Interaction Design, AskTog",
+  "Granska flöden mot checklistan"
+ ],
+ ".card .tag": [
+  "Förutseende",
+  "Kontroll",
+  "Enhetlighet",
+  "Smart utgångsläge",
+  "Snabbhet",
+  "Upptäckbarhet",
+  "Prestanda",
+  "Förtroende",
+  "Kontinuitet",
+  "Orientering",
+  "✦ AI-eran",
+  "✦ AI-eran"
+ ],
+ ".card h3": [
+  "Förutseende",
+  "Autonomi",
+  "Konsekvens",
+  "Standardval",
+  "Användarens effektivitet",
+  "Utforskningsbara gränssnitt",
+  "Minskad latens",
+  "Skydda användarens arbete",
+  "Håll koll på användarens läge",
+  "Synlig navigering",
+  "Förutseende i stor skala",
+  "Avvägningen kring latens"
+ ],
+ ".card .desc": [
+  "Ge användaren det hen troligen behöver härnäst – information, verktyg, alternativ – innan hen behöver be om det. Att förutse nästa handling är det som skiljer ett kompetent verktyg från ett som känns intelligent.",
+  "Det är användaren, inte systemet, som bestämmer. Visa status tydligt, stäng aldrig in någon i ett flöde den inte kan ta sig ur och gör reglerna tydliga så att det går att styra runt dem. Programvara som fattar beslut åt användaren utan att fråga är programvara som avinstalleras.",
+  "Samma handling ska se ut och bete sig likadant överallt – i produkten, i hela sviten och i linje med plattformens konventioner. Inkonsekvens är onödig kognitiv belastning. Bryt bara mot den när du har en mycket bättre lösning, och bara på ett ställe i flödet.",
+  "Ge användarna ett säkert utgångsläge. Standardval ska gå att ångra, passa de flesta användare i de flesta fall och vara medvetet valda – inte ”vi glömde att välja”. Ett bra standardval gör det arbete användaren ändå tänkte göra, och kliver sedan åt sidan.",
+  "Optimera användarens tid, inte systemets. Att spara tio sekunder för utvecklaren på bekostnad av tio sekunder för användaren, tiotusen gånger om dagen, är en dålig affär. Massåtgärder, kortkommandon, smart inklistring och senaste objekt ger alla tillbaka minuter till dem som gör jobbet.",
+  "Belöna nyfikenhet. Låt användarna prova saker utan rädsla – handlingar ska vara lätta att hitta och lätta att ångra. Togs poäng: varje handling behöver en väg tillbaka. Utan ångra blir varje klick ett åtagande, och de flesta användare slutar klicka.",
+  "Där systemet inte kan bli snabbare, få det att kännas snabbare. Optimistiskt UI genomför ändringen innan nätverket bekräftar, skelettskärmar ger ögat något att fästa vid, och ljud och animation kvitterar ett klick innan svaret kommer. Upplevd latens är designens hävstång.",
+  "Den enskilt viktigaste regeln. Spara automatiskt hela tiden, återhämta efter krascher, versionera allt och skriv aldrig över något i tysthet. Inget urholkar förtroendet snabbare än att en användares arbete går förlorat. När det väl har hänt trycker den användaren tvångsmässigt på spara för all framtid – eller slutar använda produkten.",
+  "Kom ihåg var användaren slutade. Öppna dokumentet hen redigerade, scrolla till raden hen läste, återställ filtret hen hade valt. Kontinuitet mellan sessioner kostar lite att bygga och gör att användaren slipper bygga upp sin arbetsyta igen varje morgon.",
+  "Användare ska aldrig behöva undra ”var är jag, vart kan jag gå och hur kommer jag tillbaka?” Synlig navigering, brödsmulor och tydliga aktiva lägen kostar några pixlar och betalar sig i varje session. Det är en av de principer som oftast missas i modern webbdesign.",
+  "Togs princip om förutseende handlade om handplockade nästa steg. Modeller gör det generativt, per användare och per ögonblick. Rätt gjort är det det närmaste programvara har kommit att ”kännas intelligent”. Slarvigt gjort blir det en ständig ström av gissningar som inte riktigt träffar, och användaren börjar ignorera förslagen.",
+  "Modeller är smarta, men de är inte snabba. Ett svar som tar fyra sekunder bryter mot allt Tog skrev om latens. Strömmade tokens hjälper, förvärmning av modellen hjälper, skelettsvar hjälper. Utan dem känns till och med ett bra svar som en långsam produkt när det väl kommer."
+ ],
+ ".meta .label": [
+  "Definition",
+  "Exempel",
+  "Känns som",
+  "Definition",
+  "Visa",
+  "Gör inte",
+  "Gäller",
+  "Kostnad",
+  "När bryta",
+  "Egenskaper",
+  "Källa",
+  "Gör inte",
+  "Optimera",
+  "Taktik",
+  "Testa",
+  "Definition",
+  "Kräver",
+  "Effekt",
+  "Hävstång",
+  "Taktik",
+  "Risk",
+  "Regel",
+  "Taktik",
+  "När det går förlorat",
+  "Spåra",
+  "Gäller",
+  "Resultat",
+  "Visa",
+  "Hör ihop med",
+  "Priset för att hoppa över",
+  "Rätt gjort",
+  "Fel gjort",
+  "Testa",
+  "Problem",
+  "Taktik",
+  "Regel"
+ ],
+ ".meta .value": [
+  "Ge det som kommer härnäst, nu",
+  "Föreslagna åtgärder · förifyllning",
+  "Intelligens",
+  "Användaren håller i ratten",
+  "Status · väg ut",
+  "Stänga in eller besluta i tysthet",
+  "Skärmar · svit · plattform",
+  "Av att bryta den: lära om",
+  "En mycket bättre idé",
+  "Säkert · går att ångra · rimligt",
+  "IP · historik · vanligast",
+  "Använda som mörkt mönster",
+  "Användarens sekunder",
+  "Massåtgärder · kortkommandon · senaste",
+  "Kör det 100 gånger",
+  "Säkert att prova, lätt att backa",
+  "Ångra för allt",
+  "Mod att utforska",
+  "Upplevd &gt; faktisk latens",
+  "Optimistiskt UI · skelett",
+  "Ljuga om att det lyckats",
+  "Förlora aldrig arbete",
+  "Autospara · historik · återställning",
+  "Förtroendet kommer aldrig helt tillbaka",
+  "Position · filter · markering",
+  "Sessioner · enheter",
+  "Mindre att bygga upp igen",
+  "Var · vart annars · tillbaka",
+  "<a href=\"navigation-patterns.html\">Navigeringsmönster</a>",
+  "Vilsna användare",
+  "Känns intelligent",
+  "Brus · användarna slutar lyssna",
+  "Andel som tar förslaget &gt; 30 %?",
+  "Smart men långsam",
+  "Strömma · förvärm · skelett",
+  "Aldrig tyst i &gt; 1 s"
+ ],
+ ".ai-divider h3": [
+  "Togs principer i AI-eran"
+ ],
+ ".ai-divider p": [
+  "Förutseende och minskad latens – två av Togs äldsta principer – är precis de hävstänger en modell ger dig, och precis de hävstänger den riskerar att bryta."
+ ],
+ ".apply-list li": [
+  "Ett flöde tappar användarens dokument, filter eller scrollposition varje gång hen kommer tillbaka nästa morgon.",
+  "Ett AI-svar tar fyra sekunder och skärmen står tyst medan folk undrar om något har gått sönder.",
+  "Avancerade användare kör samma uppgift hundra gånger om dagen i ett gränssnitt byggt för ett objekt i taget.",
+  "Granska ett flöde mot de nitton principerna och börja med att skydda arbetet: autospara, versionshistorik, kraschåterställning.",
+  "Lägg till massåtgärder, kortkommandon och senaste objekt, och ta sedan tid på uppgiften hundra gånger.",
+  "Strömma tokens eller visa ett skelettsvar så att inget på skärmen är tyst i mer än en sekund."
+ ]
+}

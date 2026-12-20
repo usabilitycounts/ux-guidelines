@@ -24,10 +24,10 @@ SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
 SKIP = {'design-system.html', 'roadmap.html', 'admin.html', 'sitemap.html', '404.html'}
 GIT = next((g for g in ('/Applications/Xcode.app/Contents/Developer/usr/bin/git', '/usr/bin/git') if os.path.exists(g)), 'git')
-LANGS = ['fr', 'de', 'es', 'ja', 'zh']
-RSS_LANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-cn'}
-NAME = {'en': 'English', 'fr': 'Français', 'de': 'Deutsch', 'es': 'Español', 'ja': '日本語', 'zh': '中文'}
-HREFLANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-Hans'}
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
+RSS_LANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-cn', 'sv': 'sv'}
+NAME = {'en': 'English', 'fr': 'Français', 'de': 'Deutsch', 'es': 'Español', 'ja': '日本語', 'zh': '中文', 'sv': 'Svenska'}
+HREFLANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-Hans', 'sv': 'sv'}
 DESC = {
     'en': 'Research-backed laws, heuristics, and patterns of interface design, each explained with its origin, practice guidance, and what changes in the age of AI.',
     'fr': "Les lois, heuristiques et modèles de conception d'interface fondés sur la recherche, chacun expliqué avec son origine, des conseils pratiques et ce qui change à l'ère de l'IA.",
@@ -35,6 +35,7 @@ DESC = {
     'es': 'Leyes, heurísticas y patrones de diseño de interfaces basados en la investigación, cada uno explicado con su origen, consejos prácticos y lo que cambia en la era de la IA.',
     'ja': '研究に基づくインターフェースデザインの法則、ヒューリスティクス、パターン。それぞれの起源、実践のための指針、AI時代に何が変わるかを解説。',
     'zh': '基于研究的界面设计定律、启发式原则和模式，每一项都附有起源、实践指导，以及在 AI 时代发生的变化。',
+    'sv': "Forskningsbaserade lagar, heuristiker och mönster för gränssnittsdesign, var och en förklarad med sitt ursprung, praktiska råd och vad som förändras i AI-eran.",
 }
 FEED_URL = {lang: BASE + ('feed.xml' if lang == 'en' else f'{lang}/feed.xml') for lang in ['en'] + LANGS}
 LINK_BLOCK = '\n'.join(
@@ -138,7 +139,7 @@ def main():
     for lang in LANGS:
         with open(f'{SITE}/feeds/{lang}.xml', 'w') as fh:
             fh.write(feed(lang, items))
-    print(f'feeds: {len(items)} items in 6 languages (feed.xml, feeds/*.xml); feed links updated on {tagged} pages')
+    print(f'feeds: {len(items)} items in {1 + len(LANGS)} languages (feed.xml, feeds/*.xml); feed links updated on {tagged} pages')
 
 
 if __name__ == '__main__':

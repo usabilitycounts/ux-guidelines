@@ -1,0 +1,145 @@
+{
+ "header h1": [
+  "Gyllene <em>snittet</em>"
+ ],
+ "header .tagline": [
+  "Balans genom <em>proportioner</em>, inte på känn."
+ ],
+ "header .subtitle": [
+  "Ett förhållande på ungefär 1,618 som delar en linje så att den mindre delen förhåller sig till den större som den större till helheten. Designer använder det för att dimensionera kolumner, typografiska skalor och beskärningar som känns stabila – så länge det förblir ett verktyg och inte en regel."
+ ],
+ ".law-origin .body-text": [
+  "<a href=\"https://en.wikipedia.org/wiki/Euclid\" target=\"_blank\" rel=\"noopener\">Euklides</a> definierade ”delning i yttre och mellersta förhållandet” i Elementa omkring 300 f.Kr. <a href=\"https://en.wikipedia.org/wiki/Luca_Pacioli\" target=\"_blank\" rel=\"noopener\">Luca Pacioli</a>s De divina proportione (1509), illustrerad av Leonardo da Vinci, gav det en aura av något heligt, och Martin Ohm kallade det det gyllene snittet 1835. Kvoterna mellan på varandra följande Fibonaccital närmar sig samma värde, φ ≈ 1,618.",
+  "Påståendena om att Parthenon, nautilusskalet och berömda logotyper bygger på det är mest folklore; George Markowskys genomgång från 1992 mätte de mest kända exemplen och fann att få håller. Det som återstår är praktiskt: en proportion som delar ytan i olika stora delar som ändå uppfattas som besläktade."
+ ],
+ ".law-content .law-desc": [
+  "Dela en längd så att den större delen förhåller sig till den mindre som helheten till den större. Resultatet, φ ≈ 1,618, ger indelningar som känns avsiktliga snarare än godtyckliga – en delning på 62/38 i stället för 50/50 eller 70/30."
+ ],
+ ".law-equation": [
+  "a / b = (a + b) / a = φ ≈ 1.618"
+ ],
+ ".law-meta .label": [
+  "Ursprung",
+  "Källa",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-euclid\">Euklides</a> (ca 300 f.Kr.) · namngivet av Martin Ohm (1835)",
+  "Euklides Elementa, bok VI",
+  "Delningar på 62/38, typografiska skalor, beskärningar"
+ ],
+ ".card .tag": [
+  "Layout",
+  "Typografi",
+  "Komposition",
+  "Bilder",
+  "Avstånd",
+  "Verklighetskoll",
+  "Omdöme",
+  "Perception",
+  "✦ AI-eran",
+  "✦ AI-eran"
+ ],
+ ".card h3": [
+  "Delningen 62/38",
+  "Modulär typografisk skala",
+  "Den gyllene rektangeln",
+  "Beskärningar och ramar",
+  "Rytm i avstånden",
+  "Myter och marknadsföring",
+  "När du inte ska använda det",
+  "Varför det känns balanserat",
+  "Layoutgenerering som känner till proportioner",
+  "Avslöja spiraler som passats in i efterhand"
+ ],
+ ".card .desc": [
+  "Dela en layout med två kolumner med φ i stället för på mitten: innehållet på 62 %, sidofältet på 38. Asymmetrin visar vilken kolumn som leder utan en tjockare ram eller en extra färg.",
+  "Multiplicera en grundstorlek med φ för varje steg – 16, 26, 42, 68 – så förhåller sig varje rubrik till brödtexten med samma proportion. Många team mildrar den till 1,25 eller 1,333 för trängre skärmar.",
+  "En rektangel med sidorna i förhållandet φ kan delas i en kvadrat och en mindre gyllene rektangel, om och om igen. De kapslade kvadraterna ger ett färdigt rutnät för heroblock och kortlayouter.",
+  "Beskär bilder till en φ-rektangel, ungefär 8:5, och placera motivet på linjen som delar ramen med φ i stället för mitt i. Det ligger nära tredjedelsregeln, bara lite närmare mitten.",
+  "En avståndsskala byggd på φ växer snabbt: 8, 13, 21, 34. Fibonaccital ger samma rytm i hela pixlar. Använd den för mellanrum mellan sektioner, inte för varje marginal inuti en komponent.",
+  "Parthenon, nautilusskalet och Apples logotyp ritas ofta med spiraler som bara passar om du kisar. Markowsky mätte de berömda exemplen 1992 och fann att få håller. Använd φ för att det fungerar på sidan, inte för att naturen kräver det.",
+  "Gränssnitt är system av många små delar, och φ överlever sällan mötet med ett rutnät på 12 kolumner, en avståndsskala på 8 punkter eller en fast vyport. Om proportionen bryter linjeringen när du tvingar fram den vinner linjeringen.",
+  "Studier från Fechner 1876 och framåt fann bara en svag preferens för gyllene rektanglar, och senare replikeringar fann ännu mindre. Det människor pålitligt föredrar är en proportion som är tydligt olika men ändå besläktad – vilket φ ger, och 3:2 eller 5:3 ger nästan lika bra.",
+  "En modell som komponerar en layout kan instrueras att föredra φ-baserade delningar och en modulär typografisk skala och tillämpa dem konsekvent över hundratals skärmar. Be den motivera varje proportion, och avvisa den där rutnätet bryts.",
+  "Bildverktyg lägger gyllene spiraler över vad som helst, och överlägget passar alltid eftersom det skalas för att passa. Se en spiral som dekoration, inte som bevis, och mät den underliggande proportionen i stället."
+ ],
+ ".meta .label": [
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Skifte",
+  "Använd när",
+  "Se upp för",
+  "Skifte",
+  "Använd när",
+  "Se upp för"
+ ],
+ ".meta .value": [
+  "Innehåll och sidofält",
+  "En kolumn leder",
+  "Kolumnerna är jämbördiga",
+  "Redaktionell typografi",
+  "Få, tydliga nivåer",
+  "Tätt gränssnitt kräver små steg",
+  "Heroblock",
+  "Innehållet är kapslat",
+  "Innehållet är en enkel lista",
+  "Beskurna foton",
+  "Ett motiv",
+  "Plattformen låser bildförhållandet",
+  "Rytm mellan sektioner",
+  "Få avståndsnivåer",
+  "Ett rutnät på 8 punkter passar redan",
+  "Granska påståenden",
+  "Ett spiralöverlägg dyker upp",
+  "Proportionen är mätt, inte påstådd",
+  "Komponentlayouter",
+  "Ett rutnät finns redan",
+  "Proportionen krockar med rutnätet",
+  "Välja proportion",
+  "Välja en standarddelning",
+  "Precision påstås",
+  "Handjusterat → genererat",
+  "Många layouter, ett system",
+  "Proportioner som bryter rutnätet",
+  "Överlägg → mätning",
+  "Granska genererad kritik",
+  "Spiraler som passats in i efterhand"
+ ],
+ ".ai-divider h3": [
+  "Proportioner i AI-eran"
+ ],
+ ".ai-divider p": [
+  "Genererade layouter kan tillämpa ett proportionssystem överallt på en gång; risken är att det tillämpas där linjering betyder mer."
+ ],
+ ".apply-list li": [
+  "Du dimensionerar en artikelmall med två kolumner och måste bestämma hur stor bredd sidofältet får bredvid huvudinnehållet.",
+  "En typografisk skala för en redaktionell omdesign behöver steg som uppfattas som tydligt olika, utan att du hittar på en ny storlek för varje rubriknivå.",
+  "Någon presenterar en granskning av en logotyp med en gyllene spiral över märket som bevis på att proportionerna stämmer.",
+  "Dela layouten 62/38 i stället för på mitten när en kolumn leder, och håll jämbördiga kolumner lika breda i stället för att tvinga fram proportionen.",
+  "Bygg den typografiska skalan på multiplikatorn 1,618 för redaktionellt innehåll, och mildra den sedan till 1,25 eller 1,333 när skärmarna blir täta.",
+  "Mät proportionen under varje spiralöverlägg innan du godtar det, och släpp proportionen där den bryter avståndsskalan på 8 punkter."
+ ]
+}

@@ -37,6 +37,62 @@
       "Guidelines": "Richtlinien", "Default": "Standard", "Symptoms": "Symptome", "Symptom": "Symptom", "Upside": "Vorteil", "Contains": "Enthält",
       "Channels": "Kanäle", "Built from": "Aufgebaut aus", "Apply to": "Anwenden auf", "Question": "Frage", "Use": "Verwenden", "Prefer": "Bevorzugen", "Catches": "Erkennt"
     },
+    sv: {
+      "The Law": "Lagen", "The Model": "Modellen", "The Effect": "Effekten", "The Threshold": "Tröskeln",
+      "The Research": "Forskningen", "The Principle": "Principen", "The Principles": "Principerna", "The Paradox": "Paradoxen",
+      "The Heuristics": "Heuristikerna", "The Guidelines": "Riktlinjerna", "The Framework": "Ramverket", "The Illusion": "Illusionen",
+      "The Theory": "Teorin", "The Measure": "Satsbredden", "The Bias": "Biasen", "Recently viewed": "Senast visade",
+      "Bookmarked": "Bokmärkta", "No bookmarks yet": "Inga bokmärken än", "Copy link": "Kopiera länk", "Copied": "Kopierat",
+      "Copy page list": "Kopiera sidlista", "Search UX Guidelines with NotebookLM": "Sök i UX Guidelines med NotebookLM", "Ask questions in plain language and get answers from the guidelines, with sources.": "Ställ frågor med vanliga ord och få svar från riktlinjerna, med källor.", "Open in NotebookLM": "Öppna i NotebookLM",
+      "Email": "E-post", "Search": "Sök", "Site": "Webbplats", "Navigate": "Navigera",
+      "Home": "Start", "About": "Om", "Glossary": "Ordlista", "People": "Personer",
+      "Site Map": "Webbplatskarta", "Start Here": "Börja här", "Compose Pages": "Komponera sidor", "Explain Data": "Förklara data",
+      "Shape Choices": "Forma val", "Design Controls": "Designa kontroller", "Retain Users": "Behåll användare", "Build Systems": "Bygg system",
+      "Apply Standards": "Tillämpa standarder", "Also on the site": "Även på webbplatsen", "Expand all": "Fäll ut alla", "Collapse all": "Fäll ihop alla",
+      "Task Type": "Uppgiftstyp", "Page Type": "Sidtyp", "Landing Pages": "Landningssidor", "Forms": "Formulär",
+      "Tables": "Tabeller", "Detail Pages": "Detaljsidor", "Dashboards": "Dashboards", "Other": "Övrigt",
+      "The people, plans, and decisions behind the product, rather than any one screen.": "Människorna, planerna och besluten bakom produkten, snarare än en enskild skärm.", "Navigation": "Navigering", "Flows": "Flöden", "Every Page": "Alla sidor",
+      "Copy SVG": "Kopiera SVG", "Copy PNG": "Kopiera PNG", "Chat": "Chatt", "The rules that apply to every screen, from the first prototype to the shipped product.": "Reglerna som gäller varje skärm, från den första prototypen till den färdiga produkten.",
+      "First impressions, trust, and the pitch, judged in the fraction of a second before reading.": "Första intryck, förtroende och budskap, bedömda på bråkdelen av en sekund innan läsningen börjar.", "Asking for input without losing people, keeping the effort small and the errors forgiving.": "Be om uppgifter utan att tappa folk, med liten ansträngning och förlåtande felhantering.", "Scanning, comparing, and finding the row, where density and hierarchy matter more than decoration.": "Skumma, jämföra och hitta raden, där täthet och hierarki betyder mer än dekoration.", "One thing, fully explained, with depth available but never dumped on the reader at once.": "En sak, helt förklarad, med djup att tillgå men aldrig allt på en gång.",
+      "Status at a glance, honestly measured, so the numbers guide attention instead of skewing it.": "Status i en blick, ärligt mätt, så att siffrorna styr uppmärksamheten i stället för att förvränga den.", "Getting around without getting lost, with easy targets and labels people already know.": "Hitta rätt utan att gå vilse, med lätta mål och etiketter som folk redan känner igen.", "Multi-step journeys that get finished, where momentum, memory, and a clear ending decide completion.": "Flöden i flera steg som blir klara, där fart, minne och ett tydligt slut avgör om de slutförs.", "Chat interfaces and AI copilots, where people weigh how much to trust the machine.": "Chattgränssnitt och AI-copiloter, där människor väger hur mycket de ska lita på maskinen.",
+      "Where the eye goes and why, and how structure decides what gets seen first.": "Vart blicken går och varför, och hur strukturen avgör vad som syns först.", "Making information effortless to absorb, so understanding costs the reader as little as possible.": "Gör information lätt att ta till sig, så att förståelsen kostar läsaren så lite som möjligt.", "Shaping decisions people can actually make, without the paralysis that too many options bring.": "Forma beslut som folk faktiskt kan fatta, utan den förlamning som för många alternativ ger.", "Targets, feedback, and forgiving controls, tuned to how hands and attention actually behave.": "Mål, feedback och förlåtande kontroller, anpassade efter hur händer och uppmärksamhet faktiskt beter sig.",
+      "Delight, memory, and habit — the reasons people return long after the first visit.": "Glädje, minne och vana – skälen till att folk kommer tillbaka långt efter första besöket.", "The laws behind the architecture, governing how teams, systems, and estimates really behave.": "Lagarna bakom arkitekturen, som styr hur team, system och uppskattningar verkligen beter sig.", "The canonical checklists and standards that settle arguments and keep quality from drifting.": "De etablerade checklistorna och standarderna som avgör diskussioner och håller kvaliteten stabil.", "Back to top": "Till toppen",
+      "Settings": "Inställningar", "Theme": "Tema", "Language": "Språk", "Font Size": "Textstorlek",
+      "Save": "Spara", "Cancel": "Avbryt", "Light": "Ljust", "Dark": "Mörkt",
+      "Beige": "Beige", "Blue": "Blått", "Related": "Relaterat", "Sister Sites": "Systerwebbplatser",
+      "Help": "Hjälp", "Keyboard shortcuts": "Kortkommandon", "Browsing": "Bläddra", "Searching": "Söka",
+      "Reference pages": "Referenssidor", "Copying illustrations": "Kopiera illustrationer", "Bookmarks": "Bokmärken", "Keys": "Tangenter",
+      "Action": "Åtgärd", "then": "sedan", "(By Year page)": "(sidan Per år)", "Focus search": "Gå till sökning",
+      "Show keyboard shortcuts": "Visa kortkommandon", "Open or close the menu": "Öppna eller stäng menyn", "Open or close bookmarks": "Öppna eller stäng bokmärken", "Open or close settings": "Öppna eller stäng inställningar",
+      "Go to the home page": "Gå till startsidan", "Go to People": "Gå till Personer", "Go to By Year": "Gå till Per år", "Next page": "Nästa sida",
+      "Previous page": "Föregående sida", "Expand all sections": "Fäll ut alla avsnitt", "Collapse all sections": "Fäll ihop alla avsnitt", "Close menus, panels, and search": "Stäng menyer, paneler och sökning",
+      "The home page lists every guideline two ways: Page Type groups them by the screen you are designing, Task Type by what you are trying to do. The menu (☰) offers the same two views on every page. Your choice is remembered.": "Startsidan visar varje riktlinje på två sätt: Sidtyp grupperar dem efter skärmen du designar, Uppgiftstyp efter vad du försöker göra. Menyn (☰) har samma två vyer på varje sida. Ditt val sparas.", "Search matches page titles, the cards on each page, people, and glossary terms as you type. Pick a result to open it, or press Enter to open the first match.": "Sökningen hittar sidtitlar, korten på varje sida, personer och ordlisteord medan du skriver. Välj ett resultat för att öppna det, eller tryck på Enter för att öppna den första träffen.", "Each page opens with the origin of the idea and the law stated plainly, followed by cards showing how to apply it, a section on AI interfaces, and further reading. Chips on a card link to the most relevant neighboring page.": "Varje sida börjar med idéns ursprung och lagen i klartext, följt av kort som visar hur du tillämpar den, ett avsnitt om AI-gränssnitt och lästips. Chippen på ett kort länkar till den mest relevanta närliggande sidan.", "Hover any illustration for a copy button that places it on your clipboard as an SVG, named after its card, ready for Figma or a document.": "Håll pekaren över en illustration för att visa en kopieringsknapp som lägger den i urklipp som SVG, namngiven efter sitt kort och klar för Figma eller ett dokument.",
+      "The bookmark button beside a page title keeps the page in this browser only. Open your list from the bookmark icon in the top bar, where you can revisit or remove pages.": "Bokmärkesknappen bredvid en sidtitel sparar sidan bara i den här webbläsaren. Öppna din lista från bokmärkesikonen i toppfältet, där du kan återvända till eller ta bort sidor.", "Choose a theme, language, and font size. Changes apply when you save; a new language opens the same page at its translated address.": "Välj tema, språk och textstorlek. Ändringarna gäller när du sparar; ett nytt språk öppnar samma sida på dess översatta adress.", "Page": "Sida", "Section": "Avsnitt",
+      "Clear all": "Rensa alla", "Remove bookmark": "Ta bort bokmärke", "No bookmarks yet. Use the bookmark button beside any page title to save it here.": "Inga bokmärken än. Använd bokmärkesknappen bredvid en sidtitel för att spara sidan här.", "Results for “{q}”": "Resultat för ”{q}”",
+      "Pages": "Sidor", "Sections": "Avsnitt", "No results found": "Inga resultat", "Clear search": "Rensa sökning",
+      "The Ratio": "Förhållandet", "The Rule": "Regeln", "The Pattern": "Mönstret", "The Problem": "Problemet",
+      "When to Use": "När den gäller", "How to Use": "Så använder du den", "Reading and Attention": "Läsning och uppmärksamhet", "Visual Design": "Visuell design",
+      "Heuristics and Principles": "Heuristiker och principer", "Cognitive Laws": "Kognitiva lagar", "Further Reading": "Läs mer", "Where to go": "Vart du går härnäst",
+      "Origin": "Ursprung", "The Universal Set": "Den universella uppsättningen", "Designing with Icons": "Designa med ikoner", "The Four Principles": "De fyra principerna",
+      "Key Success Criteria": "Viktiga framgångskriterier", "The Founders of the Laws": "Lagarnas grundare", "Cited Along the Way": "Citerade längs vägen", "About This Site": "Om webbplatsen",
+      "Elsewhere": "På andra håll", "Comparison": "Jämförelse", "Relationship": "Samband", "Distribution": "Fördelning",
+      "Composition": "Sammansättning", "Grid Systems": "Rutnätssystem", "Visual Hierarchy": "Visuell hierarki", "Watch for": "Se upp för",
+      "Use when": "Använd när", "Best for": "Bäst för", "Coined by": "Myntat av", "Source": "Källa",
+      "Test": "Test", "Avoid when": "Undvik när", "In practice": "I praktiken", "Implication": "Följd",
+      "Means": "Betyder", "Effect": "Effekt", "Context": "Kontext", "Shift": "Skifte",
+      "Examples": "Exempel", "Pattern": "Mönster", "Risk": "Risk", "Counter": "Motmedel",
+      "Lives": "Sitter", "Defined": "Definierad", "Pairs with": "Passar med", "Fix": "Åtgärd",
+      "Apply": "Tillämpa", "Rule": "Regel", "Tactic": "Taktik", "Don't": "Gör inte",
+      "Audience": "Målgrupp", "Recognition": "Igenkänning", "Show": "Visa", "Avoid": "Undvik",
+      "Cost": "Kostnad", "Tactics": "Taktiker", "Result": "Resultat", "Failure mode": "Felläge",
+      "Lever": "Hävstång", "Always": "Alltid", "Goal": "Mål", "Fails when": "Misslyckas när",
+      "Across": "Över", "Principle": "Princip", "Surface": "Lyft fram", "Skip": "Hoppa över",
+      "Design for": "Designa för", "Place here": "Placera här", "Why": "Varför", "Tools": "Verktyg",
+      "Then": "Sedan", "Original": "Original", "Guidelines": "Riktlinjer", "Default": "Standard",
+      "Symptoms": "Symtom", "Symptom": "Symtom", "Upside": "Fördel", "Contains": "Innehåller",
+      "Channels": "Kanaler", "Built from": "Byggd av", "Apply to": "Tillämpa på", "Question": "Fråga",
+      "Use": "Använd", "Prefer": "Föredra", "Catches": "Fångar"
+    },
     es: {
       "The Law": "La ley", "The Model": "El modelo", "The Effect": "El efecto", "The Threshold": "El umbral", "The Research": "La investigación", "The Principle": "El principio", "The Principles": "Los principios", "The Paradox": "La paradoja", "The Heuristics": "Las heurísticas", "The Guidelines": "Las directrices", "The Framework": "El marco", "The Illusion": "La ilusión", "The Theory": "La teoría", "The Measure": "La medida", "The Bias": "El sesgo", "Recently viewed": "Vistos recientemente", "Bookmarked": "Guardados", "No bookmarks yet": "Aún no hay marcadores", "Copy link": "Copiar enlace", "Copied": "Copiado", "Copy page list": "Copiar la lista de páginas", "Search UX Guidelines with NotebookLM": "Busca en UX Guidelines con NotebookLM", "Ask questions in plain language and get answers from the guidelines, with sources.": "Haz preguntas en lenguaje natural y obtén respuestas basadas en las guías, con sus fuentes.", "Open in NotebookLM": "Abrir en NotebookLM", "Email": "Correo", "Search": "Buscar", "Site": "Sitio", "Navigate": "Navegar", "Home": "Inicio", "About": "Acerca de", "Glossary": "Glosario", "People": "Personas", "Site Map": "Mapa del sitio",
       "Start Here": "Empieza Aquí", "Compose Pages": "Componer Páginas", "Explain Data": "Explicar Datos", "Shape Choices": "Orientar Elecciones", "Design Controls": "Diseñar Controles", "Retain Users": "Retener Usuarios", "Build Systems": "Construir Sistemas", "Apply Standards": "Aplicar Estándares", "Also on the site": "También en el sitio", "Expand all": "Expandir todo", "Collapse all": "Contraer todo", "Task Type": "Tipo De Tarea", "Page Type": "Tipo De Página", "Landing Pages": "Páginas De Inicio", "Forms": "Formularios", "Tables": "Tablas", "Detail Pages": "Páginas De Detalle", "Dashboards": "Paneles De Control", "Other": "Otros", "The people, plans, and decisions behind the product, rather than any one screen.": "Las personas, los planes y las decisiones detrás del producto, más que una pantalla concreta.", "Navigation": "Navegación", "Flows": "Flujos", "Every Page": "Todas Las Páginas", "Copy SVG": "Copiar SVG", "Copy PNG": "Copiar PNG", "Chat": "Chat", "The rules that apply to every screen, from the first prototype to the shipped product.": "Las reglas que aplican a cada pantalla, del primer prototipo al producto final.", "First impressions, trust, and the pitch, judged in the fraction of a second before reading.": "Primera impresión, confianza y promesa, juzgadas en una fracción de segundo antes de leer.", "Asking for input without losing people, keeping the effort small and the errors forgiving.": "Pedir datos sin perder a la gente, con poco esfuerzo y errores indulgentes.", "Scanning, comparing, and finding the row, where density and hierarchy matter more than decoration.": "Escanear, comparar y encontrar la fila, donde densidad y jerarquía importan más que el adorno.", "One thing, fully explained, with depth available but never dumped on the reader at once.": "Una sola cosa, bien explicada, con profundidad disponible pero nunca volcada de golpe.", "Status at a glance, honestly measured, so the numbers guide attention instead of skewing it.": "El estado de un vistazo, medido con honestidad, para guiar la atención sin distorsionar las cifras.", "Getting around without getting lost, with easy targets and labels people already know.": "Moverse sin perderse, con objetivos fáciles de alcanzar y etiquetas que ya se conocen.", "Multi-step journeys that get finished, where momentum, memory, and a clear ending decide completion.": "Recorridos de varios pasos que se completan, sostenidos por impulso, memoria y un final claro.", "Chat interfaces and AI copilots, where people weigh how much to trust the machine.": "Interfaces de chat y copilotos de IA, donde la gente calibra cuánto confiar en la máquina.", "Where the eye goes and why, and how structure decides what gets seen first.": "Adónde va la mirada, y cómo la estructura decide qué se ve primero.", "Making information effortless to absorb, so understanding costs the reader as little as possible.": "Hacer la información fácil de absorber, para que entender cueste lo mínimo posible.", "Shaping decisions people can actually make, without the paralysis that too many options bring.": "Dar forma a decisiones posibles, sin la parálisis que traen demasiadas opciones.", "Targets, feedback, and forgiving controls, tuned to how hands and attention actually behave.": "Objetivos, respuesta y controles tolerantes, ajustados a cómo actúan manos y atención.", "Delight, memory, and habit — the reasons people return long after the first visit.": "Deleite, memoria y hábito: las razones para volver mucho después de la primera visita.", "The laws behind the architecture, governing how teams, systems, and estimates really behave.": "Las leyes detrás de la arquitectura, que rigen equipos, sistemas y estimaciones.", "The canonical checklists and standards that settle arguments and keep quality from drifting.": "Las listas y estándares de referencia que zanjan discusiones y sostienen la calidad.", "Back to top": "Volver arriba", "Settings": "Ajustes", "Theme": "Tema", "Language": "Idioma", "Font Size": "Tamaño de letra", "Save": "Guardar", "Cancel": "Cancelar", "Light": "Claro", "Dark": "Oscuro", "Beige": "Beige", "Blue": "Azul", "Related": "Relacionado", "Sister Sites": "Sitios hermanos", "Help": "Ayuda", "Keyboard shortcuts": "Atajos de teclado", "Browsing": "Explorar", "Searching": "Buscar", "Reference pages": "Páginas de referencia", "Copying illustrations": "Copiar ilustraciones", "Bookmarks": "Marcadores", "Keys": "Teclas", "Action": "Acción", "then": "luego", "(By Year page)": "(página Por año)", "Focus search": "Ir a la búsqueda", "Show keyboard shortcuts": "Mostrar los atajos de teclado", "Open or close the menu": "Abrir o cerrar el menú", "Open or close bookmarks": "Abrir o cerrar los marcadores", "Open or close settings": "Abrir o cerrar los ajustes", "Go to the home page": "Ir a la página de inicio", "Go to People": "Ir a Personas", "Go to By Year": "Ir a Por año", "Next page": "Página siguiente", "Previous page": "Página anterior", "Expand all sections": "Expandir todas las secciones", "Collapse all sections": "Contraer todas las secciones", "Close menus, panels, and search": "Cerrar menús, paneles y búsqueda", "The home page lists every guideline two ways: Page Type groups them by the screen you are designing, Task Type by what you are trying to do. The menu (☰) offers the same two views on every page. Your choice is remembered.": "La página de inicio muestra cada pauta de dos maneras: Tipo de página las agrupa según la pantalla que diseñas, Tipo de tarea según lo que intentas hacer. El menú (☰) ofrece las mismas dos vistas en todas las páginas. Tu elección se recuerda.", "Search matches page titles, the cards on each page, people, and glossary terms as you type. Pick a result to open it, or press Enter to open the first match.": "La búsqueda encuentra títulos de página, las tarjetas de cada página, personas y términos del glosario mientras escribes. Elige un resultado para abrirlo o pulsa Intro para abrir el primero.", "Each page opens with the origin of the idea and the law stated plainly, followed by cards showing how to apply it, a section on AI interfaces, and further reading. Chips on a card link to the most relevant neighboring page.": "Cada página empieza con el origen de la idea y la ley en términos claros, seguidos de tarjetas que muestran cómo aplicarla, una sección sobre interfaces de IA y lecturas adicionales. Las etiquetas de una tarjeta enlazan con la página vecina más relevante.", "Hover any illustration for a copy button that places it on your clipboard as an SVG, named after its card, ready for Figma or a document.": "Pasa el cursor sobre una ilustración para ver un botón de copiar que la lleva al portapapeles como SVG, con el nombre de su tarjeta, lista para Figma o un documento.", "The bookmark button beside a page title keeps the page in this browser only. Open your list from the bookmark icon in the top bar, where you can revisit or remove pages.": "El botón de marcador junto al título guarda la página solo en este navegador. Abre tu lista desde el icono de marcador de la barra superior para volver a ellas o quitarlas.", "Choose a theme, language, and font size. Changes apply when you save; a new language opens the same page at its translated address.": "Elige tema, idioma y tamaño de letra. Los cambios se aplican al guardar; un idioma nuevo abre la misma página en su dirección traducida.", "Page": "Página", "Section": "Sección", "Clear all": "Borrar todo", "Remove bookmark": "Quitar marcador", "No bookmarks yet. Use the bookmark button beside any page title to save it here.": "Aún no hay marcadores. Usa el botón de marcador junto al título de una página para guardarla aquí.", "Results for “{q}”": "Resultados para «{q}»", "Pages": "Páginas", "Sections": "Secciones", "No results found": "Sin resultados", "Clear search": "Borrar búsqueda", "The Ratio": "La razón", "The Rule": "La regla", "The Pattern": "El patrón", "The Problem": "El problema", "When to Use": "Cuándo usarlo", "How to Use": "Cómo usarlo", "Reading and Attention": "Lectura y atención", "Visual Design": "Diseño visual", "Heuristics and Principles": "Heurísticas y principios", "Cognitive Laws": "Leyes cognitivas",
@@ -90,119 +146,119 @@
     }
   };
 
-  // titles[page-h1] = [fr, de, es, ja, zh]
+  // titles[page-h1] = [fr, de, es, ja, zh, sv]
   const TITLES = {
-    "Doherty Threshold": ["Seuil de Doherty", "Doherty-Schwelle", "Umbral de Doherty", "ドハティのしきい値", "多尔蒂阈值"],
-    "Serial Position Effect": ["Effet de position sérielle", "Serieller Positionseffekt", "Efecto de posición serial", "系列位置効果", "系列位置效应"],
-    "IKEA Effect": ["Effet IKEA", "IKEA-Effekt", "Efecto IKEA", "イケア効果", "宜家效应"],
-    "Labor Illusion": ["Illusion du travail", "Arbeitsillusion", "Ilusión del esfuerzo", "労働の錯覚", "劳动错觉"],
-    "Endowed Progress Effect": ["Effet de progression offerte", "Endowed-Progress-Effekt", "Efecto del progreso dotado", "エンダウド・プログレス効果", "禀赋进度效应"],
-    "Contour Bias": ["Biais des contours", "Kontur-Bias", "Sesgo de contorno", "輪郭バイアス", "轮廓偏好"],
-    "Automation Bias": ["Biais d’automatisation", "Automation Bias", "Sesgo de automatización", "自動化バイアス", "自动化偏差"],
-    "Algorithm Aversion": ["Aversion aux algorithmes", "Algorithmus-Aversion", "Aversión a los algoritmos", "アルゴリズム嫌悪", "算法厌恶"],
-    "Release Log": ["Journal des versions", "Versionsverlauf", "Registro de cambios", "リリースログ", "更新日志"],
-    "By Year": ["Par année", "Nach Jahr", "Por año", "年代順", "按年份"],
-    "Uncanny Valley": ["Vallée de l’étrange", "Uncanny Valley", "Valle inquietante", "不気味の谷", "恐怖谷"],
-    "Von Restorff Effect": ["Effet von Restorff", "Von-Restorff-Effekt", "Efecto von Restorff", "フォン・レストルフ効果", "冯·雷斯托夫效应"],
-    "Zeigarnik Effect": ["Effet Zeigarnik", "Zeigarnik-Effekt", "Efecto Zeigarnik", "ツァイガルニク効果", "蔡格尼克效应"],
-    "Peak-End Rule": ["Règle pic-fin", "Peak-End-Regel", "Regla del pico y final", "ピーク・エンドの法則", "峰终定律"],
-    "Aesthetic-Usability Effect": ["Effet esthétique-utilisabilité", "Ästhetik-Usability-Effekt", "Efecto estética-usabilidad", "美的ユーザビリティ効果", "美即好用效应"],
-    "Mere-Exposure Effect": ["Effet de simple exposition", "Mere-Exposure-Effekt", "Efecto de mera exposición", "単純接触効果", "单纯曝光效应"],
-    "Shneiderman's Eight Golden Rules": ["Les huit règles d'or de Shneiderman", "Shneidermans acht goldene Regeln", "Las ocho reglas de oro de Shneiderman", "シュナイダーマンの8つの黄金律", "施耐德曼八大黄金法则"],
-    "Progressive Disclosure": ["Divulgation progressive", "Progressive Offenlegung", "Divulgación progresiva", "段階的開示", "渐进式披露"],
-    "Steering Law": ["Loi du pilotage", "Steering-Gesetz", "Ley de conducción", "ステアリングの法則", "转向定律"],
-    "Cognitive Load Theory": ["Théorie de la charge cognitive", "Cognitive-Load-Theorie", "Teoría de la carga cognitiva", "認知負荷理論", "认知负荷理论"],
-    "Chesterton's Fence": ["La clôture de Chesterton", "Chestertons Zaun", "La valla de Chesterton", "チェスタトンのフェンス", "切斯特顿的栅栏"],
-    "Curse of Knowledge": ["Malédiction du savoir", "Fluch des Wissens", "Maldición del conocimiento", "知識の呪い", "知识的诅咒"],
-    "Mental Models": ["Modèles mentaux", "Mentale Modelle", "Modelos mentales", "メンタルモデル", "心智模型"],
-    "Hick's Law": ["Loi de Hick", "Hicksches Gesetz", "Ley de Hick", "ヒックの法則", "希克定律"],
-    "Fitts's Law": ["Loi de Fitts", "Fitts' Gesetz", "Ley de Fitts", "フィッツの法則", "菲茨定律"],
-    "Conway's Law": ["Loi de Conway", "Conways Gesetz", "Ley de Conway", "コンウェイの法則", "康威定律"],
-    "Jakob's Law": ["Loi de Jakob", "Jakobs Gesetz", "Ley de Jakob", "ヤコブの法則", "雅各布定律"],
-    "Microsoft’s 18 AI Guidelines": ["Les 18 règles d’IA de Microsoft", "Microsofts 18 KI-Richtlinien", "Las 18 directrices de IA de Microsoft", "マイクロソフトの18のAIガイドライン", "微软的 18 条 AI 准则"],
-    "Ebbinghaus Illusion": ["Illusion d'Ebbinghaus", "Ebbinghaus-Täuschung", "Ilusión de Ebbinghaus", "エビングハウス錯視", "艾宾浩斯错觉"],
-    "Survivorship Bias": ["Biais du survivant", "Survivorship Bias", "Sesgo de supervivencia", "生存者バイアス", "幸存者偏差"],
-    "Change Blindness": ["Cécité au changement", "Veränderungsblindheit", "Ceguera al cambio", "変化盲", "变化盲视"],
-    "Inattentional Blindness": ["Cécité d'inattention", "Unaufmerksamkeitsblindheit", "Ceguera por falta de atención", "非注意性盲目", "非注意盲视"],
-    "Principle of Least Astonishment": ["Principe de moindre surprise", "Prinzip der geringsten Überraschung", "Principio de menor sorpresa", "驚き最小の原則", "最小惊讶原则"],
-    "Dark Patterns": ["Dark patterns", "Dark Patterns", "Patrones oscuros", "ダークパターン", "暗黑模式"],
-    "Silver Ratio": ["Nombre d'argent", "Silberner Schnitt", "Número de plata", "白銀比", "白银比例"],
-    "Aspect Ratio": ["Format d'image", "Seitenverhältnis", "Relación de aspecto", "アスペクト比", "宽高比"],
-    "Line Length": ["Longueur de ligne", "Zeilenlänge", "Longitud de línea", "行長", "行长"],
-    "Negative Space": ["Espace négatif", "Negativraum", "Espacio negativo", "ネガティブスペース", "负空间"],
-    "Satisficing": ["Satisficing", "Satisficing", "Satisfacción suficiente", "満足化", "满意即可原则"],
-    "Choice Architecture": ["Architecture du choix", "Entscheidungsarchitektur", "Arquitectura de la elección", "選択アーキテクチャ", "选择架构"],
-    "Nudge Theory": ["Théorie du nudge", "Nudge-Theorie", "Teoría del empujón", "ナッジ理論", "助推理论"],
-    "Psychological Reactance": ["Réactance psychologique", "Psychologische Reaktanz", "Reactancia psicológica", "心理的リアクタンス", "心理抗拒"],
-    "Default Effect": ["Effet de défaut", "Default-Effekt", "Efecto predeterminado", "デフォルト効果", "默认效应"],
-    "Social Proof": ["Preuve sociale", "Sozialer Beweis", "Prueba social", "社会的証明", "社会认同"],
-    "Scarcity Effect": ["Effet de rareté", "Knappheitseffekt", "Efecto de escasez", "希少性効果", "稀缺效应"],
-    "Alarm Fatigue": ["Fatigue des alarmes", "Alarmmüdigkeit", "Fatiga de alarmas", "アラーム疲労", "警报疲劳"],
-    "Anchoring Effect": ["Effet d'ancrage", "Ankereffekt", "Efecto ancla", "アンカリング効果", "锚定效应"],
-    "Decoy Effect": ["Effet de leurre", "Decoy-Effekt", "Efecto señuelo", "おとり効果", "诱饵效应"],
-    "Framing Effect": ["Effet de cadrage", "Framing-Effekt", "Efecto de encuadre", "フレーミング効果", "框架效应"],
-    "Curb Cut Effect": ["Effet bateau de trottoir", "Curb-Cut-Effekt", "Efecto rampa", "カーブカット効果", "路缘坡效应"],
-    "Lindy Effect": ["Effet Lindy", "Lindy-Effekt", "Efecto Lindy", "リンディ効果", "林迪效应"],
-    "Müller-Lyer Illusion": ["Illusion de Müller-Lyer", "Müller-Lyer-Täuschung", "Ilusión de Müller-Lyer", "ミュラー・リヤー錯視", "缪勒-莱尔错觉"],
-    "Visual Search": ["Recherche visuelle", "Visuelle Suche", "Búsqueda visual", "視覚探索", "视觉搜索"],
-    "Denomination Effect": ["Effet de dénomination", "Stückelungseffekt", "Efecto denominación", "額面効果", "面额效应"],
-    "Ambiguity Effect": ["Effet d'ambiguïté", "Ambiguitätseffekt", "Efecto de ambigüedad", "曖昧さ効果", "模糊效应"],
-    "Hyperbolic Discounting": ["Actualisation hyperbolique", "Hyperbolisches Diskontieren", "Descuento hiperbólico", "双曲割引", "双曲贴现"],
-    "Banner Blindness": ["Cécité aux bannières", "Bannerblindheit", "Ceguera a los banners", "バナー・ブラインドネス", "横幅盲视"],
-    "Picture Superiority Effect": ["Effet de supériorité de l'image", "Bildüberlegenheitseffekt", "Efecto de superioridad de la imagen", "画像優位性効果", "图片优势效应"],
-    "Processing Fluency": ["Fluidité de traitement", "Verarbeitungsflüssigkeit", "Fluidez de procesamiento", "処理流暢性", "加工流畅性"],
-    "Chartjunk": ["Chartjunk", "Chartjunk", "Chartjunk", "チャートジャンク", "图表垃圾"],
-    "Explainability": ["Explicabilité", "Erklärbarkeit", "Explicabilidad", "説明可能性", "可解释性"],
-    "Trust Calibration": ["Calibration de la confiance", "Vertrauenskalibrierung", "Calibración de la confianza", "信頼の較正", "信任校准"],
-    "Decision Fatigue": ["Fatigue décisionnelle", "Entscheidungsmüdigkeit", "Fatiga de decisión", "決断疲れ", "决策疲劳"],
-    "Principle of Least Privilege": ["Principe du moindre privilège", "Prinzip der minimalen Rechte", "Principio de mínimo privilegio", "最小権限の原則", "最小权限原则"],
-    "Cognitive Models of Information Retrieval": ["Modèles cognitifs de la recherche d’information", "Kognitive Modelle des Information Retrieval", "Modelos cognitivos de recuperación de información", "情報検索の認知モデル", "信息检索的认知模型"],
-    "Information Foraging Theory": ["Théorie du fourragement informationnel", "Information-Foraging-Theorie", "Teoría del forrajeo de información", "情報採餌理論", "信息觅食理论"],
-    "Miller's Law": ["Loi de Miller", "Millers Gesetz", "Ley de Miller", "ミラーの法則", "米勒定律"],
-    "Recognition Over Recall": ["Reconnaissance plutôt que rappel", "Wiedererkennen statt Erinnern", "Reconocimiento antes que recuerdo", "想起より認識", "识别优于回忆"],
-    "Gall's Law": ["Loi de Gall", "Galls Gesetz", "Ley de Gall", "ゴールの法則", "加尔定律"],
-    "Goodhart's Law": ["Loi de Goodhart", "Goodharts Gesetz", "Ley de Goodhart", "グッドハートの法則", "古德哈特定律"],
-    "Hofstadter's Law": ["Loi de Hofstadter", "Hofstadters Gesetz", "Ley de Hofstadter", "ホフスタッターの法則", "侯世达定律"],
-    "Postel's Law": ["Loi de Postel", "Postels Gesetz", "Ley de Postel", "ポステルの法則", "波斯特尔定律"],
-    "Tesler's Law": ["Loi de Tesler", "Teslers Gesetz", "Ley de Tesler", "テスラーの法則", "特斯勒定律"],
-    "Weber-Fechner Law": ["Loi de Weber-Fechner", "Weber-Fechner-Gesetz", "Ley de Weber-Fechner", "ウェーバー・フェヒナーの法則", "韦伯-费希纳定律"],
-    "Yerkes-Dodson Law": ["Loi de Yerkes-Dodson", "Yerkes-Dodson-Gesetz", "Ley de Yerkes-Dodson", "ヤーキーズ・ドットソンの法則", "耶基斯-多德森定律"],
-    "Human-in-the-Loop": ["Humain dans la boucle", "Human-in-the-Loop", "Humano en el bucle", "ヒューマン・イン・ザ・ループ", "人在回路中"],
-    "Out-of-the-Loop Problem": ["Problème de sortie de boucle", "Out-of-the-Loop-Problem", "Problema de estar fuera del bucle", "アウト・オブ・ザ・ループ問題", "脱离回路问题"],
-    "Stroop Effect": ["Effet Stroop", "Stroop-Effekt", "Efecto Stroop", "ストループ効果", "斯特鲁普效应"],
-    "Zipf’s Law": ["Loi de Zipf", "Zipfsches Gesetz", "Ley de Zipf", "ジップの法則", "齐普夫定律"],
-    "Pareto Principle": ["Principe de Pareto", "Pareto-Prinzip", "Principio de Pareto", "パレートの法則", "帕累托法则"],
-    "Paradox of Choice": ["Paradoxe du choix", "Paradox der Wahl", "Paradoja de la elección", "選択のパラドックス", "选择悖论"],
-    "Power Law of Practice": ["Loi de puissance de la pratique", "Potenzgesetz der Übung", "Ley de potencia de la práctica", "練習の冪法則", "练习幂定律"],
-    "Fogg Behavior Model": ["Modèle comportemental de Fogg", "Fogg-Verhaltensmodell", "Modelo de conducta de Fogg", "フォッグ行動モデル", "福格行为模型"],
-    "Hook Model": ["Modèle Hook", "Hook-Modell", "Modelo Hook", "フックモデル", "上瘾模型"],
-    "Variable Rewards": ["Récompenses variables", "Variable Belohnungen", "Recompensas variables", "変動報酬", "多变奖励"],
-    "Gestalt Principles": ["Principes de la Gestalt", "Gestaltprinzipien", "Principios de la Gestalt", "ゲシュタルトの原則", "格式塔原则"],
-    "Gutenberg Principle": ["Principe de Gutenberg", "Gutenberg-Prinzip", "Principio de Gutenberg", "グーテンベルクの原則", "古腾堡原则"],
-    "Eye Scanning Patterns": ["Schémas de lecture visuelle", "Blickmuster", "Patrones de escaneo visual", "視線走査パターン", "视觉扫描模式"],
-    "Eye-Scanning Patterns": ["Schémas de lecture visuelle", "Blickmuster", "Patrones de escaneo visual", "視線走査パターン", "视觉扫描模式"],
-    "Data Visualization": ["Visualisation de données", "Datenvisualisierung", "Visualización de datos", "データビジュアライゼーション", "数据可视化"],
-    "Grid and Hierarchy": ["Grille et hiérarchie", "Raster und Hierarchie", "Retícula y jerarquía", "グリッドと階層", "网格与层级"],
-    "Golden Ratio": ["Nombre d’or", "Goldener Schnitt", "Proporción áurea", "黄金比", "黄金比例"],
-    "Rule of Thirds": ["Règle des tiers", "Drittelregel", "Regla de los tercios", "三分割法", "三分法"],
-    "Rule of Odds": ["Règle des nombres impairs", "Regel der ungeraden Zahl", "Regla de los impares", "奇数の法則", "奇数法则"],
-    "Canons of Page Construction": ["Canons de construction de la page", "Kanons des Seitenaufbaus", "Cánones de construcción de página", "ページ構成のカノン", "版面构成法则"],
-    "Navigation Patterns": ["Modèles de navigation", "Navigationsmuster", "Patrones de navegación", "ナビゲーションパターン", "导航模式"],
-    "Universal Icons": ["Icônes universelles", "Universelle Icons", "Iconos universales", "ユニバーサルアイコン", "通用图标"],
-    "Nielsen's 10 Heuristics": ["Les 10 heuristiques de Nielsen", "Nielsens 10 Heuristiken", "Las 10 heurísticas de Nielsen", "ニールセンの10ヒューリスティクス", "尼尔森十大启发式原则"],
-    "Nielsen's 10 Usability Heuristics": ["Les 10 heuristiques de Nielsen", "Nielsens 10 Heuristiken", "Las 10 heurísticas de Nielsen", "ニールセンの10ヒューリスティクス", "尼尔森十大启发式原则"],
-    "Norman's Principles": ["Principes de Norman", "Normans Prinzipien", "Principios de Norman", "ノーマンの原則", "诺曼原则"],
-    "Dieter Rams' 10 Principles": ["Les 10 principes de Dieter Rams", "Dieter Rams' 10 Prinzipien", "Los 10 principios de Dieter Rams", "ディーター・ラムスの10原則", "迪特·拉姆斯十大原则"],
-    "Dieter Rams' 10 Principles of Good Design": ["Les 10 principes de Dieter Rams", "Dieter Rams' 10 Prinzipien", "Los 10 principios de Dieter Rams", "ディーター・ラムスの10原則", "迪特·拉姆斯十大原则"],
-    "Rams' 10 Principles": ["Les 10 principes de Rams", "Rams' 10 Prinzipien", "Los 10 principios de Rams", "ラムスの10原則", "拉姆斯十大原则"],
-    "Tognazzini's First Principles": ["Premiers principes de Tognazzini", "Tognazzinis Grundprinzipien", "Primeros principios de Tognazzini", "トグナッツィーニの第一原則", "托格纳齐尼第一原则"],
-    "WCAG and POUR": ["WCAG et POUR", "WCAG und POUR", "WCAG y POUR", "WCAGとPOUR", "WCAG与POUR"],
-    "UX Guidelines": ["UX Guidelines", "UX Guidelines", "UX Guidelines", "UX Guidelines", "UX Guidelines"],
-    "Design System": ["Système de design", "Designsystem", "Sistema de diseño", "デザインシステム", "设计系统"],
-    "Glossary": ["Glossaire", "Glossar", "Glosario", "用語集", "术语表"],
-    "People": ["Personnalités", "Personen", "Personas", "人物", "人物"],
-    "About": ["À propos", "Über", "Acerca de", "概要", "关于"],
-    "Site Map": ["Plan du site", "Sitemap", "Mapa del sitio", "サイトマップ", "网站地图"]
+    "Doherty Threshold": ["Seuil de Doherty", "Doherty-Schwelle", "Umbral de Doherty", "ドハティのしきい値", "多尔蒂阈值", "Dohertytröskeln"],
+    "Serial Position Effect": ["Effet de position sérielle", "Serieller Positionseffekt", "Efecto de posición serial", "系列位置効果", "系列位置效应", "Seriepositionseffekten"],
+    "IKEA Effect": ["Effet IKEA", "IKEA-Effekt", "Efecto IKEA", "イケア効果", "宜家效应", "IKEA-effekten"],
+    "Labor Illusion": ["Illusion du travail", "Arbeitsillusion", "Ilusión del esfuerzo", "労働の錯覚", "劳动错觉", "Arbetsillusionen"],
+    "Endowed Progress Effect": ["Effet de progression offerte", "Endowed-Progress-Effekt", "Efecto del progreso dotado", "エンダウド・プログレス効果", "禀赋进度效应", "Effekten av givet framsteg"],
+    "Contour Bias": ["Biais des contours", "Kontur-Bias", "Sesgo de contorno", "輪郭バイアス", "轮廓偏好", "Konturbias"],
+    "Automation Bias": ["Biais d’automatisation", "Automation Bias", "Sesgo de automatización", "自動化バイアス", "自动化偏差", "Automationsbias"],
+    "Algorithm Aversion": ["Aversion aux algorithmes", "Algorithmus-Aversion", "Aversión a los algoritmos", "アルゴリズム嫌悪", "算法厌恶", "Algoritmaversion"],
+    "Release Log": ["Journal des versions", "Versionsverlauf", "Registro de cambios", "リリースログ", "更新日志", "Versionslogg"],
+    "By Year": ["Par année", "Nach Jahr", "Por año", "年代順", "按年份", "Per år"],
+    "Uncanny Valley": ["Vallée de l’étrange", "Uncanny Valley", "Valle inquietante", "不気味の谷", "恐怖谷", "Kusliga dalen"],
+    "Von Restorff Effect": ["Effet von Restorff", "Von-Restorff-Effekt", "Efecto von Restorff", "フォン・レストルフ効果", "冯·雷斯托夫效应", "Von Restorff-effekten"],
+    "Zeigarnik Effect": ["Effet Zeigarnik", "Zeigarnik-Effekt", "Efecto Zeigarnik", "ツァイガルニク効果", "蔡格尼克效应", "Zeigarnikeffekten"],
+    "Peak-End Rule": ["Règle pic-fin", "Peak-End-Regel", "Regla del pico y final", "ピーク・エンドの法則", "峰终定律", "Peak-end-regeln"],
+    "Aesthetic-Usability Effect": ["Effet esthétique-utilisabilité", "Ästhetik-Usability-Effekt", "Efecto estética-usabilidad", "美的ユーザビリティ効果", "美即好用效应", "Estetik-användbarhetseffekten"],
+    "Mere-Exposure Effect": ["Effet de simple exposition", "Mere-Exposure-Effekt", "Efecto de mera exposición", "単純接触効果", "单纯曝光效应", "Exponeringseffekten"],
+    "Shneiderman's Eight Golden Rules": ["Les huit règles d'or de Shneiderman", "Shneidermans acht goldene Regeln", "Las ocho reglas de oro de Shneiderman", "シュナイダーマンの8つの黄金律", "施耐德曼八大黄金法则", "Shneidermans åtta gyllene regler"],
+    "Progressive Disclosure": ["Divulgation progressive", "Progressive Offenlegung", "Divulgación progresiva", "段階的開示", "渐进式披露", "Stegvis visning"],
+    "Steering Law": ["Loi du pilotage", "Steering-Gesetz", "Ley de conducción", "ステアリングの法則", "转向定律", "Styrningslagen"],
+    "Cognitive Load Theory": ["Théorie de la charge cognitive", "Cognitive-Load-Theorie", "Teoría de la carga cognitiva", "認知負荷理論", "认知负荷理论", "Teorin om kognitiv belastning"],
+    "Chesterton's Fence": ["La clôture de Chesterton", "Chestertons Zaun", "La valla de Chesterton", "チェスタトンのフェンス", "切斯特顿的栅栏", "Chestertons staket"],
+    "Curse of Knowledge": ["Malédiction du savoir", "Fluch des Wissens", "Maldición del conocimiento", "知識の呪い", "知识的诅咒", "Kunskapens förbannelse"],
+    "Mental Models": ["Modèles mentaux", "Mentale Modelle", "Modelos mentales", "メンタルモデル", "心智模型", "Mentala modeller"],
+    "Hick's Law": ["Loi de Hick", "Hicksches Gesetz", "Ley de Hick", "ヒックの法則", "希克定律", "Hicks lag"],
+    "Fitts's Law": ["Loi de Fitts", "Fitts' Gesetz", "Ley de Fitts", "フィッツの法則", "菲茨定律", "Fitts lag"],
+    "Conway's Law": ["Loi de Conway", "Conways Gesetz", "Ley de Conway", "コンウェイの法則", "康威定律", "Conways lag"],
+    "Jakob's Law": ["Loi de Jakob", "Jakobs Gesetz", "Ley de Jakob", "ヤコブの法則", "雅各布定律", "Jakobs lag"],
+    "Microsoft’s 18 AI Guidelines": ["Les 18 règles d’IA de Microsoft", "Microsofts 18 KI-Richtlinien", "Las 18 directrices de IA de Microsoft", "マイクロソフトの18のAIガイドライン", "微软的 18 条 AI 准则", "Microsofts 18 riktlinjer för AI"],
+    "Ebbinghaus Illusion": ["Illusion d'Ebbinghaus", "Ebbinghaus-Täuschung", "Ilusión de Ebbinghaus", "エビングハウス錯視", "艾宾浩斯错觉", "Ebbinghausillusionen"],
+    "Survivorship Bias": ["Biais du survivant", "Survivorship Bias", "Sesgo de supervivencia", "生存者バイアス", "幸存者偏差", "Överlevnadsbias"],
+    "Change Blindness": ["Cécité au changement", "Veränderungsblindheit", "Ceguera al cambio", "変化盲", "变化盲视", "Förändringsblindhet"],
+    "Inattentional Blindness": ["Cécité d'inattention", "Unaufmerksamkeitsblindheit", "Ceguera por falta de atención", "非注意性盲目", "非注意盲视", "Ouppmärksamhetsblindhet"],
+    "Principle of Least Astonishment": ["Principe de moindre surprise", "Prinzip der geringsten Überraschung", "Principio de menor sorpresa", "驚き最小の原則", "最小惊讶原则", "Principen om minsta överraskning"],
+    "Dark Patterns": ["Dark patterns", "Dark Patterns", "Patrones oscuros", "ダークパターン", "暗黑模式", "Mörka mönster"],
+    "Silver Ratio": ["Nombre d'argent", "Silberner Schnitt", "Número de plata", "白銀比", "白银比例", "Silversnittet"],
+    "Aspect Ratio": ["Format d'image", "Seitenverhältnis", "Relación de aspecto", "アスペクト比", "宽高比", "Bildförhållande"],
+    "Line Length": ["Longueur de ligne", "Zeilenlänge", "Longitud de línea", "行長", "行长", "Radlängd"],
+    "Negative Space": ["Espace négatif", "Negativraum", "Espacio negativo", "ネガティブスペース", "负空间", "Negativt utrymme"],
+    "Satisficing": ["Satisficing", "Satisficing", "Satisfacción suficiente", "満足化", "满意即可原则", "Satisficing"],
+    "Choice Architecture": ["Architecture du choix", "Entscheidungsarchitektur", "Arquitectura de la elección", "選択アーキテクチャ", "选择架构", "Valarkitektur"],
+    "Nudge Theory": ["Théorie du nudge", "Nudge-Theorie", "Teoría del empujón", "ナッジ理論", "助推理论", "Nudgeteorin"],
+    "Psychological Reactance": ["Réactance psychologique", "Psychologische Reaktanz", "Reactancia psicológica", "心理的リアクタンス", "心理抗拒", "Psykologisk reaktans"],
+    "Default Effect": ["Effet de défaut", "Default-Effekt", "Efecto predeterminado", "デフォルト効果", "默认效应", "Standardvalseffekten"],
+    "Social Proof": ["Preuve sociale", "Sozialer Beweis", "Prueba social", "社会的証明", "社会认同", "Socialt bevis"],
+    "Scarcity Effect": ["Effet de rareté", "Knappheitseffekt", "Efecto de escasez", "希少性効果", "稀缺效应", "Knapphetseffekten"],
+    "Alarm Fatigue": ["Fatigue des alarmes", "Alarmmüdigkeit", "Fatiga de alarmas", "アラーム疲労", "警报疲劳", "Larmtrötthet"],
+    "Anchoring Effect": ["Effet d'ancrage", "Ankereffekt", "Efecto ancla", "アンカリング効果", "锚定效应", "Ankringseffekten"],
+    "Decoy Effect": ["Effet de leurre", "Decoy-Effekt", "Efecto señuelo", "おとり効果", "诱饵效应", "Lockbeteseffekten"],
+    "Framing Effect": ["Effet de cadrage", "Framing-Effekt", "Efecto de encuadre", "フレーミング効果", "框架效应", "Inramningseffekten"],
+    "Curb Cut Effect": ["Effet bateau de trottoir", "Curb-Cut-Effekt", "Efecto rampa", "カーブカット効果", "路缘坡效应", "Trottoarkantseffekten"],
+    "Lindy Effect": ["Effet Lindy", "Lindy-Effekt", "Efecto Lindy", "リンディ効果", "林迪效应", "Lindyeffekten"],
+    "Müller-Lyer Illusion": ["Illusion de Müller-Lyer", "Müller-Lyer-Täuschung", "Ilusión de Müller-Lyer", "ミュラー・リヤー錯視", "缪勒-莱尔错觉", "Müller-Lyer-illusionen"],
+    "Visual Search": ["Recherche visuelle", "Visuelle Suche", "Búsqueda visual", "視覚探索", "视觉搜索", "Visuell sökning"],
+    "Denomination Effect": ["Effet de dénomination", "Stückelungseffekt", "Efecto denominación", "額面効果", "面额效应", "Valöreffekten"],
+    "Ambiguity Effect": ["Effet d'ambiguïté", "Ambiguitätseffekt", "Efecto de ambigüedad", "曖昧さ効果", "模糊效应", "Tvetydighetseffekten"],
+    "Hyperbolic Discounting": ["Actualisation hyperbolique", "Hyperbolisches Diskontieren", "Descuento hiperbólico", "双曲割引", "双曲贴现", "Hyperbolisk diskontering"],
+    "Banner Blindness": ["Cécité aux bannières", "Bannerblindheit", "Ceguera a los banners", "バナー・ブラインドネス", "横幅盲视", "Bannerblindhet"],
+    "Picture Superiority Effect": ["Effet de supériorité de l'image", "Bildüberlegenheitseffekt", "Efecto de superioridad de la imagen", "画像優位性効果", "图片优势效应", "Bildöverlägsenhetseffekten"],
+    "Processing Fluency": ["Fluidité de traitement", "Verarbeitungsflüssigkeit", "Fluidez de procesamiento", "処理流暢性", "加工流畅性", "Bearbetningsflyt"],
+    "Chartjunk": ["Chartjunk", "Chartjunk", "Chartjunk", "チャートジャンク", "图表垃圾", "Diagramskräp"],
+    "Explainability": ["Explicabilité", "Erklärbarkeit", "Explicabilidad", "説明可能性", "可解释性", "Förklarbarhet"],
+    "Trust Calibration": ["Calibration de la confiance", "Vertrauenskalibrierung", "Calibración de la confianza", "信頼の較正", "信任校准", "Förtroendekalibrering"],
+    "Decision Fatigue": ["Fatigue décisionnelle", "Entscheidungsmüdigkeit", "Fatiga de decisión", "決断疲れ", "决策疲劳", "Beslutströtthet"],
+    "Principle of Least Privilege": ["Principe du moindre privilège", "Prinzip der minimalen Rechte", "Principio de mínimo privilegio", "最小権限の原則", "最小权限原则", "Principen om minsta behörighet"],
+    "Cognitive Models of Information Retrieval": ["Modèles cognitifs de la recherche d’information", "Kognitive Modelle des Information Retrieval", "Modelos cognitivos de recuperación de información", "情報検索の認知モデル", "信息检索的认知模型", "Kognitiva modeller för informationssökning"],
+    "Information Foraging Theory": ["Théorie du fourragement informationnel", "Information-Foraging-Theorie", "Teoría del forrajeo de información", "情報採餌理論", "信息觅食理论", "Teorin om informationsfödosök"],
+    "Miller's Law": ["Loi de Miller", "Millers Gesetz", "Ley de Miller", "ミラーの法則", "米勒定律", "Millers lag"],
+    "Recognition Over Recall": ["Reconnaissance plutôt que rappel", "Wiedererkennen statt Erinnern", "Reconocimiento antes que recuerdo", "想起より認識", "识别优于回忆", "Igenkänning framför återkallning"],
+    "Gall's Law": ["Loi de Gall", "Galls Gesetz", "Ley de Gall", "ゴールの法則", "加尔定律", "Galls lag"],
+    "Goodhart's Law": ["Loi de Goodhart", "Goodharts Gesetz", "Ley de Goodhart", "グッドハートの法則", "古德哈特定律", "Goodharts lag"],
+    "Hofstadter's Law": ["Loi de Hofstadter", "Hofstadters Gesetz", "Ley de Hofstadter", "ホフスタッターの法則", "侯世达定律", "Hofstadters lag"],
+    "Postel's Law": ["Loi de Postel", "Postels Gesetz", "Ley de Postel", "ポステルの法則", "波斯特尔定律", "Postels lag"],
+    "Tesler's Law": ["Loi de Tesler", "Teslers Gesetz", "Ley de Tesler", "テスラーの法則", "特斯勒定律", "Teslers lag"],
+    "Weber-Fechner Law": ["Loi de Weber-Fechner", "Weber-Fechner-Gesetz", "Ley de Weber-Fechner", "ウェーバー・フェヒナーの法則", "韦伯-费希纳定律", "Weber-Fechners lag"],
+    "Yerkes-Dodson Law": ["Loi de Yerkes-Dodson", "Yerkes-Dodson-Gesetz", "Ley de Yerkes-Dodson", "ヤーキーズ・ドットソンの法則", "耶基斯-多德森定律", "Yerkes-Dodsons lag"],
+    "Human-in-the-Loop": ["Humain dans la boucle", "Human-in-the-Loop", "Humano en el bucle", "ヒューマン・イン・ザ・ループ", "人在回路中", "Människan i loopen"],
+    "Out-of-the-Loop Problem": ["Problème de sortie de boucle", "Out-of-the-Loop-Problem", "Problema de estar fuera del bucle", "アウト・オブ・ザ・ループ問題", "脱离回路问题", "Problemet utanför loopen"],
+    "Stroop Effect": ["Effet Stroop", "Stroop-Effekt", "Efecto Stroop", "ストループ効果", "斯特鲁普效应", "Stroopeffekten"],
+    "Zipf’s Law": ["Loi de Zipf", "Zipfsches Gesetz", "Ley de Zipf", "ジップの法則", "齐普夫定律", "Zipfs lag"],
+    "Pareto Principle": ["Principe de Pareto", "Pareto-Prinzip", "Principio de Pareto", "パレートの法則", "帕累托法则", "Paretoprincipen"],
+    "Paradox of Choice": ["Paradoxe du choix", "Paradox der Wahl", "Paradoja de la elección", "選択のパラドックス", "选择悖论", "Valets paradox"],
+    "Power Law of Practice": ["Loi de puissance de la pratique", "Potenzgesetz der Übung", "Ley de potencia de la práctica", "練習の冪法則", "练习幂定律", "Övningens potenslag"],
+    "Fogg Behavior Model": ["Modèle comportemental de Fogg", "Fogg-Verhaltensmodell", "Modelo de conducta de Fogg", "フォッグ行動モデル", "福格行为模型", "Foggs beteendemodell"],
+    "Hook Model": ["Modèle Hook", "Hook-Modell", "Modelo Hook", "フックモデル", "上瘾模型", "Hook-modellen"],
+    "Variable Rewards": ["Récompenses variables", "Variable Belohnungen", "Recompensas variables", "変動報酬", "多变奖励", "Variabla belöningar"],
+    "Gestalt Principles": ["Principes de la Gestalt", "Gestaltprinzipien", "Principios de la Gestalt", "ゲシュタルトの原則", "格式塔原则", "Gestaltprinciperna"],
+    "Gutenberg Principle": ["Principe de Gutenberg", "Gutenberg-Prinzip", "Principio de Gutenberg", "グーテンベルクの原則", "古腾堡原则", "Gutenbergprincipen"],
+    "Eye Scanning Patterns": ["Schémas de lecture visuelle", "Blickmuster", "Patrones de escaneo visual", "視線走査パターン", "视觉扫描模式", "Blickmönster"],
+    "Eye-Scanning Patterns": ["Schémas de lecture visuelle", "Blickmuster", "Patrones de escaneo visual", "視線走査パターン", "视觉扫描模式", "Blickmönster"],
+    "Data Visualization": ["Visualisation de données", "Datenvisualisierung", "Visualización de datos", "データビジュアライゼーション", "数据可视化", "Datavisualisering"],
+    "Grid and Hierarchy": ["Grille et hiérarchie", "Raster und Hierarchie", "Retícula y jerarquía", "グリッドと階層", "网格与层级", "Rutnät och hierarki"],
+    "Golden Ratio": ["Nombre d’or", "Goldener Schnitt", "Proporción áurea", "黄金比", "黄金比例", "Gyllene snittet"],
+    "Rule of Thirds": ["Règle des tiers", "Drittelregel", "Regla de los tercios", "三分割法", "三分法", "Tredjedelsregeln"],
+    "Rule of Odds": ["Règle des nombres impairs", "Regel der ungeraden Zahl", "Regla de los impares", "奇数の法則", "奇数法则", "Regeln om udda antal"],
+    "Canons of Page Construction": ["Canons de construction de la page", "Kanons des Seitenaufbaus", "Cánones de construcción de página", "ページ構成のカノン", "版面构成法则", "Kanoner för sidans uppbyggnad"],
+    "Navigation Patterns": ["Modèles de navigation", "Navigationsmuster", "Patrones de navegación", "ナビゲーションパターン", "导航模式", "Navigeringsmönster"],
+    "Universal Icons": ["Icônes universelles", "Universelle Icons", "Iconos universales", "ユニバーサルアイコン", "通用图标", "Universella ikoner"],
+    "Nielsen's 10 Heuristics": ["Les 10 heuristiques de Nielsen", "Nielsens 10 Heuristiken", "Las 10 heurísticas de Nielsen", "ニールセンの10ヒューリスティクス", "尼尔森十大启发式原则", "Nielsens 10 heuristiker"],
+    "Nielsen's 10 Usability Heuristics": ["Les 10 heuristiques de Nielsen", "Nielsens 10 Heuristiken", "Las 10 heurísticas de Nielsen", "ニールセンの10ヒューリスティクス", "尼尔森十大启发式原则", "Nielsens 10 heuristiker"],
+    "Norman's Principles": ["Principes de Norman", "Normans Prinzipien", "Principios de Norman", "ノーマンの原則", "诺曼原则", "Normans principer"],
+    "Dieter Rams' 10 Principles": ["Les 10 principes de Dieter Rams", "Dieter Rams' 10 Prinzipien", "Los 10 principios de Dieter Rams", "ディーター・ラムスの10原則", "迪特·拉姆斯十大原则", "Dieter Rams 10 principer"],
+    "Dieter Rams' 10 Principles of Good Design": ["Les 10 principes de Dieter Rams", "Dieter Rams' 10 Prinzipien", "Los 10 principios de Dieter Rams", "ディーター・ラムスの10原則", "迪特·拉姆斯十大原则", "Dieter Rams 10 principer"],
+    "Rams' 10 Principles": ["Les 10 principes de Rams", "Rams' 10 Prinzipien", "Los 10 principios de Rams", "ラムスの10原則", "拉姆斯十大原则", "Rams 10 principer"],
+    "Tognazzini's First Principles": ["Premiers principes de Tognazzini", "Tognazzinis Grundprinzipien", "Primeros principios de Tognazzini", "トグナッツィーニの第一原則", "托格纳齐尼第一原则", "Tognazzinis grundprinciper"],
+    "WCAG and POUR": ["WCAG et POUR", "WCAG und POUR", "WCAG y POUR", "WCAGとPOUR", "WCAG与POUR", "WCAG och POUR"],
+    "UX Guidelines": ["UX Guidelines", "UX Guidelines", "UX Guidelines", "UX Guidelines", "UX Guidelines", "UX Guidelines"],
+    "Design System": ["Système de design", "Designsystem", "Sistema de diseño", "デザインシステム", "设计系统", "Designsystem"],
+    "Glossary": ["Glossaire", "Glossar", "Glosario", "用語集", "术语表", "Ordlista"],
+    "People": ["Personnalités", "Personen", "Personas", "人物", "人物", "Personer"],
+    "About": ["À propos", "Über", "Acerca de", "概要", "关于", "Om"],
+    "Site Map": ["Plan du site", "Sitemap", "Mapa del sitio", "サイトマップ", "网站地图", "Webbplatskarta"]
   };
 
   // per-page tagline and subtitle: PAGE[data-page or filename] = { tag: {...}, sub: {...} }
@@ -212,140 +268,179 @@
       de: "Eine wachsende Bibliothek von 99 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
       es: "Una biblioteca creciente de 99 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
       ja: "研究に裏付けられた99件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
-      zh: "一个不断成长的资料库，收录99篇以研究为依据的UX参考，为设计师、研究者和工程师而建。" } },
+      zh: "一个不断成长的资料库，收录99篇以研究为依据的UX参考，为设计师、研究者和工程师而建。",
+      sv: "Ett växande bibliotek med 99 forskningsbaserade UX-referenser för designer, forskare och utvecklare." } },
     "hick": { tag: {
-      fr: "Plus de choix, des décisions plus longues.", de: "Mehr Auswahl, längere Entscheidungen.", es: "Más opciones, decisiones más largas.", ja: "選択肢が増えるほど、決定は遅くなる。", zh: "选择越多，决定越慢。" }, sub: {
+      fr: "Plus de choix, des décisions plus longues.", de: "Mehr Auswahl, längere Entscheidungen.", es: "Más opciones, decisiones más largas.", ja: "選択肢が増えるほど、決定は遅くなる。", zh: "选择越多，决定越慢。",
+      sv: "Fler val, längre beslut." }, sub: {
       fr: "Plus vous présentez de choix, plus chaque décision prend du temps. La loi de Hick façonne les menus, les réglages et l'onboarding — ainsi que les techniques pour la contourner.",
       de: "Je mehr Auswahl Sie anbieten, desto länger dauert jede Entscheidung. Das Hicksche Gesetz prägt Menüs, Einstellungen und Onboarding — und die Techniken, die es umgehen.",
       es: "Cuantas más opciones presentas, más tarda cada decisión. La ley de Hick da forma a menús, ajustes y onboarding — junto con las técnicas para sortearla.",
       ja: "提示する選択肢が多いほど、あらゆる決定に時間がかかる。ヒックの法則はメニュー、設定、オンボーディングの設計と、その回避テクニックを形づくる。",
-      zh: "呈现的选择越多，每个决定花的时间就越长。希克定律塑造着菜单、设置和新手引导——以及绕过它的各种技巧。" } },
+      zh: "呈现的选择越多，每个决定花的时间就越长。希克定律塑造着菜单、设置和新手引导——以及绕过它的各种技巧。",
+      sv: "Ju fler val du visar, desto längre tar varje beslut. Hicks lag formar menyer, inställningar och onboarding – liksom de tekniker som kringgår den." } },
     "fitts": { tag: {
-      fr: "Grand et proche.", de: "Groß und nah.", es: "Grande y cerca.", ja: "大きく、近くに。", zh: "又大又近。" }, sub: {
+      fr: "Grand et proche.", de: "Groß und nah.", es: "Grande y cerca.", ja: "大きく、近くに。", zh: "又大又近。",
+      sv: "Ju större och närmare målet är, desto snabbare träffar du." }, sub: {
       fr: "Le temps pour atteindre une cible dépend de sa taille et de sa distance. La loi de Fitts régit chaque bouton, lien et zone tactile — et explique pourquoi les bords et les coins semblent si rapides.",
       de: "Die Zeit zum Treffen eines Ziels hängt von Größe und Entfernung ab. Fitts' Gesetz bestimmt jeden Button, Link und jedes Tippziel — und erklärt, warum sich Ränder und Ecken so schnell anfühlen.",
       es: "El tiempo para alcanzar un objetivo depende de su tamaño y distancia. La ley de Fitts gobierna cada botón, enlace y zona táctil — y explica por qué los bordes y esquinas se sienten tan rápidos.",
       ja: "ターゲットに到達する時間は、その大きさと距離で決まる。フィッツの法則はすべてのボタン、リンク、タップ領域を支配し、画面の端や角がなぜ速く感じられるかを説明する。",
-      zh: "命中目标所需的时间取决于它的大小和距离。菲茨定律支配着每个按钮、链接和触控目标——也解释了为什么屏幕边缘和角落用起来特别快。" } },
+      zh: "命中目标所需的时间取决于它的大小和距离。菲茨定律支配着每个按钮、链接和触控目标——也解释了为什么屏幕边缘和角落用起来特别快。",
+      sv: "Tiden det tar att träffa ett mål beror på dess storlek och avstånd. Fitts lag styr varje knapp, länk och tryckyta – och förklarar varför kanter och hörn känns så snabba." } },
     "conway": { tag: {
-      fr: "Toute organisation qui conçoit un système produit un design qui copie son organigramme.", de: "Jede Organisation, die ein System entwirft, erzeugt ein Design, das ihr Organigramm kopiert.", es: "Toda organización que diseña un sistema produce un diseño que copia su organigrama.", ja: "システムを設計する組織は、組織図を写し取った設計を生み出す。", zh: "设计系统的组织，其产出必然复制该组织的沟通结构。" }, sub: {
+      fr: "Toute organisation qui conçoit un système produit un design qui copie son organigramme.", de: "Jede Organisation, die ein System entwirft, erzeugt ein Design, das ihr Organigramm kopiert.", es: "Toda organización que diseña un sistema produce un diseño que copia su organigrama.", ja: "システムを設計する組織は、組織図を写し取った設計を生み出す。", zh: "设计系统的组织，其产出必然复制该组织的沟通结构。",
+      sv: "Varje organisation som designar ett system skapar en design som kopierar organisationsschemat." }, sub: {
       fr: "L'observation de Melvin Conway (1967) sur la programmation — et la règle la plus fiable pour prédire où un produit aura des coutures. Partout où l'équipe doit passer le relais, le produit le fait aussi.",
       de: "Melvin Conways Beobachtung von 1967 über das Programmieren — und die zuverlässigste Regel, um vorherzusagen, wo ein Produkt Nähte haben wird. Wo immer das Team übergeben muss, tut es das Produkt auch.",
       es: "La observación de Melvin Conway (1967) sobre la programación — y la regla más fiable para predecir dónde tendrá costuras un producto. Donde el equipo tiene que pasar el trabajo, el producto también.",
       ja: "1967年のメルヴィン・コンウェイの観察——プロダクトの「継ぎ目」がどこにできるかを予測する最も確実なルール。チームが仕事を引き継ぐ場所には、プロダクトにも継ぎ目ができる。",
-      zh: "梅尔文·康威1967年对编程的观察——预测产品会在哪里出现接缝的最可靠规则。团队需要交接的地方，产品也会有接缝。" } },
+      zh: "梅尔文·康威1967年对编程的观察——预测产品会在哪里出现接缝的最可靠规则。团队需要交接的地方，产品也会有接缝。",
+      sv: "Melvin Conways iakttagelse om programmering från 1968 – och den mest pålitliga regeln för att förutsäga var en produkt får skarvar. Där teamet måste lämna över arbete gör produkten det också." } },
     "jakob": { tag: {
-      fr: "Les utilisateurs passent le plus clair de leur temps sur d'autres sites.", de: "Nutzer verbringen die meiste Zeit auf anderen Websites.", es: "Los usuarios pasan la mayor parte del tiempo en otros sitios.", ja: "ユーザーは他のサイトで大半の時間を過ごしている。", zh: "用户的大部分时间花在其他网站上。" }, sub: {
+      fr: "Les utilisateurs passent le plus clair de leur temps sur d'autres sites.", de: "Nutzer verbringen die meiste Zeit auf anderen Websites.", es: "Los usuarios pasan la mayor parte del tiempo en otros sitios.", ja: "ユーザーは他のサイトで大半の時間を過ごしている。", zh: "用户的大部分时间花在其他网站上。",
+      sv: "Användarna tillbringar större delen av sin tid på andra webbplatser." }, sub: {
       fr: "Les gens passent le plus clair de leur temps sur d'autres sites, donc ils s'attendent à ce que le vôtre fonctionne pareil. Suivez les conventions — et restez attentif, car l'IA est en train de les réécrire.",
       de: "Menschen verbringen die meiste Zeit auf anderen Websites und erwarten, dass Ihre genauso funktioniert. Folgen Sie den Konventionen — und bleiben Sie wachsam, denn KI schreibt gerade um, was Konvention bedeutet.",
       es: "La gente pasa la mayor parte del tiempo en otros sitios, así que espera que el tuyo funcione igual. Sigue las convenciones — y presta atención, porque la IA está reescribiendo lo que significan.",
       ja: "人々は他のサイトで大半の時間を過ごすため、あなたのサイトも同じように動くことを期待する。慣習に従うこと——そしてAIが慣習を書き換えつつある今、注意深く見守ること。",
-      zh: "人们的大部分时间花在其他网站上，所以他们期望你的网站也一样运作。遵循惯例——并保持关注，因为AI正在改写惯例的定义。" } },
+      zh: "人们的大部分时间花在其他网站上，所以他们期望你的网站也一样运作。遵循惯例——并保持关注，因为AI正在改写惯例的定义。",
+      sv: "Människor tillbringar större delen av sin tid på andra webbplatser, så de förväntar sig att din fungerar på samma sätt. Följ konventionerna – och håll ögonen öppna, för AI skriver om vad konvention betyder." } },
     "miller": { tag: {
-      fr: "Environ sept éléments, plus ou moins deux.", de: "Etwa sieben Dinge, plus oder minus zwei.", es: "Unas siete cosas, más o menos dos.", ja: "およそ7つ、プラスマイナス2。", zh: "大约七件事，上下浮动两件。" }, sub: {
+      fr: "Environ sept éléments, plus ou moins deux.", de: "Etwa sieben Dinge, plus oder minus zwei.", es: "Unas siete cosas, más o menos dos.", ja: "およそ7つ、プラスマイナス2。", zh: "大约七件事，上下浮动两件。",
+      sv: "Ungefär sju saker, plus minus två." }, sub: {
       fr: "L'article de George Miller (1956) a chiffré la mémoire de travail — environ sept blocs. Le chiffre est flou ; la leçon est que la mémoire est limitée, et que le design doit regrouper l'information pour qu'on la retienne sans effort.",
       de: "George Millers Aufsatz von 1956 bezifferte das Arbeitsgedächtnis — etwa sieben Einheiten. Die Zahl ist unscharf; die Lehre ist, dass das Gedächtnis klein ist und Design Informationen so gruppieren muss, dass man sie mühelos halten kann.",
       es: "El artículo de George Miller (1956) puso número a la memoria de trabajo — unos siete bloques. El número es difuso; la lección es que la memoria es pequeña y el diseño debe agrupar la información para retenerla sin esfuerzo.",
       ja: "1956年のジョージ・ミラーの論文はワーキングメモリに数字を与えた——約7チャンク。数字自体は曖昧だが、教訓は明確だ。記憶は小さく、デザインの仕事は情報をまとめて負担なく保持できるようにすることである。",
-      zh: "乔治·米勒1956年的论文为工作记忆给出了一个数字——约七个组块。数字本身是模糊的；真正的教训是记忆容量很小，设计的职责是将信息分组，让用户毫不费力地记住。" } },
+      zh: "乔治·米勒1956年的论文为工作记忆给出了一个数字——约七个组块。数字本身是模糊的；真正的教训是记忆容量很小，设计的职责是将信息分组，让用户毫不费力地记住。",
+      sv: "George Millers artikel från 1956 satte en siffra på arbetsminnet – ungefär sju block. Själva siffran är vag. Lärdomen är att minnet är litet, och designens uppgift är att gruppera information så att användarna kan hålla den i huvudet utan ansträngning." } },
     "gall": { tag: {
-      fr: "Les systèmes complexes qui fonctionnent ont évolué à partir de systèmes simples qui fonctionnaient.", de: "Komplexe Systeme, die funktionieren, entstanden aus einfachen Systemen, die funktionierten.", es: "Los sistemas complejos que funcionan evolucionaron de sistemas simples que funcionaban.", ja: "機能する複雑なシステムは、機能していた単純なシステムから進化したものだ。", zh: "能运作的复杂系统，都是从能运作的简单系统演化而来。" }, sub: {
+      fr: "Les systèmes complexes qui fonctionnent ont évolué à partir de systèmes simples qui fonctionnaient.", de: "Komplexe Systeme, die funktionieren, entstanden aus einfachen Systemen, die funktionierten.", es: "Los sistemas complejos que funcionan evolucionaron de sistemas simples que funcionaban.", ja: "機能する複雑なシステムは、機能していた単純なシステムから進化したものだ。", zh: "能运作的复杂系统，都是从能运作的简单系统演化而来。",
+      sv: "Komplexa system som fungerar har vuxit fram ur enkla system som fungerade." }, sub: {
       fr: "L'observation de John Gall (1975), tirée de Systemantics : on ne peut pas concevoir un système complexe de zéro et le faire fonctionner. Les systèmes complexes descendent de systèmes simples livrés et utilisés. Sautez l'ancêtre simple et le descendant ne respire jamais.",
       de: "John Galls Beobachtung von 1975 aus Systemantics: Man kann kein komplexes System von Grund auf entwerfen und erwarten, dass es funktioniert. Die komplexen stammen von einfachen ab, die ausgeliefert und genutzt wurden. Überspringt man den einfachen Vorfahren, atmet der Nachkomme nie.",
       es: "La observación de John Gall (1975), de Systemantics: no puedes diseñar un sistema complejo desde cero y que funcione. Los complejos descienden de sistemas simples que se entregaron y usaron. Sáltate el ancestro simple y el descendiente nunca respira.",
       ja: "1975年、ジョン・ゴールが『Systemantics』で述べた観察——複雑なシステムをゼロから設計して機能させることはできない。機能する複雑なシステムは、実際に使われた単純なシステムの子孫である。単純な祖先を飛ばせば、子孫は決して息をしない。",
-      zh: "约翰·加尔1975年在《系统学》中的观察：你无法从零设计一个复杂系统并让它运作。复杂系统都是已交付、已使用的简单系统的后代。跳过简单的祖先，后代就永远无法存活。" } },
+      zh: "约翰·加尔1975年在《系统学》中的观察：你无法从零设计一个复杂系统并让它运作。复杂系统都是已交付、已使用的简单系统的后代。跳过简单的祖先，后代就永远无法存活。",
+      sv: "John Galls iakttagelse från 1975, i Systemantics: du kan inte designa ett komplext system från grunden och få det att fungera. De komplexa systemen härstammar från enkla som levererades och användes. Hoppa över den enkla föregångaren så får efterföljaren aldrig liv." } },
     "goodhart": { tag: {
-      fr: "Quand une mesure devient un objectif, elle cesse d'être une bonne mesure.", de: "Wird eine Messgröße zum Ziel, hört sie auf, eine gute Messgröße zu sein.", es: "Cuando una medida se convierte en objetivo, deja de ser una buena medida.", ja: "指標が目標になったとき、それは良い指標であることをやめる。", zh: "当一个指标成为目标，它就不再是好指标。" }, sub: {
+      fr: "Quand une mesure devient un objectif, elle cesse d'être une bonne mesure.", de: "Wird eine Messgröße zum Ziel, hört sie auf, eine gute Messgröße zu sein.", es: "Cuando una medida se convierte en objetivo, deja de ser una buena medida.", ja: "指標が目標になったとき、それは良い指標であることをやめる。", zh: "当一个指标成为目标，它就不再是好指标。",
+      sv: "När ett mått blir ett mål slutar det att vara ett bra mått." }, sub: {
       fr: "L'observation de Charles Goodhart (1975), affûtée par Marilyn Strathern : dès qu'un chiffre sert à juger des personnes, il dérive de ce qu'il mesurait. KPIs, OKRs et signaux d'entraînement d'IA s'y heurtent de plein fouet.",
       de: "Charles Goodharts Beobachtung von 1975, geschärft von Marilyn Strathern: Sobald eine Zahl benutzt wird, um Menschen zu beurteilen, entfernt sie sich von dem, was sie maß. KPIs, OKRs und KI-Trainingssignale laufen frontal dagegen.",
       es: "La observación de Charles Goodhart (1975), afinada por Marilyn Strathern: en cuanto un número se usa para juzgar a las personas, se aleja de lo que medía. KPIs, OKRs y señales de entrenamiento de IA chocan de frente con esto.",
       ja: "1975年のチャールズ・グッドハートの観察を、マリリン・ストラザーンが研ぎ澄ました——数字が人を評価するために使われた瞬間、その数字は本来測っていたものから乖離していく。KPI、OKR、AIの訓練シグナルはすべてこの問題に正面から突き当たる。",
-      zh: "查尔斯·古德哈特1975年的观察，经玛丽莲·斯特拉森提炼：一旦某个数字被用来评判人，它就会偏离原本要衡量的东西。KPI、OKR和AI训练信号都正面撞上这条定律。" } },
+      zh: "查尔斯·古德哈特1975年的观察，经玛丽莲·斯特拉森提炼：一旦某个数字被用来评判人，它就会偏离原本要衡量的东西。KPI、OKR和AI训练信号都正面撞上这条定律。",
+      sv: "Charles Goodharts iakttagelse från 1975, skärpt av Marilyn Strathern: i samma ögonblick som en siffra används för att bedöma människor glider den bort från det den mätte. KPI:er, OKR:er och träningssignaler för AI krockar alla rakt in i detta." } },
     "hofstadter": { tag: {
-      fr: "Cela prend toujours plus de temps que prévu — même en tenant compte de cette loi.", de: "Es dauert immer länger als erwartet — selbst wenn man dieses Gesetz einberechnet.", es: "Siempre tarda más de lo que esperas — incluso teniendo en cuenta esta ley.", ja: "常に予想より時間がかかる——この法則を織り込んでいても。", zh: "事情总比你预期的更花时间——即使你已考虑到这条定律。" }, sub: {
+      fr: "Cela prend toujours plus de temps que prévu — même en tenant compte de cette loi.", de: "Es dauert immer länger als erwartet — selbst wenn man dieses Gesetz einberechnet.", es: "Siempre tarda más de lo que esperas — incluso teniendo en cuenta esta ley.", ja: "常に予想より時間がかかる——この法則を織り込んでいても。", zh: "事情总比你预期的更花时间——即使你已考虑到这条定律。",
+      sv: "Det tar alltid längre tid än du tror – även när du tar hänsyn till den här lagen." }, sub: {
       fr: "Tirée du livre de Douglas Hofstadter (1979) Gödel, Escher, Bach. La blague autoréférentielle qui est aussi une règle de travail pour l'estimation logicielle : chaque projet prend plus de temps que votre estimation honnête, et gonfler l'estimation n'y change rien.",
       de: "Aus Douglas Hofstadters Buch Gödel, Escher, Bach (1979). Der selbstbezügliche Witz, der zugleich eine Arbeitsregel für Softwareschätzung ist: Jedes Projekt dauert länger als die ehrliche Schätzung, und Puffer beheben das nicht.",
       es: "Del libro de Douglas Hofstadter (1979) Gödel, Escher, Bach. El chiste autorreferencial que también es una regla práctica de estimación de software: cada proyecto tarda más que tu estimación honesta, y acolchar la estimación no lo arregla.",
       ja: "1979年、ダグラス・ホフスタッターの『ゲーデル、エッシャー、バッハ』より。自己言及的なジョークでありながら、ソフトウェア見積もりの実用則でもある——あらゆるプロジェクトは正直な見積もりより長くかかり、見積もりを水増ししても解決しない。",
-      zh: "出自侯世达1979年的著作《哥德尔、艾舍尔、巴赫》。这个自指的玩笑也是软件估算的实用规则：每个项目都比你诚实的估计更耗时，而加大估计值也无济于事。" } },
+      zh: "出自侯世达1979年的著作《哥德尔、艾舍尔、巴赫》。这个自指的玩笑也是软件估算的实用规则：每个项目都比你诚实的估计更耗时，而加大估计值也无济于事。",
+      sv: "Från Douglas Hofstadters bok Gödel, Escher, Bach från 1979. Ett självrefererande skämt som också är en fungerande tumregel för tidsuppskattning i mjukvaruprojekt: varje projekt tar längre tid än din ärliga uppskattning, och att lägga på marginal löser inte problemet. Lagen har blivit grundläggande för hur team levererar – och för förloppsindikatorerna som användare stirrar på." } },
     "postel": { tag: {
-      fr: "Soyez conservateur dans ce que vous envoyez, libéral dans ce que vous acceptez.", de: "Sei konservativ in dem, was du sendest, liberal in dem, was du akzeptierst.", es: "Sé conservador en lo que envías, liberal en lo que aceptas.", ja: "送信するものには厳格に、受信するものには寛容に。", zh: "发送时保守，接收时宽容。" }, sub: {
+      fr: "Soyez conservateur dans ce que vous envoyez, libéral dans ce que vous acceptez.", de: "Sei konservativ in dem, was du sendest, liberal in dem, was du akzeptierst.", es: "Sé conservador en lo que envías, liberal en lo que aceptas.", ja: "送信するものには厳格に、受信するものには寛容に。", zh: "发送时保守，接收时宽容。",
+      sv: "Var strikt i det du skickar och generös i det du tar emot." }, sub: {
       fr: "Le principe de robustesse de Jon Postel (1980) est né de la spécification TCP — une règle pour que les réseaux tolèrent des pairs négligents sans le devenir eux-mêmes. La même règle s'applique aux interfaces : soyez strict sur ce que vous produisez, indulgent avec ce que les utilisateurs vous donnent.",
       de: "Jon Postels Robustheitsprinzip von 1980 stammt aus der TCP-Spezifikation — eine Regel, damit Netzwerke schlampige Gegenstellen tolerieren, ohne selbst schlampig zu werden. Dieselbe Regel gilt für Interfaces: streng bei dem, was man erzeugt, nachsichtig mit dem, was Nutzer liefern.",
       es: "El principio de robustez de Jon Postel (1980) salió de la especificación TCP — una regla para que las redes toleren pares descuidados sin volverse descuidadas. La misma regla aplica a las interfaces: estricto con lo que produces, tolerante con lo que te dan los usuarios.",
       ja: "1980年、ジョン・ポステルの堅牢性原則はTCP仕様から生まれた——ネットワークが雑な相手を許容しながら、自らは雑にならないためのルール。同じルールはインターフェースにもきれいに当てはまる。生成するものには厳格に、ユーザーが渡してくるものには寛容に。",
-      zh: "乔恩·波斯特尔1980年的健壮性原则源自TCP规范——让网络容忍马虎的对端而自身不变马虎的规则。同样的规则完美映射到界面上：对你输出的严格，对用户给你的宽容。" } },
+      zh: "乔恩·波斯特尔1980年的健壮性原则源自TCP规范——让网络容忍马虎的对端而自身不变马虎的规则。同样的规则完美映射到界面上：对你输出的严格，对用户给你的宽容。",
+      sv: "Jon Postels robusthetsprincip från 1980 kom ur TCP-specifikationen – en regel som lät nätverk tåla slarviga motparter utan att själva bli slarviga. Samma regel passar perfekt på gränssnitt: var strikt i det du producerar och förlåtande mot det användarna ger dig." } },
     "tesler": { tag: {
-      fr: "Tout système a une complexité qu'on ne peut pas supprimer — seulement déplacer.", de: "Jedes System hat eine Komplexität, die sich nicht entfernen lässt — nur verschieben.", es: "Todo sistema tiene una complejidad que no se puede eliminar — solo mover.", ja: "あらゆるシステムには、取り除けず移動しかできない複雑さがある。", zh: "每个系统都有无法消除、只能转移的复杂性。" }, sub: {
+      fr: "Tout système a une complexité qu'on ne peut pas supprimer — seulement déplacer.", de: "Jedes System hat eine Komplexität, die sich nicht entfernen lässt — nur verschieben.", es: "Todo sistema tiene una complejidad que no se puede eliminar — solo mover.", ja: "あらゆるシステムには、取り除けず移動しかできない複雑さがある。", zh: "每个系统都有无法消除、只能转移的复杂性。",
+      sv: "Varje system har en komplexitet som inte kan tas bort – bara flyttas." }, sub: {
       fr: "Tout système porte une part irréductible de complexité. La seule question est de savoir qui l'absorbe — le système ou l'utilisateur. Un bon design en prend discrètement autant qu'il peut.",
       de: "Jedes System trägt ein irreduzibles Maß an Komplexität. Die einzige Frage ist, wer sie absorbiert — das System oder der Nutzer. Gutes Design übernimmt still so viel wie möglich.",
       es: "Todo sistema carga una cantidad irreducible de complejidad. La única pregunta es quién la absorbe — el sistema o el usuario. El buen diseño asume silenciosamente toda la que puede.",
       ja: "あらゆるシステムには削減できない複雑さがある。問題はそれを誰が引き受けるかだ——システムか、ユーザーか。良いデザインは、できる限り多くを静かに引き受ける。",
-      zh: "每个系统都承载着不可削减的复杂性。唯一的问题是谁来消化它——系统还是用户。好的设计会默默承担尽可能多的部分。" } },
+      zh: "每个系统都承载着不可削减的复杂性。唯一的问题是谁来消化它——系统还是用户。好的设计会默默承担尽可能多的部分。",
+      sv: "Varje system bär på en viss mängd komplexitet som inte går att minska. Frågan är bara vem som tar hand om den – systemet eller användaren. Bra design tar i det tysta på sig så mycket som möjligt." } },
     "weber-fechner": { tag: {
-      fr: "Le plus petit changement perceptible est proportionnel à l'original.", de: "Die kleinste wahrnehmbare Änderung skaliert mit dem Ausgangswert.", es: "El cambio más pequeño perceptible escala con el original.", ja: "気づける最小の変化は、元の大きさに比例する。", zh: "可察觉的最小变化与原始量成正比。" }, sub: {
+      fr: "Le plus petit changement perceptible est proportionnel à l'original.", de: "Die kleinste wahrnehmbare Änderung skaliert mit dem Ausgangswert.", es: "El cambio más pequeño perceptible escala con el original.", ja: "気づける最小の変化は、元の大きさに比例する。", zh: "可察觉的最小变化与原始量成正比。",
+      sv: "Den minsta märkbara förändringen växer med utgångsläget." }, sub: {
       fr: "Ernst Weber (1834) et Gustav Fechner (1860) ont formalisé la relation entre stimulus physique et intensité perçue. Le plus petit changement détectable n'est pas une quantité fixe — c'est une proportion fixe de ce qui existe déjà. La loi apparaît dans le volume, la luminosité, les prix, le poids, le timing d'animation et le contraste.",
       de: "Ernst Weber (1834) und Gustav Fechner (1860) formalisierten die Beziehung zwischen physischem Reiz und wahrgenommener Intensität. Die kleinste erkennbare Änderung ist kein fester Betrag — sondern ein fester Anteil des Vorhandenen. Das Gesetz zeigt sich bei Lautstärke, Helligkeit, Preis, Gewicht, Animationstiming und Kontrast.",
       es: "Ernst Weber (1834) y Gustav Fechner (1860) formalizaron la relación entre estímulo físico e intensidad percibida. El cambio detectable más pequeño no es una cantidad fija — es una proporción fija de lo que ya existe. La ley aparece en volumen, brillo, precio, peso, tiempos de animación y contraste.",
       ja: "エルンスト・ウェーバー（1834）とグスタフ・フェヒナー（1860）は、物理的刺激と知覚される強度の関係を定式化した。検知できる最小の変化は固定量ではなく、すでにある量に対する固定比率である。この法則は音量、明るさ、価格、重さ、アニメーションのタイミング、コントラストに現れる。",
-      zh: "恩斯特·韦伯（1834）和古斯塔夫·费希纳（1860）formalized了物理刺激与感知强度的关系。可察觉的最小变化不是固定量——而是既有量的固定比例。这条定律出现在音量、亮度、价格、重量、动画时长和设计对比度中。" } },
+      zh: "恩斯特·韦伯（1834）和古斯塔夫·费希纳（1860）formalized了物理刺激与感知强度的关系。可察觉的最小变化不是固定量——而是既有量的固定比例。这条定律出现在音量、亮度、价格、重量、动画时长和设计对比度中。",
+      sv: "Ernst Weber (1834) och Gustav Fechner (1860) formaliserade sambandet mellan fysisk stimulus och upplevd intensitet. Den minsta förändring vi kan upptäcka är inte en fast mängd – den är en fast andel av det som redan finns. Lagen syns i ljudvolym, ljusstyrka, pris, vikt, animationstider och kontrast i design." } },
     "yerkes-dodson": { tag: {
-      fr: "La performance monte avec l'activation — jusqu'à un point — puis chute.", de: "Leistung steigt mit Erregung — bis zu einem Punkt — dann fällt sie.", es: "El rendimiento sube con la activación — hasta un punto — y luego cae.", ja: "パフォーマンスは覚醒とともに上がり——ある点を境に——下がる。", zh: "表现随唤醒度上升——到达顶点后——开始下降。" }, sub: {
+      fr: "La performance monte avec l'activation — jusqu'à un point — puis chute.", de: "Leistung steigt mit Erregung — bis zu einem Punkt — dann fällt sie.", es: "El rendimiento sube con la activación — hasta un punto — y luego cae.", ja: "パフォーマンスは覚醒とともに上がり——ある点を境に——下がる。", zh: "表现随唤醒度上升——到达顶点后——开始下降。",
+      sv: "Prestationen stiger med aktiveringen – upp till en viss gräns – och sjunker sedan." }, sub: {
       fr: "La découverte de Robert Yerkes et John Dodson (1908) : la performance s'améliore avec un niveau modéré de stress ou de stimulation, mais seulement jusqu'à un certain point. Au-delà, elle chute. La courbe est un U inversé — et les tâches complexes ont un optimum plus étroit que les simples.",
       de: "Der Befund von Robert Yerkes und John Dodson (1908): Leistung verbessert sich mit moderatem Stress oder Stimulation, aber nur bis zu einem Punkt. Danach fällt sie. Die Form ist ein umgekehrtes U — und komplexe Aufgaben haben ein engeres Optimum als einfache.",
       es: "El hallazgo de Robert Yerkes y John Dodson (1908): el rendimiento mejora con un nivel moderado de estrés o estimulación, pero solo hasta un punto. Pasado ese punto, cae. La forma es una U invertida — y las tareas complejas tienen un óptimo más estrecho que las simples.",
       ja: "1908年、ロバート・ヤーキーズとジョン・ドットソンの発見——適度なストレスや刺激はパフォーマンスを向上させるが、それはある点までのこと。それを超えると低下する。形は逆U字型で、複雑なタスクほど最適域は狭い。",
-      zh: "罗伯特·耶基斯和约翰·多德森1908年的发现：适度的压力或刺激能提升任务表现，但仅到某个点为止。超过之后，表现下降。曲线呈倒U形——且复杂任务的最佳区间比简单任务更窄。" } },
+      zh: "罗伯特·耶基斯和约翰·多德森1908年的发现：适度的压力或刺激能提升任务表现，但仅到某个点为止。超过之后，表现下降。曲线呈倒U形——且复杂任务的最佳区间比简单任务更窄。",
+      sv: "Robert Yerkes och John Dodsons upptäckt från 1908: prestationen i en uppgift förbättras med en måttlig nivå av stress eller stimulans, men bara upp till en viss gräns. Därefter sjunker den. Kurvan har formen av ett upp och nedvänt U – och komplexa uppgifter har ett snävare optimum än enkla." } },
     "pareto": { tag: {
-      fr: "Environ 80 % des effets proviennent de 20 % des causes.", de: "Rund 80 Prozent der Wirkungen stammen aus 20 Prozent der Ursachen.", es: "Aproximadamente el 80 % de los efectos viene del 20 % de las causas.", ja: "結果の約8割は、2割の原因から生まれる。", zh: "大约80%的结果来自20%的原因。" }, sub: {
+      fr: "Environ 80 % des effets proviennent de 20 % des causes.", de: "Rund 80 Prozent der Wirkungen stammen aus 20 Prozent der Ursachen.", es: "Aproximadamente el 80 % de los efectos viene del 20 % de las causas.", ja: "結果の約8割は、2割の原因から生まれる。", zh: "大约80%的结果来自20%的原因。",
+      sv: "Ungefär 80 procent av effekterna kommer från 20 procent av orsakerna." }, sub: {
       fr: "Vilfredo Pareto a remarqué en 1906 que 80 % des terres d'Italie appartenaient à 20 % de sa population. Le motif se répète dans le logiciel, le support, la performance et la stratégie produit — l'essentiel de la valeur vient d'une petite fraction de l'effort. Savoir lequel des 20 % : tout est là.",
       de: "Vilfredo Pareto bemerkte 1906, dass 80 % des Landes in Italien 20 % der Menschen gehörten. Das Muster wiederholt sich in Software, Support, Performance und Produktstrategie — der Großteil des Werts kommt aus einem kleinen Teil des Inputs. Zu wissen, welche 20 %, ist das ganze Spiel.",
       es: "Vilfredo Pareto notó en 1906 que el 80 % de la tierra de Italia pertenecía al 20 % de su gente. El patrón se repite en software, soporte, rendimiento y estrategia de producto — la mayor parte del valor viene de una pequeña fracción del esfuerzo. Saber cuál 20 % es todo el juego.",
       ja: "1906年、ヴィルフレド・パレートはイタリアの土地の8割が2割の人々に所有されていることに気づいた。このパターンはソフトウェア、サポート、パフォーマンス、プロダクト戦略で繰り返される——価値の大半はごく一部の入力から生まれる。どの2割かを知ることがすべてだ。",
-      zh: "维尔弗雷多·帕累托在1906年注意到意大利80%的土地属于20%的人。这一模式在软件、客服、性能和产品战略中不断重现——大部分价值来自一小部分投入。知道是哪20%，就是全部要义。" } },
+      zh: "维尔弗雷多·帕累托在1906年注意到意大利80%的土地属于20%的人。这一模式在软件、客服、性能和产品战略中不断重现——大部分价值来自一小部分投入。知道是哪20%，就是全部要义。",
+      sv: "Vilfredo Pareto märkte 1896 att 80 % av Italiens mark ägdes av 20 % av befolkningen. Mönstret återkommer i mjukvara, support, prestanda och produktstrategi – det mesta av värdet kommer från en liten del av insatsen. Att veta vilka 20 % det gäller är hela poängen." } },
     "choice-overload": { tag: {
-      fr: "Quand plus d'options signifie moins de décisions.", de: "Wenn mehr Optionen weniger Entscheidungen bedeuten.", es: "Cuando más opciones significan menos decisiones.", ja: "選択肢が増えると、決定が減る。", zh: "选项越多，决定越少。" }, sub: {
+      fr: "Quand plus d'options signifie moins de décisions.", de: "Wenn mehr Optionen weniger Entscheidungen bedeuten.", es: "Cuando más opciones significan menos decisiones.", ja: "選択肢が増えると、決定が減る。", zh: "选项越多，决定越少。",
+      sv: "När fler alternativ betyder färre beslut." }, sub: {
       fr: "Plus d'options peut signifier moins de décisions. La recherche derrière la surcharge de choix — et les patterns qui aident à sortir de la paralysie décisionnelle.",
       de: "Mehr Optionen können weniger Entscheidungen bedeuten. Die Forschung hinter Choice Overload — und die Muster, die Menschen aus der Entscheidungslähmung führen.",
       es: "Más opciones puede significar menos decisiones. La investigación detrás de la sobrecarga de elección — y los patrones que sacan a la gente de la parálisis de decisión.",
       ja: "選択肢が増えると、かえって決定が減ることがある。選択過多の研究と、決定麻痺から人々を導くパターンを紹介する。",
-      zh: "更多选项可能意味着更少决定。这里是选择过载背后的研究——以及帮助人们走出决策瘫痪的设计模式。" } },
+      zh: "更多选项可能意味着更少决定。这里是选择过载背后的研究——以及帮助人们走出决策瘫痪的设计模式。",
+      sv: "Fler alternativ kan betyda färre beslut. Forskningen bakom valöverflöd – och mönstren som hjälper människor förbi beslutsförlamningen." } },
     "power-law": { tag: {
-      fr: "Le temps d'exécution d'une tâche décroît en puissance des répétitions.", de: "Die Zeit für eine Aufgabe sinkt als Potenz der Wiederholungen.", es: "El tiempo de una tarea cae como potencia de las repeticiones.", ja: "タスクの所要時間は、反復回数の冪乗で減少する。", zh: "完成任务的时间随重复次数呈幂律下降。" }, sub: {
+      fr: "Le temps d'exécution d'une tâche décroît en puissance des répétitions.", de: "Die Zeit für eine Aufgabe sinkt als Potenz der Wiederholungen.", es: "El tiempo de una tarea cae como potencia de las repeticiones.", ja: "タスクの所要時間は、反復回数の冪乗で減少する。", zh: "完成任务的时间随重复次数呈幂律下降。",
+      sv: "Tiden för en uppgift minskar som en potens av antalet upprepningar." }, sub: {
       fr: "Snoddy (1926) l'a observé et Newell et Rosenbloom (1981) l'ont formalisé : à mesure qu'on répète une tâche, son temps suit une courbe en loi de puissance. Gains rapides au début, plus doux ensuite, et une longue traîne où la pratique paie encore — juste moins.",
       de: "Snoddy (1926) beobachtete es, Newell und Rosenbloom (1981) formalisierten es: Wiederholt man eine Aufgabe, folgt die Zeit einer Potenzkurve. Starke frühe Gewinne, sanftere später, und ein langer Schwanz, in dem Übung sich noch lohnt — nur weniger.",
       es: "Snoddy (1926) lo observó y Newell y Rosenbloom (1981) lo formalizaron: al repetir una tarea, el tiempo sigue una curva de ley de potencia. Ganancias fuertes al principio, más suaves después, y una larga cola donde la práctica aún paga — solo menos.",
       ja: "スノディ（1926）が観察し、ニューウェルとローゼンブルーム（1981）が定式化した——タスクを繰り返すほど、所要時間は冪法則の曲線に従って減る。序盤の急激な向上、その後の緩やかな改善、そして練習がまだ報われる長い尾。ただし、報酬は小さくなっていく。",
-      zh: "斯诺迪（1926）观察到、纽厄尔和罗森布鲁姆（1981）formalized：随着任务的重复，所需时间遵循幂律曲线。早期收益显著，后期趋缓，长尾阶段练习仍有回报——只是越来越少。" } },
+      zh: "斯诺迪（1926）观察到、纽厄尔和罗森布鲁姆（1981）formalized：随着任务的重复，所需时间遵循幂律曲线。早期收益显著，后期趋缓，长尾阶段练习仍有回报——只是越来越少。",
+      sv: "Snoddy (1926) observerade det och Newell och Rosenbloom (1981) formaliserade det: när du upprepar en uppgift följer tiden den tar en potenslagskurva. Stora vinster i början, mindre längre fram och en lång svans där mer övning fortfarande lönar sig – bara mindre." } },
     "fogg": { tag: {
-      fr: "Le comportement survient quand trois choses convergent au même moment.", de: "Verhalten entsteht, wenn drei Dinge im selben Moment zusammenkommen.", es: "La conducta ocurre cuando tres cosas convergen en el mismo momento.", ja: "行動は、3つの要素が同じ瞬間に揃ったときに起こる。", zh: "行为发生在三个要素同时汇聚的那一刻。" }, sub: {
+      fr: "Le comportement survient quand trois choses convergent au même moment.", de: "Verhalten entsteht, wenn drei Dinge im selben Moment zusammenkommen.", es: "La conducta ocurre cuando tres cosas convergen en el mismo momento.", ja: "行動は、3つの要素が同じ瞬間に揃ったときに起こる。", zh: "行为发生在三个要素同时汇聚的那一刻。",
+      sv: "Beteenden uppstår när tre saker sammanfaller i samma ögonblick." }, sub: {
       fr: "Le modèle de BJ Fogg (2009) : un comportement ne se produit que lorsque Motivation, Capacité et Déclencheur se rejoignent. Retirez-en un et l'action n'a pas lieu — même si les deux autres sont au maximum. Le modèle fonde le behavior design, la technologie persuasive et la méthode Tiny Habits.",
       de: "BJ Foggs Modell von 2009: Verhalten tritt nur auf, wenn Motivation, Fähigkeit und Auslöser zusammentreffen. Fehlt eines, passiert nichts — selbst wenn die anderen maximal sind. Das Modell ist die Grundlage von Behavior Design, persuasiver Technologie und der Tiny-Habits-Methode.",
       es: "El modelo de BJ Fogg (2009): una conducta ocurre solo cuando Motivación, Capacidad y Disparador coinciden. Quita uno y la acción no sucede — aunque los otros dos estén al máximo. El modelo es la base del diseño de conducta, la tecnología persuasiva y el método Tiny Habits.",
       ja: "BJフォッグの2009年のモデル——行動はモチベーション、能力、プロンプトが同時に揃ったときにのみ起こる。どれか一つを取り除けば、他の二つが最大でも行動は起こらない。このモデルは行動デザイン、説得的テクノロジー、タイニー・ハビットの基盤である。",
-      zh: "BJ福格2009年的模型：只有当动机、能力和提示同时出现，行为才会发生。缺少任何一个，行动就不会发生——即使另外两个已达到最大值。该模型是行为设计、说服性技术和微习惯方法的基础。" } },
+      zh: "BJ福格2009年的模型：只有当动机、能力和提示同时出现，行为才会发生。缺少任何一个，行动就不会发生——即使另外两个已达到最大值。该模型是行为设计、说服性技术和微习惯方法的基础。",
+      sv: "BJ Foggs modell från 2009 säger att ett beteende bara uppstår när motivation, förmåga och en prompt (hans ursprungliga ord var trigger) sammanfaller. Ta bort en av dem så blir handlingen inte av – även om de andra två är på max. Modellen är grunden för beteendedesign, övertygande teknik och metoden Tiny Habits." } },
     "hook": { tag: {
-      fr: "Déclencheur · Action · Récompense variable · Investissement.", de: "Auslöser · Aktion · Variable Belohnung · Investition.", es: "Disparador · Acción · Recompensa variable · Inversión.", ja: "トリガー · アクション · 変動報酬 · 投資。", zh: "触发 · 行动 · 多变奖励 · 投入。" }, sub: {
+      fr: "Déclencheur · Action · Récompense variable · Investissement.", de: "Auslöser · Aktion · Variable Belohnung · Investition.", es: "Disparador · Acción · Recompensa variable · Inversión.", ja: "トリガー · アクション · 変動報酬 · 投資。", zh: "触发 · 行动 · 多变奖励 · 投入。",
+      sv: "Trigger · handling · variabel belöning · investering." }, sub: {
       fr: "Le cadre de Nir Eyal (2014) pour créer des produits générateurs d'habitudes. Quatre phases que l'utilisateur traverse, encore et encore, jusqu'à ce que le produit devienne un réflexe. Son livre suivant trace la ligne entre les hooks dont l'utilisateur est reconnaissant et ceux qu'il regrette.",
       de: "Nir Eyals Framework von 2014 für gewohnheitsbildende Produkte. Vier Phasen, die der Nutzer wieder und wieder durchläuft, bis das Produkt zum Reflex wird. Das Folgebuch zieht die Linie zwischen Hooks, für die Nutzer dankbar sind, und solchen, die sie bereuen.",
       es: "El marco de Nir Eyal (2014) para crear productos que forman hábitos. Cuatro fases que el usuario recorre, una y otra vez, hasta que el producto se vuelve un reflejo. Su siguiente libro traza la línea entre hooks que el usuario agradece y los que lamenta.",
       ja: "2014年、ニール・イヤールが提唱した習慣形成プロダクトのフレームワーク。ユーザーが繰り返し通過する4つのフェーズを経て、プロダクトは反射になる。続編の著書は、ユーザーが感謝するフックと後悔するフックの境界線を引いている。",
-      zh: "尼尔·埃亚尔2014年提出的习惯养成产品框架。用户反复经历四个阶段，直到产品成为条件反射。他的后续著作划清了用户庆幸你构建的钩子与他们后悔的钩子之间的界线。" } },
+      zh: "尼尔·埃亚尔2014年提出的习惯养成产品框架。用户反复经历四个阶段，直到产品成为条件反射。他的后续著作划清了用户庆幸你构建的钩子与他们后悔的钩子之间的界线。",
+      sv: "Nir Eyals ramverk från 2014 för att bygga vanebildande produkter. Fyra faser som användaren går igenom, om och om igen, tills produkten blir en reflex. Boken drar också gränsen mellan krokar som användaren är glad att du byggde och krokar som hen ångrar." } },
     "gestalt": { tag: {
-      fr: "Comment l'esprit regroupe ce qu'il voit.", de: "Wie der Geist gruppiert, was er sieht.", es: "Cómo la mente agrupa lo que ve.", ja: "心は見たものをどうグループ化するか。", zh: "心智如何组织所见之物。" }, sub: {
+      fr: "Comment l'esprit regroupe ce qu'il voit.", de: "Wie der Geist gruppiert, was er sieht.", es: "Cómo la mente agrupa lo que ve.", ja: "心は見たものをどうグループ化するか。", zh: "心智如何组织所见之物。",
+      sv: "Hur hjärnan grupperar det den ser" }, sub: {
       fr: "L'esprit regroupe automatiquement ce qu'il voit. Ces dix principes de perception expliquent comment les gens lisent une structure dans une mise en page avant de lire un seul mot.",
       de: "Der Geist gruppiert automatisch, was er sieht. Diese zehn Wahrnehmungsprinzipien erklären, wie Menschen Struktur in ein Layout lesen, bevor sie ein einziges Wort lesen.",
       es: "La mente agrupa automáticamente lo que ve. Estos diez principios de percepción explican cómo la gente lee estructura en un diseño antes de leer una sola palabra.",
       ja: "心は見たものを自動的にグループ化する。この10の知覚原則は、人が一語も読む前にレイアウトから構造を読み取る仕組みを説明する。",
-      zh: "心智会自动组织所见的一切。这十条知觉原则解释了人们如何在读懂一个字之前，先读出版面的结构。" } },
+      zh: "心智会自动组织所见的一切。这十条知觉原则解释了人们如何在读懂一个字之前，先读出版面的结构。",
+      sv: "Hjärnan grupperar automatiskt det den ser. De här tio perceptionsprinciperna förklarar hur människor läser in struktur i en layout innan de har läst ett enda ord." } },
     "gutenberg": { tag: {
-      fr: "Du haut-gauche au bas-droite.", de: "Von oben links nach unten rechts.", es: "De arriba-izquierda a abajo-derecha.", ja: "左上から右下へ。", zh: "从左上到右下。" }, sub: {
+      fr: "Du haut-gauche au bas-droite.", de: "Von oben links nach unten rechts.", es: "De arriba-izquierda a abajo-derecha.", ja: "左上から右下へ。", zh: "从左上到右下。",
+      sv: "Från övre vänstra till nedre högra hörnet." }, sub: {
       fr: "Sur les pages au poids uniforme, l'œil balaie du haut-gauche au bas-droite. Le principe de Gutenberg cartographie cette gravité de lecture — et où placer ce qui compte.",
       de: "Auf gleichmäßig gewichteten Seiten schweift das Auge von oben links nach unten rechts. Das Gutenberg-Prinzip kartiert diese Leseschwerkraft — und wo das Wichtige hingehört.",
       es: "En páginas de peso uniforme, el ojo barre de arriba-izquierda a abajo-derecha. El principio de Gutenberg mapea esa gravedad de lectura — y dónde poner lo que importa.",
       ja: "要素の重みが均等なページでは、視線は左上から右下へと流れる。グーテンベルクの原則はこの「読みの重力」を地図化し、重要なものをどこに置くべきかを示す。",
-      zh: "在视觉重量均匀的页面上，视线从左上扫向右下。古腾堡原则描绘了这种阅读重力——以及重要内容应放的位置。" } },
+      zh: "在视觉重量均匀的页面上，视线从左上扫向右下。古腾堡原则描绘了这种阅读重力——以及重要内容应放的位置。",
+      sv: "På jämnt viktade sidor sveper blicken från övre vänstra till nedre högra hörnet. Gutenbergprincipen kartlägger den lästyngdkraften – och var du ska placera det som är viktigt." } },
     "guidelines": { tag: {
       fr: "Comment les utilisateurs lisent vraiment votre interface.", de: "Wie Nutzer Ihr Interface wirklich lesen.", es: "Cómo leen realmente tu interfaz los usuarios.", ja: "ユーザーは実際どのように画面を読むのか。", zh: "用户究竟如何阅读你的界面。" }, sub: {
       fr: "Des décennies de recherche en oculométrie montrent que les gens ne lisent pas les interfaces — ils les balaient selon des formes prévisibles. Voici les six schémas et où chacun apparaît.",
@@ -354,459 +449,589 @@
       ja: "数十年のアイトラッキング研究が示すのは、人はインターフェースを読まず、予測可能な形で走査するということ。ここでは6つのパターンと、それぞれが現れる場面を紹介する。",
       zh: "数十年的眼动研究表明，人们并不阅读界面——而是以可预测的形状扫视它。这里是六种扫描模式，以及它们各自出现的场景。" } },
     "dataviz": { tag: {
-      fr: "Des graphiques qui communiquent vraiment.", de: "Diagramme, die wirklich kommunizieren.", es: "Gráficos que realmente comunican.", ja: "本当に伝わるチャート。", zh: "真正能传达信息的图表。" }, sub: {
+      fr: "Des graphiques qui communiquent vraiment.", de: "Diagramme, die wirklich kommunizieren.", es: "Gráficos que realmente comunican.", ja: "本当に伝わるチャート。", zh: "真正能传达信息的图表。",
+      sv: "Diagram som faktiskt kommunicerar" }, sub: {
       fr: "Seize types de graphiques regroupés par la question à laquelle ils répondent — comparaison, relation, distribution et composition. Choisissez le graphique qui correspond à la question, pas celui qui impressionne.",
       de: "Sechzehn Diagrammtypen, gruppiert nach der Frage, die sie beantworten — Vergleich, Beziehung, Verteilung und Zusammensetzung. Wählen Sie das Diagramm, das zur Frage passt, nicht das beeindruckendste.",
       es: "Dieciséis tipos de gráficos agrupados por la pregunta que responden — comparación, relación, distribución y composición. Elige el gráfico que encaja con la pregunta, no el que parece impresionante.",
       ja: "答える問いごとに分類された16のチャートタイプ——比較、関係、分布、構成。見栄えのするチャートではなく、問いに合ったチャートを選ぼう。",
-      zh: "十六种图表类型，按它们回答的问题分组——比较、关系、分布和构成。选择匹配问题的图表，而不是看起来最炫的那个。" } },
+      zh: "十六种图表类型，按它们回答的问题分组——比较、关系、分布和构成。选择匹配问题的图表，而不是看起来最炫的那个。",
+      sv: "Sexton diagramtyper grupperade efter frågan de besvarar – jämförelse, samband, fördelning och sammansättning. Välj diagrammet som passar frågan, inte det som ser imponerande ut." } },
     "grid": { tag: {
-      fr: "L'échafaudage invisible.", de: "Das unsichtbare Gerüst.", es: "El andamiaje invisible.", ja: "見えない足場。", zh: "看不见的脚手架。" }, sub: {
+      fr: "L'échafaudage invisible.", de: "Das unsichtbare Gerüst.", es: "El andamiaje invisible.", ja: "見えない足場。", zh: "看不见的脚手架。",
+      sv: "Den osynliga ställningen" }, sub: {
       fr: "Les grilles organisent l'espace et la hiérarchie dirige l'attention. Ensemble, elles forment la couche silencieuse sous chaque interface bien résolue — la partie que les utilisateurs ne remarquent jamais quand elle est juste.",
       de: "Raster ordnen den Raum, Hierarchie lenkt die Aufmerksamkeit. Zusammen bilden sie die stille Ebene unter jedem gut aufgelösten Interface — den Teil, den Nutzer nie bemerken, wenn er stimmt.",
       es: "Las retículas organizan el espacio y la jerarquía dirige la atención. Juntas forman la capa silenciosa bajo cada interfaz bien resuelta — la parte que los usuarios nunca notan cuando está bien.",
       ja: "グリッドは空間を整え、階層は注意を導く。両者は、よく設計されたインターフェースの下にある静かな層をなす——正しくできているとき、ユーザーが決して気づかない部分だ。",
-      zh: "网格组织空间，层级引导注意力。两者共同构成每个优秀界面之下的无声层——做对了，用户永远不会注意到的那部分。" } },
+      zh: "网格组织空间，层级引导注意力。两者共同构成每个优秀界面之下的无声层——做对了，用户永远不会注意到的那部分。",
+      sv: "Rutnät organiserar ytan och hierarki styr uppmärksamheten. Tillsammans bildar de det tysta lagret under varje genomarbetat gränssnitt – den del användarna aldrig märker när den är rätt." } },
     "golden-ratio": { tag: {
-      fr: "L’équilibre par la proportion, pas à l’œil.", de: "Balance durch Proportion, nicht nach Augenmaß.", es: "Equilibrio por proporción, no a ojo.", ja: "目分量ではなく比率で釣り合わせる。", zh: "靠比例取得平衡，而不是靠目测。" }, sub: {
+      fr: "L’équilibre par la proportion, pas à l’œil.", de: "Balance durch Proportion, nicht nach Augenmaß.", es: "Equilibrio por proporción, no a ojo.", ja: "目分量ではなく比率で釣り合わせる。", zh: "靠比例取得平衡，而不是靠目测。",
+      sv: "Balans genom proportioner, inte på känn." }, sub: {
       fr: "Un rapport d’environ 1,618 qui divise une longueur de sorte que la petite partie soit à la grande ce que la grande est au tout. Les designers s’en servent pour dimensionner colonnes, échelles typographiques et recadrages qui paraissent posés — tant qu’il reste un outil, pas une règle.",
       de: "Ein Verhältnis von etwa 1,618, das eine Strecke so teilt, dass sich der kleine Teil zum großen verhält wie der große zum Ganzen. Designer nutzen es für Spalten, Schriftgrößen und Bildausschnitte, die ruhig wirken — solange es ein Werkzeug bleibt und keine Regel.",
       es: "Una razón de aproximadamente 1,618 que divide una longitud de modo que la parte pequeña es a la grande como la grande al todo. Los diseñadores la usan para dimensionar columnas, escalas tipográficas y recortes que se sienten asentados — mientras siga siendo una herramienta y no una regla.",
       ja: "約1.618の比率。小さい部分と大きい部分の関係が、大きい部分と全体の関係に等しくなるように線分を分ける。デザイナーはこれを使って、落ち着いて見えるカラム幅、文字サイズの段階、トリミングを決める——ルールではなく道具にとどめている限り。",
-      zh: "约为 1.618 的比例：把一段长度分成两部分，使小段与大段之比等于大段与整体之比。设计师用它来确定栏宽、字号阶梯和裁切，让画面显得稳定——前提是把它当工具，而不是当规则。" } },
+      zh: "约为 1.618 的比例：把一段长度分成两部分，使小段与大段之比等于大段与整体之比。设计师用它来确定栏宽、字号阶梯和裁切，让画面显得稳定——前提是把它当工具，而不是当规则。",
+      sv: "Ett förhållande på ungefär 1,618 som delar en linje så att den mindre delen förhåller sig till den större som den större till helheten. Designer använder det för att dimensionera kolumner, typografiska skalor och beskärningar som känns stabila – så länge det förblir ett verktyg och inte en regel." } },
     "rule-of-thirds": { tag: {
-      fr: "Hors du centre, volontairement.", de: "Bewusst außerhalb der Mitte.", es: "Fuera del centro, a propósito.", ja: "あえて中心を外す。", zh: "有意偏离中心。" }, sub: {
+      fr: "Hors du centre, volontairement.", de: "Bewusst außerhalb der Mitte.", es: "Fuera del centro, a propósito.", ja: "あえて中心を外す。", zh: "有意偏离中心。",
+      sv: "Utanför mitten, med avsikt." }, sub: {
       fr: "Divisez le cadre en trois colonnes et trois rangées, et placez ce qui compte sur les lignes et leurs quatre croisements. La plus vieille règle de composition de la photographie fonctionne aussi bien pour les images hero, les recadrages et le premier écran d’une page.",
       de: "Teilen Sie den Rahmen in drei Spalten und drei Zeilen, und setzen Sie das Wichtige auf die Linien und ihre vier Kreuzungen. Die älteste Kompositionsregel der Fotografie funktioniert genauso gut für Hero-Bilder, Ausschnitte und den ersten Screen einer Seite.",
       es: "Divide el encuadre en tres columnas y tres filas, y pon lo que importa sobre las líneas y sus cuatro cruces. La regla de composición más antigua de la fotografía funciona igual de bien para imágenes hero, recortes y la primera pantalla de una página.",
       ja: "フレームを3列3段に分け、大事なものを線とその4つの交点の上に置く。写真における最古の構図ルールは、ヒーロー画像やトリミング、ページの最初の画面にもそのまま効く。",
-      zh: "把画面分成三列三行，把重要的东西放在线上和四个交点上。摄影中最古老的构图法则，同样适用于首屏图片、裁切和页面的第一屏。" } },
+      zh: "把画面分成三列三行，把重要的东西放在线上和四个交点上。摄影中最古老的构图法则，同样适用于首屏图片、裁切和页面的第一屏。",
+      sv: "Dela bildytan i tre kolumner och tre rader, och placera det viktiga på linjerna och deras fyra skärningspunkter. Fotografins äldsta kompositionsregel fungerar lika bra för herobilder, beskärningar och sidans första skärm." } },
     "rule-of-odds": { tag: {
-      fr: "Trois paraît posé ; quatre paraît rangé.", de: "Drei wirkt ruhig, vier wirkt sortiert.", es: "Tres se siente asentado; cuatro, ordenado.", ja: "3つは落ち着き、4つは整列に見える。", zh: "三个显得安定，四个显得排列。" }, sub: {
+      fr: "Trois paraît posé ; quatre paraît rangé.", de: "Drei wirkt ruhig, vier wirkt sortiert.", es: "Tres se siente asentado; cuatro, ordenado.", ja: "3つは落ち着き、4つは整列に見える。", zh: "三个显得安定，四个显得排列。",
+      sv: "Tre känns samlat, fyra känns sorterat." }, sub: {
       fr: "Les groupes de trois ou de cinq paraissent plus naturels que les groupes pairs, ce qui compte pour les cartes de fonctionnalités et les images. Un nombre impair offre à l’œil un milieu où se poser ; un nombre pair se scinde en paires et demande à être comparé.",
       de: "Gruppen von drei oder fünf wirken natürlicher als gerade Gruppen, was für Feature-Karten und Bilder zählt. Eine ungerade Zahl gibt dem Auge eine Mitte zum Ausruhen; eine gerade zerfällt in Paare und verlangt einen Vergleich.",
       es: "Los grupos de tres o cinco se sienten más naturales que los grupos pares, lo que importa para tarjetas de funciones e imágenes. Un número impar le da al ojo un centro donde descansar; uno par se divide en pares y pide ser comparado.",
       ja: "3つや5つの群は偶数の群より自然に見え、機能カードや画像で効いてくる。奇数は視線に休める中心を与え、偶数は対に分かれて比較を求める。",
-      zh: "三个或五个一组比偶数一组更自然，这对功能卡片和图片很重要。奇数给视线一个可以停留的中心；偶数则分成一对对，要求被比较。" } },
+      zh: "三个或五个一组比偶数一组更自然，这对功能卡片和图片很重要。奇数给视线一个可以停留的中心；偶数则分成一对对，要求被比较。",
+      sv: "Grupper om tre eller fem känns mer naturliga än grupper med jämnt antal, vilket spelar roll för funktionskort och bildspråk. Ett udda antal ger ögat en mitt att vila på. Ett jämnt antal delas upp i par och ber om att jämföras." } },
     "canons-of-page-construction": { tag: {
-      fr: "Les marges que les scribes mesuraient.", de: "Die Ränder, die Schreiber maßen.", es: "Los márgenes que medían los escribas.", ja: "写字生が測った余白。", zh: "抄写员量出的页边。" }, sub: {
+      fr: "Les marges que les scribes mesuraient.", de: "Die Ränder, die Schreiber maßen.", es: "Los márgenes que medían los escribas.", ja: "写字生が測った余白。", zh: "抄写员量出的页边。",
+      sv: "Marginalerna som skrivarna mätte upp." }, sub: {
       fr: "Les rapports classiques de marges et de bloc de texte derrière les mises en page lisibles. Un bloc de texte dans la proportion même de la page, une marge intérieure plus étroite que l’extérieure, un pied plus profond que la tête : des règles reconstruites à partir de manuscrits médiévaux qui donnent encore à un écran de lecture un air composé.",
       de: "Die klassischen Rand- und Satzspiegelverhältnisse hinter lesbaren Seitenlayouts. Ein Satzspiegel in der Proportion der Seite, ein innerer Rand schmaler als der äußere, ein Fuß tiefer als der Kopf: Regeln, aus mittelalterlichen Handschriften rekonstruiert, die einen Lesebildschirm noch immer komponiert wirken lassen.",
       es: "Las proporciones clásicas de márgenes y bloque de texto detrás de las maquetas legibles. Un bloque de texto en la misma proporción que la página, un margen interior más estrecho que el exterior, un pie más hondo que la cabeza: reglas reconstruidas a partir de manuscritos medievales que aún hacen que una pantalla de lectura se sienta compuesta.",
       ja: "読みやすいページレイアウトを支える、余白と版面の古典的な比率。ページと同じ比率の版面、外側より狭い内側の余白、天より深い地——中世の写本から再構成されたルールは、今も読むための画面に整った印象を与える。",
-      zh: "可读版面背后的经典页边与版心比例。版心与页面同比例，内边距窄于外边距，地脚深于天头：这些从中世纪手抄本中重建的规则，至今仍能让阅读屏幕显得从容有序。" } },
+      zh: "可读版面背后的经典页边与版心比例。版心与页面同比例，内边距窄于外边距，地脚深于天头：这些从中世纪手抄本中重建的规则，至今仍能让阅读屏幕显得从容有序。",
+      sv: "De klassiska förhållandena mellan marginaler och textblock bakom läsbara sidlayouter. Ett textblock i sidans egen proportion, en innermarginal smalare än yttermarginalen, en fotmarginal djupare än huvudmarginalen: regler rekonstruerade ur medeltida handskrifter som fortfarande får en läsvy på skärmen att kännas genomarbetad." } },
     "human-in-the-loop": { tag: {
-      fr: "Le système propose ; une personne décide.", de: "Das System schlägt vor; ein Mensch entscheidet.", es: "El sistema propone; una persona decide.", ja: "システムが提案し、人が決める。", zh: "系统提议，人拍板。" }, sub: {
+      fr: "Le système propose ; une personne décide.", de: "Das System schlägt vor; ein Mensch entscheidet.", es: "El sistema propone; una persona decide.", ja: "システムが提案し、人が決める。", zh: "系统提议，人拍板。",
+      sv: "Systemet föreslår, en människa bestämmer." }, sub: {
       fr: "Garder une personne au cœur d'une décision automatisée par conception, et non par hasard. Le modèle précise où se situe le jugement humain — valider chaque action, superviser un flux d'actions ou ne pas intervenir du tout — et ce que coûte chaque choix.",
       de: "Einen Menschen bewusst statt zufällig in einer automatisierten Entscheidung halten. Das Muster benennt, wo das menschliche Urteil sitzt — jede Aktion freigeben, einen Strom von Aktionen überwachen oder ganz fehlen — und was jede Wahl kostet.",
       es: "Mantener a una persona dentro de una decisión automatizada por diseño y no por casualidad. El patrón señala dónde se sitúa el criterio humano — aprobar cada acción, supervisar un flujo de ellas o no intervenir en absoluto — y lo que cuesta cada opción.",
       ja: "自動化された判断の中に人を残すことを、偶然ではなく設計として行う。このパターンは、人の判断がどこに置かれるのか——すべての操作を承認するのか、流れを監督するのか、まったく関与しないのか——と、それぞれの選択が何を代償にするのかを示す。",
-      zh: "让人留在自动化决策之中，靠的是设计而不是偶然。这一模式指明人的判断落在哪里——逐条批准、监督一整串动作，还是完全不参与——以及每种选择各自的代价。" } },
+      zh: "让人留在自动化决策之中，靠的是设计而不是偶然。这一模式指明人的判断落在哪里——逐条批准、监督一整串动作，还是完全不参与——以及每种选择各自的代价。",
+      sv: "Att hålla en människa kvar i ett automatiserat beslut genom design snarare än av en slump. Mönstret anger var det mänskliga omdömet finns – att godkänna varje handling, övervaka ett flöde av dem eller inte vara med alls – och vad varje val kostar." } },
     "out-of-the-loop-problem": { tag: {
-      fr: "Plus il fonctionne bien, moins vous pouvez reprendre la main.", de: "Je besser es läuft, desto weniger können Sie übernehmen.", es: "Cuanto mejor funciona, menos capaz eres de tomar el mando.", ja: "うまく動くほど、引き継げなくなる。", zh: "它运行得越好，你越接不上手。" }, sub: {
+      fr: "Plus il fonctionne bien, moins vous pouvez reprendre la main.", de: "Je besser es läuft, desto weniger können Sie übernehmen.", es: "Cuanto mejor funciona, menos capaz eres de tomar el mando.", ja: "うまく動くほど、引き継げなくなる。", zh: "它运行得越好，你越接不上手。",
+      sv: "Ju bättre det går, desto sämre kan du ta över." }, sub: {
       fr: "Le problème de performance lié à la sortie de boucle : surveiller une automatisation érode justement les compétences nécessaires pour reprendre la main quand elle échoue. Plus le système fonctionne longtemps sans incident, moins la personne qui l'observe s'exerce — et la reprise en main survient toujours au moment le plus difficile.",
       de: "Das Out-of-the-Loop-Leistungsproblem: Wer Automatisierung nur überwacht, verliert genau die Fähigkeiten, die zum Übernehmen nötig sind, wenn sie versagt. Je länger das System störungsfrei läuft, desto weniger Übung hat die beobachtende Person — und die Übergabe kommt immer im schwierigsten Moment.",
       es: "El problema de rendimiento por quedarse fuera del bucle: supervisar la automatización erosiona justo las habilidades necesarias para tomar el mando cuando falla. Cuanto más tiempo funciona bien el sistema, menos practica quien lo vigila, y el traspaso llega siempre en el momento más difícil.",
       ja: "アウト・オブ・ザ・ループのパフォーマンス問題。自動化を監視していると、いざ失敗したときに引き継ぐために必要な能力そのものが失われていく。システムが順調に動き続けるほど、見ている人が実際に手を動かす機会は減り、しかも引き継ぎはいつも最も難しい瞬間に訪れる。",
-      zh: "脱离回路的绩效问题：监督自动化会侵蚀在自动化失效时接手所需要的那些能力。系统平稳运行的时间越长，盯着它的人练习的机会就越少——而交接总是在最艰难的时刻到来。" } },
+      zh: "脱离回路的绩效问题：监督自动化会侵蚀在自动化失效时接手所需要的那些能力。系统平稳运行的时间越长，盯着它的人练习的机会就越少——而交接总是在最艰难的时刻到来。",
+      sv: "Prestationsproblemet utanför loopen: att övervaka automation nöter ner just de färdigheter som krävs för att ta över när den fallerar. Ju längre systemet går bra, desto mindre övning får personen som övervakar det – och överlämningen kommer alltid i det svåraste ögonblicket." } },
     "stroop-effect": { tag: {
-      fr: "Quand le libellé et la couleur se contredisent.", de: "Wenn die Beschriftung und die Farbe sich widersprechen.", es: "Cuando la etiqueta y el color se contradicen.", ja: "ラベルと色が食い違うとき。", zh: "当标签与颜色互相矛盾时。" }, sub: {
+      fr: "Quand le libellé et la couleur se contredisent.", de: "Wenn die Beschriftung und die Farbe sich widersprechen.", es: "Cuando la etiqueta y el color se contradicen.", ja: "ラベルと色が食い違うとき。", zh: "当标签与颜色互相矛盾时。",
+      sv: "När etiketten och färgen säger emot varandra." }, sub: {
       fr: "La lecture est automatique ; nommer une couleur ne l'est pas. Quand un libellé et sa couleur portent deux sens différents — un bouton Supprimer en vert, un badge de réussite en rouge — les deux lectures entrent en collision : la personne ralentit, hésite et se trompe de clic plus souvent.",
       de: "Lesen läuft automatisch ab, eine Farbe zu benennen nicht. Wenn eine Beschriftung und ihre Farbe unterschiedliche Bedeutungen tragen — ein grüner Löschen-Button, ein rotes Erfolgs-Badge —, prallen beide Lesarten aufeinander: Menschen werden langsamer, zögern und verklicken sich häufiger.",
       es: "Leer es automático; nombrar un color no lo es. Cuando una etiqueta y su color transmiten significados distintos — un botón Eliminar en verde, una insignia de éxito en rojo —, las dos lecturas chocan: la persona se ralentiza, duda y falla el clic con más frecuencia.",
       ja: "読むことは自動的に起きるが、色の名前を答えることはそうではない。ラベルとその色が違う意味を伝えるとき——緑色の「削除」ボタン、赤色の成功バッジ——二つの読み取りが衝突し、人は動作が遅くなり、ためらい、押し間違いが増える。",
-      zh: "阅读是自动发生的，说出颜色的名字却不是。当一个标签和它的颜色传达出不同的含义——绿色的“删除”按钮、红色的成功标识——两种解读就会相撞，人会慢下来、犹豫，并且更容易点错。" } },
+      zh: "阅读是自动发生的，说出颜色的名字却不是。当一个标签和它的颜色传达出不同的含义——绿色的“删除”按钮、红色的成功标识——两种解读就会相撞，人会慢下来、犹豫，并且更容易点错。",
+      sv: "Att läsa sker automatiskt, att benämna en färg gör det inte. När en etikett och dess färg bär olika betydelser – en grön Radera-knapp, en röd märkning för lyckat – krockar de två tolkningarna, och personen saktar in, tvekar och klickar fel oftare." } },
     "zipf": { tag: {
-      fr: "Quelques éléments concentrent l'essentiel des usages.", de: "Wenige Elemente tragen den Großteil der Nutzung.", es: "Unos pocos elementos concentran la mayor parte del uso.", ja: "ごく一部の項目が利用の大半を占める。", zh: "少数项目承担了大部分使用量。" }, sub: {
+      fr: "Quelques éléments concentrent l'essentiel des usages.", de: "Wenige Elemente tragen den Großteil der Nutzung.", es: "Unos pocos elementos concentran la mayor parte del uso.", ja: "ごく一部の項目が利用の大半を占める。", zh: "少数项目承担了大部分使用量。",
+      sv: "Ett fåtal saker står för det mesta av användningen." }, sub: {
       fr: "Classez n'importe quel ensemble selon la fréquence d'utilisation et les chiffres s'effondrent sur une courbe raide et prévisible : le deuxième élément reçoit environ la moitié du trafic du premier, le troisième environ un tiers. La navigation, le classement des résultats de recherche et la priorité des fonctionnalités se placent tous sur cette courbe.",
       de: "Ordnen Sie beliebige Elemente nach ihrer Nutzungshäufigkeit, und die Werte fallen auf einer steilen, vorhersagbaren Kurve ab: Das zweite Element erhält etwa die Hälfte des Traffics des ersten, das dritte etwa ein Drittel. Navigation, Suchranking und Feature-Priorität liegen alle auf dieser Kurve.",
       es: "Ordena cualquier conjunto por su frecuencia de uso y las cifras caen en una curva pronunciada y predecible: el segundo elemento recibe cerca de la mitad del tráfico del primero, y el tercero cerca de un tercio. La navegación, el orden de los resultados de búsqueda y la prioridad de funcionalidades se sitúan en esa curva.",
       ja: "何であれ利用頻度で並べ替えると、件数は急で予測可能な曲線に沿って落ちていく。2位の項目は1位のおよそ半分、3位はおよそ3分の1のトラフィックになる。ナビゲーション、検索結果の順位、機能の優先順位は、いずれもこの曲線の上にある。",
-      zh: "把任何一组项目按使用频率排序，数量就会沿着一条陡峭且可预测的曲线下降：第二名的流量约为第一名的一半，第三名约为三分之一。导航、搜索排序和功能优先级都落在这条曲线上。" } },
+      zh: "把任何一组项目按使用频率排序，数量就会沿着一条陡峭且可预测的曲线下降：第二名的流量约为第一名的一半，第三名约为三分之一。导航、搜索排序和功能优先级都落在这条曲线上。",
+      sv: "Rangordna vad som helst efter hur ofta det används så faller siffrorna längs en brant, förutsägbar kurva: det andra objektet får ungefär hälften så mycket trafik som det första, det tredje ungefär en tredjedel. Navigering, sökrankning och prioritering av funktioner ligger alla på den kurvan." } },
     "microsoft-ai-guidelines": { tag: {
-      fr: "Une checklist pour les parties de l'IA qui <em>font face à l'utilisateur</em>.", de: "Eine Checkliste für die Teile der KI, die <em>dem Nutzer zugewandt sind</em>.", es: "Una lista de comprobación para las partes de la IA que <em>dan la cara al usuario</em>.", ja: "<em>ユーザーに面する</em>AIの部分のためのチェックリスト。", zh: "一份针对 AI 中<em>面向用户</em>那部分的检查清单。" }, sub: {
+      fr: "Une checklist pour les parties de l'IA qui <em>font face à l'utilisateur</em>.", de: "Eine Checkliste für die Teile der KI, die <em>dem Nutzer zugewandt sind</em>.", es: "Una lista de comprobación para las partes de la IA que <em>dan la cara al usuario</em>.", ja: "<em>ユーザーに面する</em>AIの部分のためのチェックリスト。", zh: "一份针对 AI 中<em>面向用户</em>那部分的检查清单。",
+      sv: "En checklista för de delar av AI som möter användaren." }, sub: {
       fr: "Dix-huit règles pour concevoir des produits enrichis par l'IA, regroupées selon le moment où elles mordent : ce que vous promettez au départ, comment vous vous comportez pendant l'usage, ce qui se passe quand le système se trompe, et comment il change avec le temps. Le quatrième groupe est celui que la plupart des équipes sautent.",
       de: "Achtzehn Richtlinien für die Gestaltung KI-gestützter Produkte, gruppiert danach, wann sie greifen: was Sie vorab versprechen, wie Sie sich während der Nutzung verhalten, was passiert, wenn das System falsch liegt, und wie es sich über die Zeit verändert. Die vierte Gruppe überspringen die meisten Teams.",
       es: "Dieciocho directrices para diseñar productos con IA, agrupadas según cuándo aprietan: lo que prometes de entrada, cómo te comportas durante el uso, qué pasa cuando el sistema se equivoca y cómo cambia con el tiempo. El cuarto grupo es el que casi todos los equipos se saltan.",
       ja: "AIを組み込んだプロダクトを設計するための18のガイドライン。効いてくるタイミングごとに分けてある。最初に何を約束するか、利用中にどう振る舞うか、システムが間違ったときに何が起きるか、そして時間とともにどう変わるか。4つ目のグループは、多くのチームが飛ばすところだ。",
-      zh: "设计 AI 驱动产品的十八条指南，按它们发挥作用的时机分组：你在一开始作出什么承诺，使用过程中如何表现，系统出错时会发生什么，以及它随时间如何变化。第四组是大多数团队会跳过的一组。" } },
+      zh: "设计 AI 驱动产品的十八条指南，按它们发挥作用的时机分组：你在一开始作出什么承诺，使用过程中如何表现，系统出错时会发生什么，以及它随时间如何变化。第四组是大多数团队会跳过的一组。",
+      sv: "Arton riktlinjer för att designa AI-drivna produkter, grupperade efter när de gör skillnad: vad du lovar från början, hur systemet beter sig under användning, vad som händer när det har fel och hur det förändras över tid. Den fjärde gruppen är den som de flesta team hoppar över." } },
     "ebbinghaus-illusion": { tag: {
-      fr: "Une taille se juge à ce qui l'entoure.", de: "Größe wird an ihrer Umgebung gemessen.", es: "Un tamaño se juzga por lo que lo rodea.", ja: "大きさは周りにあるもので判断される。", zh: "大小取决于周围的参照。" }, sub: {
+      fr: "Une taille se juge à ce qui l'entoure.", de: "Größe wird an ihrer Umgebung gemessen.", es: "Un tamaño se juzga por lo que lo rodea.", ja: "大きさは周りにあるもので判断される。", zh: "大小取决于周围的参照。",
+      sv: "En storlek bedöms efter sitt sällskap." }, sub: {
       fr: "Deux cercles identiques semblent de tailles différentes quand l'un est entouré de grands cercles et l'autre de petits. Chaque taille à l'écran se lit par rapport à son entourage : un bouton, une icône ou une bulle de graphique peut paraître plus grand ou plus petit qu'il ne l'est.",
       de: "Zwei gleich große Kreise wirken unterschiedlich groß, wenn der eine von großen und der andere von kleinen Kreisen umgeben ist. Jede Größe auf dem Bildschirm wird im Verhältnis zu ihrer Umgebung gelesen, sodass ein Button, ein Icon oder eine Blase in einem Diagramm größer oder kleiner wirken kann, als sie ist.",
       es: "Dos círculos idénticos parecen de tamaños distintos cuando uno está rodeado de círculos grandes y el otro de círculos pequeños. Cada tamaño en pantalla se lee en relación con su entorno, así que un botón, un icono o una burbuja de un gráfico pueden parecer más grandes o más pequeños de lo que son.",
       ja: "同じ大きさの円でも、一方を大きな円で、もう一方を小さな円で囲むと、違う大きさに見える。画面上の大きさはすべて周囲との関係で読まれるため、ボタンやアイコン、グラフのバブルは実際より大きくも小さくも見えうる。",
-      zh: "两个一样大的圆，一个被大圆环绕，一个被小圆环绕，看起来就大小不同。屏幕上的每个尺寸都是相对周围来读的，所以按钮、图标或图表里的气泡，看起来可能比实际更大或更小。" } },
+      zh: "两个一样大的圆，一个被大圆环绕，一个被小圆环绕，看起来就大小不同。屏幕上的每个尺寸都是相对周围来读的，所以按钮、图标或图表里的气泡，看起来可能比实际更大或更小。",
+      sv: "Två identiska cirklar ser olika stora ut när den ena omges av stora cirklar och den andra av små. Varje storlek på en skärm läses av mot sin omgivning, så en knapp, en ikon eller en bubbla i ett diagram kan se större eller mindre ut än den är." } },
     "survivorship-bias": { tag: {
-      fr: "Les preuves que vous voyez sont celles qui ont survécu.", de: "Was Sie sehen, ist das, was überlebt hat.", es: "Las pruebas que ves son las que sobrevivieron.", ja: "目に見える証拠は、生き残ったものだ。", zh: "你看到的证据，是幸存下来的。" }, sub: {
+      fr: "Les preuves que vous voyez sont celles qui ont survécu.", de: "Was Sie sehen, ist das, was überlebt hat.", es: "Las pruebas que ves son las que sobrevivieron.", ja: "目に見える証拠は、生き残ったものだ。", zh: "你看到的证据，是幸存下来的。",
+      sv: "Det du ser är det som överlevde." }, sub: {
       fr: "Des conclusions tirées uniquement des cas qui ont passé le filtre, comme les utilisateurs actifs, les produits à succès ou les avions revenus, ignorent tout ce qui a été éliminé en route. Elles sont trop optimistes et peuvent attribuer le succès à la mauvaise cause.",
       de: "Schlüsse, die nur aus den Fällen gezogen werden, die es durchgeschafft haben, etwa aktive Nutzer, erfolgreiche Produkte oder zurückgekehrte Flugzeuge, übersehen alles, was unterwegs aussortiert wurde. Sie fallen zu optimistisch aus und können den Erfolg der falschen Ursache zuschreiben.",
       es: "Las conclusiones sacadas solo de los casos que pasaron el filtro, como los usuarios activos, los productos exitosos o los aviones que regresaron, ignoran todo lo que se quedó por el camino. Salen demasiado optimistas y pueden atribuir el éxito a la causa equivocada.",
       ja: "アクティブユーザーや成功した製品、帰還した飛行機のように、選別を通り抜けたケースだけから引き出した結論は、途中でふるい落とされたものをすべて見落とす。結論は楽観的になりすぎ、成功を間違った原因のおかげにしかねない。",
-      zh: "只从通过筛选的案例中得出结论，比如活跃用户、成功的产品或返航的飞机，就会忽略途中被淘汰的一切。这样的结论过于乐观，还可能把成功归于错误的原因。" } },
+      zh: "只从通过筛选的案例中得出结论，比如活跃用户、成功的产品或返航的飞机，就会忽略途中被淘汰的一切。这样的结论过于乐观，还可能把成功归于错误的原因。",
+      sv: "Slutsatser som bara bygger på fallen som tog sig igenom, som aktiva användare, framgångsrika produkter eller flygplan som kom tillbaka, bortser från allt som sållades bort på vägen. De blir för optimistiska, och de kan peka ut fel orsak." } },
     "change-blindness": { tag: {
-      fr: "Si l'attention est ailleurs, le changement n'a jamais eu lieu.", de: "Ist die Aufmerksamkeit woanders, hat die Änderung nie stattgefunden.", es: "Si la atención está en otra parte, el cambio nunca ocurrió.", ja: "注意がよそにあれば、変化は起きなかったのと同じ。", zh: "注意力不在，变化就等于没发生。" }, sub: {
+      fr: "Si l'attention est ailleurs, le changement n'a jamais eu lieu.", de: "Ist die Aufmerksamkeit woanders, hat die Änderung nie stattgefunden.", es: "Si la atención está en otra parte, el cambio nunca ocurrió.", ja: "注意がよそにあれば、変化は起きなかったのと同じ。", zh: "注意力不在，变化就等于没发生。",
+      sv: "Om uppmärksamheten är någon annanstans har förändringen aldrig hänt." }, sub: {
       fr: "On rate des changements étonnamment importants lorsqu'ils surviennent pendant un clignement, un rechargement, une coupe ou une distraction. Une interface qui change sur place sans montrer ce qui a changé laisse l'utilisateur devant un nouvel écran qu'il croit être l'ancien.",
       de: "Menschen übersehen erstaunlich große Änderungen, wenn sie während eines Blinzelns, eines Neuladens, eines Schnitts oder einer Ablenkung geschehen. Oberflächen, die sich an Ort und Stelle ändern, ohne zu zeigen, was sich geändert hat, lassen Nutzer auf einen neuen Bildschirm blicken, den sie für den alten halten.",
       es: "La gente pasa por alto cambios sorprendentemente grandes cuando ocurren durante un parpadeo, una recarga, un corte o una distracción. Las interfaces que cambian en el sitio sin mostrar qué cambió dejan al usuario ante una pantalla nueva que cree que es la anterior.",
       ja: "瞬き、再読み込み、カット、気をそらすものの最中に起きた変化は、驚くほど大きくても見落とされる。何が変わったかを示さずにその場で変わる画面は、ユーザーに新しい画面を古い画面だと思わせたままにする。",
-      zh: "在眨眼、重新加载、镜头切换或分心时发生的变化，即使大得惊人也会被忽略。界面在原地变化却不显示改了什么，用户看着新屏幕，却以为还是旧的。" } },
+      zh: "在眨眼、重新加载、镜头切换或分心时发生的变化，即使大得惊人也会被忽略。界面在原地变化却不显示改了什么，用户看着新屏幕，却以为还是旧的。",
+      sv: "Människor missar förvånansvärt stora förändringar när de sker under en blinkning, en omladdning, ett klipp eller en distraktion. Gränssnitt som ändras på plats utan att visa vad som ändrats låter användaren titta på en ny skärm i tron att det är den gamla." } },
     "principle-of-least-astonishment": { tag: {
-      fr: "Faites ce que les gens attendent.", de: "Tun Sie, was Menschen erwarten.", es: "Haz lo que la gente espera.", ja: "人が期待するとおりに動かす。", zh: "按人们预期的方式运行。" }, sub: {
+      fr: "Faites ce que les gens attendent.", de: "Tun Sie, was Menschen erwarten.", es: "Haz lo que la gente espera.", ja: "人が期待するとおりに動かす。", zh: "按人们预期的方式运行。",
+      sv: "Gör det som människor förväntar sig." }, sub: {
       fr: "Un composant doit se comporter comme la plupart de ses utilisateurs s'y attendent. Chaque surprise coûte de l'attention et de la confiance : suivez les conventions que les gens connaissent déjà, choisissez des valeurs par défaut sensées et faites en sorte que chaque commande fasse ce qu'elle semble faire.",
       de: "Eine Komponente sollte sich so verhalten, wie die meisten ihrer Nutzer es erwarten. Jede Überraschung kostet Aufmerksamkeit und Vertrauen. Folgen Sie also den Konventionen, die Menschen bereits kennen, wählen Sie sinnvolle Standardwerte und lassen Sie jedes Bedienelement das tun, wonach es aussieht.",
       es: "Un componente debe comportarse como espera la mayoría de sus usuarios. Cada sorpresa cuesta atención y confianza, así que sigue las convenciones que la gente ya conoce, elige valores predeterminados sensatos y haz que cada control haga lo que parece que hace.",
       ja: "コンポーネントは、大多数のユーザーが期待するとおりに振る舞うべきだ。驚きのたびに注意と信頼が失われる。人がすでに知っている慣習に従い、妥当な初期値を選び、どの操作も見た目どおりに動くようにしよう。",
-      zh: "组件的行为应当符合大多数用户的预期。每一次意外都会消耗注意力和信任，所以要遵循人们已经熟悉的惯例，选择合理的默认值，并让每个控件做它看起来会做的事。" } },
+      zh: "组件的行为应当符合大多数用户的预期。每一次意外都会消耗注意力和信任，所以要遵循人们已经熟悉的惯例，选择合理的默认值，并让每个控件做它看起来会做的事。",
+      sv: "En komponent ska bete sig så som de flesta av dess användare förväntar sig. Varje överraskning kostar uppmärksamhet och förtroende, så följ konventioner som människor redan känner till, välj rimliga standardval och låt varje kontroll göra det den ser ut att göra." } },
     "dark-patterns": { tag: {
-      fr: "Gagner le clic, perdre la confiance.", de: "Den Klick gewinnen, das Vertrauen verlieren.", es: "Gana el clic, pierde la confianza.", ja: "クリックを得て、信頼を失う。", zh: "赢得点击，失去信任。" }, sub: {
+      fr: "Gagner le clic, perdre la confiance.", de: "Den Klick gewinnen, das Vertrauen verlieren.", es: "Gana el clic, pierde la confianza.", ja: "クリックを得て、信頼を失う。", zh: "赢得点击，失去信任。",
+      sv: "Vinn klicket, förlora förtroendet." }, sub: {
       fr: "Des interfaces conçues pour pousser les gens à acheter, s'abonner ou partager plus qu'ils ne le voulaient. Elles font grimper un indicateur pendant un trimestre, puis coûtent la confiance de ceux qui ont été piégés, et attirent de plus en plus d'amendes.",
       de: "Oberflächen, die darauf angelegt sind, Menschen zum Kaufen, Abonnieren oder Teilen von mehr zu verleiten, als sie wollten. Sie heben eine Kennzahl für ein Quartal und kosten danach das Vertrauen der Getäuschten, und immer öfter ziehen sie Bußgelder nach sich.",
       es: "Interfaces diseñadas para engañar a la gente para que compre, se suscriba o comparta más de lo que quería. Suben una métrica durante un trimestre, luego cuestan la confianza de quienes fueron engañados y, cada vez más, acarrean multas.",
       ja: "購入、登録、情報の共有を、本人の意図以上にさせるよう仕組まれたインターフェース。四半期の間は指標を押し上げるが、その後はだまされた人々の信頼を失い、罰金を招くことも増えている。",
-      zh: "为了诱使人们购买、订阅或分享超出本意的内容而精心设计的界面。它们能让某个指标好看一个季度，随后却会失去被欺骗者的信任，而且越来越多地招致罚款。" } },
+      zh: "为了诱使人们购买、订阅或分享超出本意的内容而精心设计的界面。它们能让某个指标好看一个季度，随后却会失去被欺骗者的信任，而且越来越多地招致罚款。",
+      sv: "Gränssnitt som är utformade för att lura människor att köpa, prenumerera eller dela mer än de tänkt sig. De lyfter ett mått under ett kvartal, kostar sedan förtroendet hos dem som blev lurade och leder allt oftare till böter." } },
     "silver-ratio": { tag: {
-      fr: "Un pour deux virgule quatre un quatre.", de: "Eins zu zwei Komma vier eins vier.", es: "Uno a dos coma cuatro uno cuatro.", ja: "1対2.414。", zh: "一比二点四一四。" }, sub: {
+      fr: "Un pour deux virgule quatre un quatre.", de: "Eins zu zwei Komma vier eins vier.", es: "Uno a dos coma cuatro uno cuatro.", ja: "1対2.414。", zh: "一比二点四一四。",
+      sv: "Ett till två komma fyra ett fyra." }, sub: {
       fr: "Le nombre d'argent, 1 + √2, soit environ 2,414, divise l'espace de façon plus tranchée que le nombre d'or. On le trouve dans l'octogone et le format A4, et il donne aux mises en page une proportion allongée et calme, avec une partie nettement dominante.",
       de: "Der Silberne Schnitt, 1 + √2 oder etwa 2,414, teilt Flächen entschiedener als der Goldene Schnitt. Er steckt im Achteck und im A4-Papier und gibt Layouts eine lange, ruhige Proportion mit einem klar dominierenden Teil.",
       es: "El número de plata, 1 + √2 o unos 2,414, divide el espacio con más decisión que el número áureo. Aparece en el octógono y en el papel A4, y da a los diseños una proporción alargada y tranquila con una parte claramente dominante.",
       ja: "白銀比（1 + √2、約2.414）は、黄金比よりもはっきりと空間を分ける。八角形やA4用紙に現れ、レイアウトに、一方が明確に主となる横長で落ち着いたプロポーションを与える。",
-      zh: "白银比例（1 + √2，约 2.414）分割空间比黄金比例更果断。它出现在八边形和 A4 纸中，让版面拥有修长而沉静的比例，并有一个明确的主体部分。" } },
+      zh: "白银比例（1 + √2，约 2.414）分割空间比黄金比例更果断。它出现在八边形和 A4 纸中，让版面拥有修长而沉静的比例，并有一个明确的主体部分。",
+      sv: "Silversnittet, 1 + √2 eller ungefär 2,414, delar upp ytan mer beslutsamt än gyllene snittet. Det dyker upp i oktagoner och A4-papper, och det ger layouter en lång, lugn proportion med en tydligt dominerande del." } },
     "aspect-ratio": { tag: {
-      fr: "La forme du cadre façonne le contenu.", de: "Die Form des Rahmens formt den Inhalt.", es: "La forma del marco da forma al contenido.", ja: "枠の形が内容を形づくる。", zh: "画框的形状决定内容的形状。" }, sub: {
+      fr: "La forme du cadre façonne le contenu.", de: "Die Form des Rahmens formt den Inhalt.", es: "La forma del marco da forma al contenido.", ja: "枠の形が内容を形づくる。", zh: "画框的形状决定内容的形状。",
+      sv: "Ramens form formar innehållet." }, sub: {
       fr: "Le rapport entre la largeur et la hauteur d'une image, noté largeur:hauteur. Il décide de ce qui tient dans le cadre, de la façon dont le contenu s'adapte d'un grand écran à un téléphone tenu droit, et de si la page saute pendant le chargement.",
       de: "Die Breite eines Bildes im Verhältnis zu seiner Höhe, geschrieben als Breite:Höhe. Das Verhältnis entscheidet, was in den Rahmen passt, wie sich Inhalte vom breiten Monitor bis zum hochkant gehaltenen Smartphone anpassen und ob die Seite beim Laden springt.",
       es: "La anchura de una imagen comparada con su altura, escrita como ancho:alto. La relación decide qué cabe en el marco, cómo se adapta el contenido desde un monitor ancho hasta un móvil en vertical y si la página salta mientras carga.",
       ja: "画像の幅と高さの比で、幅:高さと書く。この比が、枠に何が収まるか、横長のモニターから縦に持ったスマートフォンまでコンテンツがどう適応するか、読み込み中にページがずれるかどうかを決める。",
-      zh: "图像宽度与高度之比，写作宽:高。它决定了画框里能放下什么、内容如何从宽屏显示器适配到竖握的手机，以及页面加载时是否会跳动。" } },
+      zh: "图像宽度与高度之比，写作宽:高。它决定了画框里能放下什么、内容如何从宽屏显示器适配到竖握的手机，以及页面加载时是否会跳动。",
+      sv: "En bilds bredd i förhållande till dess höjd, skrivet bredd:höjd. Förhållandet avgör vad som ryms i ramen, hur innehållet anpassas från breda skärmar till stående mobiler och om sidan hoppar medan den laddas." } },
     "line-length": { tag: {
-      fr: "Ni trop longue, ni trop courte.", de: "Nicht zu lang, nicht zu kurz.", es: "Ni demasiado larga, ni demasiado corta.", ja: "長すぎず、短すぎず。", zh: "不太长，也不太短。" }, sub: {
+      fr: "Ni trop longue, ni trop courte.", de: "Nicht zu lang, nicht zu kurz.", es: "Ni demasiado larga, ni demasiado corta.", ja: "長すぎず、短すぎず。", zh: "不太长，也不太短。",
+      sv: "Inte för lång, inte för kort." }, sub: {
       fr: "La largeur d'une ligne de texte détermine la facilité avec laquelle l'œil trouve la ligne suivante. Des lignes trop longues égarent le lecteur au retour, des lignes trop courtes cassent le rythme. Pour le texte courant, 45 à 75 caractères est la plage confortable.",
       de: "Die Breite einer Textzeile entscheidet, wie leicht das Auge die nächste Zeile findet. Zu lange Zeilen verlieren den Leser auf dem Rückweg, zu kurze brechen den Rhythmus. Für Fließtext sind 45 bis 75 Zeichen der angenehme Bereich.",
       es: "La anchura de una línea de texto decide lo fácil que es para el ojo encontrar la siguiente. Las líneas demasiado largas pierden al lector en el regreso, y las demasiado cortas rompen el ritmo. Para el texto corrido, de 45 a 75 caracteres es el rango cómodo.",
       ja: "1行の幅は、目が次の行をどれだけ楽に見つけられるかを左右する。長すぎる行は戻る途中で読み手を迷わせ、短すぎる行はリズムを壊す。本文なら、45〜75文字が快適な範囲だ。",
-      zh: "一行文字的宽度，决定了眼睛找到下一行有多容易。行太长，读者在折返时会迷失；行太短，阅读节奏会被打断。正文以每行 45 到 75 个字符最为舒适。" } },
+      zh: "一行文字的宽度，决定了眼睛找到下一行有多容易。行太长，读者在折返时会迷失；行太短，阅读节奏会被打断。正文以每行 45 到 75 个字符最为舒适。",
+      sv: "Bredden på en textrad avgör hur lätt ögat hittar nästa rad. För långa rader tappar läsaren på vägen tillbaka, och för korta rader bryter rytmen. För brödtext är 45 till 75 tecken det bekväma intervallet." } },
     "negative-space": { tag: {
-      fr: "Le vide fait le travail d'organisation.", de: "Die leere Fläche übernimmt das Ordnen.", es: "El vacío es el que organiza.", ja: "何もない部分が整理を担う。", zh: "留白承担了组织工作。" }, sub: {
+      fr: "Le vide fait le travail d'organisation.", de: "Die leere Fläche übernimmt das Ordnen.", es: "El vacío es el que organiza.", ja: "何もない部分が整理を担う。", zh: "留白承担了组织工作。",
+      sv: "Det tomma står för ordningen." }, sub: {
       fr: "L'espace négatif est la zone vide autour et entre les éléments. Ce n'est pas de la place perdue : il regroupe et sépare les contenus, signale ce qui compte et offre à l'œil un lieu de repos, sans une seule ligne ni un seul cadre.",
       de: "Negativraum ist die leere Fläche um Elemente herum und zwischen ihnen. Er ist kein übrig gebliebener Platz: Er gruppiert und trennt Inhalte, zeigt, was wichtig ist, und gibt dem Auge einen Ruhepunkt, ganz ohne Linien oder Kästen.",
       es: "El espacio negativo es la zona vacía alrededor y entre los elementos. No es espacio sobrante: agrupa y separa el contenido, indica lo que importa y da al ojo un lugar donde descansar, sin una sola línea ni un solo recuadro.",
       ja: "ネガティブスペースとは、要素の周りや間にある空白のことだ。余った場所ではない。線や枠を一本も使わずに、コンテンツをまとめて分け、何が大事かを示し、目に休む場所を与える。",
-      zh: "负空间是元素周围和元素之间的空白区域。它不是剩余的空间：不用一根线、一个框，它就能分组和分隔内容，表明什么重要，并让眼睛有地方休息。" } },
+      zh: "负空间是元素周围和元素之间的空白区域。它不是剩余的空间：不用一根线、一个框，它就能分组和分隔内容，表明什么重要，并让眼睛有地方休息。",
+      sv: "Negativt utrymme är den tomma ytan runt och mellan element. Det är inte överblivet utrymme: det grupperar och separerar innehåll, signalerar vad som är viktigt och ger ögat en plats att vila – utan en enda linje eller ruta." } },
     "satisficing": { tag: {
-      fr: "On prend la première option qui convient.", de: "Menschen nehmen die erste Option, die reicht.", es: "La gente toma la primera opción que le sirve.", ja: "人は十分な最初の選択肢を選ぶ。", zh: "人们会选第一个够用的选项。" }, sub: {
+      fr: "On prend la première option qui convient.", de: "Menschen nehmen die erste Option, die reicht.", es: "La gente toma la primera opción que le sirve.", ja: "人は十分な最初の選択肢を選ぶ。", zh: "人们会选第一个够用的选项。",
+      sv: "Folk tar det första alternativet som duger." }, sub: {
       fr: "Plutôt que de chercher la meilleure option, on prend la première qui passe la barre. En ligne, les utilisateurs cliquent sur le premier lien plausible : le bon choix doit donc ressembler au premier choix raisonnable.",
       de: "Statt nach der besten Option zu suchen, nehmen Menschen die erste, die ihre Messlatte überspringt. Online klicken Nutzer auf den ersten plausiblen Link, also muss die richtige Wahl wie die erste vernünftige aussehen.",
       es: "En lugar de buscar la mejor opción, la gente toma la primera que supera su listón. En línea, eso significa que los usuarios hacen clic en el primer enlace que parece plausible, así que la opción correcta tiene que parecer la primera razonable.",
       ja: "人は最善の選択肢を探すのではなく、自分の基準を満たした最初のものを選ぶ。オンラインでは、ユーザーはもっともらしく見える最初のリンクをクリックする。だから正しい選択肢は、最初の妥当な選択肢に見えなければならない。",
-      zh: "人们不会去寻找最好的选项，而是选第一个达到自己标准的选项。在网上，这意味着用户会点击第一个看起来说得通的链接，所以正确的选项必须看起来像第一个合理的选项。" } },
+      zh: "人们不会去寻找最好的选项，而是选第一个达到自己标准的选项。在网上，这意味着用户会点击第一个看起来说得通的链接，所以正确的选项必须看起来像第一个合理的选项。",
+      sv: "I stället för att leta efter det bästa alternativet tar folk det första som når upp till deras ribba. På nätet betyder det att användare klickar på den första länk som verkar rimlig, så det rätta valet måste se ut som det första rimliga." } },
     "choice-architecture": { tag: {
-      fr: "Il n'existe aucune façon neutre de présenter un choix.", de: "Es gibt keine neutrale Art, eine Wahl zu präsentieren.", es: "No hay forma neutral de presentar una elección.", ja: "選択肢を示すのに、中立なやり方はない。", zh: "呈现选择没有中立的方式。" }, sub: {
+      fr: "Il n'existe aucune façon neutre de présenter un choix.", de: "Es gibt keine neutrale Art, eine Wahl zu präsentieren.", es: "No hay forma neutral de presentar una elección.", ja: "選択肢を示すのに、中立なやり方はない。", zh: "呈现选择没有中立的方式。",
+      sv: "Det finns inget neutralt sätt att presentera ett val." }, sub: {
       fr: "La façon de présenter les options, de celle qui est présélectionnée à l'ordre d'affichage, influence ce que les gens choisissent. Une part de design est inévitable : faites-la volontairement, et dans l'intérêt des gens.",
       de: "Wie Optionen präsentiert werden, von der vorausgewählten bis zur Reihenfolge, prägt, was Menschen wählen. Etwas Gestaltung ist unvermeidlich, also gestalten Sie bewusst und im Interesse der Menschen.",
       es: "La forma de presentar las opciones, desde cuál viene preseleccionada hasta el orden en que aparecen, condiciona lo que la gente elige. Algo de diseño es inevitable, así que hazlo a propósito y en interés de las personas.",
       ja: "どれをあらかじめ選んでおくか、どの順に並べるかといった選択肢の見せ方が、人の選ぶものを左右する。デザインは避けられないのだから、意図をもって、人のために設計しよう。",
-      zh: "选项的呈现方式，从预先选中哪一项到排列顺序，都会影响人们的选择。设计无法避免，那就有意识地设计，并为人们的利益而设计。" } },
+      zh: "选项的呈现方式，从预先选中哪一项到排列顺序，都会影响人们的选择。设计无法避免，那就有意识地设计，并为人们的利益而设计。",
+      sv: "Hur alternativen presenteras, från vilket som är förvalt till i vilken ordning de visas, påverkar vad människor väljer. En viss design går inte att undvika, så gör den medvetet och i människors intresse." } },
     "nudge-theory": { tag: {
-      fr: "Faire du meilleur choix le plus facile.", de: "Die bessere Wahl zur leichteren machen.", es: "Haz que la mejor opción sea la más fácil.", ja: "より良い選択を、より簡単な選択に。", zh: "让更好的选择成为更容易的选择。" }, sub: {
+      fr: "Faire du meilleur choix le plus facile.", de: "Die bessere Wahl zur leichteren machen.", es: "Haz que la mejor opción sea la más fácil.", ja: "より良い選択を、より簡単な選択に。", zh: "让更好的选择成为更容易的选择。",
+      sv: "Gör det bättre valet till det enklare." }, sub: {
       fr: "Un nudge modifie le contexte d'une décision pour que le choix facile et automatique soit le meilleur, tout en laissant chaque option ouverte. Il agit sur l'habitude plutôt que sur l'argument, ce qui le rend efficace, peu coûteux et facile à détourner.",
       de: "Ein Nudge verändert den Rahmen einer Entscheidung so, dass die bequeme, automatische Wahl die bessere ist, während alle Optionen offen bleiben. Er wirkt auf Gewohnheiten statt auf Argumente, was ihn wirksam, billig und leicht missbrauchbar macht.",
       es: "Un empujón (nudge) cambia el contexto de una decisión para que la opción fácil y automática sea la mejor, mientras todas las opciones siguen abiertas. Actúa sobre el hábito y no sobre el argumento, lo que lo hace eficaz, barato y fácil de usar mal.",
       ja: "ナッジは、すべての選択肢を残したまま、楽で自動的な選択がより良い選択になるよう、意思決定の状況を変える。議論ではなく習慣に働きかけるので、効果的で安価だが、悪用もしやすい。",
-      zh: "助推在保留所有选项的同时改变决策情境，让轻松、自动的选择恰好是更好的选择。它作用于习惯而不是说理，因此有效、成本低，也容易被滥用。" } },
+      zh: "助推在保留所有选项的同时改变决策情境，让轻松、自动的选择恰好是更好的选择。它作用于习惯而不是说理，因此有效、成本低，也容易被滥用。",
+      sv: "En nudge förändrar sammanhanget kring ett beslut så att det enkla, automatiska valet blir det bättre, medan alla alternativ förblir öppna. Den verkar genom vanor snarare än argument, vilket gör den effektiv, billig och lätt att missbruka." } },
     "default-effect": { tag: {
-      fr: "La plupart des gens gardent ce qu’on leur donne.", de: "Die meisten behalten, was man ihnen gibt.", es: "La mayoría se queda con lo que le dan.", ja: "ほとんどの人は与えられたものをそのまま使う。", zh: "大多数人会接受给定的东西。" }, sub: {
+      fr: "La plupart des gens gardent ce qu’on leur donne.", de: "Die meisten behalten, was man ihnen gibt.", es: "La mayoría se queda con lo que le dan.", ja: "ほとんどの人は与えられたものをそのまま使う。", zh: "大多数人会接受给定的东西。",
+      sv: "De flesta behåller det de får." }, sub: {
       fr: "Ce qui arrive quand on ne fait rien est l'option que la plupart des gens finissent par avoir. Choisir une valeur par défaut, c'est choisir pour la majorité : elle mérite autant de soin que la fonctionnalité elle-même.",
       de: "Was passiert, wenn Menschen nichts tun, ist die Option, bei der die meisten landen. Eine Voreinstellung zu wählen heißt, für die Mehrheit zu wählen, also verdient sie so viel Sorgfalt wie die Funktion selbst.",
       es: "Lo que ocurre cuando la gente no hace nada es la opción con la que acaba la mayoría. Elegir un valor predeterminado es elegir por la mayoría, así que merece tanto cuidado como la propia función.",
       ja: "人が何もしなかったときに起きることが、大多数の人が最終的に選ぶ選択肢になる。デフォルトを選ぶことは大多数のために選ぶことであり、機能そのものと同じくらいの注意を払うべきだ。",
-      zh: "人们什么都不做时会发生的事，就是大多数人最终得到的选项。选择默认值就是在替大多数人做选择，所以它值得像功能本身一样被认真对待。" } },
+      zh: "人们什么都不做时会发生的事，就是大多数人最终得到的选项。选择默认值就是在替大多数人做选择，所以它值得像功能本身一样被认真对待。",
+      sv: "Det som händer när folk inte gör någonting är det alternativ de flesta till slut får. Att välja ett standardval är att välja åt majoriteten, så det förtjänar lika mycket omsorg som själva funktionen." } },
     "social-proof": { tag: {
-      fr: "Dans le doute, on fait comme les autres.", de: "Im Zweifel tun, was andere tun.", es: "Ante la duda, haz lo que hacen los demás.", ja: "迷ったら、他の人と同じことをする。", zh: "拿不准时，就照别人那样做。" }, sub: {
+      fr: "Dans le doute, on fait comme les autres.", de: "Im Zweifel tun, was andere tun.", es: "Ante la duda, haz lo que hacen los demás.", ja: "迷ったら、他の人と同じことをする。", zh: "拿不准时，就照别人那样做。",
+      sv: "När du tvekar, gör som andra gör." }, sub: {
       fr: "Quand on ne sait pas quoi faire, on copie ce que font les autres en supposant que c'est juste. Avis, notes et chiffres d'usage exploitent cet instinct, à condition que la preuve soit réelle et que la norme mérite d'être suivie.",
       de: "Wenn Menschen nicht wissen, was sie tun sollen, machen sie nach, was andere tun, und halten es für richtig. Bewertungen, Sterne und Nutzungszahlen machen sich diesen Instinkt zunutze, solange der Beweis echt ist und die Norm es wert ist, ihr zu folgen.",
       es: "Cuando la gente no sabe qué hacer, copia lo que hacen otros y da por hecho que es lo correcto. Las reseñas, las valoraciones y las cifras de uso aprovechan ese instinto, siempre que la prueba sea real y la norma merezca seguirse.",
       ja: "人はどうすべきか分からないとき、他の人の行動をまね、それが正しいと考える。レビュー、評価、利用者数はこの本能を活かす。ただし、証拠が本物であり、従う価値のある規範である場合に限る。",
-      zh: "人们不知道该怎么做时，会模仿别人的做法，并认为那是对的。评论、评分和使用人数正是利用了这种本能，前提是证据真实，而且这个规范值得遵循。" } },
+      zh: "人们不知道该怎么做时，会模仿别人的做法，并认为那是对的。评论、评分和使用人数正是利用了这种本能，前提是证据真实，而且这个规范值得遵循。",
+      sv: "När människor är osäkra på vad de ska göra härmar de vad andra gör och antar att det är rätt. Recensioner, betyg och användarsiffror sätter den instinkten i arbete, så länge beviset är äkta och normen är värd att följa." } },
     "alarm-fatigue": { tag: {
-      fr: "Quand tout est urgent, plus rien ne l'est.", de: "Wenn alles dringend ist, ist nichts dringend.", es: "Cuando todo es urgente, nada lo es.", ja: "すべてが緊急なら、何も緊急ではない。", zh: "当一切都紧急时，就没有什么是紧急的。" }, sub: {
+      fr: "Quand tout est urgent, plus rien ne l'est.", de: "Wenn alles dringend ist, ist nichts dringend.", es: "Cuando todo es urgente, nada lo es.", ja: "すべてが緊急なら、何も緊急ではない。", zh: "当一切都紧急时，就没有什么是紧急的。",
+      sv: "När allt är akut är ingenting det." }, sub: {
       fr: "Exposées à des alertes fréquentes, pour la plupart fausses ou mineures, les personnes cessent d'y réagir. Elles les ferment, les coupent ou les contournent, et la rare alerte critique subit le même sort que les autres.",
       de: "Wer häufigen Alarmen ausgesetzt ist, die meist falsch oder unwichtig sind, reagiert irgendwann nicht mehr. Man schließt, stummschaltet oder umgeht Alarme, und der seltene kritische wird genauso behandelt wie die übrigen.",
       es: "Quien recibe alertas frecuentes, casi todas falsas o menores, deja de responder a ellas. Las descarta, las silencia o las esquiva, y la rara alerta crítica recibe el mismo trato que las demás.",
       ja: "大半が誤報や些細なものである頻繁な警報にさらされると、人は反応しなくなる。警報を閉じ、消音し、回避するようになり、まれな重大警報も同じ扱いを受けてしまう。",
-      zh: "频繁接收警报，而其中大多是误报或小事，人们就会不再理会。他们关掉、静音或绕开警报，偶尔出现的严重警报也会遭到同样的对待。" } },
+      zh: "频繁接收警报，而其中大多是误报或小事，人们就会不再理会。他们关掉、静音或绕开警报，偶尔出现的严重警报也会遭到同样的对待。",
+      sv: "Människor som utsätts för täta larm, där de flesta är falska eller oviktiga, slutar reagera på dem. De avfärdar, tystar eller kringgår larmen, och det sällsynta kritiska larmet behandlas likadant som resten." } },
     "anchoring-effect": { tag: {
-      fr: "Le premier chiffre fixe le cadre.", de: "Die erste Zahl setzt den Rahmen.", es: "El primer número marca el marco.", ja: "最初の数字が枠を決める。", zh: "第一个数字定下框架。" }, sub: {
+      fr: "Le premier chiffre fixe le cadre.", de: "Die erste Zahl setzt den Rahmen.", es: "El primer número marca el marco.", ja: "最初の数字が枠を決める。", zh: "第一个数字定下框架。",
+      sv: "Den första siffran sätter ramen." }, sub: {
       fr: "On juge une valeur en partant du premier chiffre vu, puis en s'en écartant trop peu. Prix, valeurs préremplies, références et estimations portent tous une ancre, qu'on la choisisse ou non.",
       de: "Menschen beurteilen einen Wert, indem sie von der zuerst gesehenen Zahl ausgehen und sich zu wenig davon entfernen. Preise, Voreinstellungen, Vergleichswerte und Schätzungen tragen alle einen Anker, ob Sie ihn wählen oder nicht.",
       es: "La gente juzga un valor partiendo del primer número que vio y alejándose demasiado poco de él. Los precios, los valores predeterminados, las referencias y las estimaciones llevan todos un ancla, la elijas o no.",
       ja: "人は、最初に見た数字を出発点にして値を判断し、そこから十分に離れない。価格、初期値、比較の基準、見積もりには、選んだかどうかにかかわらず、すべてアンカーがある。",
-      zh: "人们判断一个数值时，会从最先看到的数字出发，而且调整得不够。价格、预设值、比较基准和估算都带着锚点，不管你是否有意选择。" } },
+      zh: "人们判断一个数值时，会从最先看到的数字出发，而且调整得不够。价格、预设值、比较基准和估算都带着锚点，不管你是否有意选择。",
+      sv: "Vi bedömer ett värde genom att utgå från den siffra vi såg först och justerar för lite. Priser, förval, utgångsvärden och uppskattningar bär alla på ett ankare, oavsett om du väljer det eller inte." } },
     "curb-cut-effect": { tag: {
-      fr: "Concevez pour le handicap, et tout le monde en profite.", de: "Für Behinderung gestalten, und alle profitieren.", es: "Diseña para la discapacidad y todos salen ganando.", ja: "障害のためにデザインすれば、誰もが恩恵を受ける。", zh: "为残障而设计，人人都会受益。" }, sub: {
+      fr: "Concevez pour le handicap, et tout le monde en profite.", de: "Für Behinderung gestalten, und alle profitieren.", es: "Diseña para la discapacidad y todos salen ganando.", ja: "障害のためにデザインすれば、誰もが恩恵を受ける。", zh: "为残障而设计，人人都会受益。",
+      sv: "Designa för funktionsnedsättning, så gynnas alla." }, sub: {
       fr: "Les fonctionnalités conçues pour les personnes handicapées finissent par servir bien plus de monde que prévu. Bateaux de trottoir, sous-titres et synthèse vocale sont nés comme aménagements et sont devenus indispensables à tous.",
       de: "Funktionen für Menschen mit Behinderung werden am Ende von weit mehr Menschen genutzt, als vorgesehen war. Bordsteinabsenkungen, Untertitel und Sprachausgabe begannen als Hilfen und wurden zu etwas, auf das sich alle verlassen.",
       es: "Las funciones creadas para personas con discapacidad acaban usándolas muchas más personas de las previstas. Las rampas en las aceras, los subtítulos y la lectura en voz alta empezaron como adaptaciones y se volvieron imprescindibles para todos.",
       ja: "障害のある人のために作られた機能は、想定よりはるかに多くの人に使われるようになる。歩道の段差解消、字幕、読み上げは配慮として始まり、誰もが頼るものになった。",
-      zh: "为残障人士打造的功能，最终使用的人远远多于原本的设计对象。路缘坡、字幕和文字转语音起初都是无障碍设施，后来成了人人依赖的东西。" } },
+      zh: "为残障人士打造的功能，最终使用的人远远多于原本的设计对象。路缘坡、字幕和文字转语音起初都是无障碍设施，后来成了人人依赖的东西。",
+      sv: "Funktioner som byggs för personer med funktionsnedsättning används till slut av betydligt fler än de var tänkta för. Nedsänkta trottoarkanter, undertexter och talsyntes började som anpassningar och blev sådant som alla förlitar sig på." } },
     "lindy-effect": { tag: {
-      fr: "Ce qui a duré a des chances de durer.", de: "Was lange bestand, wird wahrscheinlich weiter bestehen.", es: "Lo que ha durado probablemente durará.", ja: "長く続いたものは、これからも続く。", zh: "存在越久的，越可能继续存在。" }, sub: {
+      fr: "Ce qui a duré a des chances de durer.", de: "Was lange bestand, wird wahrscheinlich weiter bestehen.", es: "Lo que ha durado probablemente durará.", ja: "長く続いたものは、これからも続く。", zh: "存在越久的，越可能继续存在。",
+      sv: "Det som har bestått kommer troligen att bestå." }, sub: {
       fr: "Pour les idées, les technologies et les conventions, plus une chose a déjà survécu longtemps, plus elle a de chances de continuer à survivre. Chaque année qui passe prouve sa solidité.",
       de: "Bei Ideen, Technologien und Konventionen gilt: Je länger etwas schon überlebt hat, desto länger wird es wahrscheinlich weiter überleben. Jedes Jahr, das es besteht, belegt seine Robustheit.",
       es: "En las ideas, las tecnologías y las convenciones, cuanto más tiempo ha sobrevivido algo, más probable es que siga sobreviviendo. Cada año que dura es una prueba de su solidez.",
       ja: "アイデア、技術、慣習では、すでに長く生き残ってきたものほど、この先も長く生き残る可能性が高い。存続した1年1年が、その頑健さの証拠になる。",
-      zh: "对于思想、技术和惯例来说，一样东西已经存续得越久，就越可能继续存续下去。它每多存在一年，都是其稳健性的证明。" } },
+      zh: "对于思想、技术和惯例来说，一样东西已经存续得越久，就越可能继续存续下去。它每多存在一年，都是其稳健性的证明。",
+      sv: "För idéer, tekniker och konventioner gäller att ju längre något redan har överlevt, desto längre kommer det troligen att fortsätta överleva. Varje år det består är ett belägg för att det är robust." } },
     "muller-lyer-illusion": { tag: {
-      fr: "Les extrémités d'une ligne changent sa longueur.", de: "Die Enden einer Linie verändern ihre Länge.", es: "Los extremos de una línea cambian su longitud.", ja: "線の端が長さを変える。", zh: "线条的末端改变了它的长度。" }, sub: {
+      fr: "Les extrémités d'une ligne changent sa longueur.", de: "Die Enden einer Linie verändern ihre Länge.", es: "Los extremos de una línea cambian su longitud.", ja: "線の端が長さを変える。", zh: "线条的末端改变了它的长度。",
+      sv: "En linjes ändar ändrar dess längd." }, sub: {
       fr: "Deux lignes de même longueur paraissent différentes quand l'une se termine par des pointes de flèche et l'autre par des empennages. Dans les interfaces, chevrons, barres pointues et icônes anguleuses modifient discrètement la longueur ou la largeur perçue.",
       de: "Zwei gleich lange Linien wirken unterschiedlich, wenn die eine in Pfeilspitzen und die andere in Pfeilfedern endet. In Oberflächen verändern Chevrons, spitze Balken und kantige Icons unbemerkt, wie lang oder breit Dinge wirken.",
       es: "Dos líneas de la misma longitud parecen distintas cuando una termina en puntas de flecha y la otra en colas. En las interfaces, los chevrones, las barras puntiagudas y los iconos angulosos cambian sin que se note lo largo o ancho que parece algo.",
       ja: "同じ長さの2本の線も、一方が矢じり、もう一方が矢羽で終わると違って見える。インターフェースでは、シェブロン、とがったバー、角のあるアイコンが、物の長さや幅の見え方をひそかに変える。",
-      zh: "两条一样长的线，一条末端是箭头、另一条是箭尾时，看起来就不一样长。在界面中，V 形箭头、尖头条形和带棱角的图标会悄悄改变物体看起来的长度或宽度。" } },
+      zh: "两条一样长的线，一条末端是箭头、另一条是箭尾时，看起来就不一样长。在界面中，V 形箭头、尖头条形和带棱角的图标会悄悄改变物体看起来的长度或宽度。",
+      sv: "Två lika långa linjer ser olika ut när den ena slutar i pilspetsar och den andra i fjädrar. I gränssnitt påverkar vinkelpilar, spetsiga staplar och vinklade ikoner i det tysta hur långa eller breda saker ser ut." } },
     "visual-search": { tag: {
-      fr: "Certaines choses sautent aux yeux. D'autres se cherchent.", de: "Manches springt ins Auge. Anderes muss man suchen.", es: "Algunas cosas saltan a la vista. Otras hay que buscarlas.", ja: "すぐに目に飛び込むものもあれば、探さないと見つからないものもある。", zh: "有些东西一眼跳出，有些得慢慢找。" }, sub: {
+      fr: "Certaines choses sautent aux yeux. D'autres se cherchent.", de: "Manches springt ins Auge. Anderes muss man suchen.", es: "Algunas cosas saltan a la vista. Otras hay que buscarlas.", ja: "すぐに目に飛び込むものもあれば、探さないと見つからないものもある。", zh: "有些东西一眼跳出，有些得慢慢找。",
+      sv: "Vissa saker sticker ut. Andra får dig att leta." }, sub: {
       fr: "Trouver un élément à l'écran est rapide quand il se distingue de tout ce qui l'entoure par une seule caractéristique, comme la couleur ou la forme. Quand il partage des caractéristiques avec ses voisins, on examine les éléments un par un, et chaque élément de plus ajoute du temps.",
       de: "Etwas auf dem Bildschirm zu finden geht schnell, wenn es sich durch ein einziges Merkmal wie Farbe oder Form von allem ringsum unterscheidet. Teilt es Merkmale mit seinen Nachbarn, prüfen Menschen Element für Element, und jedes weitere Element kostet Zeit.",
       es: "Encontrar algo en una pantalla es rápido cuando se distingue de todo lo que lo rodea por un solo rasgo, como el color o la forma. Cuando comparte rasgos con sus vecinos, la gente revisa los elementos uno a uno, y cada elemento extra suma tiempo.",
       ja: "画面上で何かを見つけるのは、それが色や形など一つの特徴で周囲のすべてと違うときは速い。周囲と特徴を共有していると、人は一つずつ確かめるので、項目が一つ増えるたびに時間がかかる。",
-      zh: "当某个目标在颜色或形状等某一个特征上与周围所有东西都不同时，在屏幕上找到它会很快。当它与周围元素共享特征时，人们就得逐个查看，每多一个元素就多花一些时间。" } },
+      zh: "当某个目标在颜色或形状等某一个特征上与周围所有东西都不同时，在屏幕上找到它会很快。当它与周围元素共享特征时，人们就得逐个查看，每多一个元素就多花一些时间。",
+      sv: "Att hitta något på en skärm går snabbt när det skiljer sig från allt runt omkring genom en enda egenskap, som färg eller form. När det delar egenskaper med sina grannar går människor igenom objekten ett i taget, och varje extra objekt tar mer tid." } },
     "denomination-effect": { tag: {
-      fr: "La petite monnaie se dépense plus facilement.", de: "Kleingeld gibt man leichter aus.", es: "El suelto se gasta más fácil.", ja: "小銭は使いやすい。", zh: "零钱更容易花出去。" }, sub: {
+      fr: "La petite monnaie se dépense plus facilement.", de: "Kleingeld gibt man leichter aus.", es: "El suelto se gasta más fácil.", ja: "小銭は使いやすい。", zh: "零钱更容易花出去。",
+      sv: "Småpengar är lättare att göra av med." }, sub: {
       fr: "On se sépare plus facilement de son argent en petites coupures qu'en une seule grosse, même à montant égal. La façon dont un prix, un solde ou des crédits sont fractionnés change la facilité avec laquelle on les dépense.",
       de: "Menschen trennen sich leichter von Geld in kleinen Einheiten als von einer großen, selbst wenn der Betrag gleich ist. Wie ein Preis, ein Guthaben oder Credits gestückelt sind, verändert, wie bereitwillig sie ausgegeben werden.",
       es: "La gente se desprende del dinero con más facilidad en unidades pequeñas que en una grande, aunque la cantidad sea la misma. Cómo se fracciona un precio, un saldo o unos créditos cambia lo fácil que resulta gastarlos.",
       ja: "同じ金額でも、人は一つの大きな単位より、小さな単位のほうがお金を手放しやすい。価格、残高、クレジットをどう分けて見せるかで、使われやすさが変わる。",
-      zh: "即使金额相同，人们也更容易花掉小面额的钱，而不是一张大面额的钱。价格、余额或积分如何拆分呈现，会改变人们花钱的意愿。" } },
+      zh: "即使金额相同，人们也更容易花掉小面额的钱，而不是一张大面额的钱。价格、余额或积分如何拆分呈现，会改变人们花钱的意愿。",
+      sv: "Människor gör lättare av med pengar i små enheter än i en stor, även när beloppen är lika stora. Hur ett pris, ett saldo eller en kredit delas upp påverkar hur gärna människor spenderar det." } },
     "ambiguity-effect": { tag: {
-      fr: "On préfère les chances connues aux inconnues.", de: "Menschen ziehen bekannte Chancen unbekannten vor.", es: "La gente prefiere probabilidades conocidas a las desconocidas.", ja: "人は未知の確率より既知の確率を選ぶ。", zh: "人们更喜欢已知的概率，而不是未知的。" }, sub: {
+      fr: "On préfère les chances connues aux inconnues.", de: "Menschen ziehen bekannte Chancen unbekannten vor.", es: "La gente prefiere probabilidades conocidas a las desconocidas.", ja: "人は未知の確率より既知の確率を選ぶ。", zh: "人们更喜欢已知的概率，而不是未知的。",
+      sv: "Människor föredrar kända odds framför okända." }, sub: {
       fr: "Face à un choix, on prend l'option dont on peut estimer l'issue plutôt qu'une option à laquelle il manque des informations, même quand l'inconnue est tout aussi bonne. Prix cachés, estimations vagues et résultats flous font fuir.",
       de: "Vor die Wahl gestellt, nehmen Menschen die Option, deren Ausgang sie einschätzen können, statt einer mit fehlenden Informationen, selbst wenn die unbekannte genauso gut ist. Versteckte Preise, vage Schätzungen und unklare Ergebnisse schrecken ab.",
       es: "Ante una elección, la gente se queda con la opción cuyo resultado puede estimar en lugar de una a la que le falta información, aunque la desconocida sea igual de buena. Los precios ocultos, las estimaciones vagas y los resultados poco claros ahuyentan.",
       ja: "選択を迫られると、人は情報の欠けた選択肢より、結果を見積もれる選択肢を選ぶ。未知の選択肢が同じくらい良くても変わらない。隠れた価格、あいまいな見込み、不明確な結果は人を遠ざける。",
-      zh: "面对选择时，人们会选结果能够估计的选项，而不是信息缺失的选项，即使未知的选项同样好。隐藏的价格、含糊的预估和不明确的结果都会把人推开。" } },
+      zh: "面对选择时，人们会选结果能够估计的选项，而不是信息缺失的选项，即使未知的选项同样好。隐藏的价格、含糊的预估和不明确的结果都会把人推开。",
+      sv: "När människor får välja tar de alternativet vars utfall de kan uppskatta framför ett där information saknas, även när det okända alternativet är lika bra. Dolda priser, vaga uppskattningar och oklara resultat stöter bort människor." } },
     "banner-blindness": { tag: {
-      fr: "Ce qui ressemble à une pub est ignoré.", de: "Was wie Werbung aussieht, wird ignoriert.", es: "Si parece un anuncio, se ignora.", ja: "広告に見えるものは、無視される。", zh: "看起来像广告的，都会被忽略。" }, sub: {
+      fr: "Ce qui ressemble à une pub est ignoré.", de: "Was wie Werbung aussieht, wird ignoriert.", es: "Si parece un anuncio, se ignora.", ja: "広告に見えるものは、無視される。", zh: "看起来像广告的，都会被忽略。",
+      sv: "Ser det ut som en annons blir det ignorerat." }, sub: {
       fr: "On a appris à sauter tout ce qui ressemble à une publicité, se trouve à côté d'une publicité ou apparaît là où vont d'habitude les publicités. Un contenu important présenté comme une bannière disparaît avec les pubs.",
       de: "Menschen haben gelernt, alles zu überspringen, was wie Werbung aussieht, neben Werbung steht oder dort erscheint, wo üblicherweise Werbung ist. Wichtige Inhalte im Bannerstil verschwinden zusammen mit den Anzeigen.",
       es: "La gente ha aprendido a saltarse todo lo que parece publicidad, está junto a anuncios o aparece donde suelen ir los anuncios. El contenido importante con aspecto de banner desaparece junto con la publicidad.",
       ja: "人は、広告のように見えるもの、広告の隣にあるもの、いつも広告がある場所に現れるものを読み飛ばすことを学んでいる。バナー風に見せた重要なコンテンツは、広告と一緒に消えてしまう。",
-      zh: "人们已经学会跳过任何看起来像广告、紧挨着广告，或出现在广告常见位置的内容。做成横幅样式的重要内容，会和广告一起消失。" } },
+      zh: "人们已经学会跳过任何看起来像广告、紧挨着广告，或出现在广告常见位置的内容。做成横幅样式的重要内容，会和广告一起消失。",
+      sv: "Människor har lärt sig att hoppa över allt som ser ut som en annons, ligger bredvid annonser eller dyker upp där annonser brukar finnas. Viktigt innehåll som är utformat som en banner försvinner tillsammans med annonserna." } },
     "picture-superiority-effect": { tag: {
-      fr: "Une image se retient mieux qu'un mot.", de: "Ein Bild bleibt besser im Gedächtnis als ein Wort.", es: "Una imagen se recuerda mejor que una palabra.", ja: "絵は言葉より記憶に残る。", zh: "图片比文字更容易被记住。" }, sub: {
+      fr: "Une image se retient mieux qu'un mot.", de: "Ein Bild bleibt besser im Gedächtnis als ein Wort.", es: "Una imagen se recuerda mejor que una palabra.", ja: "絵は言葉より記憶に残る。", zh: "图片比文字更容易被记住。",
+      sv: "En bild minns bättre än ett ord." }, sub: {
       fr: "On se souvient des images et on les reconnaît plus sûrement que les mêmes idées écrites en texte. Des images concrètes et distinctes font retenir fonctionnalités, étapes et consignes, à condition qu'elles portent le sens.",
       de: "Menschen erinnern und erkennen Bilder zuverlässiger als dieselben Ideen als Text. Konkrete, unterscheidbare Bilder lassen Funktionen, Schritte und Anleitungen haften, sofern die Bilder die Bedeutung tragen.",
       es: "La gente recuerda y reconoce las imágenes con más fiabilidad que las mismas ideas escritas. Las imágenes concretas y distintas hacen que funciones, pasos e instrucciones se queden, siempre que transmitan el significado.",
       ja: "人は、同じ内容を文章で読むより、画像のほうが確実に思い出し、見分けられる。具体的で区別しやすい画像は、機能、手順、説明を記憶に残す。ただし、画像が意味を伝えていることが条件だ。",
-      zh: "比起以文字写出的同样内容，人们能更可靠地回忆和认出图片。具体、易区分的图片能让功能、步骤和说明被记住，前提是图片承载了意义。" } },
+      zh: "比起以文字写出的同样内容，人们能更可靠地回忆和认出图片。具体、易区分的图片能让功能、步骤和说明被记住，前提是图片承载了意义。",
+      sv: "Människor minns och känner igen bilder mer tillförlitligt än samma idéer i text. Konkreta, distinkta bilder får funktioner, steg och instruktioner att fastna – så länge bilderna bär betydelsen." } },
     "processing-fluency": { tag: {
-      fr: "Ce qui est facile à traiter semble vrai.", de: "Was leicht zu verarbeiten ist, wirkt wahr.", es: "Lo que es fácil de procesar parece verdad.", ja: "処理しやすいものは、正しく感じられる。", zh: "容易加工的信息，感觉更真实。" }, sub: {
+      fr: "Ce qui est facile à traiter semble vrai.", de: "Was leicht zu verarbeiten ist, wirkt wahr.", es: "Lo que es fácil de procesar parece verdad.", ja: "処理しやすいものは、正しく感じられる。", zh: "容易加工的信息，感觉更真实。",
+      sv: "Det som är lätt att bearbeta känns sant." }, sub: {
       fr: "La facilité avec laquelle on lit, voit ou se rappelle quelque chose colore la façon dont on le juge. Un contenu facile à traiter paraît plus vrai, plus familier et plus sympathique, qu'il le mérite ou non.",
       de: "Wie leicht sich etwas lesen, sehen oder erinnern lässt, färbt das Urteil darüber. Leicht verarbeitbare Inhalte wirken wahrer, vertrauter und sympathischer, ob sie es verdienen oder nicht.",
       es: "La facilidad con que se lee, se ve o se recuerda algo tiñe cómo se juzga. El contenido fácil de procesar parece más cierto, más familiar y más agradable, lo merezca o no.",
       ja: "何かを読む、見る、思い出すときの楽さが、その判断を左右する。処理しやすいコンテンツは、それにふさわしいかどうかに関係なく、より正しく、なじみ深く、好ましく感じられる。",
-      zh: "阅读、观看或回忆某样东西的难易程度，会影响人们对它的判断。容易加工的内容会显得更真实、更熟悉、更讨人喜欢，无论它是否配得上。" } },
+      zh: "阅读、观看或回忆某样东西的难易程度，会影响人们对它的判断。容易加工的内容会显得更真实、更熟悉、更讨人喜欢，无论它是否配得上。",
+      sv: "Hur lätt något är att läsa, se eller minnas färgar hur människor bedömer det. Innehåll som är lätt att bearbeta känns mer sant, mer bekant och mer tilltalande, oavsett om det förtjänar det eller inte." } },
     "chartjunk": { tag: {
-      fr: "L'encre qui ne montre pas de données encombre.", de: "Tinte, die keine Daten zeigt, steht im Weg.", es: "La tinta que no muestra datos estorba.", ja: "データを示さないインクは邪魔になる。", zh: "不展示数据的墨水只会碍事。" }, sub: {
+      fr: "L'encre qui ne montre pas de données encombre.", de: "Tinte, die keine Daten zeigt, steht im Weg.", es: "La tinta que no muestra datos estorba.", ja: "データを示さないインクは邪魔になる。", zh: "不展示数据的墨水只会碍事。",
+      sv: "Bläck som inte visar data står i vägen." }, sub: {
       fr: "Quadrillages épais, axes ornés, fonds texturés, 3D gratuite et images décoratives ajoutent de l'encre sans ajouter d'information. Une partie gaspille l'attention ; une autre déforme les données elles-mêmes.",
       de: "Dicke Gitternetzlinien, verzierte Achsen, gemusterte Hintergründe, unnötiges 3D und dekorative Bilder fügen Tinte hinzu, aber keine Information. Manches verschwendet Aufmerksamkeit, manches verzerrt die Daten selbst.",
       es: "Las cuadrículas gruesas, los ejes ornamentados, los fondos con textura, el 3D gratuito y las imágenes decorativas añaden tinta sin añadir información. Parte de ella malgasta atención; otra parte distorsiona los propios datos.",
       ja: "太いグリッド線、装飾された軸、模様のある背景、不要な3D、飾りの絵は、情報を増やさずにインクだけを増やす。注意を無駄にするものもあれば、データそのものをゆがめるものもある。",
-      zh: "粗重的网格线、花哨的坐标轴、带纹理的背景、多余的 3D 效果和装饰性图片，增加了墨水却没有增加信息。有些只是浪费注意力，有些则会扭曲数据本身。" } },
+      zh: "粗重的网格线、花哨的坐标轴、带纹理的背景、多余的 3D 效果和装饰性图片，增加了墨水却没有增加信息。有些只是浪费注意力，有些则会扭曲数据本身。",
+      sv: "Kraftiga stödlinjer, utsmyckade axlar, texturerade bakgrunder, onödig 3D och dekorativa bilder lägger till bläck utan att tillföra information. En del av det slösar uppmärksamhet; en del förvränger själva datan." } },
     "explainability": { tag: {
-      fr: "Montrez pourquoi, pas seulement quoi.", de: "Zeigen Sie warum, nicht nur was.", es: "Muestra por qué, no solo qué.", ja: "何をしたかだけでなく、なぜかを示す。", zh: "不只展示结果，更要说明原因。" }, sub: {
+      fr: "Montrez pourquoi, pas seulement quoi.", de: "Zeigen Sie warum, nicht nur was.", es: "Muestra por qué, no solo qué.", ja: "何をしたかだけでなく、なぜかを示す。", zh: "不只展示结果，更要说明原因。",
+      sv: "Visa varför, inte bara vad." }, sub: {
       fr: "L'IA explicable montre aux gens pourquoi un système a produit un résultat, pour qu'ils puissent le juger, le contester et décider jusqu'où s'y fier. Le but n'est pas plus de confiance, mais la juste dose.",
       de: "Erklärbare KI zeigt Menschen, warum ein System ein Ergebnis geliefert hat, damit sie es beurteilen, anfechten und entscheiden können, wie weit sie sich darauf verlassen. Ziel ist nicht mehr Vertrauen, sondern das richtige Maß.",
       es: "La IA explicable muestra a las personas por qué un sistema produjo un resultado, para que puedan juzgarlo, cuestionarlo y decidir hasta qué punto confiar en él. El objetivo no es más confianza, sino la justa.",
       ja: "説明可能なAIは、システムがなぜその結果を出したのかを人に示し、判断し、異議を唱え、どこまで頼るかを決められるようにする。目指すのは信頼を増やすことではなく、適切な量の信頼だ。",
-      zh: "可解释的 AI 让人们看到系统为什么得出某个结果，从而能够判断它、质疑它，并决定在多大程度上依赖它。目标不是更多的信任，而是恰当的信任。" } },
+      zh: "可解释的 AI 让人们看到系统为什么得出某个结果，从而能够判断它、质疑它，并决定在多大程度上依赖它。目标不是更多的信任，而是恰当的信任。",
+      sv: "Förklarbar AI ger människor insyn i varför ett system gav ett visst resultat, så att de kan bedöma det, ifrågasätta det och avgöra hur mycket de ska lita på det. Målet är inte mer förtroende, utan lagom mycket." } },
     "decision-fatigue": { tag: {
-      fr: "Chaque choix dégrade le suivant.", de: "Jede Wahl verschlechtert die nächste.", es: "Cada elección empeora la siguiente.", ja: "選ぶたびに、次の選択が悪くなる。", zh: "每做一个选择，下一个就更糟。" }, sub: {
+      fr: "Chaque choix dégrade le suivant.", de: "Jede Wahl verschlechtert die nächste.", es: "Cada elección empeora la siguiente.", ja: "選ぶたびに、次の選択が悪くなる。", zh: "每做一个选择，下一个就更糟。",
+      sv: "Varje val gör nästa sämre." }, sub: {
       fr: "Après une longue série de décisions, on choisit moins soigneusement : on prend l'option par défaut, on remet à plus tard ou on saisit ce qui est le plus simple. Organisez la séquence pour que les décisions importantes arrivent pendant que l'attention est encore fraîche.",
       de: "Nach einer langen Reihe von Entscheidungen wählen Menschen weniger sorgfältig: Sie nehmen die Voreinstellung, schieben auf oder greifen zum Einfachsten. Gestalten Sie die Abfolge so, dass die wichtigen Entscheidungen kommen, solange die Aufmerksamkeit noch frisch ist.",
       es: "Tras una larga serie de decisiones, la gente elige con menos cuidado: acepta lo predeterminado, lo deja para luego o toma lo más fácil. Diseña la secuencia para que las decisiones importantes lleguen mientras la atención sigue fresca.",
       ja: "長く決断を続けると、人は選び方が雑になる。初期設定を受け入れ、先送りし、いちばん楽なものを選ぶ。重要な決断が、注意力がまだ新鮮なうちに来るように順序を設計しよう。",
-      zh: "连续做了很多决定之后，人们会选得越来越草率：接受默认选项、往后拖，或者挑最省事的。把顺序设计好，让重要的决定出现在注意力还充沛的时候。" } },
+      zh: "连续做了很多决定之后，人们会选得越来越草率：接受默认选项、往后拖，或者挑最省事的。把顺序设计好，让重要的决定出现在注意力还充沛的时候。",
+      sv: "Efter en lång rad beslut väljer människor mindre noggrant: de tar standardvalet, skjuter upp saker eller tar det som är enklast. Lägg upp ordningen så att de beslut som spelar roll kommer medan uppmärksamheten fortfarande är pigg." } },
     "principle-of-least-privilege": { tag: {
-      fr: "N'accordez que ce que la tâche exige.", de: "Nur gewähren, was die Aufgabe braucht.", es: "Concede solo lo que la tarea necesita.", ja: "作業に必要なものだけを与える。", zh: "只授予任务所需的权限。" }, sub: {
+      fr: "N'accordez que ce que la tâche exige.", de: "Nur gewähren, was die Aufgabe braucht.", es: "Concede solo lo que la tarea necesita.", ja: "作業に必要なものだけを与える。", zh: "只授予任务所需的权限。",
+      sv: "Ge bara det uppgiften kräver." }, sub: {
       fr: "Chaque personne, programme et agent d'IA ne devrait obtenir que l'accès dont sa tâche a besoin, et seulement le temps nécessaire. Moins d'accès, c'est moins de dégâts quand quelque chose tourne mal, et moins de choix inquiétants pour ceux à qui on le demande.",
       de: "Jede Person, jedes Programm und jeder KI-Agent sollte nur den Zugriff erhalten, den die Aufgabe erfordert, und nur so lange wie nötig. Weniger Zugriff bedeutet weniger Schaden, wenn etwas schiefgeht, und weniger beängstigende Entscheidungen für die Menschen, die ihn gewähren sollen.",
       es: "Cada persona, programa y agente de IA debería obtener solo el acceso que su tarea requiere, y solo durante el tiempo necesario. Menos acceso significa menos daño cuando algo falla, y menos decisiones inquietantes para quienes deben concederlo.",
       ja: "人もプログラムもAIエージェントも、その仕事に必要なアクセスだけを、必要な間だけ持つべきだ。アクセスが少なければ、問題が起きたときの被害は小さくなり、許可を求められる人が直面する不安な選択も減る。",
-      zh: "每个人、每个程序和每个 AI 代理，都只应获得完成工作所需的访问权限，而且只在需要的时间内持有。访问越少，出问题时的影响范围就越小，被要求授权的人面对的令人不安的选择也越少。" } },
+      zh: "每个人、每个程序和每个 AI 代理，都只应获得完成工作所需的访问权限，而且只在需要的时间内持有。访问越少，出问题时的影响范围就越小，被要求授权的人面对的令人不安的选择也越少。",
+      sv: "Varje person, program och AI-agent ska bara få den åtkomst uppgiften kräver, och bara så länge den behövs. Mindre åtkomst betyder mindre skada när något går fel, och färre skrämmande val för dem som ombeds bevilja den." } },
     "cognitive-models-of-information-retrieval": { tag: {
-      fr: "La recherche est un chemin, pas une seule requête.", de: "Suche ist ein Weg, keine einzelne Anfrage.", es: "Buscar es un camino, no una sola consulta.", ja: "検索は一度のクエリではなく、道のりだ。", zh: "搜索是一条路径，而不是一次查询。" }, sub: {
+      fr: "La recherche est un chemin, pas une seule requête.", de: "Suche ist ein Weg, keine einzelne Anfrage.", es: "Buscar es un camino, no una sola consulta.", ja: "検索は一度のクエリではなく、道のりだ。", zh: "搜索是一条路径，而不是一次查询。",
+      sv: "Sökning är en väg, inte en enda fråga." }, sub: {
       fr: "Les gens tapent rarement une requête parfaite pour obtenir une réponse parfaite. Ils partent d'un besoin flou, apprennent de ce qu'ils trouvent, changent de mots et rassemblent des éléments en chemin. La conception de la recherche fonctionne quand elle accompagne ce chemin.",
       de: "Menschen tippen selten eine perfekte Anfrage und erhalten eine perfekte Antwort. Sie beginnen mit einem vagen Bedürfnis, lernen aus dem Gefundenen, ändern ihre Begriffe und sammeln unterwegs Teile ein. Suchgestaltung funktioniert, wenn sie diesen Weg unterstützt.",
       es: "La gente rara vez escribe una consulta perfecta y obtiene una respuesta perfecta. Empieza con una necesidad vaga, aprende de lo que encuentra, cambia sus palabras y reúne piezas por el camino. El diseño de búsqueda funciona cuando acompaña ese camino.",
       ja: "人が完璧なクエリを一度入力して、完璧な答えを得ることはまれだ。漠然としたニーズから始まり、見つけたものから学び、言葉を変え、途中で断片を集めていく。検索のデザインは、その道のりを支えるときにうまく機能する。",
-      zh: "人们很少输入一个完美的查询就得到一个完美的答案。他们从模糊的需求出发，从找到的内容中学习，调整用词，并在途中收集零散的信息。搜索设计只有支持这条路径，才能真正奏效。" } },
+      zh: "人们很少输入一个完美的查询就得到一个完美的答案。他们从模糊的需求出发，从找到的内容中学习，调整用词，并在途中收集零散的信息。搜索设计只有支持这条路径，才能真正奏效。",
+      sv: "Människor skriver sällan en perfekt sökfråga och får ett perfekt svar. De börjar med ett vagt behov, lär sig av det de hittar, byter ord och samlar ihop bitar på vägen. Sökdesign fungerar när den stöder den vägen." } },
     "trust-calibration": { tag: {
-      fr: "S'y fier exactement autant qu'il le mérite.", de: "Vertrauen Sie ihm genau so viel, wie es verdient.", es: "Confiar exactamente lo que se merece.", ja: "信頼はそれに見合うぶんだけ。", zh: "信任它，恰如它应得的程度。" }, sub: {
+      fr: "S'y fier exactement autant qu'il le mérite.", de: "Vertrauen Sie ihm genau so viel, wie es verdient.", es: "Confiar exactamente lo que se merece.", ja: "信頼はそれに見合うぶんだけ。", zh: "信任它，恰如它应得的程度。",
+      sv: "Lita på den precis så mycket som den förtjänar." }, sub: {
       fr: "On se repose bien sur l'automatisation quand sa confiance correspond à ses capacités réelles. Trop de confiance, et on rate ses erreurs ; trop peu, et on se prive de son aide.",
       de: "Menschen verlassen sich gut auf Automatisierung, wenn ihr Vertrauen deren tatsächlichen Fähigkeiten entspricht. Vertrauen sie zu sehr, übersehen sie ihre Fehler; vertrauen sie zu wenig, verschenken sie ihre Hilfe.",
       es: "La gente se apoya bien en la automatización cuando su confianza coincide con las capacidades reales del sistema. Si confía demasiado, pasa por alto sus errores; si confía demasiado poco, desaprovecha su ayuda.",
       ja: "人が自動化をうまく頼れるのは、信頼がその実際の能力に見合っているときだ。信頼しすぎれば誤りを見逃し、信頼しなさすぎれば助けを捨ててしまう。",
-      zh: "当人们的信任与自动化的真实能力相符时，才能用好自动化。信任过度，就会漏掉它的错误；信任不足，就会白白放弃它的帮助。" } },
+      zh: "当人们的信任与自动化的真实能力相符时，才能用好自动化。信任过度，就会漏掉它的错误；信任不足，就会白白放弃它的帮助。",
+      sv: "Människor använder automation väl när deras förtroende matchar dess verkliga förmåga. Litar de för mycket missar de dess misstag. Litar de för lite kastar de bort dess hjälp." } },
     "algorithm-aversion": { tag: {
-      fr: "Une erreur, et la machine est écartée.", de: "Ein Fehler, und die Maschine ist raus.", es: "Un error, y la máquina queda descartada.", ja: "一度の誤りで、機械は見限られる。", zh: "错一次，机器就出局。" }, sub: {
+      fr: "Une erreur, et la machine est écartée.", de: "Ein Fehler, und die Maschine ist raus.", es: "Un error, y la máquina queda descartada.", ja: "一度の誤りで、機械は見限られる。", zh: "错一次，机器就出局。",
+      sv: "Ett enda fel, och maskinen åker ut." }, sub: {
       fr: "On perd confiance dans un algorithme plus vite que dans une personne qui commet la même erreur, et on choisit souvent un jugement humain moins bon. Donner un peu de contrôle fait revenir les gens.",
       de: "Menschen verlieren das Vertrauen in einen Algorithmus schneller als in einen Menschen, der denselben Fehler macht, und wählen oft das schlechtere menschliche Urteil. Etwas Kontrolle holt sie zurück.",
       es: "La gente pierde la confianza en un algoritmo más rápido que en una persona que comete el mismo error, y a menudo prefiere un juicio humano peor. Darle algo de control la hace volver.",
       ja: "人は、同じ誤りをする人間よりもアルゴリズムに対して早く信頼を失い、より劣る人間の判断を選ぶことが多い。少しのコントロールを与えれば、人は戻ってくる。",
-      zh: "面对同样的错误，人们对算法失去信心的速度比对人更快，还常常转而选择更差的人类判断。给他们一些控制权，就能把他们拉回来。" } },
+      zh: "面对同样的错误，人们对算法失去信心的速度比对人更快，还常常转而选择更差的人类判断。给他们一些控制权，就能把他们拉回来。",
+      sv: "Människor tappar förtroendet för en algoritm snabbare än för en person som gör samma misstag, och väljer ofta sämre mänskligt omdöme i stället. Att ge dem lite kontroll får dem att komma tillbaka." } },
     "psychological-reactance": { tag: {
-      fr: "Poussez trop fort, et les gens résistent.", de: "Wer zu sehr drängt, stößt auf Gegenwehr.", es: "Presiona demasiado y la gente se resiste.", ja: "押しすぎれば、人は押し返す。", zh: "逼得太紧，人们就会反抗。" }, sub: {
+      fr: "Poussez trop fort, et les gens résistent.", de: "Wer zu sehr drängt, stößt auf Gegenwehr.", es: "Presiona demasiado y la gente se resiste.", ja: "押しすぎれば、人は押し返す。", zh: "逼得太紧，人们就会反抗。",
+      sv: "Pressa för hårt, så pressar folk tillbaka." }, sub: {
       fr: "Quand on sent sa liberté de choisir menacée, on résiste, souvent en faisant le contraire de ce qu'on nous demande. Les invites insistantes, les relances et les choix forcés se retournent contre leurs auteurs.",
       de: "Wenn Menschen ihre Entscheidungsfreiheit bedroht sehen, wehren sie sich, oft indem sie das Gegenteil dessen tun, was man ihnen sagt. Aufdringliche Aufforderungen, ständiges Nachhaken und erzwungene Entscheidungen gehen nach hinten los.",
       es: "Cuando la gente siente amenazada su libertad de elegir, se resiste, a menudo haciendo lo contrario de lo que se le dijo. Los avisos contundentes, la insistencia y las elecciones forzadas son contraproducentes.",
       ja: "選ぶ自由が脅かされていると感じると、人は抵抗し、しばしば言われたことと反対のことをする。強引なプロンプト、しつこい催促、強制的な選択は裏目に出る。",
-      zh: "当人们感到自己的选择自由受到威胁时，就会抗拒，常常反其道而行之。强硬的提示、反复的催促和强迫的选择都会适得其反。" } },
+      zh: "当人们感到自己的选择自由受到威胁时，就会抗拒，常常反其道而行之。强硬的提示、反复的催促和强迫的选择都会适得其反。",
+      sv: "När folk känner att deras valfrihet hotas gör de motstånd, ofta genom att göra precis tvärtom. Påträngande uppmaningar, tjat och tvingande val slår tillbaka." } },
     "scarcity-effect": { tag: {
-      fr: "Moins il y en a, plus on en veut.", de: "Je weniger es gibt, desto mehr wollen es die Menschen.", es: "Cuanto menos hay, más se desea.", ja: "少ないほど、欲しくなる。", zh: "越少，人们越想要。" }, sub: {
+      fr: "Moins il y en a, plus on en veut.", de: "Je weniger es gibt, desto mehr wollen es die Menschen.", es: "Cuanto menos hay, más se desea.", ja: "少ないほど、欲しくなる。", zh: "越少，人们越想要。",
+      sv: "Mindre av något får människor att vilja ha det mer." }, sub: {
       fr: "On accorde plus de valeur à ce qui semble rare, limité ou sur le point de manquer. Une rareté honnête aide à agir à temps ; une rareté inventée est l'un des dark patterns les plus courants.",
       de: "Menschen schätzen Dinge höher, wenn sie selten, begrenzt oder bald vergriffen wirken. Ehrliche Knappheit hilft Menschen, rechtzeitig zu handeln; erfundene Knappheit ist eines der häufigsten Dark Patterns.",
       es: "La gente valora más las cosas cuando parecen raras, limitadas o a punto de agotarse. La escasez honesta ayuda a actuar a tiempo; la escasez inventada es uno de los patrones oscuros más comunes.",
       ja: "人は、珍しい、限られている、あるいはもうすぐなくなりそうに見えるものに、より高い価値を感じる。正直な希少性は人が間に合うよう行動する助けになるが、でっち上げの希少性は最もよく見られるダークパターンの一つだ。",
-      zh: "东西看起来越稀有、越有限、越快要没有，人们就越看重它。诚实的稀缺能帮人们及时行动；捏造的稀缺则是最常见的暗黑模式之一。" } },
+      zh: "东西看起来越稀有、越有限、越快要没有，人们就越看重它。诚实的稀缺能帮人们及时行动；捏造的稀缺则是最常见的暗黑模式之一。",
+      sv: "Människor värderar saker högre när de verkar sällsynta, begränsade eller på väg att ta slut. Ärlig knapphet hjälper människor att agera i tid – påhittad knapphet är ett av de vanligaste mörka mönstren." } },
     "hyperbolic-discounting": { tag: {
-      fr: "Une récompense aujourd'hui l'emporte sur une plus grosse à venir.", de: "Eine Belohnung heute wiegt mehr als eine größere später.", es: "Una recompensa hoy pesa más que una mayor después.", ja: "今日の報酬は、後のより大きな報酬に勝る。", zh: "今天的奖励，胜过以后更大的奖励。" }, sub: {
+      fr: "Une récompense aujourd'hui l'emporte sur une plus grosse à venir.", de: "Eine Belohnung heute wiegt mehr als eine größere später.", es: "Una recompensa hoy pesa más que una mayor después.", ja: "今日の報酬は、後のより大きな報酬に勝る。", zh: "今天的奖励，胜过以后更大的奖励。",
+      sv: "En belöning i dag väger tyngre än en större senare." }, sub: {
       fr: "Plus une récompense est lointaine, plus sa valeur chute fortement : on choisit donc de petites récompenses immédiates plutôt que de plus grandes plus tard, avant de le regretter. Rapprochez les bénéfices et laissez les gens s'engager à l'avance.",
       de: "Menschen bewerten Belohnungen umso geringer, je weiter sie entfernt sind, und wählen daher kleine sofortige Belohnungen statt größerer späterer, um es dann zu bereuen. Rücken Sie Vorteile näher, und lassen Sie Menschen sich im Voraus festlegen.",
       es: "La gente valora mucho menos las recompensas cuanto más lejanas están, así que elige pequeñas recompensas inmediatas en lugar de otras mayores más tarde, y luego se arrepiente. Acerca los beneficios y deja que la gente se comprometa de antemano.",
       ja: "人は報酬が遠くにあるほど、その価値を急激に低く見積もる。そのため、後の大きな報酬より目先の小さな報酬を選び、後で後悔する。利益を近づけ、前もってコミットできるようにしよう。",
-      zh: "奖励离得越远，人们对它的估值就下降得越厉害，所以人们会选择眼前的小奖励，而不是以后更大的奖励，然后又后悔。把好处拉近，并让人们提前做出承诺。" } },
+      zh: "奖励离得越远，人们对它的估值就下降得越厉害，所以人们会选择眼前的小奖励，而不是以后更大的奖励，然后又后悔。把好处拉近，并让人们提前做出承诺。",
+      sv: "Människor värderar belöningar brant lägre ju längre bort de ligger, så de väljer små omedelbara belöningar framför större senare – och ångrar sig sedan. För fördelarna närmare och låt människor binda sig i förväg." } },
     "mere-exposure-effect": { tag: {
-      fr: "Déjà vu, davantage aimé.", de: "Schon gesehen, lieber gemocht.", es: "Visto antes, gusta más.", ja: "見たことがあるほど、好きになる。", zh: "见过的，更喜欢。" }, sub: {
+      fr: "Déjà vu, davantage aimé.", de: "Schon gesehen, lieber gemocht.", es: "Visto antes, gusta más.", ja: "見たことがあるほど、好きになる。", zh: "见过的，更喜欢。",
+      sv: "Sett förut, omtyckt mer." }, sub: {
       fr: "On finit par aimer les choses simplement parce qu'on les a déjà vues, même sans s'en rendre compte. La familiarité crée la préférence : c'est pourquoi la cohérence paie et les refontes rencontrent de la résistance.",
       de: "Menschen mögen Dinge allein deshalb, weil sie sie schon einmal gesehen haben, selbst ohne es zu bemerken. Vertrautheit erzeugt Vorliebe, deshalb zahlt sich Konsistenz aus, und Redesigns stoßen auf Widerstand.",
       es: "A la gente le gustan las cosas simplemente porque ya las ha visto, incluso sin darse cuenta. La familiaridad genera preferencia, y por eso la coherencia compensa y los rediseños encuentran resistencia.",
       ja: "人は、以前に見たことがあるというだけで、それを好きになる。気づいていなくてもだ。なじみは好みを生む。だからこそ一貫性は報われ、リデザインは抵抗にあう。",
-      zh: "人们会仅仅因为以前见过某样东西而喜欢它，甚至自己都没有察觉。熟悉感会形成偏好，这就是为什么一致性会带来回报，而改版会遭到抵触。" } },
+      zh: "人们会仅仅因为以前见过某样东西而喜欢它，甚至自己都没有察觉。熟悉感会形成偏好，这就是为什么一致性会带来回报，而改版会遭到抵触。",
+      sv: "Människor börjar tycka om saker bara för att de har sett dem förut, även utan att märka det. Förtrogenhet skapar preferens, och det är därför konsekvens lönar sig och omdesigner möter motstånd." } },
     "variable-rewards": { tag: {
-      fr: "« Peut-être cette fois » fait revenir encore et encore.", de: "„Vielleicht diesmal“ lässt Menschen immer wieder nachsehen.", es: "El «quizá esta vez» hace que la gente siga mirando.", ja: "「今度こそ」が人を確認し続けさせる。", zh: "“也许就是这次”，让人们不停查看。" }, sub: {
+      fr: "« Peut-être cette fois » fait revenir encore et encore.", de: "„Vielleicht diesmal“ lässt Menschen immer wieder nachsehen.", es: "El «quizá esta vez» hace que la gente siga mirando.", ja: "「今度こそ」が人を確認し続けさせる。", zh: "“也许就是这次”，让人们不停查看。",
+      sv: "Kanske den här gången får oss att fortsätta kolla." }, sub: {
       fr: "Les récompenses imprévisibles entretiennent un comportement plus tenace que celles qui arrivent à chaque fois. Elles alimentent les fils d'actualité, les notifications et les jeux, et se retournent facilement contre les gens.",
       de: "Belohnungen, die unvorhersehbar kommen, erzeugen beharrlicheres Verhalten als Belohnungen, die jedes Mal kommen. Sie treiben Feeds, Benachrichtigungen und Spiele an, und sie lassen sich leicht gegen Menschen wenden.",
       es: "Las recompensas que llegan de forma imprevisible impulsan una conducta más persistente que las que llegan siempre. Mueven los feeds, las notificaciones y los juegos, y es fácil volverlas contra las personas.",
       ja: "予測できないタイミングで届く報酬は、毎回届く報酬よりも粘り強い行動を引き出す。フィード、通知、ゲームを動かしているのはこの仕組みであり、人に不利な方向へ簡単に向けられてしまう。",
-      zh: "不可预测的奖励，比每次都出现的奖励更能驱动持久的行为。它们是信息流、通知和游戏的动力，也很容易被用来对付人。" } },
+      zh: "不可预测的奖励，比每次都出现的奖励更能驱动持久的行为。它们是信息流、通知和游戏的动力，也很容易被用来对付人。",
+      sv: "Belöningar som kommer oförutsägbart driver ett mer ihärdigt beteende än belöningar som kommer varje gång. De driver flöden, notiser och spel, och de är lätta att vända mot användarna." } },
     "framing-effect": { tag: {
-      fr: "Les mêmes faits, un autre choix.", de: "Dieselben Fakten, eine andere Wahl.", es: "Mismos hechos, distinta elección.", ja: "同じ事実でも、選択は変わる。", zh: "同样的事实，不同的选择。" }, sub: {
+      fr: "Les mêmes faits, un autre choix.", de: "Dieselben Fakten, eine andere Wahl.", es: "Mismos hechos, distinta elección.", ja: "同じ事実でも、選択は変わる。", zh: "同样的事实，不同的选择。",
+      sv: "Samma fakta, ett annat val." }, sub: {
       fr: "On ne décide pas de la même façon selon qu'une même option est présentée comme un gain ou une perte, comme un taux de réussite ou un taux d'échec. Aucune formulation n'est neutre : choisissez donc le cadrage délibérément, et honnêtement.",
       de: "Menschen entscheiden anders, wenn dieselbe Option als Gewinn oder als Verlust beschrieben wird, als Erfolgsquote oder als Misserfolgsquote. Neutrale Formulierungen gibt es nicht, also wählen Sie den Rahmen bewusst und ehrlich.",
       es: "La gente decide de forma distinta cuando la misma opción se describe como una ganancia o una pérdida, como una tasa de éxito o una tasa de fracaso. No existe una redacción neutral, así que elige el encuadre de forma deliberada y honesta.",
       ja: "同じ選択肢でも、利益として示すか損失として示すか、成功率で示すか失敗率で示すかで、人の決め方は変わる。中立な言い回しは存在しない。だからこそフレームは意図して、誠実に選ぶ。",
-      zh: "同一个选项被描述为收益还是损失、成功率还是失败率，人们会做出不同的决定。不存在中性的措辞，所以要有意识地、诚实地选择框架。" } },
+      zh: "同一个选项被描述为收益还是损失、成功率还是失败率，人们会做出不同的决定。不存在中性的措辞，所以要有意识地、诚实地选择框架。",
+      sv: "Människor fattar olika beslut när samma alternativ beskrivs som en vinst eller en förlust, som andel lyckade eller andel misslyckade. Det finns inga neutrala formuleringar, så välj inramningen medvetet och ärligt." } },
     "mental-models": { tag: {
-      fr: "On utilise le produit que l'on imagine.", de: "Menschen nutzen das Produkt, das sie sich vorstellen.", es: "La gente usa el producto que imagina.", ja: "人は頭の中に思い描いたプロダクトを使っている。", zh: "人们使用的是他们想象中的产品。" }, sub: {
+      fr: "On utilise le produit que l'on imagine.", de: "Menschen nutzen das Produkt, das sie sich vorstellen.", es: "La gente usa el producto que imagina.", ja: "人は頭の中に思い描いたプロダクトを使っている。", zh: "人们使用的是他们想象中的产品。",
+      sv: "Människor använder den produkt de föreställer sig." }, sub: {
       fr: "Chacun se fait une idée du fonctionnement d'un produit, construite à partir de ce qu'il voit et de ce qu'il a déjà utilisé. Quand le produit se comporte comme ce modèle le prévoit, il paraît intuitif.",
       de: "Jeder Mensch trägt ein Modell davon in sich, wie ein Produkt funktioniert, gebaut aus dem, was er sehen kann, und dem, was er schon genutzt hat. Verhält sich das Produkt so, wie dieses Modell es vorhersagt, wirkt es intuitiv.",
       es: "Todo el mundo tiene un modelo de cómo funciona un producto, construido a partir de lo que ve y de lo que ha usado antes. Cuando el producto se comporta como ese modelo predice, resulta intuitivo.",
       ja: "誰もが、プロダクトがどう動くかについてのモデルを持っている。それは目に見えるものと、以前に使ったものから作られる。プロダクトがそのモデルの予測どおりに動くと、直感的に感じられる。",
-      zh: "每个人心中都有一个关于产品如何运作的模型，它来自人们能看到的东西和以前用过的产品。当产品的行为符合这个模型的预测时，它就显得直观。" } },
+      zh: "每个人心中都有一个关于产品如何运作的模型，它来自人们能看到的东西和以前用过的产品。当产品的行为符合这个模型的预测时，它就显得直观。",
+      sv: "Alla bär på en modell av hur en produkt fungerar, byggd av det de kan se och det de har använt tidigare. När produkten beter sig som modellen förutsäger känns den intuitiv." } },
     "inattentional-blindness": { tag: {
-      fr: "Regarder, ce n'est pas voir.", de: "Hinsehen ist nicht dasselbe wie Sehen.", es: "Mirar no es lo mismo que ver.", ja: "目を向けることは、見えることと同じではない。", zh: "看了不等于看见了。" }, sub: {
+      fr: "Regarder, ce n'est pas voir.", de: "Hinsehen ist nicht dasselbe wie Sehen.", es: "Mirar no es lo mismo que ver.", ja: "目を向けることは、見えることと同じではない。", zh: "看了不等于看见了。",
+      sv: "Att titta är inte detsamma som att se." }, sub: {
       fr: "Concentré sur une tâche, on passe souvent à côté d'un élément inattendu juste sous ses yeux. Ce que l'on voit dépend de ce que l'on cherche, pas seulement de ce qui est à l'écran.",
       de: "Wer sich auf eine Aufgabe konzentriert, übersieht oft etwas Unerwartetes direkt vor sich. Was gesehen wird, hängt davon ab, wonach Menschen suchen, nicht nur davon, was auf dem Bildschirm ist.",
       es: "La gente concentrada en una tarea a menudo no nota algo inesperado que tiene justo delante. Lo que se ve depende de lo que la gente busca, no solo de lo que hay en la pantalla.",
       ja: "作業に集中している人は、目の前にある予期しないものに気づかないことが多い。何が見えるかは、画面に何があるかだけでなく、人が何を探しているかで決まる。",
-      zh: "专注于某项任务的人，常常注意不到就在眼前的意外事物。人们能看见什么，取决于他们在寻找什么，而不只是屏幕上有什么。" } },
+      zh: "专注于某项任务的人，常常注意不到就在眼前的意外事物。人们能看见什么，取决于他们在寻找什么，而不只是屏幕上有什么。",
+      sv: "Människor som är fokuserade på en uppgift missar ofta något oväntat mitt framför ögonen. Vad som syns beror på vad människor letar efter, inte bara på vad som finns på skärmen." } },
     "endowed-progress-effect": { tag: {
-      fr: "Une longueur d'avance porte jusqu'à l'arrivée.", de: "Ein Vorsprung zieht Menschen ins Ziel.", es: "Una ventaja inicial empuja a la gente hasta la meta.", ja: "一歩先のスタートが人をゴールへ引き寄せる。", zh: "领先一步，拉着人们走到终点。" }, sub: {
+      fr: "Une longueur d'avance porte jusqu'à l'arrivée.", de: "Ein Vorsprung zieht Menschen ins Ziel.", es: "Una ventaja inicial empuja a la gente hasta la meta.", ja: "一歩先のスタートが人をゴールへ引き寄せる。", zh: "领先一步，拉着人们走到终点。",
+      sv: "Ett försprång drar människor mot målet." }, sub: {
       fr: "Les personnes à qui l'on accorde une part de progression vers un objectif sont plus susceptibles de l'atteindre, et plus vite, que celles qui partent de zéro, même quand l'effort restant est le même.",
       de: "Wer schon etwas Fortschritt auf ein Ziel hin geschenkt bekommt, erreicht es eher, und schneller, als wer bei null beginnt, selbst wenn der verbleibende Aufwand gleich ist.",
       es: "Las personas que reciben cierto progreso hacia un objetivo tienen más probabilidades de completarlo, y de hacerlo antes, que las que empiezan de cero, aunque el esfuerzo restante sea el mismo.",
       ja: "目標に向けていくらかの進捗を与えられた人は、ゼロから始める人より、目標を達成する可能性が高く、達成も早い。残りの労力が同じであってもそうだ。",
-      zh: "获得了一些朝向目标的进度的人，比从零开始的人更可能完成目标，而且完成得更快，即使剩余的努力完全相同。" } },
+      zh: "获得了一些朝向目标的进度的人，比从零开始的人更可能完成目标，而且完成得更快，即使剩余的努力完全相同。",
+      sv: "Människor som får ett visst framsteg mot ett mål är mer benägna att slutföra det, och gör det snabbare, än de som börjar från noll, även när den återstående ansträngningen är densamma." } },
     "information-foraging-theory": { tag: {
-      fr: "Les gens suivent le parfum de l'information.", de: "Menschen folgen dem Duft der Information.", es: "La gente sigue el rastro de la información.", ja: "人は情報の匂いをたどる。", zh: "人们追随信息的气味。" }, sub: {
+      fr: "Les gens suivent le parfum de l'information.", de: "Menschen folgen dem Duft der Information.", es: "La gente sigue el rastro de la información.", ja: "人は情報の匂いをたどる。", zh: "人们追随信息的气味。",
+      sv: "Människor följer informationens doft." }, sub: {
       fr: "On cherche l'information comme un animal cherche sa nourriture : on suit les indices qui promettent un gain, et on s'en va quand le rendement baisse. Donnez à chaque lien un parfum fort, et les gens trouvent ce qu'ils sont venus chercher.",
       de: "Menschen suchen Informationen so, wie Tiere nach Nahrung suchen: Sie folgen Hinweisen, die Ertrag versprechen, und ziehen weiter, wenn der Ertrag nachlässt. Geben Sie jedem Link einen starken Duft, und Menschen finden, weswegen sie gekommen sind.",
       es: "La gente busca información como los animales buscan comida: sigue las pistas que prometen una recompensa y se marcha cuando el rendimiento cae. Da a cada enlace un rastro fuerte y la gente encontrará lo que vino a buscar.",
       ja: "人は、動物が餌を探すように情報を探す。見返りを約束する手がかりをたどり、収穫が減れば立ち去る。すべてのリンクに強い匂いを持たせれば、人は目当てのものを見つけられる。",
-      zh: "人们寻找信息，就像动物觅食一样：追随预示着收获的线索，收益下降时便转身离开。让每个链接都散发出强烈的气味，人们就能找到想要的东西。" } },
+      zh: "人们寻找信息，就像动物觅食一样：追随预示着收获的线索，收益下降时便转身离开。让每个链接都散发出强烈的气味，人们就能找到想要的东西。",
+      sv: "Människor letar efter information på samma sätt som djur letar efter föda: de följer ledtrådar som lovar utdelning och går vidare när utbytet sjunker. Ge varje länk en stark doft så hittar folk det de kom för." } },
     "recognition-over-recall": { tag: {
-      fr: "Montrez-le, ne les forcez pas à s'en souvenir.", de: "Zeigen Sie es, statt es merken zu lassen.", es: "Muéstralo, no obligues a recordarlo.", ja: "見せる。覚えさせない。", zh: "展示出来，别让人们去记。" }, sub: {
+      fr: "Montrez-le, ne les forcez pas à s'en souvenir.", de: "Zeigen Sie es, statt es merken zu lassen.", es: "Muéstralo, no obligues a recordarlo.", ja: "見せる。覚えさせない。", zh: "展示出来，别让人们去记。",
+      sv: "Visa det, tvinga dem inte att minnas det." }, sub: {
       fr: "Reconnaître quelque chose est bien plus facile que le tirer de sa mémoire. Gardez options, commandes et contexte sous les yeux, pour que les gens choisissent parmi ce qu'ils voient au lieu de se rappeler ce qu'ils ont appris un jour.",
       de: "Etwas wiederzuerkennen ist weit leichter, als es aus dem Gedächtnis abzurufen. Halten Sie Optionen, Befehle und Kontext sichtbar, damit Menschen aus dem wählen, was sie sehen, statt sich an das zu erinnern, was sie einmal gelernt haben.",
       es: "Reconocer algo es mucho más fácil que sacarlo de la memoria. Mantén a la vista las opciones, los comandos y el contexto, para que la gente elija entre lo que ve en lugar de recordar lo que aprendió en su día.",
       ja: "何かを見て分かるのは、記憶から引き出すよりはるかに易しい。選択肢、コマンド、文脈を見える場所に置き、かつて覚えたことを思い出すのではなく、目の前にあるものから選べるようにしよう。",
-      zh: "认出一样东西，远比从记忆中把它想出来容易。让选项、命令和上下文保持在视野之中，让人们从眼前所见中选择，而不是回想曾经学过的东西。" } },
+      zh: "认出一样东西，远比从记忆中把它想出来容易。让选项、命令和上下文保持在视野之中，让人们从眼前所见中选择，而不是回想曾经学过的东西。",
+      sv: "Att känna igen något är mycket lättare än att plocka fram det ur minnet. Håll alternativ, kommandon och sammanhang synliga, så att folk väljer bland det de ser i stället för att minnas det de en gång lärde sig." } },
     "labor-illusion": { tag: {
-      fr: "Montrez le travail, et l'attente en vaut la peine.", de: "Zeigen Sie die Arbeit, und das Warten scheint sich zu lohnen.", es: "Muestra el trabajo y la espera parecerá valer la pena.", ja: "働く姿を見せれば、待つ価値があると感じる。", zh: "展示工作过程，等待就显得值得。" }, sub: {
+      fr: "Montrez le travail, et l'attente en vaut la peine.", de: "Zeigen Sie die Arbeit, und das Warten scheint sich zu lohnen.", es: "Muestra el trabajo y la espera parecerá valer la pena.", ja: "働く姿を見せれば、待つ価値があると感じる。", zh: "展示工作过程，等待就显得值得。",
+      sv: "Visa arbetet, så känns väntan värd det." }, sub: {
       fr: "On accorde plus de valeur à un résultat quand on voit l'effort qu'il a demandé. Montrer le travail pendant une attente peut rendre un service plus lent préférable à un service instantané, à condition que ce travail soit réel.",
       de: "Menschen schätzen ein Ergebnis höher, wenn sie den Aufwand sehen, der darin steckt. Die Arbeit während einer Wartezeit zu zeigen, kann einen langsameren Dienst besser wirken lassen als einen sofortigen, solange die Arbeit echt ist.",
       es: "La gente valora más un resultado cuando ve el esfuerzo que hay detrás. Mostrar el trabajo durante una espera puede hacer que un servicio más lento parezca mejor que uno instantáneo, siempre que el trabajo sea real.",
       ja: "人は、結果にかけられた手間が見えると、その結果をより高く評価する。待ち時間に作業の様子を見せると、遅いサービスのほうが即座に終わるサービスより良く感じられることがある。ただし、その作業が本物である限りにおいてだ。",
-      zh: "当人们能看到结果背后付出的努力时，会更看重这个结果。在等待期间展示工作过程，能让较慢的服务感觉比即时的服务更好，前提是这些工作是真实的。" } },
+      zh: "当人们能看到结果背后付出的努力时，会更看重这个结果。在等待期间展示工作过程，能让较慢的服务感觉比即时的服务更好，前提是这些工作是真实的。",
+      sv: "Människor värderar ett resultat högre när de kan se ansträngningen bakom det. Att visa arbetet under en väntan kan få en långsammare tjänst att kännas bättre än en omedelbar, så länge arbetet är verkligt." } },
     "decoy-effect": { tag: {
-      fr: "Une option moins bonne en fait paraître une autre meilleure.", de: "Eine schlechtere Option lässt eine andere besser aussehen.", es: "Una opción peor hace que otra parezca mejor.", ja: "劣った選択肢が別の選択肢を良く見せる。", zh: "一个更差的选项，让另一个显得更好。" }, sub: {
+      fr: "Une option moins bonne en fait paraître une autre meilleure.", de: "Eine schlechtere Option lässt eine andere besser aussehen.", es: "Una opción peor hace que otra parezca mejor.", ja: "劣った選択肢が別の選択肢を良く見せる。", zh: "一个更差的选项，让另一个显得更好。",
+      sv: "Ett sämre alternativ får ett annat att se bättre ut." }, sub: {
       fr: "Ajouter une option dont personne ne veut peut changer celle que les gens choisissent parmi les autres. Quand un leurre est nettement moins bon qu'une option mais pas que l'autre, il fait de cette option le choix évident.",
       de: "Eine Option hinzuzufügen, die niemand will, kann verändern, welche der anderen Menschen wählen. Ist ein Köder klar schlechter als die eine Option, aber nicht als die andere, lässt er diese eine Option wie die offensichtliche Wahl aussehen.",
       es: "Añadir una opción que nadie quiere puede cambiar cuál de las otras elige la gente. Cuando un señuelo es claramente peor que una opción pero no que la otra, hace que esa opción parezca la elección obvia.",
       ja: "誰も欲しがらない選択肢を加えると、ほかのどれが選ばれるかが変わることがある。おとりが一方の選択肢より明らかに劣り、もう一方よりはそうでないとき、その一方が当然の選択に見えるようになる。",
-      zh: "加入一个没人想要的选项，可能改变人们在其他选项中的选择。当诱饵明显不如其中一个选项、却不明显差于另一个时，它会让前者显得是不二之选。" } },
+      zh: "加入一个没人想要的选项，可能改变人们在其他选项中的选择。当诱饵明显不如其中一个选项、却不明显差于另一个时，它会让前者显得是不二之选。",
+      sv: "Att lägga till ett alternativ som ingen vill ha kan ändra vilket av de andra som människor väljer. När ett lockbete är tydligt sämre än ett alternativ men inte än det andra, får det det första alternativet att se ut som det självklara valet." } },
     "navigation": { tag: {
-      fr: "Aidez les gens à savoir où ils sont, où ils peuvent aller et comment revenir.", de: "Hilf Menschen zu wissen, wo sie sind, wohin sie können und wie sie zurückkommen.", es: "Ayuda a la gente a saber dónde está, adónde puede ir y cómo volver.", ja: "今どこにいて、どこへ行けて、どう戻れるかを伝える。", zh: "让人们知道自己在哪、能去哪、怎么回来。" }, sub: {
+      fr: "Aidez les gens à savoir où ils sont, où ils peuvent aller et comment revenir.", de: "Hilf Menschen zu wissen, wo sie sind, wohin sie können und wie sie zurückkommen.", es: "Ayuda a la gente a saber dónde está, adónde puede ir y cómo volver.", ja: "今どこにいて、どこへ行けて、どう戻れるかを伝える。", zh: "让人们知道自己在哪、能去哪、怎么回来。",
+      sv: "Hjälp människor att veta var de är, vart de kan gå och hur de kommer tillbaka." }, sub: {
       fr: "La navigation est le tissu conjonctif d'un produit. Chaque couche a un rôle différent — donnez-leur le bon poids et la structure devient invisible.",
       de: "Navigation ist das Bindegewebe eines Produkts. Jede Ebene hat eine andere Aufgabe — gibt man ihnen das richtige Gewicht, wird die Struktur unsichtbar.",
       es: "La navegación es el tejido conectivo de un producto. Cada capa hace un trabajo distinto — dales el peso correcto y la estructura se vuelve invisible.",
       ja: "ナビゲーションはプロダクトの結合組織である。各レイヤーは異なる役割を持つ——適切な重みを与えれば、構造は見えなくなる。",
-      zh: "导航是产品的结缔组织。每一层承担不同的职责——赋予恰当的权重，结构就会隐于无形。" } },
+      zh: "导航是产品的结缔组织。每一层承担不同的职责——赋予恰当的权重，结构就会隐于无形。",
+      sv: "Navigeringen är produktens bindväv. Varje lager gör ett eget jobb – ge dem rätt tyngd så blir strukturen osynlig." } },
     "icons": { tag: {
-      fr: "Une poignée de glyphes que le monde entier sait déjà lire.", de: "Eine Handvoll Glyphen, die die ganze Welt schon liest.", es: "Un puñado de glifos que el mundo entero ya sabe leer.", ja: "世界中がすでに読める、ひと握りのグリフ。", zh: "全世界都已认得的一小组图形。" }, sub: {
+      fr: "Une poignée de glyphes que le monde entier sait déjà lire.", de: "Eine Handvoll Glyphen, die die ganze Welt schon liest.", es: "Un puñado de glifos que el mundo entero ya sabe leer.", ja: "世界中がすでに読める、ひと握りのグリフ。", zh: "全世界都已认得的一小组图形。",
+      sv: "En handfull symboler som hela världen redan kan läsa." }, sub: {
       fr: "Un petit ensemble de glyphes est devenu un langage quasi universel. Utilisez-les tels qu'ils sont compris, associez-les à des libellés et gardez un seul jeu cohérent.",
       de: "Ein kleiner Satz von Glyphen ist zu einer fast universellen Sprache geworden. Verwenden Sie sie, wie sie verstanden werden, kombinieren Sie sie mit Beschriftungen und bleiben Sie bei einem konsistenten Satz.",
       es: "Un pequeño conjunto de glifos se ha vuelto un lenguaje casi universal. Úsalos como se entienden, acompáñalos de etiquetas y mantén un solo set consistente.",
       ja: "少数のグリフが、ほぼ世界共通の言語になった。理解されている通りに使い、ラベルを添え、一貫したセットを保とう。",
-      zh: "一小组图形已成为近乎通用的语言。按人们理解的方式使用它们，配上文字标签，并保持一套一致的图标。" } },
+      zh: "一小组图形已成为近乎通用的语言。按人们理解的方式使用它们，配上文字标签，并保持一套一致的图标。",
+      sv: "En liten uppsättning symboler har blivit ett nästan universellt språk. Använd dem så som de uppfattas, para ihop dem med etiketter och håll dig till en enhetlig uppsättning." } },
     "nielsen": { tag: {
-      fr: "Dix règles empiriques pour repérer ce qui cloche.", de: "Zehn Faustregeln, um Fehler zu erkennen.", es: "Diez reglas prácticas para detectar lo que falla.", ja: "問題を見つけるための10の経験則。", zh: "发现问题的十条经验法则。" }, sub: {
+      fr: "Dix règles empiriques pour repérer ce qui cloche.", de: "Zehn Faustregeln, um Fehler zu erkennen.", es: "Diez reglas prácticas para detectar lo que falla.", ja: "問題を見つけるための10の経験則。", zh: "发现问题的十条经验法则。",
+      sv: "Tio tumregler för att hitta det som är fel" }, sub: {
       fr: "Les dix heuristiques d'utilisabilité de Jakob Nielsen restent la liste la plus utilisée pour trouver les problèmes d'interface — chacune expliquée avec un exemple moderne et concret.",
       de: "Jakob Nielsens zehn Usability-Heuristiken sind noch immer die meistgenutzte Checkliste, um Interface-Probleme zu finden — jede mit einem modernen, praktischen Beispiel erklärt.",
       es: "Las diez heurísticas de usabilidad de Jakob Nielsen siguen siendo la lista más usada para encontrar problemas de interfaz — cada una explicada con un ejemplo moderno y práctico.",
       ja: "ヤコブ・ニールセンの10のユーザビリティヒューリスティクスは、今もインターフェースの問題発見に最も広く使われるチェックリストだ——それぞれを現代的で実践的な例とともに解説する。",
-      zh: "雅各布·尼尔森的十大可用性启发式原则至今仍是发现界面问题最常用的清单——每一条都配有现代实用的示例。" } },
+      zh: "雅各布·尼尔森的十大可用性启发式原则至今仍是发现界面问题最常用的清单——每一条都配有现代实用的示例。",
+      sv: "Jakob Nielsens tio heuristiker för användbarhet är fortfarande den mest använda checklistan för att hitta problem i gränssnitt – här förklaras var och en med ett modernt, praktiskt exempel." } },
     "norman": { tag: {
-      fr: "L'interface parle d'elle-même — ou elle ne fonctionne pas.", de: "Das Interface spricht für sich — oder es funktioniert nicht.", es: "La interfaz habla por sí misma — o no funciona.", ja: "インターフェースは自ら語る——さもなければ機能しない。", zh: "界面不言自明——否则就是失败的。" }, sub: {
+      fr: "L'interface parle d'elle-même — ou elle ne fonctionne pas.", de: "Das Interface spricht für sich — oder es funktioniert nicht.", es: "La interfaz habla por sí misma — o no funciona.", ja: "インターフェースは自ら語る——さもなければ機能しない。", zh: "界面不言自明——否则就是失败的。",
+      sv: "Gränssnittet talar för sig självt – annars fungerar det inte." }, sub: {
       fr: "« The Design of Everyday Things » de Don Norman (1988) a posé un petit ensemble de principes devenus la fondation de l'IHM. Le postulat : un objet bien conçu vous dit ce qu'il fait, comment l'utiliser et si vous avez réussi — sans manuel.",
       de: "Don Normans \u201eThe Design of Everyday Things\u201c (1988) legte einen kleinen Satz von Prinzipien fest, die zur Grundlage der HCI wurden. Die Prämisse: Ein gut gestaltetes Objekt sagt Ihnen, was es tut, wie man es benutzt und ob es geklappt hat — ohne Handbuch.",
       es: "«The Design of Everyday Things» de Don Norman (1988) estableció un pequeño conjunto de principios que se volvieron la base de la HCI. La premisa: un objeto bien diseñado te dice qué hace, cómo usarlo y si lo lograste — sin manual.",
       ja: "ドン・ノーマンの『誰のためのデザイン？』（1988）は、HCIの基盤となる少数のデザイン原則を示した。前提はこうだ——良くデザインされたものは、何をするのか、どう使うのか、うまくいったのかを、説明書なしに教えてくれる。",
-      zh: "唐·诺曼的《设计心理学》（1988）提出了一小组设计原则，成为人机交互的基石。前提是：设计良好的物品会告诉你它做什么、怎么用、是否成功——无需说明书。" } },
+      zh: "唐·诺曼的《设计心理学》（1988）提出了一小组设计原则，成为人机交互的基石。前提是：设计良好的物品会告诉你它做什么、怎么用、是否成功——无需说明书。",
+      sv: "Don Normans ”The Design of Everyday Things” (1988) lade fram ett litet antal designprinciper som blev grunden för MDI (människa–datorinteraktion). Grundtanken: ett väldesignat föremål berättar vad det gör, hur du använder det och om du gjorde rätt – utan bruksanvisning." } },
     "rams": { tag: {
-      fr: "« Moins, mais mieux. »", de: "\u201eWeniger, aber besser.\u201c", es: "«Menos, pero mejor.»", ja: "「より少なく、しかしより良く。」", zh: "\u201c少，却更好。\u201d" }, sub: {
+      fr: "« Moins, mais mieux. »", de: "\u201eWeniger, aber besser.\u201c", es: "«Menos, pero mejor.»", ja: "「より少なく、しかしより良く。」", zh: "\u201c少，却更好。\u201d",
+      sv: "”Mindre, men bättre.”" }, sub: {
       fr: "Dieter Rams a écrit ces principes du bon design dans les années 1970 chez Braun. Cinquante ans plus tard, ils décrivent toujours ce qui rend un produit numérique authentiquement bon.",
       de: "Dieter Rams schrieb diese Prinzipien guten Designs in den 1970ern bei Braun. Fünfzig Jahre später beschreiben sie noch immer, was ein digitales Produkt wirklich gut macht.",
       es: "Dieter Rams escribió estos principios del buen diseño en los años 70 en Braun. Cincuenta años después, siguen describiendo lo que hace genuinamente bueno a un producto digital.",
       ja: "ディーター・ラムスは1970年代、ブラウン社でこの良いデザインの原則を書いた。50年経った今も、デジタルプロダクトを本当に良いものにする条件を言い当てている。",
-      zh: "迪特·拉姆斯于1970年代在博朗写下这些好设计的原则。五十年后，它们依然定义着真正优秀的数字产品。" } },
+      zh: "迪特·拉姆斯于1970年代在博朗写下这些好设计的原则。五十年后，它们依然定义着真正优秀的数字产品。",
+      sv: "Dieter Rams skrev de här principerna för god design på 1970-talet hos Braun. Femtio år senare beskriver de fortfarande vad som gör en digital produkt verkligt bra." } },
     "tognazzini": { tag: {
-      fr: "Seize règles de travail pour concevoir des logiciels qui respectent l'utilisateur.", de: "Sechzehn Arbeitsregeln für Software, die den Nutzer respektiert.", es: "Dieciséis reglas de trabajo para diseñar software que respeta al usuario.", ja: "ユーザーを尊重するソフトウェアのための16の実践則。", zh: "设计尊重用户的软件的十六条工作准则。" }, sub: {
+      fr: "Seize règles de travail pour concevoir des logiciels qui respectent l'utilisateur.", de: "Sechzehn Arbeitsregeln für Software, die den Nutzer respektiert.", es: "Dieciséis reglas de trabajo para diseñar software que respeta al usuario.", ja: "ユーザーを尊重するソフトウェアのための16の実践則。", zh: "设计尊重用户的软件的十六条工作准则。",
+      sv: "Nitton praktiska regler för att designa programvara som respekterar användaren." }, sub: {
       fr: "Les First Principles of Interaction Design de Bruce « Tog » Tognazzini, écrits et affinés sur AskTog.com au fil de décennies chez Apple, Sun et Nielsen Norman Group. Moins un catéchisme qu'un ensemble de règles de travail — chacune tirée de produits livrés et de patterns qui ont tenu à l'échelle.",
       de: "Bruce \u201eTog\u201c Tognazzinis First Principles of Interaction Design, über Jahrzehnte bei Apple, Sun und der Nielsen Norman Group auf AskTog.com geschrieben und verfeinert. Weniger Katechismus als Arbeitsregeln — jede aus ausgelieferten Produkten und skalierten Mustern gewonnen.",
       es: "Los First Principles of Interaction Design de Bruce «Tog» Tognazzini, escritos y refinados en AskTog.com durante décadas en Apple, Sun y Nielsen Norman Group. Menos un catecismo que un conjunto de reglas de trabajo — cada una ganada en productos entregados y patrones que escalaron.",
       ja: "ブルース・「トグ」・トグナッツィーニのインタラクションデザイン第一原則。Apple、Sun、ニールセン・ノーマン・グループでの数十年にわたり、AskTog.comで書かれ磨かれてきた。教理問答というより実践則の集まりで、どれも実際に出荷されたプロダクトとスケールしたパターンから得られたものだ。",
-      zh: "布鲁斯·\u201c托格\u201d·托格纳齐尼的交互设计第一原则，在苹果、Sun和尼尔森诺曼集团工作的数十年间于AskTog.com上写就并打磨。与其说是教条，不如说是一套工作准则——每一条都来自真正交付的产品和经过规模验证的模式。" } },
+      zh: "布鲁斯·\u201c托格\u201d·托格纳齐尼的交互设计第一原则，在苹果、Sun和尼尔森诺曼集团工作的数十年间于AskTog.com上写就并打磨。与其说是教条，不如说是一套工作准则——每一条都来自真正交付的产品和经过规模验证的模式。",
+      sv: "Bruce ”Tog” Tognazzinis First Principles of Interaction Design, skrivna och finslipade på AskTog.com under decennier på Apple, Sun och Nielsen Norman Group. Mindre en katekes än en uppsättning arbetsregler – var och en förtjänad genom produkter som lanserats och mönster som skalats upp." } },
     "wcag": { tag: {
-      fr: "Perceptible · Utilisable · Compréhensible · Robuste", de: "Wahrnehmbar · Bedienbar · Verständlich · Robust", es: "Perceptible · Operable · Comprensible · Robusto", ja: "知覚可能 · 操作可能 · 理解可能 · 堅牢", zh: "可感知 · 可操作 · 可理解 · 健壮" }, sub: {
+      fr: "Perceptible · Utilisable · Compréhensible · Robuste", de: "Wahrnehmbar · Bedienbar · Verständlich · Robust", es: "Perceptible · Operable · Comprensible · Robusto", ja: "知覚可能 · 操作可能 · 理解可能 · 堅牢", zh: "可感知 · 可操作 · 可理解 · 健壮",
+      sv: "Möjlig att uppfatta · Hanterbar · Begriplig · Robust" }, sub: {
       fr: "L'accessibilité repose sur quatre principes — Perceptible, Utilisable, Compréhensible, Robuste. Voici ce que chacun signifie et les critères de succès que chaque équipe devrait connaître.",
       de: "Barrierefreiheit ruht auf vier Prinzipien — Wahrnehmbar, Bedienbar, Verständlich, Robust. Hier ist, was jedes bedeutet, und die Erfolgskriterien, die jedes Team kennen sollte.",
       es: "La accesibilidad descansa en cuatro principios — Perceptible, Operable, Comprensible, Robusto. Esto es lo que significa cada uno y los criterios de éxito que todo equipo debería conocer.",
       ja: "アクセシビリティは4つの原則の上に成り立つ——知覚可能、操作可能、理解可能、堅牢。それぞれの意味と、すべてのチームが知っておくべき達成基準を解説する。",
-      zh: "无障碍建立在四大原则之上——可感知、可操作、可理解、健壮。这里解释每条原则的含义，以及每个团队都该了解的成功标准。" } },
+      zh: "无障碍建立在四大原则之上——可感知、可操作、可理解、健壮。这里解释每条原则的含义，以及每个团队都该了解的成功标准。",
+      sv: "Tillgänglighet vilar på fyra principer – möjlig att uppfatta, hanterbar, begriplig och robust. Här är vad var och en betyder och vilka framgångskriterier varje team bör känna till." } },
     "about": { sub: {
-      fr: "Qui fait ce site, et pourquoi il existe.", de: "Wer diese Website macht und warum es sie gibt.", es: "Quién hace este sitio y por qué existe.", ja: "このサイトを作っている人と、その理由。", zh: "谁在做这个网站，以及它为何存在。" } },
+      fr: "Qui fait ce site, et pourquoi il existe.", de: "Wer diese Website macht und warum es sie gibt.", es: "Quién hace este sitio y por qué existe.", ja: "このサイトを作っている人と、その理由。", zh: "谁在做这个网站，以及它为何存在。",
+      sv: "Vem som gör webbplatsen, och varför den finns." } },
     "glossary": { sub: {
-      fr: "Tous les termes utilisés sur UX Guidelines, en une référence alphabétique.", de: "Jeder Begriff auf UX Guidelines, in einer alphabetischen Referenz.", es: "Cada término usado en UX Guidelines, en una referencia alfabética.", ja: "UX Guidelinesで使われるすべての用語を、アルファベット順に。", zh: "UX Guidelines中使用的所有术语，按字母排序的完整参考。" } },
+      fr: "Tous les termes utilisés sur UX Guidelines, en une référence alphabétique.", de: "Jeder Begriff auf UX Guidelines, in einer alphabetischen Referenz.", es: "Cada término usado en UX Guidelines, en una referencia alfabética.", ja: "UX Guidelinesで使われるすべての用語を、アルファベット順に。", zh: "UX Guidelines中使用的所有术语，按字母排序的完整参考。",
+      sv: "Alla begrepp som används på UX Guidelines, samlade i ett alfabetiskt uppslagsverk." } },
     "people": { sub: {
-      fr: "Les chercheurs, designers et ingénieurs derrière chaque loi et principe de ce site.", de: "Die Forschenden, Designer und Ingenieure hinter jedem Gesetz und Prinzip auf dieser Website.", es: "Los investigadores, diseñadores e ingenieros detrás de cada ley y principio de este sitio.", ja: "このサイトのすべての法則と原則の背後にいる研究者、デザイナー、エンジニアたち。", zh: "本站每条定律与原则背后的研究者、设计师和工程师。" } },
+      fr: "Les chercheurs, designers et ingénieurs derrière chaque loi et principe de ce site.", de: "Die Forschenden, Designer und Ingenieure hinter jedem Gesetz und Prinzip auf dieser Website.", es: "Los investigadores, diseñadores e ingenieros detrás de cada ley y principio de este sitio.", ja: "このサイトのすべての法則と原則の背後にいる研究者、デザイナー、エンジニアたち。", zh: "本站每条定律与原则背后的研究者、设计师和工程师。",
+      sv: "Forskarna, designerna och ingenjörerna bakom varje lag och princip på den här webbplatsen." } },
     "release-log": { sub: {
       fr: "Chaque nouvelle page et chaque amélioration notable de UX Guidelines, des plus récentes aux plus anciennes.", de: "Jede neue Seite und jede nennenswerte Verbesserung an UX Guidelines, die neuesten zuerst.", es: "Cada página nueva y cada mejora destacada de UX Guidelines, de la más reciente a la más antigua.", ja: "UX Guidelinesの新しいページと主な改善を、新しい順に。", zh: "UX Guidelines 的每个新页面和重要改进，按时间倒序排列。" } },
     "sitemap": { sub: {
-      fr: "Toutes les pages de UX Guidelines, groupées par section.", de: "Jede Seite auf UX Guidelines, nach Abschnitten gruppiert.", es: "Cada página de UX Guidelines, agrupada por sección.", ja: "UX Guidelinesの全ページを、セクションごとに。", zh: "UX Guidelines的所有页面，按栏目分组。" } }
+      fr: "Toutes les pages de UX Guidelines, groupées par section.", de: "Jede Seite auf UX Guidelines, nach Abschnitten gruppiert.", es: "Cada página de UX Guidelines, agrupada por sección.", ja: "UX Guidelinesの全ページを、セクションごとに。", zh: "UX Guidelines的所有页面，按栏目分组。",
+      sv: "Alla sidor på UX Guidelines, grupperade efter avsnitt." } }
   };
 
-  const LANG_IDX = { fr: 0, de: 1, es: 2, ja: 3, zh: 4 };
+  const LANG_IDX = { fr: 0, de: 1, es: 2, ja: 3, zh: 4, sv: 5 };
   const lang = localStorage.getItem('ux-lang');
   if (!lang || !LANG_IDX.hasOwnProperty(lang)) return;
   const idx = LANG_IDX[lang];
@@ -876,7 +1101,7 @@
     // Whatever happens, let the text show again: the skeletons are a stand-in
     // for this fetch, not a state the page should be able to get stuck in.
     const done = () => document.documentElement.classList.remove('i18n-wait');
-    fetch('i18n/' + lang + '/' + page + '.json?v=49')
+    fetch('i18n/' + lang + '/' + page + '.json?v=50')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);

@@ -16,8 +16,8 @@ from urllib.parse import unquote
 from PIL import Image, ImageDraw, ImageFont
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['en', 'fr', 'de', 'es', 'ja', 'zh']
-LANG_IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4}
+LANGS = ['en', 'fr', 'de', 'es', 'ja', 'zh', 'sv']
+LANG_IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4, 'sv': 5}
 W, H = 1200, 630
 INK, GREY, ACCENT = (17, 17, 17), (107, 107, 107), (56, 189, 248)
 IMG_W = 420          # width of the portrait panel on the right

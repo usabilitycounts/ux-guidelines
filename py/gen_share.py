@@ -16,9 +16,9 @@ from slugs import build as build_slugs, local_file
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
-LANGS = ['fr', 'de', 'es', 'ja', 'zh']
-LANG_IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4}
-HREF = {'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh'}
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
+LANG_IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4, 'sv': 5}
+HREF = {'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh', 'sv': 'sv'}
 
 
 def strip(s):

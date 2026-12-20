@@ -17,12 +17,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from release_notes import HEADER, LABELS, NOTES  # noqa: E402
 
 GIT = next((g for g in ('/Applications/Xcode.app/Contents/Developer/usr/bin/git', '/usr/bin/git') if os.path.exists(g)), 'git')
-LANGS = ['fr', 'de', 'es', 'ja', 'zh']
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
 PAGE = 'release-log'
 MONTHS = {
     'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
     'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
     'de': ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+    'sv': ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'],
     'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
 }
 
@@ -31,14 +32,14 @@ def month_label(d, lang):
     if lang in ('ja', 'zh'):
         return f'{d.year}年{d.month}月'
     m = MONTHS[lang][d.month - 1]
-    return {'en': f'{m} {d.year}', 'fr': f'{m.capitalize()} {d.year}', 'de': f'{m} {d.year}', 'es': f'{m.capitalize()} de {d.year}'}[lang]
+    return {'en': f'{m} {d.year}', 'fr': f'{m.capitalize()} {d.year}', 'de': f'{m} {d.year}', 'es': f'{m.capitalize()} de {d.year}', 'sv': f'{m.capitalize()} {d.year}'}[lang]
 
 
 def day_label(d, lang):
     if lang in ('ja', 'zh'):
         return f'{d.month}月{d.day}日'
     m = MONTHS[lang][d.month - 1]
-    return {'en': f'{m} {d.day}', 'fr': f'{"1er" if d.day == 1 else d.day} {m}', 'de': f'{d.day}. {m}', 'es': f'{d.day} de {m}'}[lang]
+    return {'en': f'{m} {d.day}', 'fr': f'{"1er" if d.day == 1 else d.day} {m}', 'de': f'{d.day}. {m}', 'es': f'{d.day} de {m}', 'sv': f'{d.day} {m}'}[lang]
 
 
 def titles_table():

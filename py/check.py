@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract import TreeBuilder, matches  # mini-DOM with the site's selector engine
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['fr', 'de', 'es', 'ja', 'zh']
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
 SKIP = {'design-system.html', '404.html'}
 
 failures = []

@@ -1,0 +1,138 @@
+{
+ "header h1": [
+  "Shneidermans <em>åtta gyllene regler</em>"
+ ],
+ "header .tagline": [
+  "Åtta regler som har styrt gränssnittsdesign sedan 1987."
+ ],
+ "header .subtitle": [
+  "Ben Shneidermans åtta gyllene regler för gränssnittsdesign, ur Designing the User Interface, destillerar årtionden av HCI-forskning till regler som fortfarande styr varje skärm: konsekvens, genvägar, feedback, avslut, felhantering, ångra, kontroll och minnesbelastning."
+ ],
+ ".law-origin .body-text": [
+  "<a href=\"https://en.wikipedia.org/wiki/Ben_Shneiderman\" target=\"_blank\" rel=\"noopener\">Ben Shneiderman</a> är datavetare vid University of Maryland och en av grundgestalterna inom människa–datorinteraktion – han grundade universitetets HCI-labb 1983, och hans studenter och medarbetare formade fältets metoder.",
+  "De åtta gyllene reglerna publicerades i Designing the User Interface (1987), som nu finns i sin sjätte upplaga. Vid sidan av dem löper Shneidermans begrepp direkt manipulation och hans arbete med informationsvisualisering (”överblick först, zooma och filtrera, detaljer på begäran”) genom moderna gränssnitt."
+ ],
+ ".law-content .law-desc": [
+  "Åtta arbetsregler för interaktiva system: sträva efter konsekvens, sök universell användbarhet, ge informativ feedback, utforma dialoger som leder till ett avslut, förebygg fel, gör det lätt att ångra handlingar, låt användarna ha kontrollen och minska belastningen på korttidsminnet."
+ ],
+ ".law-meta .label": [
+  "Myntat av",
+  "Källa",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-ben-shneiderman\">Ben Shneiderman</a> (1987)",
+  "Designing the User Interface",
+  "Checklistan före start"
+ ],
+ ".card .tag": [
+  "Regel 1",
+  "Regel 2",
+  "Regel 3",
+  "Regel 4",
+  "Regel 5",
+  "Regel 6",
+  "Regel 7",
+  "Regel 8",
+  "I AI-eran",
+  "I AI-eran"
+ ],
+ ".card h3": [
+  "Sträva efter konsekvens",
+  "Sök universell användbarhet",
+  "Ge informativ feedback",
+  "Utforma dialoger som leder till ett avslut",
+  "Förebygg fel",
+  "Gör det lätt att ångra",
+  "Låt användarna ha kontrollen",
+  "Minska belastningen på korttidsminnet",
+  "Konsekvens kontra improvisation",
+  "Ångra för genererat arbete"
+ ],
+ ".card .desc": [
+  "Liknande situationer ska kräva liknande handlingar: samma terminologi, layouter och kommandosekvenser i hela produkten. Varje inkonsekvens är en liten skatt som användaren betalar vid varje besök.",
+  "Designa för hela bredden av användare: nybörjare behöver vägledning och förklaringar, experter behöver genvägar och snabbkommandon, och alla behöver ett gränssnitt som respekterar skillnader i förmåga, ålder, språk och teknik.",
+  "Varje handling får ett svar som står i proportion till dess vikt: en diskret tillståndsändring för ett klick, en tydlig bekräftelse för ett köp. Tystnad efter en handling är gränssnittets motsvarighet till att bli ignorerad.",
+  "Sekvenser av handlingar behöver en början, en mitt och ett slut. Bekräftelsesidan, läget ”skickat”, den avbockade checklistan – avslutet säger till användarna att de kan sluta hålla koll och gå vidare.",
+  "Det bästa felmeddelandet är det som aldrig visas: inaktivera ogiltiga alternativ, begränsa format redan vid inmatningen, bekräfta det destruktiva. När fel ändå uppstår, erbjud en enkel och konstruktiv väg tillbaka.",
+  "Ångra är tillståndet att utforska. När handlingar går att ångra minskar oron och användarna provar saker – produkten upptäcks i stället för att studeras. Ångra bör omfatta grupper av handlingar, inte bara den senaste.",
+  "Erfarna användare vill känna att gränssnittet svarar på deras initiativ – inte att de svarar på dess. Överraskningar, avbrott, påtvingade rundturer och oönskade ändringar nöter alla ner känslan av ägarskap.",
+  "Människor kan hålla en handfull enheter i huvudet åt gången. Håll information synlig mellan stegen, föredra igenkänning framför återkallning och be aldrig användarna komma ihåg något som gränssnittet just har berättat.",
+  "En modell kan formulera samma svar på tio sätt – charmigt i en chatt, frätande i ett gränssnitt. Begränsa genererat gränssnitt och genererad text till dina mönster och ditt ordförråd: modellen improviserar, designsystemet håller linjen.",
+  "När AI redigerar ditt dokument eller din kod blir regel sex avgörande: varje genererad ändring behöver en diff som går att granska och ett ångra i ett steg. Kontroll och ångra är det som gör det säkert att delegera."
+ ],
+ ".meta .label": [
+  "Samma handling",
+  "Omfattar",
+  "Inkonsekvens",
+  "Nybörjare",
+  "Experter",
+  "Alla",
+  "Liten handling",
+  "Stor handling",
+  "Tystnad",
+  "Ge flöden",
+  "Avslut",
+  "Saknat slut",
+  "Först",
+  "Sedan",
+  "Ton",
+  "Ångra",
+  "Omfång",
+  "Effekt",
+  "Initiativtagare",
+  "Undvik",
+  "Erosion",
+  "Bär med sammanhang",
+  "Föredra",
+  "Aldrig",
+  "Modellen",
+  "Designsystemet",
+  "Varje AI-ändring",
+  "Gör"
+ ],
+ ".meta .value": [
+  "Samma utseende, samma plats",
+  "Ord · layout · ordning",
+  "En återkommande skatt",
+  "Vägledning",
+  "Snabbkommandon",
+  "Tillgänglighet",
+  "Diskret svar",
+  "Tydlig bekräftelse",
+  "Uppfattas som trasigt",
+  "Ett synligt slut",
+  "Frigör uppmärksamhet",
+  "Kvardröjande tvivel",
+  "Gör fel omöjliga",
+  "Gör det lätt att rätta till",
+  "Konstruktiv, specifik",
+  "Tillstånd att utforska",
+  "Handlingar och grupper",
+  "Oron minskar",
+  "Användaren",
+  "Avbrott · överraskningar",
+  "Oönskad ändring",
+  "Mellan stegen",
+  "Igenkänning framför återkallning",
+  "Be användare minnas igen",
+  "Improviserar",
+  "Håller linjen",
+  "Diff och ångra",
+  "Delegeringen säker"
+ ],
+ ".ai-divider h3": [
+  "De gyllene reglerna i AI-eran"
+ ],
+ ".ai-divider p": [
+  "Probabilistiska gränssnitt tänjer på varje regel – konsekvens, ångra och kontroll betyder något nytt när systemet improviserar."
+ ],
+ ".apply-list li": [
+  "En release ska snart ut och ingen har kontrollerat de nya skärmarna mot en gemensam gränssnittsstandard.",
+  "Supportärendena samlas hela tiden kring en destruktiv handling som användarna inte kan ångra när de väl har bekräftat den.",
+  "Två team har släppt samma handling med olika etiketter, placeringar och bekräftelsebeteenden i en och samma produkt.",
+  "Använd de åtta reglerna som en checklista före start i designgranskningen, och markera varje skärm som godkänd eller underkänd.",
+  "Para ihop varje destruktiv handling med förebyggande först, genom att inaktivera ogiltiga alternativ, och sedan ett ångra i ett steg för resten.",
+  "Ange svaret på varje handling i specifikationen: en diskret tillståndsändring för klick, en tydlig bekräftelse för köp."
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "Principen om <em>minsta behörighet</em>"
+ ],
+ "header .tagline": [
+  "Ge bara <em>det uppgiften kräver</em>."
+ ],
+ "header .subtitle": [
+  "Varje person, program och AI-agent ska bara få den åtkomst uppgiften kräver, och bara så länge den behövs. Mindre åtkomst betyder mindre skada när något går fel, och färre skrämmande val för dem som ombeds bevilja den."
+ ],
+ ".law-origin .body-text": [
+  "<a href=\"people.html#p-jerome-saltzer\">Jerome Saltzer</a> formulerade principen 1974: varje program och varje privilegierad användare i ett system ska arbeta med minsta möjliga behörighet för att utföra uppgiften. 1975 gjorde han och <a href=\"people.html#p-michael-schroeder\">Michael Schroeder</a> den till en av designprinciperna för att skydda information i datorsystem, med stöd i arbeten som <a href=\"people.html#p-roger-needham\">Roger Needham</a>s diskussion från 1972 om att tilldela behörigheter dynamiskt.",
+  "Tidiga Unix omsatte den i praktiken: inloggningsprogrammet startade med superanvändarrättigheter och släppte dem i samma stund som de inte längre behövdes. Samma idé går i dag igen i användarkonton, appbehörigheter, OAuth-scopes och de verktyg som AI-agenter får."
+ ],
+ ".law-content .law-desc": [
+  "Principen om minsta behörighet säger att varje användare, process eller program bara ska kunna komma åt den information och de resurser som behövs för dess legitima syfte. För design betyder det att be om mindre, be i det ögonblick det spelar roll och göra vanlig, begränsad åtkomst till standard."
+ ],
+ ".law-meta .label": [
+  "Ursprung",
+  "Även kallad",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-jerome-saltzer\">Saltzer</a> (1974) · <a href=\"people.html#p-jerome-saltzer\">Saltzer</a> och <a href=\"people.html#p-michael-schroeder\">Schroeder</a> (1975)",
+  "Principen om minsta auktoritet",
+  "Be bara om det uppgiften kräver"
+ ],
+ ".apply-list li": [
+  "Du designar behörighetsförfrågningar, inloggningsscopes eller delningsinställningar.",
+  "Du definierar roller och åtkomstnivåer för team, administratörer och gäster.",
+  "Du ger en AI-agent verktyg, data eller möjlighet att agera för någons räkning.",
+  "Be om åtkomst när en funktion behöver den, förklara varför och fortsätt fungera när folk säger nej.",
+  "Gör vanlig, begränsad åtkomst till standard och höj behörigheten bara för den aktuella uppgiften.",
+  "Se över åtkomsten med tiden och dra in det som inte längre används."
+ ],
+ ".card .tag": [
+  "Klassikern",
+  "Timing",
+  "Behörigheter",
+  "Scopes",
+  "Konton",
+  "Dialoger",
+  "Roller",
+  "Gränser",
+  "✦ AI-eran",
+  "✦ AI-eran"
+ ],
+ ".card h3": [
+  "Bara det uppgiften kräver",
+  "Släpp den när du är klar",
+  "Fråga när det behövs",
+  "Begär scopes stegvis",
+  "Gör vanlig åtkomst till standard",
+  "Behörighetsdialoger nöts ut",
+  "Utforma roller kring uppgifter",
+  "Det verkliga minimumet är svårt att hitta",
+  "Ge agenter avgränsade verktyg",
+  "Bekräfta det oåterkalleliga"
+ ],
+ ".card .desc": [
+  "Saltzers regel är enkel: varje program och varje privilegierad användare ska arbeta med minsta möjliga behörighet för att slutföra uppgiften. Ett backupkonto kan köra säkerhetskopior; det behöver inte kunna installera programvara.",
+  "Inloggningsprogrammet i tidiga Unix startade med superanvändarrättigheter och släppte dem så snart de inte längre behövdes. Ge utökad åtkomst i sista möjliga stund och ta tillbaka den direkt efteråt.",
+  "En studie från 2012 visade att bara 17 % av Android-användarna uppmärksammade behörigheterna vid installationen, och bara 3 % kunde svara rätt på alla förståelsefrågor. Be om åtkomst i sitt sammanhang, när en funktion behöver den, och säg varför.",
+  "Logga in med grundläggande åtkomst först och be om mer först när någon når en funktion som behöver det. Stegvis auktorisering håller den första förfrågan liten och lätt att säga ja till.",
+  "I en studie från 2010 av Windowsanvändare arbetade alla 45 deltagare i administratörskonton, och 91 % kände inte till fördelarna med konton med låg behörighet. Gör begränsade konton till standard och utökad behörighet enkel, så att folk inte trycks till att köra som admin.",
+  "Samma studie visade att 69 % av deltagarna inte hanterade Windows behörighetsdialoger korrekt. När dialogerna dyker upp hela tiden godkänner folk dem av vana, så håll dem sällsynta och knutna till handlingar som tydligt får konsekvenser.",
+  "Att ge någon läs- och skrivåtkomst när läsåtkomst räcker bryter mot minsta behörighet. Bygg roller som läsare, redaktör och admin kring verkliga uppgifter, och ge nya medlemmar den mest begränsade roll som fungerar som standard.",
+  "Att förutsäga exakt vilken åtkomst ett program eller en person kommer att behöva är opraktiskt, så den åtkomst som faktiskt ges överstiger oftast det verkliga minimumet. Ta bort det som tydligt är onödigt, och se sedan över och dra in med tiden.",
+  "OWASP listar överdriven handlingsfrihet (excessive agency), alltså för mycket funktionalitet, behörighet eller autonomi, som en topprisk för LLM-applikationer. Ge en agent bara de verktyg och den data uppgiften kräver, med de snävaste behörigheter som fungerar.",
+  "Låt agenter agera på egen hand inom snäva ramar, och pausa för en människa före allt som får konsekvenser eller är svårt att ångra, som betalningar, raderingar eller meddelanden som skickas för någons räkning."
+ ],
+ ".meta .label": [
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Skifte",
+  "Använd när",
+  "Se upp för",
+  "Skifte",
+  "Använd när",
+  "Se upp för"
+ ],
+ ".meta .value": [
+  "Att förklara idén",
+  "Du avgör vilken åtkomst som ska ges",
+  "Åtkomsten är redan minimal",
+  "Adminåtgärder och sudo-liknande flöden",
+  "En uppgift kräver tillfällig behörighet",
+  "Åtkomsten måste bestå för rollen",
+  "Behörigheter i mobil och dator",
+  "En funktion behöver kamera, plats eller kontakter",
+  "Att samla alla förfrågningar vid installationen",
+  "OAuth och inloggning via tredje part",
+  "Funktioner behöver olika data",
+  "Att begära alla scopes direkt",
+  "Kontoinställning och teaminbjudningar",
+  "Nya användare väljer åtkomstnivå",
+  "Alla blir admin som standard",
+  "Bekräftelse- och behörighetsdialoger",
+  "Dialogerna visas ofta",
+  "Dialoger för rutinmässiga handlingar som går att ångra",
+  "Behörigheter för team och arbetsytor",
+  "Roller håller på att definieras",
+  "En roll passar alla",
+  "Åtkomstgranskningar och revisioner",
+  "Behörigheter samlas på hög",
+  "Att anta att åtkomsten blev rätt en gång för alla",
+  "Full åtkomst → uppgiftsavgränsade verktyg",
+  "Agenter kopplas till konton och API:er",
+  "Agenter som ärver alla användarens rättigheter",
+  "Agera fritt → bekräfta det som spelar roll",
+  "Agentens autonomi utformas",
+  "Godkännandedialoger för varje steg"
+ ],
+ ".ai-divider h3": [
+  "Principen om minsta behörighet i AI-eran"
+ ],
+ ".ai-divider p": [
+  "AI-agenter läser data, anropar verktyg och agerar för människor. Varje verktyg och behörighet de har är något som ett misstag eller en skadlig prompt kan utnyttja."
+ ]
+}

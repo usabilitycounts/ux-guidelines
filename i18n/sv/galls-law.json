@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "Galls <em>lag</em>"
+ ],
+ "header .tagline": [
+  "Komplexa system som fungerar har <em>vuxit fram</em> ur enkla system som fungerade."
+ ],
+ "header .subtitle": [
+  "John Galls iakttagelse från 1975, i <em>Systemantics</em>: du kan inte designa ett komplext system från grunden och få det att fungera. De komplexa systemen härstammar från enkla som levererades och användes. Hoppa över den enkla föregångaren så får efterföljaren aldrig liv."
+ ],
+ ".law-origin .body-text": [
+  "<a href=\"https://en.wikipedia.org/wiki/John_Gall_(author)\" target=\"_blank\" rel=\"noopener\">John Gall</a> var en amerikansk barnläkare och systemteoretiker. Hans bok Systemantics från 1975 samlade spydiga iakttagelser om varför system misslyckas; dess mest kända passage – komplexa system som fungerar växer fram ur enkla system som fungerade – blev Galls lag.",
+  "Gall arbetade som barnläkare i Ann Arbor i Michigan i årtionden och skrev spydig systemteori vid sidan av. Systemantics kom ut i tre upplagor, den tredje med den nya titeln The Systems Bible; dess axiom – som att ”ett komplext system som designats från grunden fungerar aldrig” – citeras betydligt oftare inom mjukvaruutveckling än inom medicin."
+ ],
+ ".law-content .law-desc": [
+  "Stora system odlas, de designas inte. Börja med det minsta som fungerar hela vägen, leverera det, lär av det och låt det sedan växa. Den storslagna designen byggd från grunden – den som aldrig föregicks av någon levererad enkel version – överlever sällan mötet med verkligheten."
+ ],
+ ".law-meta .label": [
+  "Myntat av",
+  "Källa",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-john-gall\">John Gall</a> (1975)",
+  "Systemantics",
+  "Leverera den enkla versionen först"
+ ],
+ ".card .tag": [
+  "Börja smått",
+  "Antimönster",
+  "Exempel",
+  "Metodik",
+  "Design",
+  "Fällan",
+  "Motexempel",
+  "Vardag",
+  "✦ AI-eran",
+  "✦ AI-eran"
+ ],
+ ".card h3": [
+  "Leverera det gående skelettet",
+  "Den stora omskrivningen",
+  "Webben växte · den designades inte",
+  "Går hand i hand med MVP",
+  "Designsystem växer också",
+  "”Det fungerade i liten skala”",
+  "När design i förväg vinner",
+  "Stå emot den storslagna planen",
+  "AI genererar utan föregångare",
+  "Iterera snabbare, iterera likadant"
+ ],
+ ".card .desc": [
+  "Den första versionen ska göra minsta möjliga sak hela vägen. Logga in, publicera en sak, se den. Det gående skelettet bevisar att vägen finns; musklerna byggs ovanpå en ryggrad som fungerar.",
+  "Det klassiska brottet mot Galls lag. Två år på en ersättare byggd ”från grunden”, ingen fungerande version i sikte och en deadline som hela tiden glider. När den väl levereras har kraven ändrats och de som kunde dem har slutat. Systemet hittar aldrig versionen där det faktiskt fungerade.",
+  "HTTP började som ett protokoll för att hämta sidor. Dagens webb – appar, video, betalningar, AI – är samma protokoll med trettio år av lager påsvetsade. Varje fungerande komplext system ser ut så: TCP, Linux, iPhones operativsystem, Notion, din egen kodbas. Inget av dem byggdes rätt; de byggdes först.",
+  "Lean, Agile, <a href=\"people.html#p-eric-ries\">Eric Ries</a> – allt är Gall med andra ord. Leverera det minsta som bevisar idén, lär av verkliga användare, iterera. MVP är inget marknadsföringsbegrepp; det är det enda sätt som de flesta fungerande komplexa system kommer till på.",
+  "Material, HIG, ditt eget designsystem – inget av dem specificerades uppifrån. De började som en knapp, en typografisk skala, en färg. De växte för att den enkla versionen användes. Metoden ”vi designar hela systemet först” har lämnat efter sig en kyrkogård av oanvända tokens och döda komponenter.",
+  "Galls andra varning: ett system som fungerade i liten skala fungerar inte nödvändigtvis i större – och du upptäcker bristerna först när du växer in i dem. Extrapolera inte; observera. Den enkla versionen bevisar att <em>just det här</em> fallet fungerade, inte alla framtida fall.",
+  "Gall gäller inte överallt. Broar, flygplan, betalsystem, kirurgrobotar – allt där iteration i produktion är katastrofal – kräver formella specifikationer i förväg. Regeln gäller där iteration är billig och går att reparera, vilket är det mesta av all mjukvara, för det mesta.",
+  "När en kollega föreslår den perfekta arkitekturen tre kvartal fram är Galls svar: vad är den minsta versionen av detta vi kan leverera nästa sprint? Tvinga fram den fungerande föregångaren. Den storslagna planen klarar den frågan; om den inte gör det var den inte storslagen, bara stor.",
+  "”Bygg en hel app åt mig” ger något som ser ut som ett system. Men det saknar föregångare – ingen enkel version som någon kört på riktigt, inga ärr från verklig användning. Koden kanske kompilerar, men designen har inte förtjänat rätten att vara komplex. Använd AI för att snabbt leverera något enkelt, inte något komplext och otestat.",
+  "Fördelen är verklig. AI kortar cykeln mellan ”fungerande version 1” och ”fungerande version 2” – kod, text och design genereras snabbare. Galls lag är inte upphävd; den är accelererad. Du behöver fortfarande en fungerande föregångare i varje steg. Du får bara göra många fler av dem."
+ ],
+ ".meta .label": [
+  "Test",
+  "Hoppa över",
+  "Sedan",
+  "Mönster",
+  "Misslyckas när",
+  "Kostar",
+  "Exempel",
+  "Gemensamt",
+  "Läs det som",
+  "Ekar",
+  "Regel",
+  "Bonus",
+  "Bygg först",
+  "Sedan",
+  "Undvik",
+  "Sanning",
+  "Gör inte",
+  "Gör",
+  "Iterera",
+  "Specificera",
+  "Det mesta av mjukvaran",
+  "Fråga",
+  "Fråga",
+  "Sedan",
+  "Risk",
+  "Använd AI för",
+  "Inte för",
+  "Snabbare",
+  "Regeln oförändrad",
+  "Se upp för"
+ ],
+ ".meta .value": [
+  "Fungerar det hela vägen?",
+  "Finish · skala · kantfall",
+  "Väx från fungerande kod",
+  "Designat i förväg · i sin helhet",
+  "Verkligheten skiljer sig från specen",
+  "Tid · förtroende · människor",
+  "Webben · Linux · iOS",
+  "Levererades tidigt · växte under belastning",
+  "En designbegränsning",
+  "MVP · Lean · Agile",
+  "Ha alltid en levererbar version",
+  "Du kan byta riktning från varje ring",
+  "Knappen som levereras",
+  "Mönstret du sett två gånger",
+  "Tokens för skärmar som inte finns",
+  "Varje skala avslöjar nya brister",
+  "Extrapolera · förbereda",
+  "Bygga · observera · växa",
+  "När misstag är billiga",
+  "När misstag dödar",
+  "Är av det första slaget",
+  "”Minsta levererbara?”",
+  "”Fungerade föregångaren?”",
+  "Bygg",
+  "Komplexitet utan lärande",
+  "Snabbare enkel v1",
+  "Att hoppa över utvecklingen",
+  "Fler iterationer per vecka",
+  "Varje ring måste fungera",
+  "Att hoppa över en fungerande ring"
+ ],
+ ".ai-divider h3": [
+  "Galls lag i AI-eran"
+ ],
+ ".ai-divider p": [
+  "Med AI kan du generera ett ”komplett” system på en dag – och sedan leverera något som saknar en fungerande föregångare att växa från."
+ ],
+ ".apply-list li": [
+  "Ett team föreslår en tvåårig omskrivning av faktureringssystemet utan att någon fungerande version levereras före slutet.",
+  "Du avgränsar ett designsystem och någon vill ha full täckning av tokens för skärmar som ingen har byggt än.",
+  "En funktion som fungerade för 50 pilotkonton ska rullas ut till alla kunder på en gång.",
+  "Leverera ett gående skelett som gör en sak hela vägen, och hoppa över finish, skala och kantfall tills det fungerar.",
+  "Fråga vad den minsta levererbara versionen nästa sprint är så fort en storslagen plan dyker upp i granskningen.",
+  "Bygg bara den komponent du har sett behövas två gånger, och låt mönsterbiblioteket växa ur levererade skärmar."
+ ]
+}

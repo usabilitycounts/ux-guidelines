@@ -43,7 +43,7 @@ function slug_map($root) {
 }
 
 // Language prefix: /fr, /fr/, /fr/<slug>.html, /fr/<slug>, /fr/<asset>
-if (preg_match('#^/(fr|de|es|ja|zh)(?:/(.*))?$#', $uri, $m)) {
+if (preg_match('#^/(fr|de|sv|es|ja|zh)(?:/(.*))?$#', $uri, $m)) {
   $lang = $m[1];
   $rest = isset($m[2]) ? $m[2] : '';
   if ($rest === '' || $rest === 'index') $rest = 'index.html';

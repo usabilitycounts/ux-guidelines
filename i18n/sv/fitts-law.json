@@ -1,0 +1,154 @@
+{
+ "header h1": [
+  "Fitts lag"
+ ],
+ "header .tagline": [
+  "Ju större och närmare målet är, desto <em>snabbare</em> träffar du."
+ ],
+ "header .subtitle": [
+  "Tiden det tar att träffa ett mål beror på dess storlek och avstånd. Fitts lag styr varje knapp, länk och tryckyta – och förklarar varför kanter och hörn känns så snabba."
+ ],
+ ".law-origin .body-text": [
+  "<a href=\"https://en.wikipedia.org/wiki/Paul_Fitts\" target=\"_blank\" rel=\"noopener\">Paul Fitts</a> var en amerikansk experimentalpsykolog och en pionjär inom human factors i det amerikanska flygvapnet. Hans artikel från 1954 beskrev snabba, riktade rörelser som en avvägning mellan avstånd och målets storlek – grunden för all forskning om pekdon.",
+  "Efter andra världskriget ledde Fitts flygvapnets psykologiavdelning vid Wright Field, där han studerade varför utbildade piloter kraschade väldesignade plan – och lade på vägen grunden för human factors inom flyget. Hans svårighetsindex är fortfarande standardmodellen för att utvärdera pekdon, från möss till pekskärmar."
+ ],
+ ".law-content .law-desc": [
+  "Tiden det tar att peka på ett mål ökar med avståndet och minskar med målets storlek – logaritmiskt. Dubbla avståndet så ökar tiden med en konstant. Dubbla bredden så minskar tiden med samma konstant."
+ ],
+ ".law-meta .label": [
+  "Myntat av",
+  "Källa",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-paul-fitts\">Paul Fitts</a> (1954)",
+  "Journal of Experimental Psychology",
+  "Gör målen stora och nära"
+ ],
+ ".card .tag": [
+  "Storlek (W)",
+  "Avstånd (D)",
+  "Avvägning",
+  "Kantmål",
+  "Hörn",
+  "Radiell",
+  "Utfyllnad",
+  "Pekskärm",
+  "Styrning",
+  "✦ AI-eran",
+  "✦ AI-eran"
+ ],
+ ".card h3": [
+  "Större är snabbare",
+  "Närmare är snabbare",
+  "Värsta fallet",
+  "Kanter är oändliga",
+  "Hörn är magiska",
+  "Radiella menyer och tårtmenyer",
+  "Hovringsbuffertar",
+  "Tryckytor på mobilen",
+  "Tunneleffekten",
+  "Samtalsgränssnitt tar bort målet",
+  "AI förutser nästa klick"
+ ],
+ ".card .desc": [
+  "Öka W så sjunker pektiden – snabbt. De största och mest använda kontrollerna ska vara de största. Den primära knappen är ingen utsmyckning – storlek är funktion.",
+  "Avståndet ökar pektiden logaritmiskt – vilket betyder att det har ett verkligt pris att röra sig över skärmen. Placera nästa handling nära den förra. Tvinga inte användaren att resa.",
+  "Litet OCH långt bort är den långsammaste kombinationen som finns. De flesta felklick sker här – en pytteliten ”stäng”-ikon i motsatt hörn av skärmen från där blicken och pekaren redan är.",
+  "Pekaren kan inte röra sig förbi skärmens kant, så ett mål som ligger mot kanten har i praktiken oändlig bredd längs den axeln. Macs menyrad är snabbare än varje rullgardinsmeny i Windows av exakt den anledningen.",
+  "Ett hörn är oändligt i två dimensioner. Pekaren tvärstannar längs båda axlarna oavsett hur mycket du överskjuter. Startmenyer, stängknappar och Hot Corners i macOS utnyttjar detta – det snabbaste klicket som är möjligt på skärmen.",
+  "En cirkulär meny placerar alla alternativ på samma avstånd från pekaren – och sektorns vinkelbredd blir den effektiva målstorleken. Vana användare kan bygga muskelminne för riktningen, inte destinationen.",
+  "En liten ikon kan ha en mycket större osynlig träffyta. Om du utökar den klickbara ytan med utfyllnad blir det visuella elementet prydligt och själva målet generöst – en gratis uppgradering enligt Fitts lag.",
+  "På pekskärmar är ”pekaren” en fingertopp – ungefär 9–10 mm bred. Apple rekommenderar minst 44 pt, Material 48 dp. Under det ökar feltrycken kraftigt, och det snabbaste gränssnittet blir det mest frustrerande.",
+  "Att föra pekaren genom en smal korridor (kaskadundermenyer, nästlade snabbmenyer) är betydligt långsammare än att träffa ett öppet mål – styrningslagen utvidgar Fitts lag till banor. Glider du ur tunneln får användaren börja om.",
+  "När du skriver eller säger en begäran finns det ingen knapp att sikta på. Avstånd och storlek slutar spela roll – ”målet” blir språk, inte ett område av pixlar.",
+  "Prediktiva gränssnitt lyfter fram den troliga nästa handlingen som ett stort, närliggande förslag. Det är Fitts lag automatiserad – målet reser till pekaren i stället för tvärtom."
+ ],
+ ".meta .label": [
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Bäst för",
+  "Använd när",
+  "Se upp för",
+  "Skifte",
+  "Använd när",
+  "Se upp för",
+  "Skifte",
+  "Använd när",
+  "Se upp för"
+ ],
+ ".meta .value": [
+  "Primära knappar · Vanliga handlingar",
+  "Handlingen är viktig eller upprepas",
+  "Lika storlek = signal om lika prioritet",
+  "Kontextuella handlingar · Redigering på plats",
+  "Nästa klick ska kännas lätt",
+  "Att tvinga pekaren över hela skärmen",
+  "Granskningschecklistor",
+  "Hitta friktion i flöden",
+  "Små destruktiva knappar långt bort",
+  "Fasta verktygsfält · Flikar",
+  "Heta zoner för avancerade användare",
+  "Gäller inte webbläsarflikar (fönsterramen ovanför)",
+  "Globala handlingar · Avsluta · Start",
+  "Handlingen gäller hela systemet",
+  "Försvinner i lägen utan helskärm",
+  "Snabbmenyer · Spel",
+  "Litet, fast antal val",
+  "Fler än 8 sektorer = oläsligt",
+  "Ikonknappar · Verktygsfält",
+  "Det visuella måste vara kompakt",
+  "Träffytor som överlappar grannarna",
+  "Alla pekgränssnitt",
+  "Utformning av primärt mobilgränssnitt",
+  "Närliggande mål inom 8 pt = feltryck",
+  "Antimönster vid granskning",
+  "Hitta djupa menykaskader",
+  "Glider du ur tunneln får användaren börja om",
+  "Peka → beskriv",
+  "Avsikten är lätt att säga",
+  "Upptäckbarheten för funktioner",
+  "Sikta → förutse",
+  "Nästa handling är förutsägbar",
+  "Fel gissning ger mer friktion"
+ ],
+ ".ai-divider h3": [
+  "Fitts lag i AI-eran"
+ ],
+ ".ai-divider p": [
+  "Samtalsbaserade och prediktiva gränssnitt ändrar geometrin – ibland finns det inget mål att peka på, ibland kommer målet till dig."
+ ],
+ ".apply-list li": [
+  "En mobilversion ska släppas med en ikonknapp på 32 px som testarna hela tiden missar på första trycket.",
+  "Du ska placera en destruktiv raderingskontroll, och den nuvarande skissen lägger den pytteliten i det bortre hörnet.",
+  "Ett verktygsfält för avancerade användare ska göras om, och teamet måste avgöra vad som förtjänar en skärmkant eller ett hörn.",
+  "Gör primära tryckytor minst 44 px stora och lämna minst 8 pt fri yta mellan närliggande kontroller.",
+  "Utöka träffytan för små ikonknappar med osynlig utfyllnad så att det visuella förblir kompakt men inte målet.",
+  "Flytta den troliga nästa handlingen bredvid den som just utfördes i stället för att skicka pekaren över skärmen."
+ ],
+ ".law-formula-note": [
+  "rörelsetiden ökar med avståndet (D) och minskar med målets bredd (W)."
+ ]
+}

@@ -2,7 +2,7 @@
 <html lang="en" data-page="admin">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|es|ja|zh)$/.test(l)&&!/^\/(fr|de|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=89','script');pl('i18n/'+eff+'/admin.json?v=49','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=90','script');pl('i18n/'+eff+'/admin.json?v=50','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -51,7 +51,7 @@
   .rm-content > .rm-group h2 { margin-top: 0; }
   @media (max-width: 980px) { .rm-layout { grid-template-columns: minmax(0, 1fr); } }
 </style>
-<script defer src="tokens.js?v=151"></script>
+<script defer src="tokens.js?v=152"></script>
 </head>
 <body>
 
@@ -228,7 +228,7 @@
 </nav>
 <div class="rm-content">
 <div class="rm-intro">
-  <p>Add one or more new guideline pages (a law, effect, principle, bias, or theory) to UX Guidelines, from research to a committed, checked page in all six languages. Use whenever the user asks to add, create, or write new pages for ux-guidelines.com, for example "add Trust Calibration, Algorithm Aversion".</p>
+  <p>Add one or more new guideline pages (a law, effect, principle, bias, or theory) to UX Guidelines, from research to a committed, checked page in all seven languages. Use whenever the user asks to add, create, or write new pages for ux-guidelines.com, for example "add Trust Calibration, Algorithm Aversion".</p>
   <div class="ad-run"><code>/add-guideline-page Trust Calibration, Algorithm Aversion</code><span>Or ask in plain words: “add Trust Calibration.”</span></div>
   <p>Run this from <code>/Users/patrickneeman/Claude/UX Guidelines</code>. Use the Xcode Python and git (<code>/Applications/Xcode.app/Contents/Developer/usr/bin/python3</code> and <code>.../git</code>) if the system stubs refuse to run. The local server is the preview named "UX Guidelines" on port 4178.</p>
   <p>Work in batches: research and write every page in the request together, wire them in with one script, translate them in parallel, then check and commit once. Deploy only when the user asks.</p>
@@ -238,7 +238,7 @@
   <h2 class="cat-label">Start here</h2>
   <p>The decisions that keep a page from duplicating or contradicting the rest of the site.</p>
   <ul class="ad-list">
-    <li><strong>Know what a page is.</strong> One idea, explained for product managers and designers: where it came from, what it says, when and how to use it, eight applied cards with illustrations, two AI cards, and sources. Every page exists in English, French, German, Spanish, Japanese, and Chinese.</li>
+    <li><strong>Know what a page is.</strong> One idea, explained for product managers and designers: where it came from, what it says, when and how to use it, eight applied cards with illustrations, two AI cards, and sources. Every page exists in English, French, German, Swedish, Spanish, Japanese, and Chinese.</li>
     <li><strong>Check it is new.</strong> Search the site, the Site Map, and the menus. If the idea is already a card on another page, or a close synonym of a page, tell the user and suggest extending that page instead.</li>
     <li><strong>Start from the examples.</strong> <code>examples/</code> in this skill holds the scripts from a real batch (Trust Calibration through Variable Rewards): <code>content.py</code> with the full content of seven pages, <code>build.py</code> that writes and wires them in, and <code>merge.py</code> that merges the translations. Copy them to the scratchpad, replace the content and the per-page tables, and rerun. Both scripts skip work already done, so they are safe to run again after a fix.</li>
   </ul>
@@ -309,12 +309,12 @@
 
 <section class="rm-group" id="translate-it">
   <h2 class="cat-label">Translate it</h2>
-  <p>French, German, Spanish, Japanese, Chinese. A missing or misaligned translation silently falls back to English.</p>
+  <p>French, German, Swedish, Spanish, Japanese, Chinese. A missing or misaligned translation silently falls back to English.</p>
   <ul class="ad-list">
     <li><strong>Snapshot, then extract.</strong> Copy <code>i18n/src/</code> to the scratchpad as <code>src_old</code>, then run <code>py/extract.py</code>. It writes <code>i18n/src/&lt;slug&gt;.json</code> and rewrites the other source files; restore any that are JSON-equal to git HEAD, and restore <code>microsoft-ai-guidelines.json</code> and <code>power-law-of-practice.json</code> with git checkout (their committed versions are intentionally different).</li>
     <li><strong>Write an extras file.</strong> <code>tr/extras_en.json</code> in the scratchpad: the new titles, home tags, glossary terms and definitions, and People bios, keyed by slug or person id.</li>
     <li><strong>Translate in parallel.</strong> Start one subagent per language. Tell each to write <code>i18n/&lt;lang&gt;/&lt;slug&gt;.json</code> for every new page with exactly the source's keys, order, array lengths, HTML tags, and links, changing only the words; to translate <code>extras_en.json</code> into <code>tr/extras_&lt;lang&gt;.json</code>; to reuse the labels and terms the existing pages in that language use (read two or three of them first); to keep local number formats; to use no ampersands; and to verify all of that with a script before reporting.</li>
-    <li><strong>Merge.</strong> Run <code>merge.py</code> when all five are in. It adds each title to <code>TITLES</code> and each tagline and subtitle to the header table in <code>i18n.js</code>, updates the page count in every language, and inserts the new entries into the index, glossary, people, sitemap, and by-year overlays at the same positions as in English. If it fails partway, restore those overlays with <code>git checkout -- i18n/&lt;lang&gt;/{index,glossary,people,sitemap,by-year}.json</code> and rerun.</li>
+    <li><strong>Merge.</strong> Run <code>merge.py</code> when all six are in. It adds each title to <code>TITLES</code> and each tagline and subtitle to the header table in <code>i18n.js</code>, updates the page count in every language, and inserts the new entries into the index, glossary, people, sitemap, and by-year overlays at the same positions as in English. If it fails partway, restore those overlays with <code>git checkout -- i18n/&lt;lang&gt;/{index,glossary,people,sitemap,by-year}.json</code> and rerun.</li>
   </ul>
 </section>
 
@@ -326,7 +326,7 @@
     <li><strong>Preflight.</strong> <code>python3 py/check.py</code> must print "Preflight clean". Fix the cause of any failure; there is no skip flag.</li>
     <li><strong>Every language.</strong> <code>python3 py/check_live.py --base http://localhost:4178</code> must report every page found in every language.</li>
     <li><strong>Read the pages.</strong> Open each new page in the browser, in English and at least one other language, and look at every illustration.</li>
-    <li><strong>Release notes.</strong> New pages appear on the Release Log by themselves, dated by the commit that added them. Add to <code>py/release_notes.py</code> only for improvements to the site itself, in all six languages.</li>
+    <li><strong>Release notes.</strong> New pages appear on the Release Log by themselves, dated by the commit that added them. Add to <code>py/release_notes.py</code> only for improvements to the site itself, in all seven languages.</li>
   </ul>
 </section>
 

@@ -3,7 +3,7 @@
 
 One <url> entry per language variant of every public page (49 pages x 6
 languages), each carrying the page's full reciprocal hreflang cluster.
-Language URLs use the /fr|de|es|ja|zh/ path prefixes served by .htaccess;
+Language URLs use the /fr|de|sv|es|ja|zh/ path prefixes served by .htaccess;
 English and x-default are the bare URLs. Chinese is declared zh-Hans.
 """
 import datetime
@@ -16,9 +16,9 @@ from slugs import build as build_slugs, local_file
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
-CODES = [('en', ''), ('es', 'es/'), ('de', 'de/'), ('fr', 'fr/'),
+CODES = [('en', ''), ('es', 'es/'), ('de', 'de/'), ('sv', 'sv/'), ('fr', 'fr/'),
          ('zh-Hans', 'zh/'), ('ja', 'ja/')]
-LANG_OF = {'en': None, 'es': 'es', 'de': 'de', 'fr': 'fr', 'zh-Hans': 'zh', 'ja': 'ja'}
+LANG_OF = {'en': None, 'es': 'es', 'de': 'de', 'sv': 'sv', 'fr': 'fr', 'zh-Hans': 'zh', 'ja': 'ja'}
 SKIP = {'design-system.html', 'roadmap.html', 'admin.html', '404.html'}
 
 

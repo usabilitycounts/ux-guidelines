@@ -1,0 +1,142 @@
+{
+ "header h1": [
+  "<em>Radlängd</em>"
+ ],
+ "header .tagline": [
+  "Inte för lång, <em>inte för kort</em>."
+ ],
+ "header .subtitle": [
+  "Bredden på en textrad avgör hur lätt ögat hittar nästa rad. För långa rader tappar läsaren på vägen tillbaka, och för korta rader bryter rytmen. För brödtext är 45 till 75 tecken det bekväma intervallet."
+ ],
+ ".law-origin .body-text": [
+  "Tryckare kom fram till bekväma radlängder långt innan någon testade dem; i böcker har raderna traditionellt varit ungefär 30 gånger typsnittets storlek. År 1929 mätte <a href=\"people.html#p-miles-tinker\">Miles Tinker</a> och Donald Paterson läshastigheten vid olika radlängder och fann att måttliga rader, ungefär 59 till 97 millimeter vid 10 punkters text, lästes bäst.",
+  "<a href=\"people.html#p-robert-bringhurst\">Robert Bringhurst</a>s The Elements of Typographic Style (1992) gav designer regeln de fortfarande citerar: 45 till 75 tecken per rad för en enda textspalt, där 66 allmänt anses vara idealet. Senare forskning om skärmläsning, bland annat Mary Dyson och Mark Haselgroves studie från 2001, har visat att längre rader kan läsas snabbare på skärm, medan de flesta ändå föredrar måttliga."
+ ],
+ ".law-content .law-desc": [
+  "Radlängd, eller satsbredd, är bredden på en textrad, oftast räknad i tecken. För långa rader gör det svårt att hitta början på nästa rad, och för korta rader bryter läsrytmen. För en enda spalt brödtext är 45 till 75 tecken det bekväma intervallet."
+ ],
+ ".law-meta .label": [
+  "Ursprung",
+  "Även kallad",
+  "I praktiken"
+ ],
+ ".law-meta .value": [
+  "<a href=\"people.html#p-miles-tinker\">Tinker</a> och Paterson (1929) · <a href=\"people.html#p-robert-bringhurst\">Bringhurst</a> (1992)",
+  "Satsbredd",
+  "max-width: 66ch"
+ ],
+ ".apply-list li": [
+  "Du bestämmer bredden på artiklar, dokumentation, hjälptexter eller annan lång text.",
+  "En layout låter texten löpa över hela bredden på en bred skärm.",
+  "Text ligger i spalter, kort eller sidofält som kan vara för smala.",
+  "Begränsa lässpalter till ungefär 45 till 75 tecken, till exempel med max-width: 66ch.",
+  "Öka radavståndet när satsbredden växer, och minska det för smala spalter.",
+  "Låt tabeller, kod och media bli bredare än textspalten i stället för att bredda brödtexten."
+ ],
+ ".card .tag": [
+  "Klassikern",
+  "CSS",
+  "För lång",
+  "För kort",
+  "Avstånd",
+  "Forskning",
+  "Tillgänglighet",
+  "Målgrupp",
+  "✦ AI-eran",
+  "✦ AI-eran"
+ ],
+ ".card h3": [
+  "45 till 75 tecken",
+  "Ange satsbredden i ch",
+  "Långa rader tappar läsaren",
+  "Korta rader bryter rytmen",
+  "Bredare sats, mer radavstånd",
+  "Snabbast är inte favorit",
+  "WCAG säger högst 80",
+  "Nybörjare behöver kortare rader",
+  "Begränsa svarsspalten",
+  "Väggar av genererad text"
+ ],
+ ".card .desc": [
+  "För en enda spalt brödtext är 45 till 75 tecken per rad, bokstäver och mellanslag inräknade, det intervall typografer har förlitat sig på i årtionden, och 66 kallas ofta idealet. Det är en riktlinje för löpande läsning, inte en lag för varje textblock.",
+  "I CSS är enheten ch bredden på siffran noll i det aktuella typsnittet, så max-width: 66ch håller ungefär 66 tecken per rad oavsett textstorlek. Med max-width i stället för width kan spalten krympa på mobilen.",
+  "I slutet av varje rad måste ögat svepa tillbaka till början av nästa. På långa rader missar det svepet, och läsaren hoppar över en rad eller läser samma rad igen. Text i full bredd på en bred skärm är den vanliga boven.",
+  "Under ungefär 40 tecken hoppar ögat hela tiden, och marginaljusterad text fylls av luckor och avstavningar. Korta satsbredder fungerar för bildtexter och marginalanteckningar, men inte för stycken som klämts in i smala kort eller flera spalter.",
+  "Ju bredare satsen är, desto mer radavstånd behöver ögat för att hitta nästa rad. Korta satsbredder kan sättas tätare. Ändra radavståndet när du ändrar spaltbredden, så att de två håller balansen.",
+  "På skärm kan längre rader på runt 95 till 100 tecken läsas snabbare med samma förståelse, men många föredrar kortare eller måttliga rader. Dyson och Haselgrove föreslog ungefär 55 tecken som en kompromiss mellan hastighet och förståelse.",
+  "WCAG:s framgångskriterium 1.4.8, Visual Presentation (nivå AAA), kräver att textblock inte är bredare än 80 tecken, eller 40 för kinesiska, japanska och koreanska. Personer med läs- eller synsvårigheter tappar bort sig på långa rader.",
+  "Typografiska riktlinjer föreslår 34 till 60 tecken för ovana läsare, med 45 som optimum, och 45 till 80 för vana läsare, med 60 som optimum. Utbildningsmaterial, barninnehåll och hjälptexter gynnas av den kortare änden.",
+  "En svarsruta i full bredd på en bred skärm ger rader på 150 tecken eller mer. Begränsa brödtexten till en läsvänlig satsbredd, och låt kodblock och tabeller scrolla i sidled i stället för att bredda texten.",
+  "Långa svar satta i långa rader är svåra att skumma. Kombinera en rimlig satsbredd med rubriker, listor och korta stycken, så att genererad text kan läsas och inte bara produceras."
+ ],
+ ".meta .label": [
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Bäst för",
+  "Använd när",
+  "Undvik när",
+  "Skifte",
+  "Använd när",
+  "Se upp för",
+  "Skifte",
+  "Använd när",
+  "Se upp för"
+ ],
+ ".meta .value": [
+  "Brödtext och artiklar",
+  "Du sätter en lässpalt",
+  "Texten skummas i stället för att läsas, som i tabeller",
+  "Responsiva läslayouter",
+  "Texten ligger i en bred behållare",
+  "Behållaren är redan smal",
+  "Breda desktoplayouter",
+  "Texten sträcker sig över hela fönstret",
+  "Raderna är korta ändå",
+  "Spalter, sidofält och kort",
+  "Texten är satt i smala spalter",
+  "Texten är en kort etikett eller bildtext",
+  "Typografiska inställningar",
+  "Du ändrar spaltbredden",
+  "Radavståndet justeras redan per brytpunkt",
+  "Val av standardbredd",
+  "Hastighet och bekvämlighet konkurrerar",
+  "Texten skummas efter ett enda faktum",
+  "Tillgängliga läsupplevelser",
+  "Stöd för nedsatt syn eller dyslexi",
+  "Texten är inget block, till exempel en enskild etikett",
+  "Utbildning, barn och hjälpinnehåll",
+  "Läsarna är nybörjare",
+  "Experter skummar referensmaterial",
+  "Full bredd → lässpalt",
+  "Du designar ett AI-chattgränssnitt",
+  "Brödtext utdragen för att passa breda tabeller",
+  "Textvägg → strukturerat svar",
+  "Du visar långa AI-svar",
+  "Långa stycken i full bredd"
+ ],
+ ".ai-divider h3": [
+  "Radlängd i AI-eran"
+ ],
+ ".ai-divider p": [
+  "AI-svar är långa, och chattrutor sträcker sig ofta över hela fönstrets bredd. Den satsbredd som passar en bok passar ett svar också."
+ ]
+}
