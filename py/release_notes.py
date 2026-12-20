@@ -52,13 +52,6 @@ NOTES = {
           "リリースログの左側に月の一覧を追加し、どの月にもすぐに移動できるようにした。",
           "更新日志左侧新增月份列表，可直接跳转到任意月份。",
           "Versionsloggen har en lista med månader till vänster, så att du kan hoppa direkt till valfri månad."),
-        N("On the home page, switching tabs slides the guidelines sideways like a carousel, in the direction of the tab you picked.",
-          "Sur la page d'accueil, changer d'onglet fait glisser les recommandations sur le côté comme un carrousel, dans la direction de l'onglet choisi.",
-          "Auf der Startseite gleiten die Richtlinien beim Wechseln der Tabs wie ein Karussell zur Seite, in Richtung des gewählten Tabs.",
-          "En la página de inicio, al cambiar de pestaña las pautas se deslizan hacia un lado como un carrusel, en la dirección de la pestaña elegida.",
-          "ホームページでタブを切り替えると、選んだタブの方向へガイドラインがカルーセルのように横にスライドする。",
-          "在首页切换标签时，指南会像轮播一样朝所选标签的方向横向滑动。",
-          "På startsidan glider riktlinjerna åt sidan som en karusell när du byter flik, i riktning mot fliken du valde."),
     ],
     '2026-12-17': [
         N("The navigation panel and search results open under titles as large as a page title.",

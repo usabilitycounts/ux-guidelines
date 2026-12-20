@@ -2,7 +2,7 @@
 <html lang="en" data-page="index">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=93','script');pl('i18n/'+eff+'/index.json?v=53','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=94','script');pl('i18n/'+eff+'/index.json?v=54','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -123,11 +123,6 @@
   .home-main .section.sec-in { animation: sec-in 0.28s ease both; }
   /* A pill jump must clear the sticky bar above it. The bar changes height
      when the pills wrap, so JS measures it; 76px is only the fallback. */
-  /* Carousel: switching tabs slides the old content out and the new content in */
-  .home-layout { overflow-x: clip; }
-  .home-main { position: relative; }
-  .sec-ghost { position: absolute; margin: 0 !important; overflow: hidden; pointer-events: none; z-index: 1; }
-  .sec-ghost .pt-screen .pt-body svg > * { animation: none !important; opacity: var(--o, 1) !important; }
   .home-main .section { scroll-margin-top: calc(var(--home-sticky-h, 76px) + var(--home-section-gap, 14px)); }
 
   @media (max-width: 980px) {
@@ -264,7 +259,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   .hero-dropdowns .dropdown { flex: 1 1 0; min-width: 0; }
 }
 </style>
-<script defer src="tokens.js?v=155"></script>
+<script defer src="tokens.js?v=156"></script>
 </head>
 <body>
 
@@ -1648,56 +1643,11 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     accSync();
     placeInd(animate);
   }
-  // Carousel: copy the section on screen, switch, then slide the copy out
-  // one way while the new section slides in from the other.
-  var slideOK = !window.matchMedia('(prefers-reduced-motion: reduce)').matches && !!Element.prototype.animate;
-  var ghost = null;
-  function shownSection() {
-    return sectionsFor(curView).filter(function (s) { return s.style.display !== 'none'; })[0] || null;
-  }
-  function snapshot() {
-    if (!slideOK) return null;
-    if (ghost) { ghost.anims.forEach(function (a) { a.finish(); }); }
-    var sec = shownSection();
-    if (!sec) return null;
-    var r = sec.getBoundingClientRect(), m = main.getBoundingClientRect();
-    return { sec: sec, top: r.top - m.top, left: r.left - m.left, width: r.width, height: r.height };
-  }
-  function slide(snap, dir) {
-    var inc = shownSection();
-    if (!snap || !dir || !inc || inc === snap.sec) return false;
-    var c = snap.sec.cloneNode(true);
-    c.removeAttribute('id');
-    c.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); });
-    c.classList.remove('sec-in');
-    c.classList.add('sec-ghost');
-    c.setAttribute('aria-hidden', 'true');
-    c.inert = true;
-    c.style.display = '';
-    c.style.top = snap.top + 'px';
-    c.style.left = snap.left + 'px';
-    c.style.width = snap.width + 'px';
-    c.style.height = Math.min(snap.height, Math.max(inc.offsetHeight, window.innerHeight)) + 'px';
-    main.appendChild(c);
-    inc.classList.remove('sec-in');
-    var d = dir > 0 ? 1 : -1, gap = ' + 48px)';
-    var opts = { duration: 420, easing: 'cubic-bezier(.22,.61,.36,1)' };
-    var aOut = c.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(calc(' + (-d * 100) + '%' + (d > 0 ? ' - 48px)' : gap) + ')' }], opts);
-    var aIn = inc.animate([{ transform: 'translateX(calc(' + (d * 100) + '%' + (d > 0 ? gap : ' - 48px)') + ')' }, { transform: 'translateX(0)' }], opts);
-    var g = { anims: [aOut, aIn] };
-    ghost = g;
-    aOut.onfinish = aOut.oncancel = function () { c.remove(); if (ghost === g) ghost = null; };
-    return true;
-  }
-  function pillIndex(id) { return pills.map(function (p) { return p.id; }).indexOf(id); }
   function select(id) {
-    var cur = pills.filter(function (p) { return p.a.classList.contains('current'); })[0];
-    var dir = cur ? pillIndex(id) - pillIndex(cur.id) : 0;
-    var snap = dir ? snapshot() : null;
     filters[curView] = id;
     try { sessionStorage.setItem('ux-home-filter', JSON.stringify(filters)); } catch (e) {}
     applyFilter(true);
-    if (!slide(snap, dir)) sectionsFor(curView).forEach(function (s) {
+    sectionsFor(curView).forEach(function (s) {
       s.classList.remove('sec-in');
       if (s.style.display !== 'none') { void s.offsetWidth; s.classList.add('sec-in'); }
     });
@@ -1834,12 +1784,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   try { saved = localStorage.getItem('ux-home-view') === 'task' ? 'task' : 'type'; } catch (e) {}
   group.querySelectorAll('.view-tab').forEach(function (b) {
     b.classList.toggle('active', b.dataset.view === saved);
-    b.addEventListener('click', function () {
-      var v = b.dataset.view;
-      var snap = v !== curView ? snapshot() : null;
-      setView(v);
-      slide(snap, v === 'task' ? 1 : -1);
-    });
+    b.addEventListener('click', function () { setView(b.dataset.view); });
   });
   if (saved === 'type') { setView('type'); setTimeout(build, 1600); }
   if (window.__setupTabGroup) window.__setupTabGroup(group);
