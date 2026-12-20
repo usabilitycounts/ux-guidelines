@@ -23,6 +23,10 @@ exclude = {
     'py',
     'README.md',
     'i18n/src',
+    # internal pages: kept private, never uploaded
+    'admin.html',
+    'admin-*.html',
+    'roadmap.html',
 }
 
 # Extra lftp glob patterns to ensure dev/internal stuff is excluded recursively.
@@ -87,7 +91,8 @@ def build_staging():
     dest = os.path.join(staging, 'site')
     shutil.copytree(local_dir, dest, ignore=shutil.ignore_patterns(
         '.git', '.claude', '.vscode', '.idea', '__pycache__', 'py', 'src',
-        '.DS_Store', '.env', '.gitignore', 'README.md', '*.log'))
+        '.DS_Store', '.env', '.gitignore', 'README.md', '*.log',
+        'admin.html', 'admin-*.html', 'roadmap.html'))
     for name, strip in (('tokens.css', _strip_css_comments),
                         ('tokens.js', _strip_js_comments),
                         ('i18n.js', _strip_js_comments)):
