@@ -22,7 +22,7 @@ from slugs import build as build_slugs, en_titles, local_file  # noqa: E402
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
-SKIP = {'design-system.html', 'roadmap.html', 'sitemap.html', '404.html'}
+SKIP = {'design-system.html', 'roadmap.html', 'admin.html', 'sitemap.html', '404.html'}
 GIT = next((g for g in ('/Applications/Xcode.app/Contents/Developer/usr/bin/git', '/usr/bin/git') if os.path.exists(g)), 'git')
 LANGS = ['fr', 'de', 'es', 'ja', 'zh']
 RSS_LANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-cn'}
