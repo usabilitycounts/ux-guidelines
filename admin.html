@@ -56,14 +56,8 @@
   .ad-links a:hover { border-color: var(--text-primary); }
   .ad-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
   .ad-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
-  .ad-links a span code { font-size: 0.84em; }
-  header .tagline code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8em; background: var(--surface-2); padding: 1px 6px; border-radius: 4px; }
-  .ad-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; max-width: 80ch; }
-  .ad-pager a { display: block; padding: 14px 18px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
-  .ad-pager a:hover { border-color: var(--text-primary); }
-  .ad-pager span { display: block; font-size: var(--fs-tag); color: var(--text-secondary); margin-bottom: 2px; }
-  .ad-pager .ad-next { text-align: right; grid-column: 2; }
-  .rm-content > .rm-group:first-child { padding-top: 0; }
+  .rm-content > .rm-group { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
+  .rm-content > .rm-group h2 { margin-top: 0; }
   @media (max-width: 980px) { .rm-layout { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <script defer src="tokens.js?v=151"></script>
@@ -219,25 +213,25 @@
 <header>
   <h1>Admin</h1>
   <p class="tagline">Add a guideline page: the skill Claude runs, from research to <em>live</em>.</p>
-  <p class="subtitle">An internal reference. These pages are not linked from the site and are hidden from search engines.</p>
+  <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
 </header>
 
 <main>
 <div class="rm-layout">
-<nav class="rm-nav" aria-label="Admin pages">
+<nav class="rm-nav" aria-label="On this page">
   <div class="rm-nav-sticky">
     <ul>
-      <li><a href="admin.html" class="active" aria-current="page">Admin home</a></li>
-      <li><a href="admin-before-you-start.html">Before you start</a></li>
-      <li><a href="admin-research.html">Research</a></li>
-      <li><a href="admin-plan-each-page.html">Plan each page</a></li>
-      <li><a href="admin-write-the-page.html">Write the page</a></li>
-      <li><a href="admin-illustrations.html">Illustrations</a></li>
-      <li><a href="admin-wire-it-into-the-site.html">Wire it into the site</a></li>
-      <li><a href="admin-translate-it.html">Translate it</a></li>
-      <li><a href="admin-regenerate-and-check.html">Regenerate and check</a></li>
-      <li><a href="admin-commit-and-report.html">Commit and report</a></li>
-      <li><a href="admin-house-rules.html">House rules</a></li>
+      <li><a href="#before-you-start">Before you start</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#plan-each-page">Plan each page</a></li>
+      <li><a href="#write-the-page">Write the page</a></li>
+      <li><a href="#illustrations">Illustrations</a></li>
+      <li><a href="#wire-it-into-the-site">Wire it into the site</a></li>
+      <li><a href="#translate-it">Translate it</a></li>
+      <li><a href="#regenerate-and-check">Regenerate and check</a></li>
+      <li><a href="#commit-and-report">Commit and report</a></li>
+      <li><a href="#house-rules">House rules</a></li>
+      <li><a href="#admin-pages">Admin pages</a></li>
     </ul>
   </div>
 </nav>
@@ -249,25 +243,124 @@
   <p>Work in batches: research and write every page in the request together, wire them in with one script, translate them in parallel, then check and commit once. Deploy only when the user asks.</p>
 </div>
 
-<section class="rm-group">
-  <h2 class="cat-label">Steps</h2>
-  <div class="ad-links">
-    <a href="admin-before-you-start.html"><strong>1. Before you start</strong><span>The decisions that keep a page from duplicating or contradicting the rest of the site.</span></a>
-    <a href="admin-research.html"><strong>2. Research</strong><span>Every claim and link has to hold up. Do this before writing.</span></a>
-    <a href="admin-plan-each-page.html"><strong>3. Plan each page</strong><span>Decide these first; several appear in more than one file.</span></a>
-    <a href="admin-write-the-page.html"><strong>4. Write the page</strong><span>Sections in page order. <code>build.py</code> produces this markup from <code>content.py</code>; match a recent page such as <code>trust-calibration.html</code> if writing by hand.</span></a>
-    <a href="admin-illustrations.html"><strong>5. Illustrations</strong><span>Each of the ten cards has a small abstract drawing that follows the theme.</span></a>
-    <a href="admin-wire-it-into-the-site.html"><strong>6. Wire it into the site</strong><span><code>build.py</code> does all of this. Check each item afterwards; the preflight catches most misses, but not all.</span></a>
-    <a href="admin-translate-it.html"><strong>7. Translate it</strong><span>French, German, Spanish, Japanese, Chinese. A missing or misaligned translation silently falls back to English.</span></a>
-    <a href="admin-regenerate-and-check.html"><strong>8. Regenerate and check</strong><span></span></a>
-    <a href="admin-commit-and-report.html"><strong>9. Commit and report</strong><span></span></a>
-    <a href="admin-house-rules.html"><strong>10. House rules</strong><span></span></a>
-  </div>
+<section class="rm-group" id="before-you-start">
+  <h2 class="cat-label">Before you start</h2>
+  <p>The decisions that keep a page from duplicating or contradicting the rest of the site.</p>
+  <ul class="ad-list">
+    <li><strong>Know what a page is.</strong> One idea, explained for product managers and designers: where it came from, what it says, when and how to use it, eight applied cards with illustrations, two AI cards, and sources. Every page exists in English, French, German, Spanish, Japanese, and Chinese.</li>
+    <li><strong>Check it is new.</strong> Search the site, the Site Map, and the menus. If the idea is already a card on another page, or a close synonym of a page, tell the user and suggest extending that page instead.</li>
+    <li><strong>Start from the examples.</strong> <code>examples/</code> in this skill holds the scripts from a real batch (Trust Calibration through Variable Rewards): <code>content.py</code> with the full content of seven pages, <code>build.py</code> that writes and wires them in, and <code>merge.py</code> that merges the translations. Copy them to the scratchpad, replace the content and the per-page tables, and rerun. Both scripts skip work already done, so they are safe to run again after a fix.</li>
+  </ul>
 </section>
 
-<section class="rm-group">
-  <h2 class="cat-label">Other admin pages</h2>
-  <p>These pages are generated from <code>.claude/skills/add-guideline-page/SKILL.md</code> by <code>py/gen_admin.py</code>.</p>
+<section class="rm-group" id="research">
+  <h2 class="cat-label">Research</h2>
+  <p>Every claim and link has to hold up. Do this before writing.</p>
+  <ul class="ad-list">
+    <li><strong>Find the original source.</strong> Who coined or demonstrated the idea, in what paper or book, and in what year. The year places the page on By Year; the authors become the home card tag, such as "Lee and See, 2004".</li>
+    <li><strong>Verify every DOI.</strong> Resolve each one at <code>https://doi.org/api/handles/&lt;doi&gt;</code> and link papers as <code>https://doi.org/&lt;doi&gt;</code>. Never cite a DOI from memory.</li>
+    <li><strong>Check people links.</strong> Each researcher gets a People entry with one outside link. Prefer Wikipedia, but read the article: several researchers share a name with someone else (John D. Lee and Joseph Simmons did). With no article, use a university or society profile. Some university sites return 403 to scripts; open them in the browser before ruling them out.</li>
+    <li><strong>Collect Further Reading.</strong> Two or three groups of two or three links each, such as Research, Wikipedia, Nielsen Norman Group, or Books. Open every link. A site that blocks scripts can still be fine; a moved article is not.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="plan-each-page">
+  <h2 class="cat-label">Plan each page</h2>
+  <p>Decide these first; several appear in more than one file.</p>
+  <ul class="ad-list">
+    <li><strong>Slug.</strong> Lowercase words joined by hyphens, from the title: <code>trust-calibration</code>. It is the file name and the English address. French, German, and Spanish addresses are generated later from the translated title.</li>
+    <li><strong>Title and head title.</strong> The title is the idea's name in title case. The head title adds a hook after a colon, for tabs and search results: "Trust Calibration: Matching Trust to What a System Can Do".</li>
+    <li><strong>Tagline and subtitle.</strong> The tagline is one short line with the key phrase in <code>&lt;em&gt;</code>; without tags it is also the home card description, so keep it to about seven words. The subtitle is one or two plain sentences and doubles as the meta description.</li>
+    <li><strong>Menu group and neighbor.</strong> One of Build Systems, Apply Standards, Design Controls, Retain Users, Compose Pages, Explain Data, Shape Choices, and the page it follows in that group.</li>
+    <li><strong>Page type.</strong> One of Every Page, Chat, Dashboards, Detail Pages, Flows, Forms, Landing Pages, Navigation, Tables, Other.</li>
+    <li><strong>Feature label.</strong> The Law, The Effect, The Principle, The Bias, or The Theory.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="write-the-page">
+  <h2 class="cat-label">Write the page</h2>
+  <p>Sections in page order. <code>build.py</code> produces this markup from <code>content.py</code>; match a recent page such as <code>trust-calibration.html</code> if writing by hand.</p>
+  <ul class="ad-list">
+    <li><strong>Header.</strong> The title in <code>&lt;h1&gt;&lt;em&gt;</code>, the tagline, the subtitle.</li>
+    <li><strong>Origin.</strong> Two paragraphs on who found the idea, how, and how it developed. Link each researcher to their People entry: the People page address, then <code>#p-</code> and their id, such as <code>p-john-d-lee</code>.</li>
+    <li><strong>The plain statement.</strong> Under the feature label, three or four sentences without jargon. Then the meta row: Coined by (required), Also called (optional), Source (optional), In practice (required, a short instruction such as "Show when to trust and when to check").</li>
+    <li><strong>When to Use and How to Use.</strong> Three bullets each: the situations where the idea applies, then the moves to make once it does.</li>
+    <li><strong>Eight cards.</strong> Numbered <code>01 / 10</code> to <code>08 / 10</code>. Each has a one- or two-word tag (the first is always "The classic"), a title, a one- or two-sentence description, an illustration, and the meta rows Best for, Use when, Avoid when. Each card has at least one Related chip to another page.</li>
+    <li><strong>The AI section.</strong> A divider with ✦, the heading "[Title] in the Age of AI", and one sentence on why the idea matters more, or differently, with AI. Then two cards, <code>09 / 10</code> and <code>10 / 10</code>, tagged "✦ AI Era", illustration above the text, with the meta rows Shift (written "old → new"), Use when, Watch for.</li>
+    <li><strong>Further Reading.</strong> The link groups from research, each link opening in a new tab with the outbound arrow.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="illustrations">
+  <h2 class="cat-label">Illustrations</h2>
+  <p>Each of the ten cards has a small abstract drawing that follows the theme.</p>
+  <ul class="ad-list">
+    <li><strong>Format.</strong> Inline SVG, <code>viewBox=&quot;0 0 220 120&quot;</code>, inside <code>&lt;div class=&quot;demo&quot;&gt;&lt;div class=&quot;gx&quot;&gt;</code>, with <code>aria-hidden=&quot;true&quot;</code>. No images, and no text longer than a word or two.</li>
+    <li><strong>Shapes and colors.</strong> Only the shared classes, so the drawing works in all four themes: <code>a</code> accent fill; <code>g</code> and <code>b</code> grey fills; <code>ln</code> and <code>lg</code> accent and grey lines; <code>ax</code> axes; <code>ol</code> outlines; <code>ga</code> and <code>gh</code> dashed lines; <code>t</code> and <code>ta</code> short labels. One accent element per drawing.</li>
+    <li><strong>Look at them.</strong> Open every new page in the browser in the light and dark themes. Shapes must not touch the edges or overlap.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="wire-it-into-the-site">
+  <h2 class="cat-label">Wire it into the site</h2>
+  <p><code>build.py</code> does all of this. Check each item afterwards; the preflight catches most misses, but not all.</p>
+  <ul class="ad-list">
+    <li><strong>Navigation menu.</strong> Insert the link after its neighbor on every page, admin.html included (or rerun <code>py/gen_admin.py</code>, which copies the menu from roadmap.html). The menu must be identical everywhere except the active link.</li>
+    <li><strong>Home page.</strong> Add a card after its neighbor (title, tagline without tags, source tag), add the slug to its type in <code>TYPE_GROUPS</code>, and update the count in the subtitle, "A growing library of …".</li>
+    <li><strong>Menu page types.</strong> Add the slug to the same type in <code>MENU_TYPES</code> in <code>tokens.js</code>.</li>
+    <li><strong>Site Map and By Year.</strong> Alphabetical on the Site Map. On By Year, sorted by year then title; a page that is the first of its decade goes before the next item, not after the previous one.</li>
+    <li><strong>Glossary.</strong> The term with a one-sentence definition, linked to the page, in alphabetical order, plus the DefinedTerm entry in the structured data.</li>
+    <li><strong>People.</strong> Each new researcher filed by surname, id <code>p-firstname-lastname</code>, a one-sentence bio, and "Appears in" linking the page. For people already listed, append the page to their "Appears in" line.</li>
+    <li><strong>Related return chips.</strong> Every Related link must be mutual: add a chip back on the other page, inside one of its cards' meta. A few older pages use compact card markup the script cannot parse (Yerkes-Dodson Law did); add those chips by hand.</li>
+    <li><strong>Smaller lists.</strong> Add the slug to its group in <code>GROUPS</code> in <code>py/gen_llms.py</code>, and update the page counts on <code>roadmap.html</code>.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="translate-it">
+  <h2 class="cat-label">Translate it</h2>
+  <p>French, German, Spanish, Japanese, Chinese. A missing or misaligned translation silently falls back to English.</p>
+  <ul class="ad-list">
+    <li><strong>Snapshot, then extract.</strong> Copy <code>i18n/src/</code> to the scratchpad as <code>src_old</code>, then run <code>py/extract.py</code>. It writes <code>i18n/src/&lt;slug&gt;.json</code> and rewrites the other source files; restore any that are JSON-equal to git HEAD, and restore <code>microsoft-ai-guidelines.json</code> and <code>power-law-of-practice.json</code> with git checkout (their committed versions are intentionally different).</li>
+    <li><strong>Write an extras file.</strong> <code>tr/extras_en.json</code> in the scratchpad: the new titles, home tags, glossary terms and definitions, and People bios, keyed by slug or person id.</li>
+    <li><strong>Translate in parallel.</strong> Start one subagent per language. Tell each to write <code>i18n/&lt;lang&gt;/&lt;slug&gt;.json</code> for every new page with exactly the source's keys, order, array lengths, HTML tags, and links, changing only the words; to translate <code>extras_en.json</code> into <code>tr/extras_&lt;lang&gt;.json</code>; to reuse the labels and terms the existing pages in that language use (read two or three of them first); to keep local number formats; to use no ampersands; and to verify all of that with a script before reporting.</li>
+    <li><strong>Merge.</strong> Run <code>merge.py</code> when all five are in. It adds each title to <code>TITLES</code> and each tagline and subtitle to the header table in <code>i18n.js</code>, updates the page count in every language, and inserts the new entries into the index, glossary, people, sitemap, and by-year overlays at the same positions as in English. If it fails partway, restore those overlays with <code>git checkout -- i18n/&lt;lang&gt;/{index,glossary,people,sitemap,by-year}.json</code> and rerun.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="regenerate-and-check">
+  <h2 class="cat-label">Regenerate and check</h2>
+  <ul class="ad-list">
+    <li><strong>Bump cache versions.</strong> For each shared file that changed, raise its number on every page with a glob replace: <code>tokens.css?v=</code>, <code>tokens.js?v=</code>, <code>i18n.js?v=</code> (in tokens.js and each page head), and the overlay <code>.json?v=</code> (in i18n.js and each page head). An overlay change bumps all three of overlay, i18n.js, and tokens.js.</li>
+    <li><strong>Run the generators.</strong> <code>gen_slugs</code>, <code>gen_share</code>, <code>gen_sitemap</code>, <code>gen_search</code>, <code>gen_llms</code>, <code>gen_rss</code>, <code>gen_release_log</code>, <code>gen_admin</code>, each as <code>python3 py/&lt;name&gt;.py</code>, in that order. Start <code>gen_og</code> in the background; it is slow.</li>
+    <li><strong>Preflight.</strong> <code>python3 py/check.py</code> must print "Preflight clean". Fix the cause of any failure; there is no skip flag.</li>
+    <li><strong>Every language.</strong> <code>python3 py/check_live.py --base http://localhost:4178</code> must report every page found in every language.</li>
+    <li><strong>Read the pages.</strong> Open each new page in the browser, in English and at least one other language, and look at every illustration.</li>
+    <li><strong>Release notes.</strong> New pages appear on the Release Log by themselves, dated by the commit that added them. Add to <code>py/release_notes.py</code> only for improvements to the site itself, in all six languages.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="commit-and-report">
+  <h2 class="cat-label">Commit and report</h2>
+  <ul class="ad-list">
+    <li><strong>Commit.</strong> One commit for the batch, ending with the attribution line the session gives. Never amend, never force-push, and push only when asked.</li>
+    <li><strong>Report.</strong> Tell the user which pages were added, the new page count, anything you could not verify, and translation choices worth checking. Then ask whether to deploy; deploying is the deploy-ux-guidelines skill.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="house-rules">
+  <h2 class="cat-label">House rules</h2>
+  <ul class="ad-list">
+    <li><strong>No ampersands.</strong> Write "and" in all copy, tags, and translations.</li>
+    <li><strong>Icons.</strong> Every interface icon is an inline Lucide SVG; brand marks are the only exception.</li>
+    <li><strong>Dates.</strong> Dates people see are mm/dd/yy, such as 12/20/26.</li>
+    <li><strong>Credentials.</strong> FTP credentials live only in <code>py/ftp_credentials.py</code>, which git ignores. Never commit, repeat, or publish them: the GitHub repository is public.</li>
+    <li><strong>The Admin page.</strong> <code>admin.html</code> shows this skill as one page, generated by <code>py/gen_admin.py</code>. Edit this file and rerun that script rather than editing the page. Any page named <code>admin</code> or starting with <code>admin-</code> is internal: robots.txt and every generator skip it.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="admin-pages">
+  <h2 class="cat-label">Admin pages</h2>
+  <p>Generated from <code>.claude/skills/add-guideline-page/SKILL.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
   <div class="ad-links">
     <a href="roadmap.html"><strong>Roadmap</strong><span>Everything the site does, where it lives, and ideas for what comes next.</span></a>
     <a href="design-system.html"><strong>Design System</strong><span>Tokens, type, and components, rendered live.</span></a>
@@ -276,6 +369,35 @@
 </div>
 </div>
 </main>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.rm-nav a'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  var scroller = window.uxScroller || window;
+  var lock = -1, lockTimer = 0;
+  function setActive(n) { links.forEach(function (a, i) { a.classList.toggle('active', i === n); }); }
+  function sync() {
+    if (lock >= 0) { setActive(lock); return; }
+    var current = 0;
+    secs.forEach(function (sec, i) { if (sec.getBoundingClientRect().top <= 180) current = i; });
+    setActive(current);
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      secs[i].scrollIntoView({ behavior: 'smooth', block: 'start' });
+      history.replaceState(null, '', a.getAttribute('href'));
+      lock = i; setActive(i);
+      clearTimeout(lockTimer); lockTimer = setTimeout(function () { lock = -1; sync(); }, 1200);
+    });
+  });
+  scroller.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+  var target = location.hash && document.querySelector(location.hash);
+  if (target) setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 50);
+});
+</script>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Admin</div>
