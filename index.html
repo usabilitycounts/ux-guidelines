@@ -190,17 +190,46 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
    controls side by side — the same look as the dropdowns on ux-icons.com */
 .hero-dropdowns { display: none; }
 .dropdown { position: relative; }
-/* A native select dressed as the old button: icon at left, chevron at right.
-   16px text keeps iPhones from zooming the page when the picker opens. */
+/* The closed control: icon at left, current choice, chevron at right.
+   16px text keeps iPhones from zooming the page. */
 .dropdown-btn {
-  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 40px; padding: 0 40px 0 38px; margin: 0;
-  font: inherit; font-size: 16px; font-weight: 400; color: var(--text-primary); text-align: left; cursor: pointer;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b6b6b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center / 16px;
-  border: 1px solid var(--border); border-radius: 10px; transition: background-color 0.15s ease;
+  display: flex; align-items: center; gap: 10px; width: 100%; height: 44px; padding: 0 12px 0 14px; margin: 0;
+  font: inherit; font-size: 16px; font-weight: 500; color: var(--text-primary); text-align: left; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
 }
-.dropdown-btn:hover { background-color: var(--demo-bg); }
-.dropdown-ico { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-secondary); pointer-events: none; }
+.dropdown-btn:hover, .dropdown.open .dropdown-btn { background-color: var(--demo-bg); }
+.dropdown.open .dropdown-btn { border-color: var(--text-primary); }
+.dropdown-ico { flex: 0 0 auto; color: var(--text-secondary); }
+.dd-value { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dd-chev { flex: 0 0 auto; color: var(--text-secondary); transition: transform 0.2s ease; }
+.dropdown.open .dd-chev { transform: rotate(180deg); }
+/* The menu: a raised card under the control, rows sized for a thumb */
+.dd-menu {
+  position: absolute; z-index: 60; top: calc(100% + 6px); left: 0; min-width: 100%; width: max-content; max-width: calc(100vw - 40px);
+  padding: 6px; background: var(--bg); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-pop);
+  transform-origin: top left; animation: dd-in 0.14s ease-out;
+}
+.dd-end .dd-menu { left: auto; right: 0; transform-origin: top right; }
+.dd-menu[hidden] { display: none; }
+@keyframes dd-in { from { opacity: 0; transform: translateY(-4px) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dd-menu { animation: none; } .dd-chev { transition: none; } }
+.dd-opt {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 0 12px; margin: 0;
+  font: inherit; font-size: 16px; color: var(--text-primary); text-align: left; cursor: pointer;
+  background: transparent; border: 0; border-radius: 9px; -webkit-tap-highlight-color: transparent;
+}
+.dd-opt + .dd-opt { margin-top: 2px; }
+.dd-opt:hover, .dd-opt:focus-visible { background: var(--surface-2); outline: none; }
+.dd-opt[aria-selected="true"] { background: var(--text-primary); color: var(--bg); font-weight: 600; }
+.dd-name { flex: 1 1 auto; white-space: nowrap; }
+.dd-check { flex: 0 0 auto; visibility: hidden; }
+.dd-opt[aria-selected="true"] .dd-check { visibility: visible; }
+.dd-swatch {
+  flex: 0 0 auto; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 7px;
+  font-size: 11px; font-weight: 600; box-shadow: inset 0 0 0 1px rgba(127, 127, 127, 0.35);
+}
 .landing-logo { width: clamp(2.5rem, 5vw, 3.4375rem); height: clamp(2.5rem, 5vw, 3.4375rem); color: var(--icon); flex: 0 0 auto; }
 .beta-pill { align-self: center; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--text-secondary); }
 .lang-tabs { display: inline-flex; margin-bottom: 12px; background: var(--surface-2); border-radius: 8px; padding: 3px; gap: 2px; flex-wrap: wrap; justify-content: center; }
@@ -434,29 +463,80 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   document.querySelectorAll('.lang-tabs').forEach(setupTabGroup);
   window.__setupTabGroup = setupTabGroup;
 
-  // A dropdown standing in for a tab group on phones: a native select, styled to
-  // match, so the phone's own picker handles the taps (a custom listbox lost taps
-  // in mobile Safari). Choosing an option clicks the tab it stands for, so the
-  // tab's own handler runs.
+  // A dropdown standing in for a tab group on phones: a button that opens a
+  // menu styled like the rest of the site. Options are real buttons inside the
+  // same wrapper, and only a press outside it closes the menu, so a tap on an
+  // option always lands (closing on blur is what lost taps in mobile Safari).
+  // Choosing an option clicks the tab it stands for, so the tab's own handler runs.
+  var CHECK = '<svg class="dd-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+  var CHEVRON = '<svg class="dd-chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
+  var openMenu = null;
+  function closeOpen(focus) { if (openMenu) openMenu(false, focus); }
+  document.addEventListener('pointerdown', function (e) {
+    if (openMenu && !e.target.closest('.dropdown.open')) closeOpen(false);
+  }, true);
   function buildDropdown(items, getName, opts) {
     var wrap = document.createElement('div');
-    wrap.className = 'dropdown';
-    wrap.innerHTML = opts.icon || '';
-    var sel = document.createElement('select');
-    sel.className = 'dropdown-btn';
-    if (opts.label) sel.setAttribute('aria-label', opts.label);
-    items.forEach(function (el, i) {
-      var o = document.createElement('option');
-      o.value = String(i);
+    wrap.className = 'dropdown' + (opts.align === 'end' ? ' dd-end' : '');
+    var id = 'dd-' + Math.random().toString(36).slice(2, 8);
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'dropdown-btn';
+    btn.setAttribute('aria-haspopup', 'listbox');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', id);
+    btn.innerHTML = (opts.icon || '') + '<span class="dd-value"></span>' + CHEVRON;
+    if (opts.label) btn.setAttribute('aria-label', opts.label);
+    var menu = document.createElement('div');
+    menu.className = 'dd-menu';
+    menu.id = id;
+    menu.setAttribute('role', 'listbox');
+    if (opts.label) menu.setAttribute('aria-label', opts.label);
+    menu.hidden = true;
+    var rows = items.map(function (el, i) {
+      var o = document.createElement('button');
+      o.type = 'button';
+      o.className = 'dd-opt';
+      o.setAttribute('role', 'option');
+      o.tabIndex = -1;
       if (el.getAttribute('lang')) o.setAttribute('lang', el.getAttribute('lang'));
-      sel.appendChild(o);
+      o.innerHTML = (opts.swatch ? opts.swatch(el) : '') + '<span class="dd-name"></span>' + CHECK;
+      o.addEventListener('click', function () { setOpen(false, true); el.click(); });
+      menu.appendChild(o);
+      return o;
     });
-    wrap.appendChild(sel);
-    sel.addEventListener('change', function () { var el = items[+sel.value]; if (el) el.click(); });
+    wrap.appendChild(btn);
+    wrap.appendChild(menu);
+    var active = function () { return Math.max(0, items.findIndex(function (el) { return el.classList.contains('active'); })); };
+    function setOpen(on, focus) {
+      if (on && openMenu && openMenu !== setOpen) closeOpen(false);
+      menu.hidden = !on;
+      wrap.classList.toggle('open', on);
+      btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+      openMenu = on ? setOpen : (openMenu === setOpen ? null : openMenu);
+      if (on) rows[active()].focus();
+      else if (focus) btn.focus();
+    }
+    btn.addEventListener('click', function () { setOpen(menu.hidden); });
+    btn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); setOpen(true); }
+    });
+    menu.addEventListener('keydown', function (e) {
+      var i = rows.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown') { e.preventDefault(); rows[(i + 1) % rows.length].focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); rows[(i - 1 + rows.length) % rows.length].focus(); }
+      else if (e.key === 'Home') { e.preventDefault(); rows[0].focus(); }
+      else if (e.key === 'End') { e.preventDefault(); rows[rows.length - 1].focus(); }
+      else if (e.key === 'Escape') { e.preventDefault(); setOpen(false, true); }
+      else if (e.key === 'Tab') setOpen(false);
+    });
     var sync = function () {
-      items.forEach(function (el, k) { sel.options[k].textContent = getName(el); });
-      var on = items.findIndex(function (el) { return el.classList.contains('active'); });
-      sel.selectedIndex = Math.max(0, on);
+      var on = active();
+      items.forEach(function (el, k) {
+        rows[k].querySelector('.dd-name').textContent = getName(el);
+        rows[k].setAttribute('aria-selected', k === on ? 'true' : 'false');
+      });
+      btn.querySelector('.dd-value').textContent = getName(items[on]);
     };
     sync();
     // Follow the tabs: the active one changing, and their names being translated
@@ -477,7 +557,10 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     }, { label: 'Language', icon: GLOBE }));
     row.appendChild(buildDropdown(Array.prototype.slice.call(themeTabs.querySelectorAll('.lang-tab')), function (b) {
       return b.textContent;
-    }, { label: 'Theme', icon: SUN }));
+    }, { label: 'Theme', icon: SUN, align: 'end', swatch: function (b) {
+      var c = { light: ['#ffffff', '#111111'], dark: ['#161616', '#f2f2f2'], beige: ['#f5f0e8', '#111111'], blue: ['#0d1b2a', '#ffffff'] }[b.dataset.theme] || ['#ffffff', '#111111'];
+      return '<span class="dd-swatch" aria-hidden="true" style="background:' + c[0] + ';color:' + c[1] + '">Aa</span>';
+    } }));
     langTabs.parentNode.insertBefore(row, langTabs);
   }
 })();
