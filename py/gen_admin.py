@@ -77,21 +77,20 @@ def parse(md):
     return meta, title, intro, sections
 
 
-PAGE_CSS = '''  .ad-steps { counter-reset: step; }
-  .ad-steps .rm-item h3::before { counter-increment: step; content: counter(step) ". "; color: var(--text-secondary); }
-  .ad-run { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 14px 0 6px; }
+PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 14px 0 6px; }
   .ad-run code { font-size: 0.95em; padding: 6px 10px; }
-  .rm-item code, .rm-intro code, .rm-group > p code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
-  .rm-item strong, .rm-intro strong { color: var(--text-primary); font-weight: 600; }
-  .rm-item > div { min-width: 0; }
+  .ad-list { margin: 0; padding-left: 22px; max-width: 80ch; list-style: disc; }
+  .ad-list li { color: var(--text-secondary); line-height: var(--lh-base); padding-left: 4px; }
+  .ad-list li + li { margin-top: 10px; }
+  .ad-list li::marker { color: var(--text-faint); }
+  .ad-list strong, .rm-intro strong { color: var(--text-primary); font-weight: 600; }
+  .ad-list code, .rm-intro code, .rm-group > p code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
   .ad-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
   .ad-links a { display: block; padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
   .ad-links a:hover { border-color: var(--text-primary); }
   .ad-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
   .ad-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
-  @media (min-width: 1281px) { .rm-item { grid-template-columns: 220px minmax(0, 1fr); } }
-  @media (max-width: 1280px) { .rm-item { grid-template-columns: 180px minmax(0, 1fr); } }
-  @media (max-width: 980px) { .rm-item, .rm-layout { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 980px) { .rm-layout { grid-template-columns: minmax(0, 1fr); } }
 '''
 
 NAV_SCRIPT = '''<script>
@@ -168,11 +167,11 @@ def main():
 {"".join(f"  <p>{inline(p)}</p>" + chr(10) for p in intro)}</div>
 '''
     for sid, s in zip(ids, sections):
-        cls = 'rm-list ad-steps' if s['ordered'] else 'rm-list'
         lead = ''.join(f'\n  <p>{inline(p)}</p>' for p in s['lead'])
-        body += f'\n<section class="rm-group" id="{sid}">\n  <h2 class="cat-label">{html.escape(s["title"])}</h2>{lead}\n  <ul class="{cls}">\n'
+        body += f'\n<section class="rm-group" id="{sid}">\n  <h2 class="cat-label">{html.escape(s["title"])}</h2>{lead}\n  <ul class="ad-list">\n'
         for h, b in s['items']:
-            body += f'    <li class="rm-item"><h3>{inline(h)}</h3><div><p>{inline(b)}</p></div></li>\n'
+            lead_in = f'<strong>{inline(h)}.</strong> ' if h else ''
+            body += f'    <li>{lead_in}{inline(b)}</li>\n'
         body += '  </ul>\n</section>\n'
     body += f'''
 <section class="rm-group" id="admin-pages">
