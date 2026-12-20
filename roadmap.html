@@ -16,21 +16,8 @@
   .rm-group { padding: 8px 32px 28px; max-width: 1180px; }
   .rm-group h2 { margin-bottom: 6px; }
   .rm-group > p { color: var(--text-secondary); margin: 0 0 18px; max-width: 72ch; }
-  .rm-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
-  .rm-item { display: grid; grid-template-columns: 220px minmax(0, 1fr) 260px; gap: 8px 32px; padding: 16px 0; border-bottom: 1px solid var(--border); align-items: start; }
-  .rm-item h3 { font-size: var(--fs-body); font-weight: 600; letter-spacing: 0; margin: 0; }
-  .rm-item p { margin: 0; color: var(--text-secondary); font-size: var(--fs-ui); line-height: var(--lh-base); }
-  .rm-where { display: flex; flex-wrap: wrap; gap: 6px; }
-  .rm-where span, .rm-where a { display: inline-block; font-size: var(--fs-tag); padding: 3px 9px; border-radius: 999px; background: var(--surface-2); color: var(--text-secondary); text-decoration: none; white-space: nowrap; }
-  .rm-where a:hover { background: var(--ink); color: var(--text-inverse); }
-  .rm-item .tag { display: inline-block; margin-top: 6px; }
-  .rm-key { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 0 32px 24px; color: var(--text-secondary); font-size: var(--fs-ui); }
+  .rm-key { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 0; color: var(--text-secondary); font-size: var(--fs-ui); }
   .rm-key .tag { margin-right: 4px; }
-  .rm-tabs { display: flex; gap: 28px; width: max-content; margin: 0 auto 26px; border-bottom: 1px solid var(--border); }
-  .rm-tab { background: none; border: 0; padding: 6px 2px 10px; margin-bottom: -1px; font-family: inherit; font-size: 0.875rem; font-weight: 500; color: var(--text-secondary); cursor: pointer; border-bottom: 2px solid transparent; transition: color 0.15s ease; }
-  .rm-tab:hover { color: var(--text-primary); }
-  .rm-tab.active { color: var(--text-primary); font-weight: 600; border-bottom-color: var(--text-primary); }
-  .rm-view[hidden], .rm-nav-group[hidden] { display: none; }
   .rm-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 56px; max-width: 1440px; padding: 0 32px 72px; align-items: stretch; }
   .rm-nav { align-self: stretch; }
   .rm-content .rm-intro, .rm-content .rm-group, .rm-content .rm-key { padding-left: 0; padding-right: 0; }
@@ -40,14 +27,9 @@
   .rm-nav a { display: block; padding: 6px 12px; border-left: 2px solid transparent; font-size: var(--fs-ui); color: var(--text-secondary); text-decoration: none; line-height: var(--lh-base); transition: color 0.15s ease, border-color 0.15s ease; }
   .rm-nav a:hover { color: var(--text-primary); }
   .rm-nav a.active { color: var(--text-primary); font-weight: 600; border-left-color: var(--ink); }
-  @media (max-width: 1280px) {
-    .rm-item { grid-template-columns: 180px minmax(0, 1fr); gap: 8px 28px; }
-    .rm-item .rm-where { grid-column: 2; }
-  }
   @media (max-width: 980px) {
-    .rm-item { grid-template-columns: 1fr; gap: 6px; }
-    .rm-item .rm-where { grid-column: auto; }
-    .rm-layout { grid-template-columns: 1fr; gap: 0; padding: 0 20px 48px; }
+    .rm-layout { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 20px 48px; }
+    .rm-content { min-width: 0; }
     .rm-nav-sticky { position: static; }
     .rm-nav { margin-bottom: 8px; }
     .rm-nav ul { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -20px 6px; padding: 0 20px; }
@@ -55,6 +37,21 @@
     .rm-nav a { flex: 0 0 auto; border-left: 0; border-radius: 999px; background: var(--surface-2); padding: 6px 12px; white-space: nowrap; }
     .rm-nav a.active { background: var(--ink); color: var(--text-inverse); }
   }
+  .ad-list { margin: 0; padding-left: 22px; max-width: 80ch; list-style: disc; }
+  .ad-list li { color: var(--text-secondary); line-height: var(--lh-base); padding-left: 4px; }
+  .ad-list li + li { margin-top: 10px; }
+  .ad-list li::marker { color: var(--text-faint); }
+  .ad-list strong { color: var(--text-primary); font-weight: 600; }
+  .ad-meta { display: block; margin-top: 2px; font-size: var(--fs-tag); color: var(--text-faint); }
+  .ad-meta a { color: inherit; }
+  .ad-meta .tag { margin: 0; }
+  .ad-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .ad-links a { display: block; padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
+  .ad-links a:hover { border-color: var(--text-primary); }
+  .ad-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
+  .ad-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
+  .rm-content > .rm-group { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
+  .rm-content > .rm-group h2 { margin-top: 0; }
 </style>
 <script defer src="tokens.js?v=151"></script>
 </head>
@@ -213,14 +210,9 @@
 </header>
 
 <main>
-<div class="rm-tabs" role="tablist" aria-label="Roadmap view">
-  <button type="button" class="rm-tab active" role="tab" aria-selected="true" data-view="now">Now</button>
-  <button type="button" class="rm-tab" role="tab" aria-selected="false" data-view="next">Next</button>
-</div>
 <div class="rm-layout">
 <nav class="rm-nav" aria-label="On this page">
   <div class="rm-nav-sticky">
-    <div class="rm-nav-group" data-view="now">
     <ul>
       <li><a href="#site-wide-chrome">Site-Wide Chrome</a></li>
       <li><a href="#home-page">Home Page</a></li>
@@ -228,21 +220,16 @@
       <li><a href="#index-and-guide-pages">Index and Guide Pages</a></li>
       <li><a href="#localization-and-sharing">Localization and Sharing</a></li>
       <li><a href="#under-the-hood">Under the Hood</a></li>
-    </ul>
-    </div>
-    <div class="rm-nav-group" data-view="next" hidden>
-    <ul>
       <li><a href="#suggested-additions">Suggested Additions</a></li>
       <li><a href="#for-readers">For Readers</a></li>
       <li><a href="#for-discovery">For Discovery</a></li>
       <li><a href="#for-builders">For Builders</a></li>
       <li><a href="#for-maintainers">For Maintainers</a></li>
+      <li><a href="#see-other-admin-pages">See other admin pages</a></li>
     </ul>
-    </div>
   </div>
 </nav>
 <div class="rm-content">
-<div class="rm-view" data-view="now">
 <div class="rm-intro">
   <p>Forty-five reference pages, five translations, and a set of reader tools built up over the site’s first year. The inventory below is grouped by where a feature lives; the last section lists what is worth adding, with a rough size for each.</p>
 </div>
@@ -250,164 +237,155 @@
 <section class="rm-group" id="site-wide-chrome">
   <h2 class="cat-label">Site-Wide Chrome</h2>
   <p>Present on every page. Built once in tokens.js and tokens.css and shared by all 51 pages.</p>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Top navigation</h3><p>Sticky bar with the hamburger, wordmark, centered search field, and the bookmark and settings buttons. Scrolling happens in a container beneath it so the scrollbar never runs under the bar.</p><div class="rm-where"><span>All pages</span></div></li>
-    <li class="rm-item"><h3>Navigation panel</h3><p>Full-width panel that drops from the top nav. Two views, Page Type and Task Type, in six columns on desktop (four, three, two, then one as the screen narrows), plus a Site group. The chosen view is shared with the home page.</p><div class="rm-where"><span>Hamburger menu</span></div></li>
-    <li class="rm-item"><h3>Search</h3><p>Live results from a 706-entry index of pages, cards, people, and glossary terms. Recent searches, arrow-key navigation, combobox semantics, and a deep link (?q=) that opens with a query pre-filled.</p><div class="rm-where"><span>Top navigation</span><span>search-index.json</span></div></li>
-    <li class="rm-item"><h3>Settings panel</h3><p>Theme (Light, Dark, Beige, Blue), language (six), and font size (85 to 130 percent), staged until Save. Same layout and styling as the navigation panel; a language change navigates to the matching language URL.</p><div class="rm-where"><span>Settings gear</span></div></li>
-    <li class="rm-item"><h3>Bookmarks</h3><p>A bookmark icon beside every page title saves the page locally; the top-nav bookmark button opens the saved list with remove controls. Stored in the browser, no account.</p><div class="rm-where"><span>Page titles</span><span>Top navigation</span></div></li>
-    <li class="rm-item"><h3>Share</h3><p>A share icon beside every title opens a menu for X, LinkedIn, Facebook, Bluesky, and email, plus copy link. Each network gets a summary written to its length limit, with the URL on its own line.</p><div class="rm-where"><span>Page titles</span></div></li>
-    <li class="rm-item"><h3>Back to top</h3><p>Dark round button in the bottom-right corner, colored to the active theme, that appears after 400px of scrolling and returns focus to the top of the page.</p><div class="rm-where"><span>All pages</span></div></li>
-    <li class="rm-item"><h3>Keyboard navigation</h3><p>Left and right arrow keys move to the previous and next page in menu order. Escape closes any open panel. A skip link jumps past the chrome to the main content.</p><div class="rm-where"><span>All pages</span></div></li>
-    <li class="rm-item"><h3>Themes</h3><p>Four palettes driven by design tokens. Blue is the UX Components navy. Illustrations, screens, scrollbars, and focus rings all follow the theme.</p><div class="rm-where"><a href="index.html">Home hero</a><span>Settings</span></div></li>
-    <li class="rm-item"><h3>Footer</h3><p>Site links (About, Glossary, People, By Year, Site Map), alphabetized sister sites, and social links. Generated by script so it stays identical everywhere.</p><div class="rm-where"><span>All pages</span></div></li>
+  <ul class="ad-list">
+    <li><strong>Top navigation.</strong> Sticky bar with the hamburger, wordmark, centered search field, and the bookmark and settings buttons. Scrolling happens in a container beneath it so the scrollbar never runs under the bar.<span class="ad-meta">All pages</span></li>
+    <li><strong>Navigation panel.</strong> Full-width panel that drops from the top nav. Two views, Page Type and Task Type, in six columns on desktop (four, three, two, then one as the screen narrows), plus a Site group. The chosen view is shared with the home page.<span class="ad-meta">Hamburger menu</span></li>
+    <li><strong>Search.</strong> Live results from a 706-entry index of pages, cards, people, and glossary terms. Recent searches, arrow-key navigation, combobox semantics, and a deep link (?q=) that opens with a query pre-filled.<span class="ad-meta">Top navigation · search-index.json</span></li>
+    <li><strong>Settings panel.</strong> Theme (Light, Dark, Beige, Blue), language (six), and font size (85 to 130 percent), staged until Save. Same layout and styling as the navigation panel; a language change navigates to the matching language URL.<span class="ad-meta">Settings gear</span></li>
+    <li><strong>Bookmarks.</strong> A bookmark icon beside every page title saves the page locally; the top-nav bookmark button opens the saved list with remove controls. Stored in the browser, no account.<span class="ad-meta">Page titles · Top navigation</span></li>
+    <li><strong>Share.</strong> A share icon beside every title opens a menu for X, LinkedIn, Facebook, Bluesky, and email, plus copy link. Each network gets a summary written to its length limit, with the URL on its own line.<span class="ad-meta">Page titles</span></li>
+    <li><strong>Back to top.</strong> Dark round button in the bottom-right corner, colored to the active theme, that appears after 400px of scrolling and returns focus to the top of the page.<span class="ad-meta">All pages</span></li>
+    <li><strong>Keyboard navigation.</strong> Left and right arrow keys move to the previous and next page in menu order. Escape closes any open panel. A skip link jumps past the chrome to the main content.<span class="ad-meta">All pages</span></li>
+    <li><strong>Themes.</strong> Four palettes driven by design tokens. Blue is the UX Components navy. Illustrations, screens, scrollbars, and focus rings all follow the theme.<span class="ad-meta"><a href="index.html">Home hero</a> · Settings</span></li>
+    <li><strong>Footer.</strong> Site links (About, Glossary, People, By Year, Site Map), alphabetized sister sites, and social links. Generated by script so it stays identical everywhere.<span class="ad-meta">All pages</span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="home-page">
   <h2 class="cat-label">Home Page</h2>
   <p>A directory of all 99 references, browsable two ways.</p>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Hero</h3><p>Logo and title with a Beta pill, one-line subtitle with the live page count, language tabs, and theme tabs. Both tab groups have an animated sliding selection.</p><div class="rm-where"><a href="index.html">Home</a></div></li>
-    <li class="rm-item"><h3>Page Type view</h3><p>Nine sections, Every Page first then alphabetical, each in a card with an abstract browser-chrome screen of that page type beside the heading and description, and the guidelines three across on a 12-column grid.</p><div class="rm-where"><a href="index.html">Home</a></div></li>
-    <li class="rm-item"><h3>Task Type view</h3><p>Seven task-based sections in cards, alphabetical, each with a one-line description. The same links, organized by what the designer is trying to do.</p><div class="rm-where"><a href="index.html">Home</a></div></li>
-    <li class="rm-item"><h3>Sticky tabs and pills</h3><p>Page Type and Task Type tabs with a section pill for every group, pinned beneath the top nav while scrolling. On tablet and phone the pills become a single scrolling rail.</p><div class="rm-where"><a href="index.html">Home</a></div></li>
-    <li class="rm-item"><h3>Card descriptions</h3><p>Every link carries a seven-word-or-fewer summary, translated into all five languages.</p><div class="rm-where"><a href="index.html">Home</a></div></li>
+  <ul class="ad-list">
+    <li><strong>Hero.</strong> Logo and title with a Beta pill, one-line subtitle with the live page count, language tabs, and theme tabs. Both tab groups have an animated sliding selection.<span class="ad-meta"><a href="index.html">Home</a></span></li>
+    <li><strong>Page Type view.</strong> Nine sections, Every Page first then alphabetical, each in a card with an abstract browser-chrome screen of that page type beside the heading and description, and the guidelines three across on a 12-column grid.<span class="ad-meta"><a href="index.html">Home</a></span></li>
+    <li><strong>Task Type view.</strong> Seven task-based sections in cards, alphabetical, each with a one-line description. The same links, organized by what the designer is trying to do.<span class="ad-meta"><a href="index.html">Home</a></span></li>
+    <li><strong>Sticky tabs and pills.</strong> Page Type and Task Type tabs with a section pill for every group, pinned beneath the top nav while scrolling. On tablet and phone the pills become a single scrolling rail.<span class="ad-meta"><a href="index.html">Home</a></span></li>
+    <li><strong>Card descriptions.</strong> Every link carries a seven-word-or-fewer summary, translated into all five languages.<span class="ad-meta"><a href="index.html">Home</a></span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="reference-pages">
   <h2 class="cat-label">Reference Pages</h2>
   <p>The 99 law, effect, principle, and guide pages share one template.</p>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Header</h3><p>Title with bookmark and share actions, a tagline, and a subtitle.</p><div class="rm-where"><span>All 84 references</span></div></li>
-    <li class="rm-item"><h3>Feature block</h3><p>Formula or quotation, an Origin narrative with linked researchers, the law stated plainly, and a meta row: Coined by, Source, In practice.</p><div class="rm-where"><a href="fitts-law.html">Fitts’s Law</a><span>and 44 others</span></div></li>
-    <li class="rm-item"><h3>When and how to use</h3><p>Two columns of bullets under the feature block, written for product managers and designers: the situations where the idea applies, and the moves to make once it does.</p><div class="rm-where"><span>All 84 references</span></div></li>
-    <li class="rm-item"><h3>Cards</h3><p>Eight or more applications per page, each with a themed illustration in browser chrome, a tag, title, description, and meta rows. Illustrations are drawn with shared primitives and a single accent token.</p><div class="rm-where"><span>All 84 references</span></div></li>
-    <li class="rm-item"><h3>Related chips</h3><p>Cards link to the most relevant neighboring page. Every link is mutual, checked at deploy time, and rewired in September for topical accuracy.</p><div class="rm-where"><span>Card meta rows</span></div></li>
-    <li class="rm-item"><h3>Copy as SVG</h3><p>Hovering any illustration reveals a copy button that converts it to a standalone, semantically named SVG on the clipboard, ready for Figma or a document.</p><div class="rm-where"><span>Card illustrations</span></div></li>
-    <li class="rm-item"><h3>AI section</h3><p>A divider and a set of cards on how each law applies to AI-driven interfaces.</p><div class="rm-where"><span>All 84 references</span></div></li>
-    <li class="rm-item"><h3>Further reading</h3><p>Grouped external references in three columns with outbound-link icons.</p><div class="rm-where"><span>All 84 references</span></div></li>
-    <li class="rm-item"><h3>Structured data</h3><p>TechArticle and BreadcrumbList JSON-LD, canonical and hreflang links, and a social image per page per language.</p><div class="rm-where"><span>Page head</span></div></li>
+  <ul class="ad-list">
+    <li><strong>Header.</strong> Title with bookmark and share actions, a tagline, and a subtitle.<span class="ad-meta">All 84 references</span></li>
+    <li><strong>Feature block.</strong> Formula or quotation, an Origin narrative with linked researchers, the law stated plainly, and a meta row: Coined by, Source, In practice.<span class="ad-meta"><a href="fitts-law.html">Fitts’s Law</a> · and 44 others</span></li>
+    <li><strong>When and how to use.</strong> Two columns of bullets under the feature block, written for product managers and designers: the situations where the idea applies, and the moves to make once it does.<span class="ad-meta">All 84 references</span></li>
+    <li><strong>Cards.</strong> Eight or more applications per page, each with a themed illustration in browser chrome, a tag, title, description, and meta rows. Illustrations are drawn with shared primitives and a single accent token.<span class="ad-meta">All 84 references</span></li>
+    <li><strong>Related chips.</strong> Cards link to the most relevant neighboring page. Every link is mutual, checked at deploy time, and rewired in September for topical accuracy.<span class="ad-meta">Card meta rows</span></li>
+    <li><strong>Copy as SVG.</strong> Hovering any illustration reveals a copy button that converts it to a standalone, semantically named SVG on the clipboard, ready for Figma or a document.<span class="ad-meta">Card illustrations</span></li>
+    <li><strong>AI section.</strong> A divider and a set of cards on how each law applies to AI-driven interfaces.<span class="ad-meta">All 84 references</span></li>
+    <li><strong>Further reading.</strong> Grouped external references in three columns with outbound-link icons.<span class="ad-meta">All 84 references</span></li>
+    <li><strong>Structured data.</strong> TechArticle and BreadcrumbList JSON-LD, canonical and hreflang links, and a social image per page per language.<span class="ad-meta">Page head</span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="index-and-guide-pages">
   <h2 class="cat-label">Index and Guide Pages</h2>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>People</h3><p>72 researchers and designers, alphabetical by surname with a letter navigation, each with a bio, an outbound profile link, and “appears in” chips. Person list JSON-LD.</p><div class="rm-where"><a href="people.html">People</a></div></li>
-    <li class="rm-item"><h3>Glossary</h3><p>75 terms with definitions and DefinedTermSet JSON-LD.</p><div class="rm-where"><a href="glossary.html">Glossary</a></div></li>
-    <li class="rm-item"><h3>By Year</h3><p>The dated references on a timeline in four century columns, decades as collapsible accordions with expand and collapse all, and a note on how guide pages are dated.</p><div class="rm-where"><a href="by-year.html">By Year</a></div></li>
-    <li class="rm-item"><h3>Universal Icons</h3><p>The twenty near-universal glyphs, alphabetical, drawn from Lucide, each with meaning, recognition, and pitfalls.</p><div class="rm-where"><a href="universal-icons.html">Universal Icons</a></div></li>
-    <li class="rm-item"><h3>Data Visualization</h3><p>Sixteen chart types grouped by the question they answer, with best-for and avoid-when guidance.</p><div class="rm-where"><a href="data-visualization.html">Data Visualization</a></div></li>
-    <li class="rm-item"><h3>Site Map and About</h3><p>A plain grouped list of every page, and the site’s purpose and author.</p><div class="rm-where"><a href="sitemap.html">Site Map</a><a href="about.html">About</a></div></li>
+  <ul class="ad-list">
+    <li><strong>People.</strong> 72 researchers and designers, alphabetical by surname with a letter navigation, each with a bio, an outbound profile link, and “appears in” chips. Person list JSON-LD.<span class="ad-meta"><a href="people.html">People</a></span></li>
+    <li><strong>Glossary.</strong> 75 terms with definitions and DefinedTermSet JSON-LD.<span class="ad-meta"><a href="glossary.html">Glossary</a></span></li>
+    <li><strong>By Year.</strong> The dated references on a timeline in four century columns, decades as collapsible accordions with expand and collapse all, and a note on how guide pages are dated.<span class="ad-meta"><a href="by-year.html">By Year</a></span></li>
+    <li><strong>Universal Icons.</strong> The twenty near-universal glyphs, alphabetical, drawn from Lucide, each with meaning, recognition, and pitfalls.<span class="ad-meta"><a href="universal-icons.html">Universal Icons</a></span></li>
+    <li><strong>Data Visualization.</strong> Sixteen chart types grouped by the question they answer, with best-for and avoid-when guidance.<span class="ad-meta"><a href="data-visualization.html">Data Visualization</a></span></li>
+    <li><strong>Site Map and About.</strong> A plain grouped list of every page, and the site’s purpose and author.<span class="ad-meta"><a href="sitemap.html">Site Map</a> · <a href="about.html">About</a></span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="localization-and-sharing">
   <h2 class="cat-label">Localization and Sharing</h2>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Five translations</h3><p>French, German, Spanish, Japanese, and Chinese, applied as overlays keyed to each page’s structure, plus dictionaries for chrome strings and page titles. Every card, meta row, description, and label is translated.</p><div class="rm-where"><span>i18n.js</span><span>i18n/*/*.json</span></div></li>
-    <li class="rm-item"><h3>Language URLs</h3><p>French, German, and Spanish pages live at translated addresses (/fr/loi-de-fitts.html); Japanese and Chinese keep the English slug under their prefix. Server rewrites map every address to the shared page shell, old prefixed addresses redirect, every internal link keeps the language, and a stored language preference redirects plain URLs. Hreflang, canonical, social tags, and the sitemap all use the localized addresses.</p><div class="rm-where"><span>.htaccess</span><span>py/gen_slugs.py</span><span>Page head</span></div></li>
-    <li class="rm-item"><h3>Social images</h3><p>306 generated preview images, one per page per language, and head-only stubs served to social scrapers so a shared /fr/ link previews in French.</p><div class="rm-where"><span>og/</span><span>share/</span></div></li>
+  <ul class="ad-list">
+    <li><strong>Five translations.</strong> French, German, Spanish, Japanese, and Chinese, applied as overlays keyed to each page’s structure, plus dictionaries for chrome strings and page titles. Every card, meta row, description, and label is translated.<span class="ad-meta">i18n.js · i18n/*/*.json</span></li>
+    <li><strong>Language URLs.</strong> French, German, and Spanish pages live at translated addresses (/fr/loi-de-fitts.html); Japanese and Chinese keep the English slug under their prefix. Server rewrites map every address to the shared page shell, old prefixed addresses redirect, every internal link keeps the language, and a stored language preference redirects plain URLs. Hreflang, canonical, social tags, and the sitemap all use the localized addresses.<span class="ad-meta">.htaccess · py/gen_slugs.py · Page head</span></li>
+    <li><strong>Social images.</strong> 306 generated preview images, one per page per language, and head-only stubs served to social scrapers so a shared /fr/ link previews in French.<span class="ad-meta">og/ · share/</span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="under-the-hood">
   <h2 class="cat-label">Under the Hood</h2>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Preflight validator</h3><p>Runs before every deploy: balanced markup, translation counts aligned to the page, related chips mutual, People anchors resolving, home count matching the card count, and an identical menu on every page. A failure aborts the upload.</p><div class="rm-where"><span>py/check.py</span></div></li>
-    <li class="rm-item"><h3>Generators</h3><p>Scripts rebuild the search index, sitemap (306 URLs with hreflang and a stylesheet), llms.txt, social images, and scraper stubs from the pages themselves.</p><div class="rm-where"><span>py/gen_*.py</span></div></li>
-    <li class="rm-item"><h3>Deploy pipeline</h3><p>Preflight, a staging copy with comment-stripped assets, then an FTP mirror. Credentials live outside the repository.</p><div class="rm-where"><span>py/ftp_upload.py</span></div></li>
-    <li class="rm-item"><h3>Server rules</h3><p>HTTPS enforcement, language rewrites, scraper routing, and 42 legacy redirects.</p><div class="rm-where"><span>.htaccess</span></div></li>
-    <li class="rm-item"><h3>Accessibility</h3><p>Audited and fixed: skip link, visible focus in every theme, dialog and combobox semantics, forced-colors support, reduced-motion and print styles, 46px close targets.</p><div class="rm-where"><span>tokens.css</span><span>tokens.js</span></div></li>
-    <li class="rm-item"><h3>Performance and measurement</h3><p>Cache-busted assets, content-visibility on long sections, minified shared files, and Google Analytics.</p><div class="rm-where"><span>All pages</span></div></li>
+  <ul class="ad-list">
+    <li><strong>Preflight validator.</strong> Runs before every deploy: balanced markup, translation counts aligned to the page, related chips mutual, People anchors resolving, home count matching the card count, and an identical menu on every page. A failure aborts the upload.<span class="ad-meta">py/check.py</span></li>
+    <li><strong>Generators.</strong> Scripts rebuild the search index, sitemap (306 URLs with hreflang and a stylesheet), llms.txt, social images, and scraper stubs from the pages themselves.<span class="ad-meta">py/gen_*.py</span></li>
+    <li><strong>Deploy pipeline.</strong> Preflight, a staging copy with comment-stripped assets, then an FTP mirror. Credentials live outside the repository.<span class="ad-meta">py/ftp_upload.py</span></li>
+    <li><strong>Server rules.</strong> HTTPS enforcement, language rewrites, scraper routing, and 42 legacy redirects.<span class="ad-meta">.htaccess</span></li>
+    <li><strong>Accessibility.</strong> Audited and fixed: skip link, visible focus in every theme, dialog and combobox semantics, forced-colors support, reduced-motion and print styles, 46px close targets.<span class="ad-meta">tokens.css · tokens.js</span></li>
+    <li><strong>Performance and measurement.</strong> Cache-busted assets, content-visibility on long sections, minified shared files, and Google Analytics.<span class="ad-meta">All pages</span></li>
   </ul>
 </section>
 
-</div>
-<div class="rm-view" data-view="next" hidden>
 <section class="rm-group" id="suggested-additions">
   <h2 class="cat-label">Suggested Additions</h2>
   <p>Grouped by the kind of value they add. Sizes are rough: Small is an afternoon, Medium a few days, Large a project.</p>
+  <div class="rm-key"><span><span class="tag">Small</span> afternoon</span><span><span class="tag">Medium</span> a few days</span><span><span class="tag">Large</span> a project</span></div>
 </section>
-<div class="rm-key"><span><span class="tag">Small</span> afternoon</span><span><span class="tag">Medium</span> a few days</span><span><span class="tag">Large</span> a project</span></div>
 
 <section class="rm-group" id="for-readers">
   <h2 class="cat-label">For Readers</h2>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Cite this page</h3><p>APA, MLA, and BibTeX for every reference, with the original paper’s citation alongside. The Source field already holds most of the data.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Copy as Markdown</h3><p>A sibling to Copy as SVG: copy a card, or a whole page, as clean Markdown for docs and design reviews.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Reading time and progress</h3><p>Estimated minutes in the header and a thin progress bar under the top nav on reference pages.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Keyboard shortcut sheet</h3><p>Pressing ? opens a card listing the arrow keys, search focus, and panel shortcuts. Makes the hidden navigation discoverable.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Shareable bookmark sets</h3><p>Encode a bookmark list in a URL so a lead can hand a team the five laws for a project. Bookmarks are local today.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>Flashcard mode</h3><p>A study view that shows a law’s name and asks for the one-line statement, drawing on the card descriptions and the serial-position and spacing research the site already teaches.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>Offline support</h3><p>A service worker so the site installs and reads offline; the content is static and already cache-busted.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
+  <ul class="ad-list">
+    <li><strong>Cite this page.</strong> APA, MLA, and BibTeX for every reference, with the original paper’s citation alongside. The Source field already holds most of the data.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Copy as Markdown.</strong> A sibling to Copy as SVG: copy a card, or a whole page, as clean Markdown for docs and design reviews.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Reading time and progress.</strong> Estimated minutes in the header and a thin progress bar under the top nav on reference pages.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Keyboard shortcut sheet.</strong> Pressing ? opens a card listing the arrow keys, search focus, and panel shortcuts. Makes the hidden navigation discoverable.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Shareable bookmark sets.</strong> Encode a bookmark list in a URL so a lead can hand a team the five laws for a project. Bookmarks are local today.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>Flashcard mode.</strong> A study view that shows a law’s name and asks for the one-line statement, drawing on the card descriptions and the serial-position and spacing research the site already teaches.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>Offline support.</strong> A service worker so the site installs and reads offline; the content is static and already cache-busted.<span class="ad-meta"><span class="tag">Medium</span></span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="for-discovery">
   <h2 class="cat-label">For Discovery</h2>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>What’s new</h3><p>A public changelog page and an RSS feed. The site changes weekly and nothing announces it; the feed was deferred from the SEO work.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Law of the day</h3><p>A rotating pick on the home hero, deterministic by date so everyone sees the same one.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Search filters and fuzziness</h3><p>Filter results by page type or task, tolerate typos, and surface people and glossary terms in their own groups.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>Comparisons</h3><p>Short pages pairing laws that are often confused: Hick’s and the Paradox of Choice, Miller’s and Cognitive Load, Fitts’s and Steering.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>People network</h3><p>A graph of who worked with whom and which laws share researchers, built from the People data.</p><div class="rm-where"><span class="tag">Large</span></div></li>
+  <ul class="ad-list">
+    <li><strong>What’s new.</strong> A public changelog page and an RSS feed. The site changes weekly and nothing announces it; the feed was deferred from the SEO work.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Law of the day.</strong> A rotating pick on the home hero, deterministic by date so everyone sees the same one.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Search filters and fuzziness.</strong> Filter results by page type or task, tolerate typos, and surface people and glossary terms in their own groups.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>Comparisons.</strong> Short pages pairing laws that are often confused: Hick’s and the Paradox of Choice, Miller’s and Cognitive Load, Fitts’s and Steering.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>People network.</strong> A graph of who worked with whom and which laws share researchers, built from the People data.<span class="ad-meta"><span class="tag">Large</span></span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="for-builders">
   <h2 class="cat-label">For Builders</h2>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Suggest a correction</h3><p>A link on every reference page that opens a pre-filled email or issue with the page and card named. The September accuracy audit found things a reader would have caught sooner.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Embeddable cards</h3><p>An embed snippet that renders one law card, with its illustration, on another site, the way a tweet embeds.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>Laws as data</h3><p>A laws.json alongside llms.txt: title, statement, coined by, year, tags, related. Feeds the Figma plugin below, the search index, and anyone building on the content.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>Figma plugin</h3><p>Browse laws and drop an illustration or a citation card into a file, like the UX Components plugin.</p><div class="rm-where"><span class="tag">Large</span></div></li>
+  <ul class="ad-list">
+    <li><strong>Suggest a correction.</strong> A link on every reference page that opens a pre-filled email or issue with the page and card named. The September accuracy audit found things a reader would have caught sooner.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Embeddable cards.</strong> An embed snippet that renders one law card, with its illustration, on another site, the way a tweet embeds.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>Laws as data.</strong> A laws.json alongside llms.txt: title, statement, coined by, year, tags, related. Feeds the Figma plugin below, the search index, and anyone building on the content.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>Figma plugin.</strong> Browse laws and drop an illustration or a citation card into a file, like the UX Components plugin.<span class="ad-meta"><span class="tag">Large</span></span></li>
   </ul>
 </section>
 
 <section class="rm-group" id="for-maintainers">
   <h2 class="cat-label">For Maintainers</h2>
-  <ul class="rm-list">
-    <li class="rm-item"><h3>Add-a-law scaffold</h3><p>One script that creates a page from the template, registers it in the menus, home, sitemap, People, and timeline, and stubs the five overlays. Adding Automation Bias took a dozen manual steps.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>Translation integrity tests</h3><p>Checks that every chrome key exists once per language and that no overlay entry is still English. The duplicate-key bug that showed Chinese labels on French pages would have been caught.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Link checker</h3><p>Re-validate every Further Reading and People URL on a schedule and report dead ones, as the UX Components audit does.</p><div class="rm-where"><span class="tag">Small</span></div></li>
-    <li class="rm-item"><h3>Visual regression</h3><p>Screenshot the home page and one reference page in four themes and five languages at three widths on each deploy, and diff them.</p><div class="rm-where"><span class="tag">Medium</span></div></li>
-    <li class="rm-item"><h3>Overlays keyed by ID</h3><p>Move translations from selector-plus-index to explicit data-i18n keys, so reordering cards can never silently misalign a language.</p><div class="rm-where"><span class="tag">Large</span></div></li>
+  <ul class="ad-list">
+    <li><strong>Add-a-law scaffold.</strong> One script that creates a page from the template, registers it in the menus, home, sitemap, People, and timeline, and stubs the five overlays. Adding Automation Bias took a dozen manual steps.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>Translation integrity tests.</strong> Checks that every chrome key exists once per language and that no overlay entry is still English. The duplicate-key bug that showed Chinese labels on French pages would have been caught.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Link checker.</strong> Re-validate every Further Reading and People URL on a schedule and report dead ones, as the UX Components audit does.<span class="ad-meta"><span class="tag">Small</span></span></li>
+    <li><strong>Visual regression.</strong> Screenshot the home page and one reference page in four themes and five languages at three widths on each deploy, and diff them.<span class="ad-meta"><span class="tag">Medium</span></span></li>
+    <li><strong>Overlays keyed by ID.</strong> Move translations from selector-plus-index to explicit data-i18n keys, so reordering cards can never silently misalign a language.<span class="ad-meta"><span class="tag">Large</span></span></li>
   </ul>
 </section>
-</div>
+
+<section class="rm-group" id="see-other-admin-pages">
+  <h2 class="cat-label">See other admin pages</h2>
+  <div class="ad-links">
+    <a href="admin.html"><strong>Admin</strong><span>Add a guideline page: the skill Claude runs, from research to live.</span></a>
+    <a href="design-system.html"><strong>Design System</strong><span>Tokens, type, and components, rendered live.</span></a>
+  </div>
+</section>
 </div>
 </div>
 </main>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.rm-tab'));
-  var views = Array.prototype.slice.call(document.querySelectorAll('.rm-view'));
-  var groups = Array.prototype.slice.call(document.querySelectorAll('.rm-nav-group'));
   var links = Array.prototype.slice.call(document.querySelectorAll('.rm-nav a'));
   var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
   var scroller = window.uxScroller || window;
   var lock = -1, lockTimer = 0;
   function setActive(n) { links.forEach(function (a, i) { a.classList.toggle('active', i === n); }); }
-  function visible(el) { return el.getBoundingClientRect().height > 0; }
   function sync() {
     if (lock >= 0) { setActive(lock); return; }
-    var current = -1;
-    secs.forEach(function (sec, i) { if (visible(sec) && sec.getBoundingClientRect().top <= 120) current = i; });
-    if (current < 0) current = secs.findIndex(visible);
+    var current = 0;
+    secs.forEach(function (sec, i) { if (sec.getBoundingClientRect().top <= 180) current = i; });
     setActive(current);
   }
-  function setView(v, keepScroll) {
-    tabs.forEach(function (b) { var on = b.dataset.view === v; b.classList.toggle('active', on); b.setAttribute('aria-selected', String(on)); });
-    views.forEach(function (el) { el.hidden = el.dataset.view !== v; });
-    groups.forEach(function (el) { el.hidden = el.dataset.view !== v; });
-    try { localStorage.setItem('ux-roadmap-view', v); } catch (e) {}
-    if (!keepScroll) { if (scroller.scrollTo) scroller.scrollTo({ top: 0 }); }
-    sync();
-  }
-  tabs.forEach(function (b) { b.addEventListener('click', function () { setView(b.dataset.view); }); });
   links.forEach(function (a, i) {
     a.addEventListener('click', function (e) {
       e.preventDefault();
@@ -419,13 +397,9 @@ document.addEventListener('DOMContentLoaded', function () {
   });
   scroller.addEventListener('scroll', sync, { passive: true });
   window.addEventListener('resize', sync);
-  var start = 'now';
-  try { start = localStorage.getItem('ux-roadmap-view') === 'next' ? 'next' : 'now'; } catch (e) {}
+  sync();
   var target = location.hash && document.querySelector(location.hash);
-  if (target && target.closest('.rm-view')) start = target.closest('.rm-view').dataset.view;
-  if (location.hash === '#next' || location.hash === '#now') start = location.hash.slice(1);
-  setView(start, true);
-  if (target && target.classList.contains('rm-group')) setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 50);
+  if (target) setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 50);
 });
 </script>
 

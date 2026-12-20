@@ -139,7 +139,7 @@ def main():
     head = re.sub(r'<title>[^<]*</title>', '<title>Admin: Add a Guideline Page — UX Guidelines</title>', head)
     head = head.replace('https://www.ux-guidelines.com/roadmap.html', 'https://www.ux-guidelines.com/admin.html')
     css = head[head.index('<style>') + 7:head.index('</style>')]
-    css = '\n'.join(l for l in css.split('\n') if '.rm-tab' not in l and '.rm-view[hidden]' not in l and '.rm-where' not in l
+    css = '\n'.join(l for l in css.split('\n') if '.rm-tab' not in l and '.rm-view[hidden]' not in l and '.rm-where' not in l and '.ad-' not in l and '.rm-content > .rm-group' not in l and '.rm-key' not in l
                     and not re.search(r'\.rm-item( \.rm-where)? \{ grid-', l)) + PAGE_CSS
     head = head[:head.index('<style>') + 7] + css + head[head.index('</style>'):]
     menu = rm[head_end:rm.index('<header>')]
