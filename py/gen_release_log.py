@@ -49,9 +49,12 @@ def titles_table():
 
 
 def added_on(path):
-    out = subprocess.run([GIT, 'log', '--diff-filter=A', '--follow', '--format=%cs', '-1', '--', path],
-                         cwd=SITE, capture_output=True, text=True, timeout=30).stdout.strip()
-    return date.fromisoformat(out) if out else date.today()
+    # The first commit that added this exact file. Not --follow: new pages share a
+    # template, so git's rename detection mistakes them for copies of older pages
+    # and dates them months early (Information Foraging Theory read as October 8).
+    out = subprocess.run([GIT, 'log', '--diff-filter=A', '--format=%cs', '--', path],
+                         cwd=SITE, capture_output=True, text=True, timeout=30).stdout.split()
+    return date.fromisoformat(out[-1]) if out else date.today()
 
 
 def main():

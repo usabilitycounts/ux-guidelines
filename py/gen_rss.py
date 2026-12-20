@@ -49,10 +49,12 @@ LINK_RE = re.compile(r'(?:<link rel="alternate" type="application/rss\+xml"[^>]*
 def added_at(path):
     """When the page was first committed; the file's mtime if git cannot say."""
     try:
-        out = subprocess.run([GIT, 'log', '--diff-filter=A', '--follow', '--format=%cI', '-1', '--', path],
-                             cwd=SITE, capture_output=True, text=True, timeout=30).stdout.strip()
+        # The first commit that added this exact file; not --follow, which mistakes
+        # new pages built from the shared template for copies of older ones.
+        out = subprocess.run([GIT, 'log', '--diff-filter=A', '--format=%cI', '--', path],
+                             cwd=SITE, capture_output=True, text=True, timeout=30).stdout.split()
         if out:
-            return datetime.fromisoformat(out)
+            return datetime.fromisoformat(out[-1])
     except Exception:
         pass
     return datetime.fromtimestamp(os.path.getmtime(path), tz=timezone.utc)
