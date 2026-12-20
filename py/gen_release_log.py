@@ -64,16 +64,19 @@ def main():
     days = sorted(set(pages) | {date.fromisoformat(d) for d in NOTES}, reverse=True)
 
     curl = lambda s: s.replace("'", '’')
-    o = {lang: {'.rl-month h2': [], '.rl-date': [], '.rl-kind': [], '.rl-pages a': [], '.rl-notes li': []} for lang in ['en'] + LANGS}
-    out, month = ['<main class="rl-wrap">'], None
+    o = {lang: {'.rl-nav a': [], '.rl-month h2': [], '.rl-date': [], '.rl-kind': [], '.rl-pages a': [], '.rl-notes li': []} for lang in ['en'] + LANGS}
+    out, month, nav = [], None, []
     for d in days:
         if (d.year, d.month) != month:
             if month:
                 out.append('  </section>')
             month = (d.year, d.month)
-            out += ['  <section class="rl-month">', f'    <h2>{month_label(d, "en")}</h2>']
+            mid = f'm-{d.year}-{d.month:02d}'
+            out += [f'  <section class="rl-month" id="{mid}">', f'    <h2>{month_label(d, "en")}</h2>']
+            nav.append(f'      <li><a href="#{mid}">{month_label(d, "en")}</a></li>')
             for lang in o:
                 o[lang]['.rl-month h2'].append(month_label(d, lang))
+                o[lang]['.rl-nav a'].append(month_label(d, lang))
         iso = d.isoformat()
         out += [f'    <article class="rl-day" id="r-{iso}">', f'      <time class="rl-date" datetime="{iso}">{day_label(d, "en")}</time>', '      <div class="rl-body">']
         for lang in o:
@@ -95,7 +98,11 @@ def main():
                 o[lang]['.rl-kind'].append(LABELS['notes'][lang])
                 o[lang]['.rl-notes li'] += [curl(n['en']) if lang == 'en' else n[lang] for n in notes]
         out += ['      </div>', '    </article>']
-    out += ['  </section>', '</main>']
+    out += ['  </section>']
+    # left navigation, month by month, beside the log
+    out = (['<main class="rl-wrap">', '<div class="rl-layout">', '<nav class="rl-nav" aria-label="Months">',
+            '  <div class="rl-nav-sticky">', '    <ul>'] + nav + ['    </ul>', '  </div>', '</nav>', '<div class="rl-content">']
+           + out + ['</div>', '</div>', '</main>'])
 
     path = f'{SITE}/{PAGE}.html'
     s = open(path).read()
