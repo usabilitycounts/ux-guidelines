@@ -106,6 +106,11 @@ def build_staging():
             print(f"minified {name}: {before} -> {os.path.getsize(path)} bytes")
     return staging, dest
 
+def build_pages():
+    """Rebuild what is derived from the pages: metadata, translated pages, sitemap."""
+    for script in ('gen_meta.py', 'gen_pages.py', 'gen_sitemap.py'):
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), script)], check=True)
+
 def run_preflight():
     """Refuse to deploy if the site's invariants are broken."""
     script = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'check.py')
@@ -116,6 +121,7 @@ def run_preflight():
 
 def upload_with_lftp():
     """Upload all files using lftp with parallel transfers"""
+    build_pages()
     run_preflight()
     exclude_file = create_exclude_file()
     staging, source_dir = build_staging()
@@ -126,13 +132,19 @@ def upload_with_lftp():
 
     exclude_glob_args = " ".join(f"--exclude-glob {pattern}" for pattern in lftp_exclude_globs)
 
+    # Three passes, because versioned files are cached for a year: styles, scripts,
+    # and data first, then the pages that ask for them by their new version, then
+    # the server rules that expect those pages to be there.
+    common = f"--exclude-glob-from={exclude_file} {exclude_glob_args} --verbose=1"
     lftp_script = f"""
         set ftp:ssl-allow no;
         set ssl:verify-certificate no;
         set mirror:parallel-transfer-count 5;
         set mirror:use-pget-n 5;
         set net:connection-limit 10;
-        mirror -R --exclude-glob-from={exclude_file} {exclude_glob_args} --verbose=1 . {remote_dir}/;
+        mirror -R --exclude-glob "*.html" --exclude-glob .htaccess {common} . {remote_dir}/;
+        mirror -R --exclude-glob .htaccess {common} . {remote_dir}/;
+        mirror -R {common} . {remote_dir}/;
         exit;
     """
 
@@ -140,7 +152,7 @@ def upload_with_lftp():
 
     try:
         print("Using lftp with parallel transfers (5 concurrent connections)...")
-        result = subprocess.run(cmd, shell=True, cwd=source_dir, timeout=600)
+        result = subprocess.run(cmd, shell=True, cwd=source_dir, timeout=1800)
 
         if result.returncode == 0:
             print("="*50)
@@ -155,7 +167,7 @@ def upload_with_lftp():
             print(f"Upload failed with return code: {result.returncode}")
 
     except subprocess.TimeoutExpired:
-        print("Upload timed out after 10 minutes")
+        print("Upload timed out after 30 minutes")
     except Exception as e:
         print(f"Upload failed: {e}")
     finally:

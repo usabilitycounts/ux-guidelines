@@ -1,8 +1,8 @@
 <?php
 // Router for the PHP built-in dev server — mirrors what .htaccess does on
-// Apache so language URLs work locally: /fr/loi-de-fitts.html and
-// /fr/fitts-law.html both serve fitts-law.html, /de/tokens.css serves
-// tokens.css, extensionless and trailing-slash forms resolve, and unknown
+// Apache so language URLs work locally: /fr/loi-de-fitts.html is a file built
+// by py/gen_pages.py, /fr/fitts-law.html redirects to it, /de/tokens.css
+// serves tokens.css, extensionless and trailing-slash forms resolve, and unknown
 // paths get the 404 page. Lives in py/ so it is never uploaded.
 $root = dirname(__DIR__);
 $uri = urldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?? '/');
@@ -54,16 +54,16 @@ if (preg_match('#^/(fr|de|sv|es|ja|zh)(?:/(.*))?$#', $uri, $m)) {
   if (is_file($root . '/' . $rest) && !preg_match('/\.html$/', $rest)) return send_file($root . '/' . $rest, $mime);
   if (!preg_match('/\.html$/', $rest)) $rest .= '.html';
   $slug = preg_replace('/\.html$/', '', $rest);
+  if (!preg_match('/^[a-z0-9-]+$/', $slug)) return not_found($root, $mime);
+  // the English name redirects to the localized one
   $map = slug_map($root);
-  $en = $slug;
-  if (isset($map[$lang])) {
-    $flip = array_flip($map[$lang]);
-    if (isset($flip[$slug])) $en = $flip[$slug];
+  if (isset($map[$lang][$slug])) {
+    header('Location: /' . $lang . '/' . $map[$lang][$slug] . '.html', true, 301);
+    return true;
   }
-  if (preg_match('/^(roadmap|design-system)$/', $en)) return not_found($root, $mime);
-  $page = $root . '/' . $en . '.html';
-  if (preg_match('/^[a-z0-9-]+$/', $en) && is_file($page)) return send_file($page, $mime);
-  return not_found($root, $mime);
+  // translated pages are files built by py/gen_pages.py
+  $page = $root . '/' . $lang . '/' . $slug . '.html';
+  return is_file($page) ? send_file($page, $mime) : not_found($root, $mime);
 }
 
 // Extensionless and trailing-slash English URLs: /fitts-law, /fitts-law/

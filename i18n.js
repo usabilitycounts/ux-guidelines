@@ -1047,8 +1047,13 @@
   const title = s => { const row = TI[norm(s)]; return row ? row[idx] : undefined; };
   window.uxTitle = s => title(s);
 
+  // Pages under /sv/ and the other language folders arrive already translated
+  // (py/gen_pages.py builds them). Only the parts scripts add afterwards, such as
+  // the settings sheet and the menu's tabs, still need their labels here.
+  const ready = document.documentElement.dataset.prerendered === lang;
+
   const apply = () => {
-    document.documentElement.lang = lang;
+    if (!ready) document.documentElement.lang = lang;
     // chrome strings
     document.querySelectorAll('.nb-title, .nb-text, .nb-cta-label, .related-label, .card .related a, .sheet-title, .sheet-label, .sheet-opt, .btn-save, .btn-cancel, .footer-head, .footer-col a, .feature-label, .menu-label, .menu-group-label h3, .menu-link, .cat-label, .gl-group h2, .pp-group h2, .about-section h2, .map-group h2, .meta .label, .ref-label, .eyeline, .category-label, .pt-desc, .menu-view-tab, .sheet-tab, .help-item h3, .help-item p, .keys-col, .keys-then, .keys-action, .bm-col, .bm-clear, .bm-empty, .bm-section, .view-tab, .yr-ctl, .theme-tab, .theme-select option, .share-label, .bm-label, .bm-empty, .search-recent-label').forEach(el => {
       const tr = t(el.textContent) || title(el.textContent);
@@ -1056,6 +1061,7 @@
     });
     const si = document.querySelector('.search-input');
     if (si && D['Search']) si.placeholder = D['Search'];
+    if (ready) return;
     // page h1
     const h1 = document.querySelector('header h1');
     if (h1) { const tr = title(h1.textContent); if (tr) h1.textContent = tr; }
@@ -1101,12 +1107,12 @@
     // Whatever happens, let the text show again: the skeletons are a stand-in
     // for this fetch, not a state the page should be able to get stuck in.
     const done = () => document.documentElement.classList.remove('i18n-wait');
-    fetch('i18n/' + lang + '/' + page + '.json?v=54')
+    fetch('i18n/' + lang + '/' + page + '.json?v=55')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);
   };
-  const run = () => { apply(); loadOverlay(); };
+  const run = () => { apply(); if (!ready) loadOverlay(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
 })();

@@ -4,15 +4,12 @@
 For each page in the menu (plus the home page) and each language, this asks the
 server for the page's canonical address and expects:
 
-  1. 200 OK, serving the right page (its <link rel="canonical"> names that page)
+  1. 200 OK, serving the right page in the right language, before any script
+     runs (<link rel="canonical"> names this address, <html lang> matches)
   2. the page's translation overlay, i18n/<lang>/<page>.json, to load (200)
-  3. for French, German and Spanish, the English-slug address
+  3. for French, German, Spanish and Swedish, the English-slug address
      (/fr/fitts-law.html) to redirect permanently to the localized one
      (/fr/loi-de-fitts.html)
-
-The live server runs on .htaccess; the local PHP router serves both slug forms
-directly, so against localhost an English-slug address may answer 200 instead
-of redirecting, as long as it serves the right page.
 
   python3 py/check_live.py                          # the live site
   python3 py/check_live.py --base http://localhost:4178
@@ -63,20 +60,18 @@ def checks(base):
     error string, or None when the check passes."""
     slugs = build()
     pages = ['index'] + sorted(slugs['fr'])
-    local_server = re.match(r'https?://(localhost|127\.0\.0\.1)', base) is not None
     out = []
 
-    # Every language serves the English page shell, so the canonical link says
-    # which page arrived. (data-page is a short internal name, not the slug.)
-    def is_page(body, en):
-        want = 'https://www.ux-guidelines.com/' + ('' if en == 'index' else f'{en}.html')
-        return f'<link rel="canonical" href="{want}">' in body
+    def is_page(body, lang, local):
+        want = page_url('https://www.ux-guidelines.com', lang, local)
+        code = 'zh-Hans' if lang == 'zh' else lang
+        return f'<link rel="canonical" href="{want}">' in body and f'<html lang="{code}"' in body
 
-    def served(url, en):
+    def served(url, lang, local):
         status, loc, body = fetch(url)
         if status != 200:
             return f'{url} -> {status or body}' + (f' (to {loc})' if loc else '')
-        if not is_page(body, en):
+        if not is_page(body, lang, local):
             m = re.search(r'<link rel="canonical" href="([^"]*)"', body)
             return f'{url} served the wrong page ({m.group(1) if m else "no canonical link"})'
         return None
@@ -92,15 +87,13 @@ def checks(base):
         status, loc, body = fetch(url)
         if status in (301, 308) and loc and loc.endswith(want):
             return None
-        if local_server and status == 200 and is_page(body, en):
-            return None
         return f'{url} -> {status or body}' + (f' (to {loc})' if loc else '') + f', expected a 301 to {want}'
 
     for en in pages:
         for lang in ['en'] + LANGS:
             local = en if lang == 'en' else slugs[lang].get(en, en)
             url = page_url(base, lang, local)
-            out.append((url, lambda url=url, en=en: served(url, en)))
+            out.append((url, lambda url=url, lang=lang, local=local: served(url, lang, local)))
             if lang != 'en':
                 out.append((f'overlay {lang}/{en}', lambda lang=lang, en=en: overlay(lang, en)))
             if lang in TRANSLATED and local != en:

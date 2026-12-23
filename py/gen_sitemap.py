@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """Regenerate sitemap.xml.
 
-One <url> entry per language variant of every public page (49 pages x 6
-languages), each carrying the page's full reciprocal hreflang cluster.
+One <url> entry per language variant of every public page, each carrying the page's full reciprocal hreflang cluster.
 Language URLs use the /fr|de|sv|es|ja|zh/ path prefixes served by .htaccess;
 English and x-default are the bare URLs. Chinese is declared zh-Hans.
 """
-import datetime
 import glob
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import content_dates as dates
 from slugs import build as build_slugs, local_file
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,6 +19,15 @@ CODES = [('en', ''), ('es', 'es/'), ('de', 'de/'), ('sv', 'sv/'), ('fr', 'fr/'),
          ('zh-Hans', 'zh/'), ('ja', 'ja/')]
 LANG_OF = {'en': None, 'es': 'es', 'de': 'de', 'sv': 'sv', 'fr': 'fr', 'zh-Hans': 'zh', 'ja': 'ja'}
 SKIP = {'design-system.html', 'roadmap.html', 'admin.html', '404.html'}
+
+
+# The day crawlers first got the translated pages as finished HTML, rather than
+# English that a script translated. Nothing older describes what they serve.
+REBUILT = '2026-12-22'
+
+
+def lastmod(page, lang):
+    return max(REBUILT, dates.modified(page, lang)) if lang else dates.modified(page)
 
 
 def main():
@@ -42,12 +50,10 @@ def main():
                    f'href="{where(c, prefix, page)}"/>' for c, prefix in CODES]
         cluster.append(f'    <xhtml:link rel="alternate" hreflang="x-default" '
                        f'href="{BASE}{page}"/>')
-        mtime = datetime.date.fromtimestamp(
-            os.path.getmtime(os.path.join(SITE, p))).isoformat()
         for c, prefix in CODES:
             out.append('  <url>')
             out.append(f'    <loc>{where(c, prefix, page)}</loc>')
-            out.append(f'    <lastmod>{mtime}</lastmod>')
+            out.append(f'    <lastmod>{lastmod(p[:-5], LANG_OF[c])}</lastmod>')
             out.extend(cluster)
             out.append('  </url>')
     out.append('</urlset>')
@@ -55,7 +61,8 @@ def main():
     with open(f'{SITE}/sitemap.xml', 'w') as f:
         f.write('\n'.join(out) + '\n')
     print(f'sitemap.xml: {len(pages)} pages, {len(pages) * len(CODES)} urls, '
-          'per-file lastmod')
+          'lastmod from the content')
+    dates.save()
 
 
 if __name__ == '__main__':

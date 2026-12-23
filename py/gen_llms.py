@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate llms.txt: a curated index of the site for AI crawlers."""
 import glob
+import html
 import os
 import re
 
@@ -29,7 +30,7 @@ def main():
         for p in pages:
             s = open(f'{SITE}/{p}.html').read()
             title = re.search(r'<title>([^<]*)</title>', s).group(1).split(' — ')[0]
-            desc = re.search(r'<meta name="description" content="([^"]*)"', s).group(1)
+            desc = html.unescape(re.search(r'<meta property="og:description" content="([^"]*)"', s).group(1))
             out.append(f'- [{title}]({BASE}{p}.html): {desc}')
         out.append('')
     out.append('## Reference')

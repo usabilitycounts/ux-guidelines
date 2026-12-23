@@ -31,8 +31,8 @@ Every claim and link has to hold up. Do this before writing.
 Decide these first; several appear in more than one file.
 
 1. **Slug.** Lowercase words joined by hyphens, from the title: `trust-calibration`. It is the file name and the English address. French, German, and Spanish addresses are generated later from the translated title.
-2. **Title and head title.** The title is the idea's name in title case. The head title adds a hook after a colon, for tabs and search results: "Trust Calibration: Matching Trust to What a System Can Do".
-3. **Tagline and subtitle.** The tagline is one short line with the key phrase in `<em>`; without tags it is also the home card description, so keep it to about seven words. The subtitle is one or two plain sentences and doubles as the meta description.
+2. **Title and head title.** The title is the idea's name in title case. The head title adds a hook after a colon, for tabs and search results: "Trust Calibration: Matching Trust to What a System Can Do". Keep it to 60 characters; the checks fail above that.
+3. **Tagline and subtitle.** The tagline is one short line with the key phrase in `<em>`; without tags it is also the home card description, so keep it to about seven words. The subtitle is one or two plain sentences and doubles as the description in search results, so name the idea in it.
 4. **Menu group and neighbor.** One of Build Systems, Apply Standards, Design Controls, Retain Users, Compose Pages, Explain Data, Shape Choices, and the page it follows in that group.
 5. **Page type.** One of Every Page, Chat, Dashboards, Detail Pages, Flows, Forms, Landing Pages, Navigation, Tables, Other.
 6. **Feature label.** The Law, The Effect, The Principle, The Bias, or The Theory.
@@ -82,7 +82,7 @@ French, German, Swedish, Spanish, Japanese, Chinese. A missing or misaligned tra
 ## Regenerate and check
 
 1. **Bump cache versions.** For each shared file that changed, raise its number on every page with a glob replace: `tokens.css?v=`, `tokens.js?v=`, `i18n.js?v=` (in tokens.js and each page head), and the overlay `.json?v=` (in i18n.js and each page head). An overlay change bumps all three of overlay, i18n.js, and tokens.js.
-2. **Run the generators.** `gen_slugs`, `gen_share`, `gen_sitemap`, `gen_search`, `gen_llms`, `gen_rss`, `gen_release_log`, `gen_admin`, each as `python3 py/<name>.py`, in that order. Start `gen_og` in the background; it is slow.
+2. **Run the generators.** `gen_slugs`, `gen_release_log`, `gen_meta` (titles, descriptions, author, and dates), `gen_pages` (every translated page as finished HTML), `gen_sitemap`, `gen_search`, `gen_llms`, `gen_rss`, `gen_admin`, each as `python3 py/<name>.py`, in that order. Start `gen_og` in the background; it is slow.
 3. **Preflight.** `python3 py/check.py` must print "Preflight clean". Fix the cause of any failure; there is no skip flag.
 4. **Every language.** `python3 py/check_live.py --base http://localhost:4178` must report every page found in every language.
 5. **Read the pages.** Open each new page in the browser, in English and at least one other language, and look at every illustration.

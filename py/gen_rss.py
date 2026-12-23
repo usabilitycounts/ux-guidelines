@@ -117,7 +117,7 @@ def main():
             tagged += 1
         slug = base[:-5]
         title = re.search(r'<title>([^<]*)</title>', s).group(1).split(' — ')[0]
-        m = re.search(r'<meta name="description" content="([^"]*)"', s)
+        m = re.search(r'<meta property="og:description" content="([^"]*)"', s)
         desc = m.group(1) if m else ''
         it = {'when': added_at(f), 'en': (title, BASE if slug == 'index' else BASE + base, desc)}
         short = menu.get(slug) or strip(re.search(r'<h1>(.*?)</h1>', s, re.S).group(1))

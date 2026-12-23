@@ -30,6 +30,22 @@ LABELS = {
 N = lambda en, fr, de, es, ja, zh, sv: {'en': en, 'fr': fr, 'de': de, 'es': es, 'ja': ja, 'zh': zh, 'sv': sv}
 
 NOTES = {
+    '2026-12-22': [
+        N("Translated pages arrive already in their own language, so they open without a loading placeholder and search engines can read them.",
+          "Les pages traduites arrivent directement dans leur langue : elles s'ouvrent sans écran d'attente et les moteurs de recherche peuvent les lire.",
+          "Übersetzte Seiten kommen gleich in ihrer eigenen Sprache an: Sie öffnen sich ohne Platzhalter, und Suchmaschinen können sie lesen.",
+          "Las páginas traducidas llegan ya en su idioma: se abren sin marcadores de carga y los buscadores pueden leerlas.",
+          "翻訳ページは最初からその言語で届くようになった。読み込み中のプレースホルダーなしで開き、検索エンジンからも読める。",
+          "翻译页面现在直接以对应语言送达，打开时不再出现加载占位，搜索引擎也能读取。",
+          "Översatta sidor levereras direkt på sitt eget språk. De öppnas utan platshållare och sökmotorer kan läsa dem."),
+        N("Every guideline shows who wrote it and when it was last updated.",
+          "Chaque recommandation indique son auteur et la date de sa dernière mise à jour.",
+          "Jede Richtlinie zeigt, wer sie geschrieben hat und wann sie zuletzt aktualisiert wurde.",
+          "Cada pauta muestra quién la escribió y cuándo se actualizó por última vez.",
+          "すべてのガイドラインに、著者と最終更新日を表示するようにした。",
+          "每条指南都会显示作者和最近更新日期。",
+          "Varje riktlinje visar vem som skrev den och när den senast uppdaterades."),
+    ],
     '2026-12-20': [
         N("UX Guidelines is now available in Swedish, listed after German in the language menus.",
           "UX Guidelines est désormais disponible en suédois, juste après l'allemand dans les menus de langue.",
