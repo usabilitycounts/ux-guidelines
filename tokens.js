@@ -27,6 +27,44 @@ window.uxEnFile = href => {
   };
 })();
 
+// ---- Events ----
+// Sends one Google Analytics event. Names are verb_noun, and py/events.md lists
+// them all. Anywhere but the live site they collect in window.uxEvents instead,
+// so trying things out locally never reaches the reports.
+window.uxTrack = (name, params) => {
+  const p = {};
+  Object.entries(params || {}).forEach(([k, v]) => {
+    if (v === undefined || v === null || v === '') return;
+    p[k] = typeof v === 'number' ? v : String(v).replace(/\s+/g, ' ').trim().slice(0, 100);   // Google's limit
+  });
+  if (!/(^|\.)ux-guidelines\.com$/.test(location.hostname)) { (window.uxEvents = window.uxEvents || []).push([name, p]); return; }
+  if (typeof window.gtag === 'function') window.gtag('event', name, p);
+};
+// The English file name behind any address, so one page is one entry in the
+// reports whatever language it was read in: '/sv/hicks-lag.html' -> 'hicks-law'
+window.uxPageId = path => {
+  const home = /^\/(fr|de|sv|es|ja|zh)\/?$/.test(path || '');
+  return home ? 'index' : (window.uxEnFile(path || '').replace(/^\//, '').replace(/\.html$/, '') || 'index');
+};
+
+// This page's English file name, which bookmarks and recent pages are saved
+// under. Not data-page: on a third of the pages that is a shorter name
+// ("hick" for hicks-law.html), and links saved with it led nowhere.
+window.uxPageFile = () => (document.documentElement.getAttribute('data-page') === '404' ? '404' : window.uxPageId(location.pathname)) + '.html';
+// Put right the ones saved before 12/23/26
+(() => {
+  const OLD = {'aesthetic-usability':'aesthetic-usability-effect','cognitive-load':'cognitive-load-theory','conway':'conways-law','dataviz':'data-visualization','doherty':'doherty-threshold','fogg':'fogg-behavior-model','gall':'galls-law','gestalt':'gestalt-principles','goodhart':'goodharts-law','grid':'grid-and-hierarchy','gutenberg':'gutenberg-principle','hick':'hicks-law','hofstadter':'hofstadters-law','hook':'hook-model','jakob':'jakobs-law','miller':'millers-law','navigation':'navigation-patterns','nielsen':'nielsens-heuristics','norman':'normans-principles','choice-overload':'paradox-of-choice','pareto':'pareto-principle','peak-end':'peak-end-rule','postel':'postels-law','power-law':'power-law-of-practice','rams':'rams-principles','serial-position':'serial-position-effect','shneiderman':'shneiderman-eight-golden-rules','steering':'steering-law','tesler':'teslers-law','tognazzini':'tognazzinis-first-principles','icons':'universal-icons','von-restorff':'von-restorff-effect','wcag':'wcag-pour','weber-fechner':'weber-fechner-law','yerkes-dodson':'yerkes-dodson-law','zeigarnik':'zeigarnik-effect','zipf':'zipfs-law'};
+  ['ux-bookmarks', 'ux-recent'].forEach(key => {
+    try {
+      const list = JSON.parse(localStorage.getItem(key) || '[]');
+      const slug = b => OLD[b.u.replace(/\.html$/, '')];
+      if (!list.some(slug)) return;
+      const seen = new Set();
+      localStorage.setItem(key, JSON.stringify(list.map(b => (slug(b) ? { ...b, u: slug(b) + '.html' } : b)).filter(b => !seen.has(b.u) && seen.add(b.u))));
+    } catch (e) {}
+  });
+})();
+
 // Page scroll container: the document itself does not scroll, so the
 // scrollbar starts below the topnav instead of covering it.
 (() => {
@@ -84,6 +122,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     const slug = P[(i + (e.key === 'ArrowRight' ? 1 : -1) + P.length) % P.length];
     const href = slug === 'index' ? 'index.html' : slug + '.html';
     e.preventDefault();
+    window.uxTrack('turn_page', { method: e.key === 'ArrowRight' ? 'next' : 'previous', content_id: slug });
     location.href = window.uxLocalHref ? window.uxLocalHref(href) : href;
   });
 })();
@@ -160,7 +199,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
         a.className = 'menu-link';
         a.href = href;
         a.textContent = titleOf[href] || slug;
-        if (href === (document.documentElement.getAttribute('data-page') || 'index') + '.html') a.classList.add('active');
+        if (href === window.uxPageFile()) a.classList.add('active');
         d.appendChild(a);
       });
       typeWrap.appendChild(d);
@@ -376,6 +415,10 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     save.textContent = T('Save');
     save.addEventListener('click', () => {
       const before = cur();
+      window.uxTrack('save_settings');
+      [['theme', 'change_theme'], ['lang', 'change_language'], ['font', 'change_font'], ['keys', 'change_shortcuts']].forEach(([k, name]) => {
+        if (staged[k] !== before[k]) window.uxTrack(name, { content_id: String(staged[k]), method: 'settings' });
+      });
       localStorage.setItem('ux-theme', staged.theme);
       localStorage.setItem('ux-lang', staged.lang);
       localStorage.setItem('ux-font', String(staged.font));
@@ -537,7 +580,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
     e.preventDefault();
     const other = tabs.querySelector('.sheet-tab[aria-selected="false"]');
-    setView(other.dataset.view);
+    other.click();
     other.focus();
   });
   setView('help');
@@ -582,13 +625,13 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     if (pending) {
       const chord = SHORTCUTS.find(sc => sc.keys.length === 2 && sc.keys[0] === pending && sc.keys[1] === k);
       pending = null; clearTimeout(pendingTimer);
-      if (chord && chord.run) { e.preventDefault(); chord.run(); return; }
+      if (chord && chord.run) { e.preventDefault(); window.uxTrack('use_shortcut', { content_id: chord.keys.join(' ') }); chord.run(); return; }
     }
     if (SHORTCUTS.some(sc => sc.keys.length === 2 && sc.keys[0] === k)) {
       pending = k; pendingTimer = setTimeout(() => { pending = null; }, 1200); return;
     }
     const sc = SHORTCUTS.find(s => s.keys.length === 1 && s.keys[0] === k && s.run && (!s.page || isByYear));
-    if (sc) { e.preventDefault(); sc.run(); }
+    if (sc) { e.preventDefault(); window.uxTrack('use_shortcut', { content_id: k }); sc.run(); }
   });
   setTimeout(() => {
     if (!window.uxT) return;
@@ -929,6 +972,23 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const syncClear = () => clearBtn.classList.toggle('show', input.value.length > 0);
   let isOpen = false, active = -1, index = null, loadReq = null, timer = null;
 
+  // ---- What people search for ----
+  // Results appear while typing, so there is no moment of submitting. A keyword
+  // counts once the typing pauses, or as soon as the reader picks a result,
+  // presses Enter, clears the field, or leaves. Anything that looks like an
+  // email address or a long number is taken out before it is sent.
+  let sent = '', sendTimer = null, searching = false;
+  const keyword = () => input.value.toLowerCase().replace(/\S+@\S+/g, '[email]')
+    .replace(/\+?\d[\d\s().-]*\d/g, n => (n.replace(/\D/g, '').length >= 9 ? '[number]' : n)).replace(/\s+/g, ' ').trim();
+  const sendKeyword = () => {
+    clearTimeout(sendTimer);
+    const q = keyword();
+    if (!q || q === sent) return;
+    sent = q;
+    window.uxTrack('search_keyword', { search_term: q, results_count: index ? find(input.value).total : undefined });
+  };
+  const sendSoon = () => { clearTimeout(sendTimer); sendTimer = setTimeout(sendKeyword, 1000); };
+
   const closeOthers = () => {
     document.querySelectorAll('.hamburger[aria-expanded="true"], .settings-btn:not(.search-btn)[aria-expanded="true"]').forEach(b => b.click());
   };
@@ -1030,13 +1090,13 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       '<div class="menu-group-body">' + rows.join('') + '</div></div>'
     : '';
   let optId = 0;
-  const item = (href, name, desc) =>
-    '<a class="ta-item" role="option" id="ta-opt-' + (optId++) + '" aria-selected="false" href="' + esc(local(href)) + '"><span class="ta-item-name">' + esc(name) + '</span>' +
+  const item = (href, name, desc, type) =>
+    '<a class="ta-item" data-type="' + type + '" data-id="' + esc(href.replace('.html', '')) + '" role="option" id="ta-opt-' + (optId++) + '" aria-selected="false" href="' + esc(local(href)) + '"><span class="ta-item-name">' + esc(name) + '</span>' +
     (desc ? '<span class="ta-item-desc">' + esc(desc) + '</span>' : '') + '</a>';
 
   const renderRecent = () => {
     highlight(-1);   // a rebuilt list starts with nothing chosen
-    const page = ((document.documentElement.getAttribute('data-page') || 'index') + '.html');
+    const page = window.uxPageFile();
     let recent = [], marks = [];
     try { recent = JSON.parse(localStorage.getItem('ux-recent') || '[]'); } catch (e) {}
     try { marks = window.uxBookmarks ? window.uxBookmarks() : []; } catch (e) {}
@@ -1044,9 +1104,27 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     marks = marks.slice(0, 6);
     if (!recent.length && !marks.length) { closePanel(); sheet.innerHTML = ''; return; }
     sheet.innerHTML = shell(esc(T('Search')),
-      group(T('Bookmarked'), marks.map(m => item(m.u, TT(m.t), m.s || ''))) +
-      group(T('Recently viewed'), recent.map(r => item(r.u, TT(r.t), ''))));
+      group(T('Bookmarked'), marks.map(m => item(m.u, TT(m.t), m.s || '', 'bookmark'))) +
+      group(T('Recently viewed'), recent.map(r => item(r.u, TT(r.t), '', 'recent'))));
     openPanel();
+  };
+  // What a query matches: the best few of each kind, and how many there were in all
+  const find = q => {
+    const fq = flat(q), words = terms(q);
+    const rank = list => list.map(e => ({ e, s: score(e, fq, words) })).filter(x => x.s < 9)
+      .sort((a, b) => a.s - b.s || a.e.t.length - b.e.t.length || a.e.t.localeCompare(b.e.t));
+    let hits = [
+      rank(index.filter(e => e.t === e.p)),
+      rank(index.filter(e => e.t !== e.p && e.p !== 'People' && e.p !== 'Glossary')),
+      rank(index.filter(e => e.t !== e.p && e.p === 'People')),
+      rank(index.filter(e => e.t !== e.p && e.p === 'Glossary'))
+    ];
+    // A page or card actually named this outranks anything that merely mentions it
+    const best = Math.min(...hits.map(l => l.length ? l[0].s : 9));
+    if (best <= 4) hits = hits.map(l => l.filter(x => x.s <= 7));
+    const total = hits.reduce((n, l) => n + l.length, 0);
+    const [pages, sections, people, glossary] = hits.map((l, i) => l.slice(0, i === 1 ? 8 : 6).map(x => x.e));
+    return { total, pages, sections, people, glossary };
   };
   const render = q => {
     syncClear();
@@ -1054,32 +1132,33 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     const fq = flat(q), words = terms(q);
     if (!words.length) { renderRecent(); return; }
     if (!index) { load().then(() => { if (flat(input.value) === fq) render(input.value); }); return; }
-    const rank = list => list.map(e => ({ e, s: score(e, fq, words) })).filter(x => x.s < 9)
-      .sort((a, b) => a.s - b.s || a.e.t.length - b.e.t.length || a.e.t.localeCompare(b.e.t));
-    let pages = rank(index.filter(e => e.t === e.p));
-    let sections = rank(index.filter(e => e.t !== e.p && e.p !== 'People' && e.p !== 'Glossary'));
-    let people = rank(index.filter(e => e.t !== e.p && e.p === 'People'));
-    let glossary = rank(index.filter(e => e.t !== e.p && e.p === 'Glossary'));
-    // A page or card actually named this outranks anything that merely mentions it
-    const best = Math.min(...[pages, sections, people, glossary].map(l => l.length ? l[0].s : 9));
-    if (best <= 4) [pages, sections, people, glossary] = [pages, sections, people, glossary].map(l => l.filter(x => x.s <= 7));
-    pages = pages.slice(0, 6); sections = sections.slice(0, 8); people = people.slice(0, 6); glossary = glossary.slice(0, 6);
+    const { pages, sections, people, glossary } = find(q);
+    // Always in this order: whole pages, then the cards inside them
     const groups = [
-      { rank: pages.length ? pages[0].s : 9, html: group(T('Pages'), pages.map(x => item(x.e.u, TT(x.e.t), firstSentence(x.e.b)))) },
-      { rank: (sections.length ? sections[0].s : 9) + 0.1, html: group(T('Sections'), sections.map(x => item(x.e.u, x.e.t, TT(x.e.p)))) },
-      { rank: (people.length ? people[0].s : 9) + 0.2, html: group(T('People'), people.map(x => item(x.e.u, x.e.t, firstSentence(x.e.b)))) },
-      { rank: (glossary.length ? glossary[0].s : 9) + 0.3, html: group(T('Glossary'), glossary.map(x => item(x.e.u, x.e.t, firstSentence(x.e.b)))) }
-    ].filter(g => g.html).sort((a, b) => a.rank - b.rank);
+      group(T('Pages'), pages.map(e => item(e.u, TT(e.t), firstSentence(e.b), 'page'))),
+      group(T('Sections'), sections.map(e => item(e.u, e.t, TT(e.p), 'section'))),
+      group(T('People'), people.map(e => item(e.u, e.t, firstSentence(e.b), 'person'))),
+      group(T('Glossary'), glossary.map(e => item(e.u, e.t, firstSentence(e.b), 'term')))
+    ].filter(Boolean);
     const count = pages.length + sections.length + people.length + glossary.length;
-    const body = groups.length ? groups.map(g => g.html).join('') : '<div class="ta-no-results">' + esc(T('No results found')) + '</div>';
+    const body = groups.length ? groups.join('') : '<div class="ta-no-results">' + esc(T('No results found')) + '</div>';
     sheet.innerHTML = shell(esc(T('Results for “{q}”').replace('{q}', q)), body);
     openPanel();
     live.textContent = count ? count + ' results' : T('No results found');
   };
 
   // ---- Wiring ----
-  input.addEventListener('focus', () => { load(); render(input.value); });
-  input.addEventListener('input', () => {
+  input.addEventListener('focus', () => {
+    if (!searching) { searching = true; window.uxTrack('open_search'); }
+    load(); render(input.value);
+  });
+  input.addEventListener('blur', () => { sendKeyword(); if (document.hasFocus()) searching = false; });
+  window.addEventListener('pagehide', sendKeyword);
+  input.addEventListener('compositionend', sendSoon);
+  input.addEventListener('input', e => {
+    clearTimeout(sendTimer);
+    if (!e.isComposing) sendSoon();   // Japanese and Chinese: wait for the finished word
+    if (!input.value) sent = '';
     syncClear();
     clearTimeout(timer);
     timer = setTimeout(() => render(input.value), 120);
@@ -1101,8 +1180,11 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       highlight(items().length - 1);
     } else if (e.key === 'Enter') {
       e.preventDefault();
+      clearTimeout(timer);
+      if (active < 0 && !e.isComposing) render(input.value);   // Enter can beat the pause that updates the list
       const list = items();
       const pick = active >= 0 ? list[active] : list[0];
+      if (!e.isComposing) sendKeyword();
       if (pick) pick.click();
     } else if (e.key === 'Escape') {
       closePanel();
@@ -1110,10 +1192,20 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       if (mqMobile.matches) closeBar();
     }
   });
-  clearBtn.addEventListener('click', () => { input.value = ''; render(''); input.focus(); });
+  clearBtn.addEventListener('click', () => {
+    sendKeyword();
+    window.uxTrack('clear_search', { search_term: keyword() });
+    sent = ''; searching = true;   // still the same search box, not a new visit to it
+    input.value = ''; render(''); input.focus();
+  });
   sheet.addEventListener('click', e => {
     if (e.target.closest('[data-ta-close]')) { closePanel(); input.blur(); if (mqMobile.matches) closeBar(); return; }
-    if (e.target.closest('.ta-item')) { input.value = ''; syncClear(); closePanel(); }
+    const hit = e.target.closest('.ta-item');
+    if (hit) {
+      sendKeyword();
+      window.uxTrack('select_result', { search_term: keyword(), content_type: hit.dataset.type, content_id: hit.dataset.id, result_position: items().indexOf(hit) + 1 });
+      sent = ''; input.value = ''; syncClear(); closePanel();
+    }
   });
   document.addEventListener('click', e => {
     if (!wrap.contains(e.target) && !sheet.contains(e.target) && !searchBtn.contains(e.target)) closePanel();
@@ -1126,7 +1218,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   // ?q= deep link (schema.org SearchAction target)
   try {
     const qp = new URLSearchParams(location.search).get('q');
-    if (qp) { input.value = qp; syncClear(); if (mqMobile.matches) openBar(); load().then(() => { render(qp); input.focus(); }); }
+    if (qp) { input.value = qp; syncClear(); if (mqMobile.matches) openBar(); load().then(() => { render(qp); input.focus(); sendSoon(); }); }
   } catch (e) {}
 })();
 
@@ -1154,9 +1246,9 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
 // Track recently viewed pages for the search panel
 (() => {
   try {
-    const page = ((document.documentElement.getAttribute('data-page') || 'index') + '.html');
+    const page = window.uxPageFile();
     const title = ((document.title.split(' \u2014 ')[0] || '').split(':')[0] || '').trim();
-    if (!title) return;
+    if (!title || page === '404.html') return;
     let recent = [];
     try { recent = JSON.parse(localStorage.getItem('ux-recent') || '[]'); } catch (e) {}
     recent = recent.filter(r => r.u !== page);
@@ -1174,7 +1266,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const setBM = l => { setBM0(l); document.dispatchEvent(new CustomEvent('ux-bookmarks-changed')); };
   window.uxBookmarks = getBM;
 
-  const page = ((document.documentElement.getAttribute('data-page') || 'index') + '.html');
+  const page = window.uxPageFile();
   const pageTitle = () => ((document.title.split(' — ')[0] || '').split(':')[0] || '').trim();
   const url = 'https://www.ux-guidelines.com' + (location.pathname === '/' ? '/index.html' : location.pathname);
   const enc = encodeURIComponent;
@@ -1839,4 +1931,89 @@ window.uxNewTabs = () => {
   let l = null;
   try { l = localStorage.getItem('ux-lang'); } catch (e) {}
   if (!l || l === 'en') window.uxNewTabs();
+})();
+
+// ---- Events for clicks, panels, and reading ----
+// One listener covers every page, new ones included. It runs before the control
+// itself reacts, so a pressed button still shows the state it is leaving.
+(() => {
+  const track = window.uxTrack, id = window.uxPageId;
+  const here = document.documentElement.getAttribute('data-page') === '404' ? '404' : id(location.pathname);
+  const SHARE = { 'twitter.com': 'x', 'www.linkedin.com': 'linkedin', 'www.facebook.com': 'facebook', 'bsky.app': 'bluesky' };
+  // Where on the page a link was, first match wins
+  const PLACES = [['.menu-panel', 'menu'], ['.brand', 'brand'], ['.bm-sheet', 'bookmarks'], ['footer', 'footer'], ['.related', 'related'], ['a.card, a.tcard', 'card'], ['.ref-list', 'reading']];
+  const place = a => (PLACES.find(([sel]) => a.closest(sel)) || [0, { people: 'people', glossary: 'glossary', 'by-year': 'by_year', sitemap: 'site_map', 'release-log': 'release_log', 404: 'missing_page' }[here] || 'text'])[1];
+
+  const link = a => {
+    if (a.closest('.search-sheet')) return;   // search reports its own results
+    if (a.matches('.skip-link')) return track('skip_navigation');
+    if (a.matches('.section-pill')) { if (a.getAttribute('aria-selected') !== 'true') track('select_section', { content_id: a.hash.slice(1) }); return; }
+    if (a.matches('.share-item')) return track('share_page', { method: SHARE[a.hostname] || 'email', content_id: here });
+    if (a.matches('.nb-cta')) return track('open_notebook', { link_url: a.href });
+    if (a.host !== location.host) {
+      const name = a.closest('.elsewhere, .footer-social, .pp-term .label') ? 'open_profile' : a.closest('footer') ? 'open_site' : 'open_source';
+      return track(name, { link_url: a.href });
+    }
+    const page = id(a.pathname);
+    if (a.hash.startsWith('#p-')) return track('select_person', { content_id: a.hash.slice(3), method: place(a) });
+    if (a.hash && page === here) return track('jump_section', { content_id: a.hash.slice(1) });
+    track('select_page', { content_id: page, method: place(a) });
+  };
+
+  const drawing = b => here + '-' + ([...document.querySelectorAll('.card .demo')].indexOf(b.closest('.demo')) + 1);
+  const off = b => b.getAttribute('aria-pressed') !== 'true' && !b.classList.contains('active');
+  // [button, what it reports]
+  const BUTTONS = [
+    ['.menu-view-tab', b => off(b) && track('switch_view', { content_id: b.dataset.view, method: 'menu' })],
+    ['.view-tab', b => off(b) && track('switch_view', { content_id: b.dataset.view, method: 'home' })],
+    ['.theme-tab', b => off(b) && track('change_theme', { content_id: b.dataset.theme, method: 'home' })],
+    ['.lang-tab[data-lang]', b => off(b) && track('change_language', { content_id: b.dataset.lang, method: 'home' })],
+    ['.sheet-tab', b => b.getAttribute('aria-selected') !== 'true' && track('switch_tab', { content_id: b.dataset.view })],
+    ['.il-png', b => track('copy_png', { content_id: drawing(b) })],
+    ['.il-copy', b => track('copy_svg', { content_id: drawing(b) })],
+    ['.bookmark-btn', b => track(off(b) ? 'add_bookmark' : 'remove_bookmark', { content_id: here, method: 'page' })],
+    ['.bm-remove', b => track('remove_bookmark', { content_id: id(b.closest('tr').querySelector('a').pathname), method: 'bookmarks' })],
+    ['.bm-clear', () => track('clear_bookmarks')],
+    ['.copy-list-menu .share-item', b => track('copy_list', { content_id: b.lang })],
+    ['.share-item', () => track('copy_link', { content_id: here })],
+    ['.settings-sheet .btn-cancel', () => track('cancel_settings')],
+    ['.yr-ctl', b => track(b.dataset.act + '_groups')],
+    ['.to-top', () => track('scroll_top')],
+    ['summary', b => track(b.parentNode.open ? 'collapse_group' : 'expand_group', { content_id: b.textContent })]
+  ];
+  document.addEventListener('click', e => {
+    const el = e.target.closest && e.target.closest('a[href], button, summary');
+    if (!el) return;
+    if (el.tagName === 'A') { link(el); return; }
+    const hit = BUTTONS.find(([sel]) => el.matches(sel));
+    if (hit) hit[1](el);
+  }, true);
+  // a middle click opens the link in a new tab without a click event
+  document.addEventListener('auxclick', e => { const a = e.button === 1 && e.target.closest && e.target.closest('a[href]'); if (a) link(a); }, true);
+
+  // Panels open and close by button, shortcut, Escape, or a press outside, so
+  // watch the panel rather than each way in and out.
+  [['.menu-panel', 'menu'], ['.settings-sheet:not(.help-sheet):not(.bm-sheet):not(.search-sheet)', 'settings'], ['.help-sheet', 'help'],
+    ['.bm-sheet', 'bookmarks'], ['.share-menu:not(.copy-list-menu)', 'share'], ['.copy-list-menu', 'list']].forEach(([sel, name]) => {
+    const el = document.querySelector(sel);
+    if (!el) return;
+    let was = el.classList.contains('open');
+    new MutationObserver(() => {
+      const on = el.classList.contains('open');
+      if (on === was) return;
+      was = on;
+      track((on ? 'open_' : 'close_') + name);
+    }).observe(el, { attributes: true, attributeFilter: ['class'] });
+  });
+
+  // How far down people read. The page scrolls inside its own container, which
+  // Google's built-in scroll event never sees.
+  const box = window.uxScroller;
+  const marks = [25, 50, 75, 90];
+  if (box) box.addEventListener('scroll', () => {
+    const pct = (box.scrollTop + box.clientHeight) / box.scrollHeight * 100;
+    while (marks.length && pct >= marks[0]) track('scroll_page', { percent_scrolled: marks.shift() });
+  }, { passive: true });
+
+  if (here === '404') track('view_missing_page', { content_id: location.pathname });
 })();
