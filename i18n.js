@@ -269,7 +269,7 @@
     "Design System": ["Système de design", "Designsystem", "Sistema de diseño", "デザインシステム", "设计系统", "Designsystem"],
     "Glossary": ["Glossaire", "Glossar", "Glosario", "用語集", "术语表", "Ordlista"],
     "People": ["Personnalités", "Personen", "Personas", "人物", "人物", "Personer"],
-    "Privacy": ["Confidentialité", "Datenschutz", "Privacidad", "プライバシー", "隐私", "Integritet"],
+    "Privacy Policy": ["Politique de confidentialité", "Datenschutzerklärung", "Política de privacidad", "プライバシーポリシー", "隐私政策", "Integritetspolicy"],
     "About": ["À propos", "Über", "Acerca de", "概要", "关于", "Om"],
     "Site Map": ["Plan du site", "Sitemap", "Mapa del sitio", "サイトマップ", "网站地图", "Webbplatskarta"]
   };

@@ -72,6 +72,9 @@ if (preg_match('#^/(?:(admin)|admin-(amplitude-events)|(roadmap|design-system))\
   return true;
 }
 
+// The page's name before it was published
+if ($uri === '/privacy.html') { header('Location: /privacy-policy.html', true, 302); return true; }
+
 // Extensionless and trailing-slash English URLs: /fitts-law, /fitts-law/
 if (preg_match('#^/([a-z0-9-]+)/?$#', $uri, $m) && !is_file($root . $uri) && !is_dir($root . $uri)) {
   $page = $root . '/' . $m[1] . '.html';

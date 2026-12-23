@@ -7,7 +7,7 @@ the admin page Amplitude Events, and `py/check.py` stops the deploy if the code 
 an event that is not here.
 
 Every event goes to Google Analytics and to Amplitude, search words included.
-`privacy.html` describes all of this to readers, so change it when this changes.
+`privacy-policy.html` describes all of this to readers, so change it when this changes.
 
 Events are only sent from ux-guidelines.com. Anywhere else they collect in
 `window.uxEvents`, so type that in the browser console to see them locally. To send
@@ -21,6 +21,7 @@ tab, or group is one row in the reports.
 
 - **`page`** The page it happened on, by its English address: `hicks-law`, `index` for the home page. Amplitude only: Google records the full address instead.
 - **`language`** The language the page was read in: `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`. Amplitude only.
+- **`ip`** The reader’s IP address, which Amplitude stores and turns into country, region, and city. Amplitude only: Google works out a location itself.
 
 ## Search the site
 
@@ -42,12 +43,12 @@ tab, or group is one row in the reports.
   - `content_id`: the page, such as `hicks-law`
 - **`select_page`** A link to another page on the site is used.
   - `content_id`: the page it leads to, such as `fitts-law`
-  - `method`: where the link was, one of `menu`, `brand`, `card`, `related`, `text`, `reading`, `bookmarks`, `footer`, `people`, `glossary`, `by_year`, `site_map`, `release_log`, `privacy`, `missing_page`
+  - `method`: where the link was, one of `menu`, `brand`, `card`, `related`, `text`, `reading`, `bookmarks`, `footer`, `people`, `glossary`, `by_year`, `site_map`, `release_log`, `privacy_policy`, `missing_page`
 - **`select_person`** A link to someone on the People page is used.
   - `content_id`: the person, such as `paul-fitts`
   - `method`: where the link was, with the same values as `select_page`
 - **`jump_section`** A letter, a month, or another link within the page is used.
-  - `content_id`: the place it jumps to, such as `gl-a` on the Glossary, `pp-a` on People, or `m-2026-11` on the Release Log
+  - `content_id`: the place it jumps to, such as `gl-a` on the Glossary, `pp-a` on People, `m-2026-11` on the Release Log, or `cookies` on the Privacy Policy
 - **`turn_page`** The left or right arrow key is used to change page.
   - `method`: one of `next`, `previous`
   - `content_id`: the page it leads to, such as `information-foraging-theory`

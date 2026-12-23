@@ -176,7 +176,7 @@ def amplitude_page(head, menu):
 </nav>
 <div class="rm-content">
 <div class="rm-intro">
-  <p>Every name is a verb and a noun. Values are always in English, whatever language the page was read in, so one page or tab is one row in Amplitude. An event with no values listed sends only the two that come with every event.</p>
+  <p>Every name is a verb and a noun. Values are always in English, whatever language the page was read in, so one page or tab is one row in Amplitude. An event with no values listed sends only what comes with every event.</p>
   <p>An event appears in Amplitude the first time it is sent; nothing has to be created there first.</p>
 </div>
 '''
