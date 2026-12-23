@@ -54,13 +54,6 @@ NOTES = {
           "翻訳ページは最初からその言語で届くようになった。読み込み中のプレースホルダーなしで開き、検索エンジンからも読める。",
           "翻译页面现在直接以对应语言送达，打开时不再出现加载占位，搜索引擎也能读取。",
           "Översatta sidor levereras direkt på sitt eget språk. De öppnas utan platshållare och sökmotorer kan läsa dem."),
-        N("Every guideline shows who wrote it and when it was last updated.",
-          "Chaque recommandation indique son auteur et la date de sa dernière mise à jour.",
-          "Jede Richtlinie zeigt, wer sie geschrieben hat und wann sie zuletzt aktualisiert wurde.",
-          "Cada pauta muestra quién la escribió y cuándo se actualizó por última vez.",
-          "すべてのガイドラインに、著者と最終更新日を表示するようにした。",
-          "每条指南都会显示作者和最近更新日期。",
-          "Varje riktlinje visar vem som skrev den och när den senast uppdaterades."),
     ],
     '2026-12-20': [
         N("UX Guidelines is now available in Swedish, listed after German in the language menus.",

@@ -234,7 +234,7 @@ def check_metadata():
         if len(title) > LIMIT:
             fail(f'metadata: {page}.html title is {len(title)} characters (limit {LIMIT}); shorten it in gen_meta.py')
         first = (get_ld(s) or {'@graph': [{}]})['@graph'][0]
-        if first.get('@type') == 'TechArticle' and not (first.get('author') and first.get('dateModified') and 'class="byline"' in s):
+        if first.get('@type') == 'TechArticle' and not (first.get('author') and first.get('dateModified')):
             fail(f'metadata: {page}.html has no author or dates (run gen_meta.py)')
 
 

@@ -8,7 +8,6 @@ For each public page:
                 or all of it when that would leave too little
                 (og:description keeps the full text and is the one to edit)
   JSON-LD       article with author, publish date, update date, and image
-  byline        "By Patrick Neeman · Updated mm/dd/yy" under the subtitle
 
 Dates come from content_dates.py, so a version bump never counts as an update.
 Run before gen_pages.py, which builds the translated pages from these.
@@ -115,16 +114,6 @@ def get_ld(s):
     return json.loads(m.group(1)) if m else None
 
 
-def day(iso):
-    y, m, d = iso.split('-')
-    return f'{m}/{d}/{y[2:]}'
-
-
-def byline(iso):
-    return (f'<p class="byline">By <a href="about.html" rel="author">Patrick Neeman</a> · '
-            f'<time datetime="{iso}">Updated {day(iso)}</time></p>')
-
-
 def main():
     changed = 0
     for page in public_pages():
@@ -148,9 +137,6 @@ def main():
                 'mainEntityOfPage': url, 'image': f'{BASE}og/en/{page}.png',
                 'datePublished': dates.published(page), 'dateModified': mod,
                 'author': AUTHOR, 'publisher': PUBLISHER}, crumbs]
-            s = re.sub(r'\n[ \t]*<p class="byline">.*?</p>', '', s, flags=re.S)
-            s, n = re.subn(r'(\n[ \t]*)(<p class="subtitle">.*?</p>)', lambda m: m.group(0) + m.group(1) + byline(mod), s, count=1, flags=re.S)
-            assert n, f'{page}: no subtitle to put the byline under'
         elif page == 'index':
             g = [x for x in ld['@graph'] if x['@type'] == 'WebSite'][0]
             g.update({'@id': f'{BASE}#website', 'inLanguage': 'en', 'description': full, 'publisher': {'@id': PUBLISHER['@id']}})

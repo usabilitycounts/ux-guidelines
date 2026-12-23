@@ -46,14 +46,6 @@ HOME_TITLE = {
     'ja': 'UX Guidelines: UXの法則、ヒューリスティクス、デザインパターン',
     'zh': 'UX Guidelines: UX法则、启发式原则与设计模式',
 }
-BYLINE = {
-    'fr': ('Par {a}', 'Mis à jour le {d}', '{2}/{1}/{0}'),
-    'de': ('Von {a}', 'Aktualisiert am {d}', '{2}.{1}.{0}'),
-    'sv': ('Av {a}', 'Uppdaterad {d}', '{0}-{1}-{2}'),
-    'es': ('Por {a}', 'Actualizado el {d}', '{2}/{1}/{0}'),
-    'ja': ('著者: {a}', '更新日: {d}', '{0}/{1}/{2}'),
-    'zh': ('作者: {a}', '更新于 {d}', '{0}/{1}/{2}'),
-}
 # A language's title and description fit fewer characters when each is twice as wide
 WIDTH = {'ja': (32, 90, 45), 'zh': (32, 90, 45)}
 
@@ -176,13 +168,6 @@ def page_url(lang, page):
     return f'{BASE}{lang}/' + ('' if page == 'index' else f'{slugs()[lang].get(page, page)}.html')
 
 
-def byline(lang, iso):
-    by, up, fmt = BYLINE[lang]
-    y, m, d = iso.split('-')
-    return (by.format(a='<a href="about.html" rel="author">Patrick Neeman</a>') + ' · '
-            + f'<time datetime="{iso}">' + up.format(d=fmt.format(y, m, d)) + '</time>')
-
-
 def render(page, lang, source):
     t = tables()
     chrome, idx = t['CHROME'][lang], t['IDX'][lang]
@@ -208,7 +193,6 @@ def render(page, lang, source):
     for part, sel in (('tag', 'header .tagline'), ('sub', 'header .subtitle')):
         if head.get(part, {}).get(lang):
             p.replace([sel], lambda i, n, inner: html.escape(head[part][lang], quote=False))
-    p.replace(['.byline'], lambda i, n, inner: byline(lang, dates.modified(page, lang)))
 
     # 2. the overlay, as in applyOverlay()
     overlay = json.load(open(f'{SITE}/i18n/{lang}/{page}.json'))
