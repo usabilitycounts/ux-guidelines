@@ -70,7 +70,7 @@ Each of the ten cards has a small abstract drawing that follows the theme.
 5. **Glossary.** The term with a one-sentence definition, linked to the page, in alphabetical order, plus the DefinedTerm entry in the structured data.
 6. **People.** Each new researcher filed by surname, id `p-firstname-lastname`, a one-sentence bio, and "Appears in" linking the page. For people already listed, append the page to their "Appears in" line.
 7. **Related return chips.** Every Related link must be mutual: add a chip back on the other page, inside one of its cards' meta. A few older pages use compact card markup the script cannot parse (Yerkes-Dodson Law did); add those chips by hand.
-8. **Smaller lists.** Add the slug to its group in `GROUPS` in `py/gen_llms.py`, and update the page counts on `admin/roadmap.html`.
+8. **Smaller lists.** Add the slug to its group in `GROUPS` in `py/gen_llms.py`. The counts on the Roadmap page update by themselves when `py/gen_admin.py` runs.
 
 ## Translate it
 
