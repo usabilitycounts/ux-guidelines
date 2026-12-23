@@ -227,7 +227,7 @@ def check_language_coverage():
 
 
 def check_metadata():
-    from gen_meta import LIMIT, get_ld, public_pages
+    from gen_meta import LIMIT, get_ld, people_list, public_pages, term_list
     for page in public_pages():
         s = open(f'{SITE}/{page}.html').read()
         title = html.unescape(re.search(r'<title>([^<]*)</title>', s).group(1))
@@ -236,6 +236,9 @@ def check_metadata():
         first = (get_ld(s) or {'@graph': [{}]})['@graph'][0]
         if first.get('@type') == 'TechArticle' and not (first.get('author') and first.get('dateModified')):
             fail(f'metadata: {page}.html has no author or dates (run gen_meta.py)')
+        listed = {'people': 'itemListElement', 'glossary': 'hasDefinedTerm'}.get(page)
+        if listed and first[listed] != (people_list(s, first['url']) if page == 'people' else term_list(s)):
+            fail(f'metadata: the list in the structured data of {page}.html does not match the page (run gen_meta.py)')
 
 
 def check_structure():

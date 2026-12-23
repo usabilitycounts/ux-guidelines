@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content_dates as dates
 import gen_alts
 from extract import VOID, Node, matches
-from gen_meta import get_ld, public_pages, set_ld, set_meta, short_description, with_suffix
+from gen_meta import get_ld, people_list, public_pages, set_ld, set_meta, short_description, term_list, with_suffix
 from slugs import build as build_slugs
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -277,10 +277,9 @@ def render(page, lang, source):
         elif kind in ('DefinedTermSet', 'ItemList'):
             first['name'] = name
             if kind == 'DefinedTermSet':
-                terms = [plain(x) for x in re.findall(r'<div class="gl-term"[^>]*>.*?class="label"[^>]*>(.*?)</', s, re.S)]
-                if len(terms) == len(first['hasDefinedTerm']):
-                    for d, term in zip(first['hasDefinedTerm'], terms):
-                        d['name'] = term
+                first['hasDefinedTerm'] = term_list(s)
+            else:
+                first['itemListElement'] = people_list(source, url, s)
         elif kind == 'ProfilePage':
             first['dateModified'] = dates.modified(page, lang)
         s = set_ld(s, ld)

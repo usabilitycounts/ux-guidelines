@@ -7,7 +7,8 @@ For each public page:
   description   whole sentences of the full description, up to 160 characters,
                 or all of it when that would leave too little
                 (og:description keeps the full text and is the one to edit)
-  JSON-LD       article with author, publish date, update date, and image
+  JSON-LD       article with author, publish date, update date, and image; on
+                People and the Glossary, everyone and every term on the page
 
 Dates come from content_dates.py, so a version bump never counts as an update.
 Run before gen_pages.py, which builds the translated pages from these.
@@ -18,6 +19,8 @@ import json
 import os
 import re
 import sys
+import unicodedata
+import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content_dates as dates
@@ -114,6 +117,43 @@ def get_ld(s):
     return json.loads(m.group(1)) if m else None
 
 
+PERSON = re.compile(r'<div class="pp-term" id="(p-[^"]+)"><div class="label">(.*?)</div>', re.S)
+TERM = re.compile(r'<div class="gl-term"[^>]*><div class="label">(.*?)</div>', re.S)
+NOT_PROFILES = {'news.stthomas.edu'}    # a news story about someone, not their page
+
+
+def text_of(s):
+    return html.unescape(re.sub(r'<[^>]+>', '', s)).strip()
+
+
+def is_profile(link, name):
+    """Whether a link is about the person: some go to an employer or a topic,
+    such as IBM, and saying those are the same as the person would be wrong."""
+    if urllib.parse.urlparse(link).netloc in NOT_PROFILES:
+        return False
+    plain = lambda t: unicodedata.normalize('NFKD', urllib.parse.unquote(t)).encode('ascii', 'ignore').decode().lower()
+    return 'wikipedia.org' not in link or plain(name.split()[-1]) in plain(link)
+
+
+def people_list(source, url, page=None):
+    """Everyone on the People page. `source` is the English page; `page` is the
+    translated one, which only changes how the names are written."""
+    items = []
+    for (anchor, label), (_, local) in zip(PERSON.findall(source), PERSON.findall(page or source)):
+        link = re.search(r'href="([^"]+)"', label)
+        names = text_of(label).split(' and ')      # two people can share an entry
+        for name in names:
+            person = {'@type': 'Person', 'name': text_of(local) if len(names) == 1 else name, 'url': f'{url}#{anchor}'}
+            if link and is_profile(html.unescape(link[1]), name):
+                person['sameAs'] = html.unescape(link[1])
+            items.append({'@type': 'ListItem', 'position': len(items) + 1, 'item': person})
+    return items
+
+
+def term_list(page):
+    return [{'@type': 'DefinedTerm', 'name': text_of(t)} for t in TERM.findall(page)]
+
+
 def footer_date(s, iso):
     """The day this page's content last changed, at the end of its copyright line."""
     y, m, d = iso.split('-')
@@ -151,6 +191,10 @@ def main():
             g = [x for x in ld['@graph'] if x['@type'] == 'WebSite'][0]
             g.update({'@id': f'{BASE}#website', 'inLanguage': 'en', 'description': full, 'publisher': {'@id': PUBLISHER['@id']}})
             ld['@graph'] = [g, PUBLISHER]
+        elif page == 'people':
+            ld['@graph'][0].update({'itemListElement': people_list(s, url)})
+        elif page == 'glossary':
+            ld['@graph'][0].update({'hasDefinedTerm': term_list(s)})
         elif page == 'about':
             ld = {'@context': 'https://schema.org', '@graph': [{
                 '@type': 'ProfilePage', 'url': url, 'inLanguage': 'en', 'dateModified': dates.modified(page),
