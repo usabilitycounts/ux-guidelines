@@ -149,6 +149,7 @@ In Google Analytics, open Admin, then Data display, then Custom definitions, and
 - **Search results count.** Event parameter `results_count`. How many results they got. `0` means nothing was found.
 - **Search result position.** Event parameter `result_position`. Which result they opened. `1` is the first.
 - **Scroll depth.** Event parameter `percent_scrolled`. One of `25`, `50`, `75`, `90`.
+
 Before adding anything else:
 
 - **Use dimensions for the numbers too.** A metric adds them up, which gives a total of all scroll percentages instead of how many people reached 75%.
