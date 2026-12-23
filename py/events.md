@@ -140,12 +140,18 @@ tab, or group is one row in the reports.
 - **`first_visit`** A browser opens the site for the first time. Google only.
 - **`user_engagement`** A page has been in view for at least a second when the reader leaves it. Google only.
 
-## Seeing the details in Google Analytics
+## Register the values in Google Analytics
 
-Event names appear in Reports > Engagement > Events a day or so after they start.
-To use a detail in reports, register it once under Admin > Custom definitions:
+In Google Analytics, open Admin, then Data display, then Custom definitions, and choose Create custom dimension. Add each of these five, with the scope set to Event. Type the event parameter exactly as shown: it and the scope cannot be changed after saving. Names cannot contain hyphens. Values appear 24 to 48 hours later, and only from that day on.
 
-- Dimensions (event scope): `content_id`, `content_type`, `method`, `search_term`, `link_url`
-- Metrics (event scope): `results_count`, `result_position`, `percent_scrolled`
+- **Method.** Event parameter `method`. Where a link was, which share option was used, or which set of tabs was switched.
+- **Site search term.** Event parameter `search_term`. What people typed.
+- **Search results count.** Event parameter `results_count`. How many results they got. `0` means nothing was found.
+- **Search result position.** Event parameter `result_position`. Which result they opened. `1` is the first.
+- **Scroll depth.** Event parameter `percent_scrolled`. One of `25`, `50`, `75`, `90`.
+Before adding anything else:
 
-Google only fills these in from the day they are registered.
+- **Use dimensions for the numbers too.** A metric adds them up, which gives a total of all scroll percentages instead of how many people reached 75%.
+- **Leave out the content values.** Do not register `content_id` or `content_type`. Google already has dimensions for them, called Content ID and Content type, and advises against duplicates.
+- **Check the link address first.** Google has a Link URL dimension that depends on Enhanced measurement. Register `link_url` only if Link URL is still empty for `open_source` and `open_site` after a couple of days.
+- **Do not rely on Google’s own versions of the rest.** Its Method, Search term, and Percent scrolled only fill in for Google’s own events, such as `share` and `scroll`.

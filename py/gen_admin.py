@@ -178,18 +178,24 @@ SERVICES = {
     'Amplitude': (EVENTS_PAGE, 'Amplitude Events', [
         'An event appears in Amplitude the first time it is sent; nothing has to be created there first.']),
     'Google': (GOOGLE_PAGE, 'Google Analytics Events', [
-        'Event names appear in Google Analytics under Reports, Engagement, Events, a day or so after they start. The values stay hidden in reports until they are registered: see <a href="#register-the-values">Register the values</a>.',
+        'Event names appear in Google Analytics under Reports, Engagement, Events, a day or so after they start. Most of the values stay hidden in reports until they are registered: see <a href="#register-the-values">Register the values</a>.',
         'If Enhanced measurement is on in Google Analytics, Google may add events of its own, such as <code>scroll</code> and <code>click</code>, that repeat some of these.']),
 }
-REGISTER = '''
+
+
+def register():
+    """The section of py/events.md on what to set up in Google Analytics."""
+    text = open(f'{SITE}/py/events.md', encoding='utf-8').read().split('\n## Register the values in Google Analytics\n')[1]
+    body = ''
+    for part in text.strip().split('\n\n'):
+        if part.startswith('- '):
+            body += '  <ul class="ad-list">\n' + ''.join(f'    <li>{inline(i)}</li>\n' for i in part[2:].split('\n- ')) + '  </ul>\n'
+        else:
+            body += f'  <p{" style=" + chr(34) + "margin-top:24px" + chr(34) if body else ""}>{inline(part)}</p>\n'
+    return f'''
 <section class="rm-group" id="register-the-values">
   <h2 class="cat-label">Register the values</h2>
-  <p>In Google Analytics, open Admin, then Custom definitions, and add each one once, with the scope set to Event. Google only fills them in from that day on.</p>
-  <ul class="ad-list">
-    <li><strong>Add as dimensions.</strong> <code>content_id</code>, <code>content_type</code>, <code>method</code>, <code>search_term</code>, <code>link_url</code></li>
-    <li><strong>Add as metrics.</strong> <code>results_count</code>, <code>result_position</code>, <code>percent_scrolled</code></li>
-  </ul>
-</section>
+{body}</section>
 '''
 
 
@@ -233,7 +239,7 @@ def service_page(service, head, menu):
             body += '</li>\n'
         body += '  </ul>\n</section>\n'
     if google:
-        body += REGISTER
+        body += register()
     body += '''
 <section class="rm-group" id="see-admin-pages">
   <h2 class="cat-label">See other admin pages</h2>
