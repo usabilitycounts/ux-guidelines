@@ -5,8 +5,9 @@ admin/index.html links to every other page, from the PAGES list below: add a new
 page there. admin/claude.html comes from the add-guideline-page skill
 (.claude/skills/add-guideline-page/SKILL.md): Claude runs that file to add pages, and
 this renders the same text, so the two never drift. admin/amplitude-events.html and
-admin/google-analytics-events.html come from py/events.md. admin/roadmap.html and admin/design-system.html are written by hand;
-this keeps their menu, theme script, and file versions the same as the rest of the site,
+admin/google-analytics-events.html come from py/events.md. admin/design-system.html comes from
+gen_design_system.py and tokens.css. admin/roadmap.html is written by hand;
+this keeps its menu, theme script, and file versions the same as the rest of the site,
 taking them from about.html.
 
 Nothing in admin/ is committed or uploaded (.gitignore and py/ftp_upload.py).
@@ -20,18 +21,21 @@ import html
 import os
 import re
 
+import gen_design_system as ds
+
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = f'{SITE}/.claude/skills/add-guideline-page/SKILL.md'
 ADMIN = f'{SITE}/admin'
 EVENTS_PAGE = 'amplitude-events.html'
 GOOGLE_PAGE = 'google-analytics-events.html'
 CLAUDE_PAGE = 'claude.html'
+DESIGN_PAGE = 'design-system.html'
 PAGES = [
     (CLAUDE_PAGE, 'Claude', 'Add a guideline page: the skill Claude runs, from research to live.'),
     (EVENTS_PAGE, 'Amplitude Events', 'Every event the site sends to Amplitude, when it is sent, and the values that come with it.'),
     (GOOGLE_PAGE, 'Google Analytics Events', 'Every event the site sends to Google Analytics, the ones Google counts by itself, and how to see the values in reports.'),
     ('roadmap.html', 'Roadmap', 'Everything the site does, where it lives, and ideas for what comes next.'),
-    ('design-system.html', 'Design System', 'Tokens, type, and components, rendered live.'),
+    (DESIGN_PAGE, 'Design System', 'Colors, type, components, and drawings, taken from the site itself.'),
 ]
 
 
@@ -110,6 +114,7 @@ PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; g
   .ad-links a:hover { border-color: var(--text-primary); }
   .ad-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
   .ad-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
+  .rm-content > .rm-group, .rm-content > .rm-intro { padding-left: 0; padding-right: 0; }
   .rm-content > .rm-group { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
   .rm-content > .rm-group h2 { margin-top: 0; }
   @media (max-width: 980px) { .rm-layout { grid-template-columns: minmax(0, 1fr); } }
@@ -293,6 +298,47 @@ def front_page(head, menu):
     print(f'admin/index.html: {len(PAGES)} pages')
 
 
+def design_page(head, menu):
+    head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{DESIGN_PAGE}')
+    head = re.sub(r'<title>[^<]*</title>', '<title>Design System: Admin — UX Guidelines</title>', head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: the colors, type, components, and drawings UX Guidelines is made of.">', head)
+    head = head.replace('</style>', ds.CSS + '</style>', 1)
+    secs = ds.sections()
+    nav = ''.join(f'      <li><a href="#{slug(t)}">{t}</a></li>\n' for t, _ in secs)
+    body = f'''<header>
+  <h1>Design System</h1>
+  <p class="tagline">What UX Guidelines is <em>made of</em>.</p>
+  <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
+</header>
+
+<main>
+<div class="rm-layout">
+<nav class="rm-nav" aria-label="On this page">
+  <div class="rm-nav-sticky">
+    <ul>
+{nav}      <li><a href="#see-admin-pages">See other admin pages</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="rm-content ds">
+'''
+    for t, content in secs:
+        body += f'\n<section class="rm-group" id="{slug(t)}">\n  <h2 class="cat-label">{t}</h2>\n  {content}\n</section>\n'
+    body += f'''
+<section class="rm-group" id="see-admin-pages">
+  <h2 class="cat-label">See other admin pages</h2>
+  <p>Generated from <code>tokens.css</code> by <code>py/gen_design_system.py</code>. Other internal pages, none linked from the site:</p>
+{page_links(DESIGN_PAGE)}
+</section>
+</div>
+</div>
+</main>
+'''
+    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Design System</div>\n</footer>\n\n</body>\n</html>\n'
+    open(f'{ADMIN}/{DESIGN_PAGE}', 'w', encoding='utf-8').write(head + menu + body + ds.SCRIPT + NAV_SCRIPT + footer)
+    print(f'admin/{DESIGN_PAGE}: {len(secs)} sections')
+
+
 def main():
     sync_shell()
     meta, title, intro, sections = parse(open(SKILL, encoding='utf-8').read())
@@ -361,6 +407,7 @@ def main():
 
     for service in SERVICES:
         service_page(service, head, menu)
+    design_page(head, menu)
     front_page(head, menu)
 
 
