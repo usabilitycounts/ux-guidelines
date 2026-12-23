@@ -30,7 +30,6 @@ Google does not allow personal details in its reports.
 |---|---|---|
 | `select_page` | A link to another page here | `content_id`, `method` (menu, brand, card, related, text, reading, bookmarks, footer, people, glossary, by_year, site_map, release_log, missing_page) |
 | `select_person` | A link to someone on the People page | `content_id`, `method` |
-| `select_section` | A section tab on the home page | `content_id` |
 | `jump_section` | A letter, month, or other link within a page | `content_id` |
 | `turn_page` | The left or right arrow key | `method` (next, previous), `content_id` |
 | `open_source` | A link to a study, book, or article | `link_url` |
@@ -60,13 +59,16 @@ Google does not allow personal details in its reports.
 | `change_theme`, `change_language` | A new choice, on the home page or saved in Settings | `content_id`, `method` (home, settings) |
 | `change_font`, `change_shortcuts` | A new choice saved in Settings | `content_id`, `method` |
 | `save_settings`, `cancel_settings` | The two buttons in Settings | |
-| `switch_view` | Page Type or Task Type | `content_id`, `method` (home, menu) |
-| `switch_tab` | A tab in Help | `content_id` |
+| `switch_tab` | Any tab, by click, tap, arrow key, or the phone dropdown | `content_id` (the tab opened), `method` (sections, home, menu, help) |
 | `use_shortcut` | A keyboard shortcut | `content_id` (the keys) |
 | `expand_group`, `collapse_group` | One group in the menu or on By Year | `content_id` |
 | `expand_groups`, `collapse_groups` | Expand all or Collapse all on By Year | |
 | `open_menu`, `open_settings`, `open_help`, `open_bookmarks`, `open_share`, `open_list` | A panel opens, however it was opened | |
 | `close_menu`, `close_settings`, `close_help`, `close_bookmarks`, `close_share`, `close_list` | A panel closes, however it was closed | |
+
+For `switch_tab`, `sections` is the row of section tabs on the home page, `home` is
+Page Type or Task Type on the home page, `menu` is the same pair in the menu, and
+`help` is Help or Keyboard shortcuts. A press on the tab already open is not counted.
 
 ## Seeing the details in Google Analytics
 

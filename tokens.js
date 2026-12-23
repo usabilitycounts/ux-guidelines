@@ -1947,7 +1947,7 @@ window.uxNewTabs = () => {
   const link = a => {
     if (a.closest('.search-sheet')) return;   // search reports its own results
     if (a.matches('.skip-link')) return track('skip_navigation');
-    if (a.matches('.section-pill')) { if (a.getAttribute('aria-selected') !== 'true') track('select_section', { content_id: a.hash.slice(1) }); return; }
+    if (a.matches('.section-pill')) { if (a.getAttribute('aria-selected') !== 'true') track('switch_tab', { content_id: a.hash.slice(1), method: 'sections' }); return; }
     if (a.matches('.share-item')) return track('share_page', { method: SHARE[a.hostname] || 'email', content_id: here });
     if (a.matches('.nb-cta')) return track('open_notebook', { link_url: a.href });
     if (a.host !== location.host) {
@@ -1960,15 +1960,15 @@ window.uxNewTabs = () => {
     track('select_page', { content_id: page, method: place(a) });
   };
 
-  const drawing = b => here + '-' + ([...document.querySelectorAll('.card .demo')].indexOf(b.closest('.demo')) + 1);
+  const drawing = b => here + '-' + ([...document.querySelectorAll('.demo, .chart')].indexOf(b.closest('.demo, .chart')) + 1);
   const off = b => b.getAttribute('aria-pressed') !== 'true' && !b.classList.contains('active');
   // [button, what it reports]
   const BUTTONS = [
-    ['.menu-view-tab', b => off(b) && track('switch_view', { content_id: b.dataset.view, method: 'menu' })],
-    ['.view-tab', b => off(b) && track('switch_view', { content_id: b.dataset.view, method: 'home' })],
+    ['.menu-view-tab', b => off(b) && track('switch_tab', { content_id: b.dataset.view, method: 'menu' })],
+    ['.view-tab', b => off(b) && track('switch_tab', { content_id: b.dataset.view, method: 'home' })],
     ['.theme-tab', b => off(b) && track('change_theme', { content_id: b.dataset.theme, method: 'home' })],
     ['.lang-tab[data-lang]', b => off(b) && track('change_language', { content_id: b.dataset.lang, method: 'home' })],
-    ['.sheet-tab', b => b.getAttribute('aria-selected') !== 'true' && track('switch_tab', { content_id: b.dataset.view })],
+    ['.sheet-tab', b => b.getAttribute('aria-selected') !== 'true' && track('switch_tab', { content_id: b.dataset.view, method: 'help' })],
     ['.il-png', b => track('copy_png', { content_id: drawing(b) })],
     ['.il-copy', b => track('copy_svg', { content_id: drawing(b) })],
     ['.bookmark-btn', b => track(off(b) ? 'add_bookmark' : 'remove_bookmark', { content_id: here, method: 'page' })],

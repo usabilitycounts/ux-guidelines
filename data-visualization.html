@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Data Visualization: Sixteen Chart Types and When to Use Them">
 <meta name="twitter:description" content="Sixteen chart types grouped by the question they answer — comparison, relationship, distribution, and composition. Pick the chart that fits the question, not the one that looks impressive.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Data Visualization: Sixteen Chart Types and When to Use Them", "description": "Sixteen chart types grouped by the question they answer — comparison, relationship, distribution, and composition. Pick the chart that fits the question, not the one that looks impressive.", "url": "https://www.ux-guidelines.com/data-visualization.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/data-visualization.html", "image": "https://www.ux-guidelines.com/og/en/data-visualization.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Explain Data"}, {"@type": "ListItem", "position": 3, "name": "Data Visualization: Sixteen Chart Types and When to Use Them", "item": "https://www.ux-guidelines.com/data-visualization.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=188">
+<link rel="stylesheet" href="tokens.css?v=189">
 <style>
   :root {
     --axis: #9a9a9a;
@@ -85,10 +85,10 @@
     top: 0; left: 0; right: 0;
     height: 30px;
     background:
-      radial-gradient(circle at 20.5px 15px, #9a9a9a 6.5px, transparent 7px),
-      radial-gradient(circle at 44.5px 15px, #9a9a9a 6.5px, transparent 7px),
-      radial-gradient(circle at 68.5px 15px, #9a9a9a 6.5px, transparent 7px),
-      #ececec;
+      radial-gradient(circle at 20.5px 15px, var(--skel) 6.5px, transparent 7px),
+      radial-gradient(circle at 44.5px 15px, var(--skel) 6.5px, transparent 7px),
+      radial-gradient(circle at 68.5px 15px, var(--skel) 6.5px, transparent 7px),
+      var(--surface-2);
     border-bottom: 1.5px solid var(--border);
     z-index: 1;
   }
@@ -191,7 +191,7 @@
   .aix .bars i.b { background: var(--il-accent); opacity: 1; }
   .aix .l { height: 5px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
 </style>
-<script defer src="tokens.js?v=159"></script>
+<script defer src="tokens.js?v=160"></script>
 </head>
 <body>
 
@@ -586,75 +586,75 @@
       <p class="desc">A grid where color intensity encodes a third value across two dimensions. Excellent for spotting density and pattern at a glance — calendar usage, correlation matrices, geographic clusters.</p>
     </div>
 
-    <div class="chart"><svg role="img" aria-label="A grid of 56 equal cells, arranged in seven rows and eight columns." viewBox="40.0 20.0 270.0 138.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="A grid of 56 cells in seven rows and eight columns, with the strongest color in the upper middle." viewBox="40.0 20.0 270.0 138.0" preserveAspectRatio="none">
         <g fill="var(--skel)" font-family="Helvetica" font-size="8.5" text-anchor="end"></g>
         <g fill="var(--skel)" font-family="Helvetica" font-size="8.5" text-anchor="middle"></g>
         <!-- 7 days × 8 hours = 56 cells -->
         <g>
           <!-- helper: opacity values per cell to simulate intensity -->
           <!-- row 0: Mon -->
-          <rect class="fade-in fi-d1" x="40"  y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.10" rx="3"/>
-          <rect class="fade-in fi-d1" x="74"  y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.18" rx="3"/>
-          <rect class="fade-in fi-d1" x="108" y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.32" rx="3"/>
-          <rect class="fade-in fi-d1" x="142" y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.55" rx="3"/>
-          <rect class="fade-in fi-d1" x="176" y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.78" rx="3"/>
-          <rect class="fade-in fi-d1" x="210" y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.62" rx="3"/>
-          <rect class="fade-in fi-d1" x="244" y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.40" rx="3"/>
-          <rect class="fade-in fi-d1" x="278" y="20" width="32" height="18" fill="var(--skel-strong)" opacity="0.20" rx="3"/>
+          <rect class="fade-in fi-d1" x="40"  y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.10" rx="3"/>
+          <rect class="fade-in fi-d1" x="74"  y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.18" rx="3"/>
+          <rect class="fade-in fi-d1" x="108" y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.32" rx="3"/>
+          <rect class="fade-in fi-d1" x="142" y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.55" rx="3"/>
+          <rect class="fade-in fi-d1" x="176" y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.78" rx="3"/>
+          <rect class="fade-in fi-d1" x="210" y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.62" rx="3"/>
+          <rect class="fade-in fi-d1" x="244" y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.40" rx="3"/>
+          <rect class="fade-in fi-d1" x="278" y="20" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.20" rx="3"/>
           <!-- row 1: Tue -->
-          <rect class="fade-in fi-d2" x="40"  y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.12" rx="3"/>
-          <rect class="fade-in fi-d2" x="74"  y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.22" rx="3"/>
-          <rect class="fade-in fi-d2" x="108" y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.45" rx="3"/>
-          <rect class="fade-in fi-d2" x="142" y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.78" rx="3"/>
-          <rect class="fade-in fi-d2" x="176" y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.92" rx="3"/>
-          <rect class="fade-in fi-d2" x="210" y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.75" rx="3"/>
-          <rect class="fade-in fi-d2" x="244" y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.48" rx="3"/>
-          <rect class="fade-in fi-d2" x="278" y="40" width="32" height="18" fill="var(--skel-strong)" opacity="0.22" rx="3"/>
+          <rect class="fade-in fi-d2" x="40"  y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.12" rx="3"/>
+          <rect class="fade-in fi-d2" x="74"  y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.22" rx="3"/>
+          <rect class="fade-in fi-d2" x="108" y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.45" rx="3"/>
+          <rect class="fade-in fi-d2" x="142" y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.78" rx="3"/>
+          <rect class="fade-in fi-d2" x="176" y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.92" rx="3"/>
+          <rect class="fade-in fi-d2" x="210" y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.75" rx="3"/>
+          <rect class="fade-in fi-d2" x="244" y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.48" rx="3"/>
+          <rect class="fade-in fi-d2" x="278" y="40" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.22" rx="3"/>
           <!-- row 2: Wed -->
-          <rect class="fade-in fi-d3" x="40"  y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.14" rx="3"/>
-          <rect class="fade-in fi-d3" x="74"  y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.28" rx="3"/>
-          <rect class="fade-in fi-d3" x="108" y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.50" rx="3"/>
-          <rect class="fade-in fi-d3" x="142" y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.85" rx="3"/>
-          <rect class="fade-in fi-d3" x="176" y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.98" rx="3"/>
-          <rect class="fade-in fi-d3" x="210" y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.82" rx="3"/>
-          <rect class="fade-in fi-d3" x="244" y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.55" rx="3"/>
-          <rect class="fade-in fi-d3" x="278" y="60" width="32" height="18" fill="var(--skel-strong)" opacity="0.25" rx="3"/>
+          <rect class="fade-in fi-d3" x="40"  y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.14" rx="3"/>
+          <rect class="fade-in fi-d3" x="74"  y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.28" rx="3"/>
+          <rect class="fade-in fi-d3" x="108" y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.50" rx="3"/>
+          <rect class="fade-in fi-d3" x="142" y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.85" rx="3"/>
+          <rect class="fade-in fi-d3" x="176" y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.98" rx="3"/>
+          <rect class="fade-in fi-d3" x="210" y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.82" rx="3"/>
+          <rect class="fade-in fi-d3" x="244" y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.55" rx="3"/>
+          <rect class="fade-in fi-d3" x="278" y="60" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.25" rx="3"/>
           <!-- row 3: Thu -->
-          <rect class="fade-in fi-d4" x="40"  y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.12" rx="3"/>
-          <rect class="fade-in fi-d4" x="74"  y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.24" rx="3"/>
-          <rect class="fade-in fi-d4" x="108" y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.42" rx="3"/>
-          <rect class="fade-in fi-d4" x="142" y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.70" rx="3"/>
-          <rect class="fade-in fi-d4" x="176" y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.88" rx="3"/>
-          <rect class="fade-in fi-d4" x="210" y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.68" rx="3"/>
-          <rect class="fade-in fi-d4" x="244" y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.42" rx="3"/>
-          <rect class="fade-in fi-d4" x="278" y="80" width="32" height="18" fill="var(--skel-strong)" opacity="0.20" rx="3"/>
+          <rect class="fade-in fi-d4" x="40"  y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.12" rx="3"/>
+          <rect class="fade-in fi-d4" x="74"  y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.24" rx="3"/>
+          <rect class="fade-in fi-d4" x="108" y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.42" rx="3"/>
+          <rect class="fade-in fi-d4" x="142" y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.70" rx="3"/>
+          <rect class="fade-in fi-d4" x="176" y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.88" rx="3"/>
+          <rect class="fade-in fi-d4" x="210" y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.68" rx="3"/>
+          <rect class="fade-in fi-d4" x="244" y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.42" rx="3"/>
+          <rect class="fade-in fi-d4" x="278" y="80" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.20" rx="3"/>
           <!-- row 4: Fri -->
-          <rect class="fade-in fi-d5" x="40"  y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.10" rx="3"/>
-          <rect class="fade-in fi-d5" x="74"  y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.20" rx="3"/>
-          <rect class="fade-in fi-d5" x="108" y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.34" rx="3"/>
-          <rect class="fade-in fi-d5" x="142" y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.55" rx="3"/>
-          <rect class="fade-in fi-d5" x="176" y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.62" rx="3"/>
-          <rect class="fade-in fi-d5" x="210" y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.45" rx="3"/>
-          <rect class="fade-in fi-d5" x="244" y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.30" rx="3"/>
-          <rect class="fade-in fi-d5" x="278" y="100" width="32" height="18" fill="var(--skel-strong)" opacity="0.15" rx="3"/>
+          <rect class="fade-in fi-d5" x="40"  y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.10" rx="3"/>
+          <rect class="fade-in fi-d5" x="74"  y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.20" rx="3"/>
+          <rect class="fade-in fi-d5" x="108" y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.34" rx="3"/>
+          <rect class="fade-in fi-d5" x="142" y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.55" rx="3"/>
+          <rect class="fade-in fi-d5" x="176" y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.62" rx="3"/>
+          <rect class="fade-in fi-d5" x="210" y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.45" rx="3"/>
+          <rect class="fade-in fi-d5" x="244" y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.30" rx="3"/>
+          <rect class="fade-in fi-d5" x="278" y="100" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.15" rx="3"/>
           <!-- row 5: Sat -->
-          <rect class="fade-in fi-d6" x="40"  y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.06" rx="3"/>
-          <rect class="fade-in fi-d6" x="74"  y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.10" rx="3"/>
-          <rect class="fade-in fi-d6" x="108" y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.20" rx="3"/>
-          <rect class="fade-in fi-d6" x="142" y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.32" rx="3"/>
-          <rect class="fade-in fi-d6" x="176" y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.30" rx="3"/>
-          <rect class="fade-in fi-d6" x="210" y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.22" rx="3"/>
-          <rect class="fade-in fi-d6" x="244" y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.15" rx="3"/>
-          <rect class="fade-in fi-d6" x="278" y="120" width="32" height="18" fill="var(--skel-strong)" opacity="0.08" rx="3"/>
+          <rect class="fade-in fi-d6" x="40"  y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.06" rx="3"/>
+          <rect class="fade-in fi-d6" x="74"  y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.10" rx="3"/>
+          <rect class="fade-in fi-d6" x="108" y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.20" rx="3"/>
+          <rect class="fade-in fi-d6" x="142" y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.32" rx="3"/>
+          <rect class="fade-in fi-d6" x="176" y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.30" rx="3"/>
+          <rect class="fade-in fi-d6" x="210" y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.22" rx="3"/>
+          <rect class="fade-in fi-d6" x="244" y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.15" rx="3"/>
+          <rect class="fade-in fi-d6" x="278" y="120" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.08" rx="3"/>
           <!-- row 6: Sun -->
-          <rect class="fade-in fi-d7" x="40"  y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.05" rx="3"/>
-          <rect class="fade-in fi-d7" x="74"  y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.10" rx="3"/>
-          <rect class="fade-in fi-d7" x="108" y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.16" rx="3"/>
-          <rect class="fade-in fi-d7" x="142" y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.24" rx="3"/>
-          <rect class="fade-in fi-d7" x="176" y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.26" rx="3"/>
-          <rect class="fade-in fi-d7" x="210" y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.20" rx="3"/>
-          <rect class="fade-in fi-d7" x="244" y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.14" rx="3"/>
-          <rect class="fade-in fi-d7" x="278" y="140" width="32" height="18" fill="var(--skel-strong)" opacity="0.07" rx="3"/>
+          <rect class="fade-in fi-d7" x="40"  y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.05" rx="3"/>
+          <rect class="fade-in fi-d7" x="74"  y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.10" rx="3"/>
+          <rect class="fade-in fi-d7" x="108" y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.16" rx="3"/>
+          <rect class="fade-in fi-d7" x="142" y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.24" rx="3"/>
+          <rect class="fade-in fi-d7" x="176" y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.26" rx="3"/>
+          <rect class="fade-in fi-d7" x="210" y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.20" rx="3"/>
+          <rect class="fade-in fi-d7" x="244" y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.14" rx="3"/>
+          <rect class="fade-in fi-d7" x="278" y="140" width="32" height="18" fill="var(--il-accent)" fill-opacity="0.07" rx="3"/>
         </g>
         <!-- row labels -->
         

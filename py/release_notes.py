@@ -31,6 +31,13 @@ N = lambda en, fr, de, es, ja, zh, sv: {'en': en, 'fr': fr, 'de': de, 'es': es, 
 
 NOTES = {
     '2026-12-23': [
+        N("Thirty-one drawings redrawn or corrected on 22 pages, so each one shows what its card describes.",
+          "Trente et un dessins refaits ou corrigés sur 22 pages, pour que chacun montre ce que décrit sa carte.",
+          "Einunddreißig Zeichnungen auf 22 Seiten neu gezeichnet oder korrigiert, damit jede zeigt, was ihre Karte beschreibt.",
+          "Treinta y un dibujos rehechos o corregidos en 22 páginas, para que cada uno muestre lo que describe su tarjeta.",
+          "22ページの31点の図を描き直し、または修正し、カードの説明どおりの内容にした。",
+          "重绘或修正了22个页面上的31幅插图，使每幅图都与卡片的说明相符。",
+          "Trettioen teckningar på 22 sidor har ritats om eller rättats, så att var och en visar det kortet beskriver."),
         N("Easier to use with a screen reader or keyboard: headings in order, panels that keep focus, and button names in every language.",
           "Plus facile à utiliser avec un lecteur d’écran ou au clavier : titres dans l’ordre, panneaux qui gardent le focus et noms de boutons dans chaque langue.",
           "Leichter mit Screenreader oder Tastatur zu bedienen: geordnete Überschriften, Bereiche, die den Fokus halten, und Schaltflächennamen in jeder Sprache.",

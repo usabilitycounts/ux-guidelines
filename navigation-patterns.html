@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Navigation Patterns: Global, Local, Breadcrumbs, and Search">
 <meta name="twitter:description" content="Navigation is the connective tissue of a product. Each layer does a different job — give them the right weight and the structure becomes invisible.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Navigation Patterns: Global, Local, Breadcrumbs, and Search", "description": "Navigation is the connective tissue of a product. Each layer does a different job — give them the right weight and the structure becomes invisible.", "url": "https://www.ux-guidelines.com/navigation-patterns.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/navigation-patterns.html", "image": "https://www.ux-guidelines.com/og/en/navigation-patterns.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Design Controls"}, {"@type": "ListItem", "position": 3, "name": "Navigation Patterns: Global, Local, Breadcrumbs, and Search", "item": "https://www.ux-guidelines.com/navigation-patterns.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=188">
+<link rel="stylesheet" href="tokens.css?v=189">
 <style>
   :root {
     --ai: #0d9488;
@@ -70,7 +70,7 @@
   .nv .b { background: var(--skel); opacity: 0.55; border-radius: 4px; display: block; }
   .nv .b.faint { opacity: 0.32; }
   .nv .hot { background: var(--il-accent); opacity: 1; border-radius: 4px; }
-  .nv .hotwash { background: var(--il-accent); opacity: 0.14; border-radius: 8px; }
+  .nv .hotwash { background: rgba(56,189,248,0.16); border-radius: 8px; }
   .nv-bar { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 8px; }
   .nv-bar .logo { width: 9px; height: 9px; border-radius: 50%; background: var(--skel-strong); opacity: 0.7; }
   .nv-bar .pill { width: 26px; height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.6; }
@@ -104,8 +104,21 @@
   .nv-list .row i { height: 6px; width: 40%; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; display: block; }
   .nv-list .row.hot i { background: var(--il-accent); opacity: 1; }
   .nv-list .row .spark { width: 10px; height: 10px; border-radius: 50%; background: var(--il-accent); margin-left: auto; }
+  /* A small card is shorter than the drawing was made for, whatever the screen */
+  .demo:has(> .nv) { container-type: inline-size; }
+  @container (max-width: 360px) {
+    .nv { padding: 12px 20px; gap: 7px; }
+    .nv-body, .nv-main { gap: 5px; padding: 3px 0; }
+    .nv-body .blk { height: 22px; margin-top: 2px; }
+    .nv-side { gap: 6px; padding: 8px 10px; }
+    .nv-side .b { height: 6px; }
+    .nv-chat { gap: 5px; padding: 0; }
+    .nv-chat .bub { padding: 5px 10px; }
+    .nv-chat .bub.ai i { max-width: 100%; }
+    .nv-body .b:last-child:nth-child(6) { display: none; }
+  }
 </style>
-<script defer src="tokens.js?v=159"></script>
+<script defer src="tokens.js?v=160"></script>
 </head>
 <body>
 
@@ -319,9 +332,8 @@
         <div class="nv-side hotwash">
           <span class="b" style="width:70%;height:8px;opacity:0.6"></span>
           <span class="hot" style="height:12px;width:100%"></span>
-          <span class="b w-85"></span><span class="b w-75"></span><span class="b w-80"></span>
-          <span class="b" style="width:66%;height:8px;opacity:0.6;margin-top:6px"></span>
-          <span class="b w-82"></span><span class="b w-72"></span><span class="b w-78"></span><span class="b w-64"></span>
+          <span class="b w-85"></span><span class="b w-75"></span><span class="b" style="width:66%;height:8px;opacity:0.6;margin-top:6px"></span>
+          <span class="b w-82"></span><span class="b w-64"></span>
         </div>
         <div class="nv-main">
           <span class="b faint" style="width:55%;height:9px"></span>
@@ -425,10 +437,8 @@
     </div>
     <div class="demo"><div role="img" aria-label="A chat thread of alternating messages above an input with a highlighted send button." class="nv">
       <div class="nv-chat">
-        <div class="bub user"><i style="width:70px"></i></div>
-        <div class="bub ai"><i style="width:110px"></i><i style="width:85px"></i></div>
-        <div class="bub user"><i style="width:90px"></i><i style="width:55px"></i></div>
-        <div class="bub ai"><i style="width:120px"></i><i style="width:95px"></i><i style="width:60px"></i></div>
+        <div class="bub user"><i style="width:90px"></i></div>
+        <div class="bub ai"><i style="width:120px"></i><i style="width:95px"></i></div>
         <div class="bub user"><i style="width:64px"></i></div>
       </div>
       <div class="chat-input"><span class="box"></span><span class="send"></span></div>

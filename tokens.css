@@ -70,7 +70,6 @@ h1, h2, .card h3 { letter-spacing: -1px; }
   display: flex; flex-direction: column; overflow-y: auto;
 }
 @media (min-width: 601px) {
-  .menu-group { border-bottom: none; }
   .menu-group-label { pointer-events: none; }
   .menu-group-label::after { display: none; }
 }
@@ -539,7 +538,9 @@ h3 { font-size: var(--fs-h3); font-weight: 600; line-height: var(--lh-base); col
 }
 .menu-group[open] > .menu-group-label::after { transform: rotate(225deg); margin-top: 4px; }
 /* Animate the group contents sliding open */
-.menu-group { border-bottom: 1px solid var(--border); overflow: hidden; }
+.menu-group { overflow: hidden; }
+/* Only the closed rows of the phone accordion are ruled off from each other; no line follows the last link of a section */
+@media (max-width: 600px) { .menu-panel .menu-group:not([open]):not(:last-child) { border-bottom: 1px solid var(--border); } }
 .menu-group::details-content {
   block-size: 0;
   transition: block-size 0.25s ease, content-visibility 0.25s allow-discrete;
@@ -822,7 +823,7 @@ header:has(.hero-img) { display: flex; flex-direction: row-reverse; align-items:
 @media (max-width: 1040px) { .search-sheet .menu-groups { grid-template-columns: repeat(2, 1fr); gap: 16px 24px; } }
 @media (max-width: 600px) { .search-sheet .menu-groups { grid-template-columns: 1fr; gap: 8px; } }
 /* Each group rises in, one after another, as the results arrive */
-.search-sheet .menu-group { min-width: 0; border-bottom: none; animation: ta-rise 0.26s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.search-sheet .menu-group { min-width: 0; animation: ta-rise 0.26s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 .search-sheet .menu-group:nth-child(2) { animation-delay: 45ms; }
 .search-sheet .menu-group:nth-child(3) { animation-delay: 90ms; }
 .search-sheet .menu-group:nth-child(n+4) { animation-delay: 135ms; }
