@@ -114,6 +114,13 @@ PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; g
   .ad-links a:hover { border-color: var(--text-primary); }
   .ad-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
   .ad-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
+  .ad-copy { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin: -4px 0 -4px 4px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--text-secondary); vertical-align: middle; cursor: pointer; }
+  .ad-copy:hover { background: var(--demo-bg); color: var(--text-primary); }
+  .ad-copy svg { width: 16px; height: 16px; }
+  .ad-copy .i-done, .ad-copy.done .i-copy { display: none; }
+  .ad-copy.done .i-done { display: block; }
+  .ad-copy.done { color: var(--text-primary); }
+  .ad-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .rm-content > .rm-group, .rm-content > .rm-intro { padding-left: 0; padding-right: 0; }
   .rm-content > .rm-group { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
   .rm-content > .rm-group h2 { margin-top: 0; }
@@ -183,12 +190,45 @@ SERVICES = {
 }
 
 
+def copy_button(line):
+    """A copy icon after the lines that are typed into Google Analytics."""
+    m = re.match(r'(Dimension name|Event parameter): `([^`]+)`$', line)
+    if not m:
+        return ''
+    icon = '<svg class="{}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
+    return (f'<button type="button" class="ad-copy" data-copy="{m[2]}" aria-label="Copy {m[1].lower()} {m[2]}" title="Copy">'
+            + icon.format('i-copy', '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>')
+            + icon.format('i-done', '<path d="M20 6 9 17l-5-5"/>') + '</button>')
+
+
+COPY_SCRIPT = '''<script>
+(function () {
+  var status = document.getElementById('copy-status');
+  document.querySelectorAll('.ad-copy').forEach(function (b) {
+    var timer;
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(b.dataset.copy).then(function () {
+        b.classList.add('done');
+        status.textContent = 'Copied ' + b.dataset.copy;
+        clearTimeout(timer);
+        timer = setTimeout(function () { b.classList.remove('done'); status.textContent = ''; }, 1600);
+      }, function () {   // copying is blocked: select the text instead
+        getSelection().selectAllChildren(b.previousElementSibling);
+        status.textContent = 'Press Command C to copy';
+      });
+    });
+  });
+})();
+</script>
+'''
+
+
 def register():
     """The section of py/events.md on what to set up in Google Analytics."""
     text = open(f'{SITE}/py/events.md', encoding='utf-8').read().split('\n## Register the values in Google Analytics\n')[1]
     def item(i):
         first, *values = i.split('\n  - ')
-        more = '\n      <ul class="ad-values">\n' + ''.join(f'        <li>{inline(v)}</li>\n' for v in values) + '      </ul>\n    ' if values else ''
+        more = '\n      <ul class="ad-values">\n' + ''.join(f'        <li>{inline(v)}{copy_button(v)}</li>\n' for v in values) + '      </ul>\n    ' if values else ''
         return f'    <li>{inline(first)}{more}</li>\n'
     body = ''
     for part in text.strip().split('\n\n'):
@@ -199,7 +239,8 @@ def register():
     return f'''
 <section class="rm-group" id="register-the-values">
   <h2 class="cat-label">Register the values</h2>
-{body}</section>
+{body}  <span id="copy-status" class="ad-status" role="status"></span>
+</section>
 '''
 
 
@@ -255,7 +296,7 @@ def service_page(service, head, menu):
 </main>
 '''
     footer = f'\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · {name}</div>\n</footer>\n\n</body>\n</html>\n'
-    open(f'{ADMIN}/{page}', 'w', encoding='utf-8').write(head + menu + body + NAV_SCRIPT + footer)
+    open(f'{ADMIN}/{page}', 'w', encoding='utf-8').write(head + menu + body + (COPY_SCRIPT if google else '') + NAV_SCRIPT + footer)
     print(f'admin/{page}: {own} events')
 
 
