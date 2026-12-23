@@ -31,6 +31,13 @@ N = lambda en, fr, de, es, ja, zh, sv: {'en': en, 'fr': fr, 'de': de, 'es': es, 
 
 NOTES = {
     '2026-12-23': [
+        N("Recently viewed lists your last 10 pages.",
+          "La liste des pages récemment consultées en montre 10.",
+          "Zuletzt angesehen zeigt jetzt die letzten 10 Seiten.",
+          "Vistos recientemente muestra tus últimas 10 páginas.",
+          "最近見たページを10件まで表示。",
+          "最近浏览现在显示最近 10 个页面。",
+          "Senast visade listar dina 10 senaste sidor."),
         N("A Privacy Policy page says what the site records and who receives it, and every footer shows when its page last changed.",
           "Une politique de confidentialité explique ce que le site enregistre et qui le reçoit, et chaque pied de page indique la dernière mise à jour.",
           "Eine Datenschutzerklärung beschreibt, was die Website aufzeichnet und wer es erhält, und jede Fußzeile zeigt, wann die Seite zuletzt geändert wurde.",

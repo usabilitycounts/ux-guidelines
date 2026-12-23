@@ -6,7 +6,7 @@ window.UX_SLUGS = {"fr":{"teslers-law":"loi-de-tesler","galls-law":"loi-de-gall"
 // arrive with localized links already in them.
 window.uxEnFile = href => {
   const m = (href || '').match(/^\/(fr|de|sv|es|ja|zh)\/([a-z0-9-]*)(?:\.html)?$/);
-  if (!m) return href;
+  if (!m) return href && href.replace(/^\/(?=[a-z0-9-]+\.html$)/, '');   // admin pages link from the top: '/fitts-law.html'
   const S = window.UX_SLUGS[m[1]] || {};
   return (Object.keys(S).find(en => S[en] === m[2]) || m[2] || 'index') + '.html';
 };
@@ -1147,7 +1147,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     let recent = [], marks = [];
     try { recent = JSON.parse(localStorage.getItem('ux-recent') || '[]'); } catch (e) {}
     try { marks = window.uxBookmarks ? window.uxBookmarks() : []; } catch (e) {}
-    recent = recent.filter(r => r.u !== page).slice(0, 6);
+    recent = recent.filter(r => r.u !== page).slice(0, 10);
     marks = marks.slice(0, 6);
     if (!recent.length && !marks.length) { closePanel(); sheet.innerHTML = ''; return; }
     sheet.innerHTML = shell(esc(T('Search')),
@@ -1300,7 +1300,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     try { recent = JSON.parse(localStorage.getItem('ux-recent') || '[]'); } catch (e) {}
     recent = recent.filter(r => r.u !== page);
     recent.unshift({ t: title, u: page });
-    localStorage.setItem('ux-recent', JSON.stringify(recent.slice(0, 8)));
+    localStorage.setItem('ux-recent', JSON.stringify(recent.slice(0, 11)));
   } catch (e) {}
 })();
 

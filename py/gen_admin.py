@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generate the private admin folder's pages.
 
-admin/index.html comes from the add-guideline-page skill
+admin/index.html links to every other page, from the PAGES list below: add a new admin
+page there. admin/claude.html comes from the add-guideline-page skill
 (.claude/skills/add-guideline-page/SKILL.md): Claude runs that file to add pages, and
 this renders the same text, so the two never drift. admin/amplitude-events.html comes
 from py/events.md. admin/roadmap.html and admin/design-system.html are written by hand;
@@ -23,6 +24,13 @@ SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = f'{SITE}/.claude/skills/add-guideline-page/SKILL.md'
 ADMIN = f'{SITE}/admin'
 EVENTS_PAGE = 'amplitude-events.html'
+CLAUDE_PAGE = 'claude.html'
+PAGES = [
+    (CLAUDE_PAGE, 'Claude', 'Add a guideline page: the skill Claude runs, from research to live.'),
+    (EVENTS_PAGE, 'Amplitude Events', 'Every event the site sends to Amplitude, when it is sent, and the values that come with it.'),
+    ('roadmap.html', 'Roadmap', 'Everything the site does, where it lives, and ideas for what comes next.'),
+    ('design-system.html', 'Design System', 'Tokens, type, and components, rendered live.'),
+]
 
 
 def inline(s):
@@ -93,6 +101,8 @@ PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; g
   .ad-list code, .rm-intro code, .rm-group > p code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
   .ad-values { list-style: none; margin: 6px 0 0; padding: 0; }
   .ad-values li + li { margin-top: 4px; }
+  .ad-front { max-width: 1320px; padding: 8px 32px 72px; }
+  @media (max-width: 600px) { .ad-front { padding: 8px 20px 48px; } }
   .ad-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
   .ad-links a { display: block; padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
   .ad-links a:hover { border-color: var(--text-primary); }
@@ -155,8 +165,8 @@ def events():
 def amplitude_page(head, menu):
     groups = events()
     total = sum(len(i) for t, i in groups if t != 'Send with every event')
-    head = head.replace('https://www.ux-guidelines.com/admin/', f'https://www.ux-guidelines.com/admin/{EVENTS_PAGE}')
-    head = re.sub(r'<title>[^<]*</title>', '<title>Admin: Amplitude Events — UX Guidelines</title>', head)
+    head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{EVENTS_PAGE}')
+    head = re.sub(r'<title>[^<]*</title>', '<title>Amplitude Events: Admin — UX Guidelines</title>', head)
     head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: every event the site sends to Amplitude.">', head)
     nav = ''.join(f'      <li><a href="#{slug(t)}">{html.escape(t)}</a></li>\n' for t, _ in groups)
     body = f'''<header>
@@ -192,11 +202,7 @@ def amplitude_page(head, menu):
 <section class="rm-group" id="see-admin-pages">
   <h2 class="cat-label">See other admin pages</h2>
   <p>Generated from <code>py/events.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
-  <div class="ad-links">
-    <a href="/admin/"><strong>Admin</strong><span>The skill that adds a guideline page, from research to live.</span></a>
-    <a href="/admin/roadmap.html"><strong>Roadmap</strong><span>Everything the site does, where it lives, and ideas for what comes next.</span></a>
-    <a href="/admin/design-system.html"><strong>Design System</strong><span>Tokens, type, and components, rendered live.</span></a>
-  </div>
+''' + page_links(EVENTS_PAGE) + '''
 </section>
 </div>
 </div>
@@ -207,6 +213,14 @@ def amplitude_page(head, menu):
     print(f'admin/{EVENTS_PAGE}: {total} events')
 
 
+def page_links(but=None):
+    """Cards for the admin pages; on a page itself, the front page and the others."""
+    cards = [('', 'Admin', 'All the admin pages.')] if but else []
+    return '  <div class="ad-links">\n' + ''.join(
+        f'    <a href="/admin/{p}"><strong>{name}</strong><span>{text}</span></a>\n'
+        for p, name, text in cards + [x for x in PAGES if x[0] != but]) + '  </div>'
+
+
 def sync_shell():
     """Give every admin page the site's current menu, theme script, and file versions."""
     about = open(f'{SITE}/about.html', encoding='utf-8').read()
@@ -215,14 +229,37 @@ def sync_shell():
     menu = re.sub(r'href="(?=[a-z0-9-]+\.html)', 'href="/', menu)
     css, js = (re.search(rf'{f}\?v=\d+', about)[0] for f in (r'tokens\.css', r'tokens\.js'))
     theme = "<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);}catch(e){}</script>"
+    listed = {p for p, _, _ in PAGES} | {'index.html'}
+    extra = {os.path.basename(p) for p in glob.glob(f'{ADMIN}/*.html')} - listed
+    assert not extra, f'add to PAGES in py/gen_admin.py: {sorted(extra)}'
     for p in glob.glob(f'{ADMIN}/*.html'):
         s = open(p, encoding='utf-8').read()
+        s = re.sub(r' *<div class="ad-links">.*?</div>', lambda m: page_links(os.path.basename(p)), s, flags=re.S)
         if 'class="menu-links' in s:
             s = s.replace(shell(s), menu)
         s = re.sub(r"<script>try\{var t=localStorage.*?</script>", lambda m: theme, s, count=1)
         s = re.sub(r'(href|src)="/?tokens\.(css|js)\?v=\d+"', lambda m: f'{m[1]}="/{css if m[2] == "css" else js}"', s)
         s = s.replace('href="favicon.svg"', 'href="/favicon.svg"')
         open(p, 'w', encoding='utf-8').write(s)
+
+
+def front_page(head, menu):
+    head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', 'https://www.ux-guidelines.com/admin/')
+    head = re.sub(r'<title>[^<]*</title>', '<title>Admin — UX Guidelines</title>', head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: every admin page for UX Guidelines.">', head)
+    body = f'''<header>
+  <h1>Admin</h1>
+  <p class="tagline">The pages that help <em>run</em> UX Guidelines.</p>
+  <p class="subtitle">These pages stay on this computer. They are not linked from the site, uploaded, or on GitHub.</p>
+</header>
+
+<main class="ad-front">
+{page_links()}
+</main>
+'''
+    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Admin</div>\n</footer>\n\n</body>\n</html>\n'
+    open(f'{ADMIN}/index.html', 'w', encoding='utf-8').write(head + menu + body + footer)
+    print(f'admin/index.html: {len(PAGES)} pages')
 
 
 def main():
@@ -234,9 +271,9 @@ def main():
     head = rm[:head_end]
     head = head.replace('data-page="roadmap"', 'data-page="admin"')
     head = re.sub(r'<meta name="description" content="[^"]*">',
-                  '<meta name="description" content="Internal reference: the skill that adds a guideline page, from research to a checked page in six languages.">', head)
-    head = re.sub(r'<title>[^<]*</title>', '<title>Admin: Add a Guideline Page — UX Guidelines</title>', head)
-    head = head.replace('https://www.ux-guidelines.com/admin/roadmap.html', 'https://www.ux-guidelines.com/admin/')
+                  '<meta name="description" content="Internal reference: the skill that adds a guideline page, from research to a checked page in seven languages.">', head)
+    head = re.sub(r'<title>[^<]*</title>', '<title>Claude: Add a Guideline Page — UX Guidelines</title>', head)
+    head = head.replace('https://www.ux-guidelines.com/admin/roadmap.html', f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}')
     css = head[head.index('<style>') + 7:head.index('</style>')]
     css = '\n'.join(l for l in css.split('\n') if '.rm-tab' not in l and '.rm-view[hidden]' not in l and '.rm-where' not in l and '.ad-' not in l and '.rm-content > .rm-group' not in l and '.rm-key' not in l
                     and not re.search(r'\.rm-item( \.rm-where)? \{ grid-', l)) + PAGE_CSS
@@ -247,7 +284,7 @@ def main():
     nav = '\n'.join(f'      <li><a href="#{i}">{html.escape(s["title"])}</a></li>' for i, s in zip(ids, sections))
     nav += '\n      <li><a href="#admin-pages">See other admin pages</a></li>'
     body = f'''<header>
-  <h1>Admin</h1>
+  <h1>Claude</h1>
   <p class="tagline">{inline(title)}: the skill Claude runs, from research to <em>live</em>.</p>
   <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
 </header>
@@ -278,24 +315,21 @@ def main():
 <section class="rm-group" id="admin-pages">
   <h2 class="cat-label">See other admin pages</h2>
   <p>Generated from <code>.claude/skills/{name}/SKILL.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
-  <div class="ad-links">
-    <a href="/admin/{EVENTS_PAGE}"><strong>Amplitude Events</strong><span>Every event the site sends to Amplitude, when it is sent, and what comes with it.</span></a>
-    <a href="/admin/roadmap.html"><strong>Roadmap</strong><span>Everything the site does, where it lives, and ideas for what comes next.</span></a>
-    <a href="/admin/design-system.html"><strong>Design System</strong><span>Tokens, type, and components, rendered live.</span></a>
-  </div>
+{page_links(CLAUDE_PAGE)}
 </section>
 </div>
 </div>
 </main>
 '''
-    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Admin</div>\n</footer>\n\n</body>\n</html>\n'
+    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Claude</div>\n</footer>\n\n</body>\n</html>\n'
     out = head + menu + body + NAV_SCRIPT + footer
     text = re.sub(r'&(lt|gt|amp|quot|#x27);', '', re.sub(r'<[^>]+>', '', body))
     assert '&' not in text, 'ampersand in admin copy: write "and"'
-    open(f'{ADMIN}/index.html', 'w', encoding='utf-8').write(out)
-    print(f'admin/index.html: {len(sections)} sections, {sum(len(s["items"]) for s in sections)} steps from {os.path.relpath(SKILL, SITE)}')
+    open(f'{ADMIN}/{CLAUDE_PAGE}', 'w', encoding='utf-8').write(out)
+    print(f'admin/{CLAUDE_PAGE}: {len(sections)} sections, {sum(len(s["items"]) for s in sections)} steps from {os.path.relpath(SKILL, SITE)}')
 
     amplitude_page(head, menu)
+    front_page(head, menu)
 
 
 if __name__ == '__main__':
