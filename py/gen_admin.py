@@ -4,8 +4,8 @@
 admin/index.html links to every other page, from the PAGES list below: add a new admin
 page there. admin/claude.html comes from the add-guideline-page skill
 (.claude/skills/add-guideline-page/SKILL.md): Claude runs that file to add pages, and
-this renders the same text, so the two never drift. admin/amplitude-events.html comes
-from py/events.md. admin/roadmap.html and admin/design-system.html are written by hand;
+this renders the same text, so the two never drift. admin/amplitude-events.html and
+admin/google-analytics-events.html come from py/events.md. admin/roadmap.html and admin/design-system.html are written by hand;
 this keeps their menu, theme script, and file versions the same as the rest of the site,
 taking them from about.html.
 
@@ -24,10 +24,12 @@ SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = f'{SITE}/.claude/skills/add-guideline-page/SKILL.md'
 ADMIN = f'{SITE}/admin'
 EVENTS_PAGE = 'amplitude-events.html'
+GOOGLE_PAGE = 'google-analytics-events.html'
 CLAUDE_PAGE = 'claude.html'
 PAGES = [
     (CLAUDE_PAGE, 'Claude', 'Add a guideline page: the skill Claude runs, from research to live.'),
     (EVENTS_PAGE, 'Amplitude Events', 'Every event the site sends to Amplitude, when it is sent, and the values that come with it.'),
+    (GOOGLE_PAGE, 'Google Analytics Events', 'Every event the site sends to Google Analytics, the ones Google counts by itself, and how to see the values in reports.'),
     ('roadmap.html', 'Roadmap', 'Everything the site does, where it lives, and ideas for what comes next.'),
     ('design-system.html', 'Design System', 'Tokens, type, and components, rendered live.'),
 ]
@@ -145,33 +147,61 @@ document.addEventListener('DOMContentLoaded', function () {
 '''
 
 
-def events():
-    """[(section, [(name, when, [value line])])] from the lists in py/events.md."""
+def events(service, other):
+    """[(section, [(name, when, [value line])])] from the lists in py/events.md, without
+    what only the other service gets."""
     out = []
     for part in open(f'{SITE}/py/events.md', encoding='utf-8').read().split('\n## ')[1:]:
         title, _, text = part.partition('\n')
         items = []
+        keep = True
         for line in text.split('\n'):
             m = re.match(r'- \*\*`(\w+)`\*\* (.*)', line)
             if m:
-                items.append((m.group(1), m.group(2), []))
-            elif line.startswith('  - '):
+                keep = f'{other} only' not in m.group(2)
+                if keep:
+                    when = re.sub(rf' {service} only(: [^.]*(`[^`]*`)?[^.]*)?\.', '', m.group(2))
+                    items.append((m.group(1), when, []))
+            elif keep and line.startswith('  - '):
                 items[-1][2].append(line[4:])
         if items:
             out.append((title.strip(), items))
     return out
 
 
-def amplitude_page(head, menu):
-    groups = events()
-    total = sum(len(i) for t, i in groups if t != 'Send with every event')
-    head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{EVENTS_PAGE}')
-    head = re.sub(r'<title>[^<]*</title>', '<title>Amplitude Events: Admin — UX Guidelines</title>', head)
-    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: every event the site sends to Amplitude.">', head)
-    nav = ''.join(f'      <li><a href="#{slug(t)}">{html.escape(t)}</a></li>\n' for t, _ in groups)
+SERVICES = {
+    'Amplitude': (EVENTS_PAGE, 'Amplitude Events', [
+        'An event appears in Amplitude the first time it is sent; nothing has to be created there first.']),
+    'Google': (GOOGLE_PAGE, 'Google Analytics Events', [
+        'Event names appear in Google Analytics under Reports, Engagement, Events, a day or so after they start. The values stay hidden in reports until they are registered: see <a href="#register-the-values">Register the values</a>.',
+        'If Enhanced measurement is on in Google Analytics, Google may add events of its own, such as <code>scroll</code> and <code>click</code>, that repeat some of these.']),
+}
+REGISTER = '''
+<section class="rm-group" id="register-the-values">
+  <h2 class="cat-label">Register the values</h2>
+  <p>In Google Analytics, open Admin, then Custom definitions, and add each one once, with the scope set to Event. Google only fills them in from that day on.</p>
+  <ul class="ad-list">
+    <li><strong>Add as dimensions.</strong> <code>content_id</code>, <code>content_type</code>, <code>method</code>, <code>search_term</code>, <code>link_url</code></li>
+    <li><strong>Add as metrics.</strong> <code>results_count</code>, <code>result_position</code>, <code>percent_scrolled</code></li>
+  </ul>
+</section>
+'''
+
+
+def service_page(service, head, menu):
+    page, name, notes = SERVICES[service]
+    google = service == 'Google'
+    groups = events(service, 'Amplitude' if google else 'Google')
+    count = {t: len(i) for t, i in groups}
+    own = sum(n for t, n in count.items() if t not in ('Send with every event', 'Count automatically'))
+    head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{page}')
+    head = re.sub(r'<title>[^<]*</title>', f'<title>{name}: Admin — UX Guidelines</title>', head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="Internal reference: every event the site sends to {name[:-7]}.">', head)
+    nav = ''.join(f'      <li><a href="#{slug(t)}">{html.escape(t)}</a></li>\n' for t in [*count] + (['Register the values'] if google else []))
+    tagline = f'All {own} events the site sends, with the <em>values</em> each one sends' + (f', and the {count["Count automatically"]} Google counts by itself.' if google else '.')
     body = f'''<header>
-  <h1>Amplitude Events</h1>
-  <p class="tagline">All {total} events the site sends, with the <em>values</em> each one sends.</p>
+  <h1>{name}</h1>
+  <p class="tagline">{tagline}</p>
   <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
 </header>
 
@@ -186,9 +216,8 @@ def amplitude_page(head, menu):
 </nav>
 <div class="rm-content">
 <div class="rm-intro">
-  <p>Every name is a verb and a noun. Values are always in English, whatever language the page was read in, so one page or tab is one row in Amplitude. An event with no values listed sends only what comes with every event.</p>
-  <p>An event appears in Amplitude the first time it is sent; nothing has to be created there first.</p>
-</div>
+  <p>Every name the site sends is a verb and a noun. Its values are always in English, whatever language the page was read in, so one page or tab is one row in {name[:-7]}. An event with no values listed sends only what comes with every event.</p>
+{"".join(f"  <p>{n}</p>" + chr(10) for n in notes)}</div>
 '''
     for title, items in groups:
         body += f'\n<section class="rm-group" id="{slug(title)}">\n  <h2 class="cat-label">{html.escape(title)}</h2>\n  <ul class="ad-list">\n'
@@ -198,19 +227,21 @@ def amplitude_page(head, menu):
                 body += '\n      <ul class="ad-values">\n' + ''.join(f'        <li>{inline(v)}</li>\n' for v in values) + '      </ul>\n    '
             body += '</li>\n'
         body += '  </ul>\n</section>\n'
+    if google:
+        body += REGISTER
     body += '''
 <section class="rm-group" id="see-admin-pages">
   <h2 class="cat-label">See other admin pages</h2>
   <p>Generated from <code>py/events.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
-''' + page_links(EVENTS_PAGE) + '''
+''' + page_links(page) + '''
 </section>
 </div>
 </div>
 </main>
 '''
-    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Amplitude Events</div>\n</footer>\n\n</body>\n</html>\n'
-    open(f'{ADMIN}/{EVENTS_PAGE}', 'w', encoding='utf-8').write(head + menu + body + NAV_SCRIPT + footer)
-    print(f'admin/{EVENTS_PAGE}: {total} events')
+    footer = f'\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · {name}</div>\n</footer>\n\n</body>\n</html>\n'
+    open(f'{ADMIN}/{page}', 'w', encoding='utf-8').write(head + menu + body + NAV_SCRIPT + footer)
+    print(f'admin/{page}: {own} events')
 
 
 def page_links(but=None):
@@ -328,7 +359,8 @@ def main():
     open(f'{ADMIN}/{CLAUDE_PAGE}', 'w', encoding='utf-8').write(out)
     print(f'admin/{CLAUDE_PAGE}: {len(sections)} sections, {sum(len(s["items"]) for s in sections)} steps from {os.path.relpath(SKILL, SITE)}')
 
-    amplitude_page(head, menu)
+    for service in SERVICES:
+        service_page(service, head, menu)
     front_page(head, menu)
 
 

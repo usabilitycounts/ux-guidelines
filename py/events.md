@@ -3,7 +3,8 @@
 Every event is sent by `window.uxTrack(name, details)` in `tokens.js`, and every
 name is `verb_noun`. New pages are covered automatically: one listener reads the
 links and buttons on whatever page it is on. `py/gen_admin.py` turns this file into
-the admin page Amplitude Events, and `py/check.py` stops the deploy if the code sends
+the admin pages Amplitude Events and Google Analytics Events, leaving out of each what is
+marked as only for the other, and `py/check.py` stops the deploy if the code sends
 an event that is not here.
 
 Every event goes to Google Analytics and to Amplitude, search words included.
@@ -22,6 +23,10 @@ tab, or group is one row in the reports.
 - **`page`** The page it happened on, by its English address: `hicks-law`, `index` for the home page. Amplitude only: Google records the full address instead.
 - **`language`** The language the page was read in: `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`. Amplitude only.
 - **`ip`** The reader’s IP address, which Amplitude stores and turns into country, region, and city. Amplitude only: Google works out a location itself.
+- **`page_location`** The full address of the page, in whatever language it was read. Google only.
+- **`page_title`** The title of the page, in that same language. Google only.
+- **`page_referrer`** The address of the page the reader came from. Google only.
+- **`language`** The language the reader’s browser is set to, such as `en-us`, which can differ from the language of the page. Google only.
 
 ## Search the site
 
@@ -127,6 +132,13 @@ tab, or group is one row in the reports.
 - **`close_bookmarks`** The bookmarks panel closes, by any route.
 - **`close_share`** The share menu closes, by any route.
 - **`close_list`** The copy menu on the Site Map closes, by any route.
+
+## Count automatically
+
+- **`page_view`** A page opens. Google only.
+- **`session_start`** A visit begins. Google only.
+- **`first_visit`** A browser opens the site for the first time. Google only.
+- **`user_engagement`** A page has been in view for at least a second when the reader leaves it. Google only.
 
 ## Seeing the details in Google Analytics
 
