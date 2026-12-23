@@ -258,11 +258,19 @@ def check_structure():
             fail(f'structure: {page}.html has content outside <main>: "{outside[:50]}"')
 
 
+def check_illustrations():
+    from gen_alts import problems
+    from gen_meta import public_pages
+    for page in public_pages():
+        for p in problems(page, open(f'{SITE}/{page}.html').read()):
+            fail(f'illustrations: {page}.html {p}')
+
+
 def main():
     for check in (check_div_balance, check_overlay_counts,
                   check_related_bidirectional, check_people_anchors,
                   check_home_count, check_menu_consistency,
-                  check_preload_versions, check_language_coverage, check_metadata, check_structure):
+                  check_preload_versions, check_language_coverage, check_metadata, check_structure, check_illustrations):
         check()
     if failures:
         print(f'PREFLIGHT FAILED — {len(failures)} problem(s):')
@@ -272,7 +280,8 @@ def main():
     print('Preflight clean: divs balanced, overlays aligned, related links '
           'bidirectional, anchors resolve, counts agree, menus consistent, '
           'preload versions match, every page built and current in every language, '
-          'titles, authors, and dates in place, headings in order.')
+          'titles, authors, and dates in place, headings in order, '
+          'every illustration described.')
 
 
 if __name__ == '__main__':

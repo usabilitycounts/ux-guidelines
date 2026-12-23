@@ -48,7 +48,7 @@
 <style>
 
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -253,7 +253,7 @@
       <h3>The Isolation Effect</h3>
       <p class="desc">Nine grey squares and one blue one: nobody forgets which was blue. Difference against a uniform field is the strongest attention signal a layout can send — stronger than size, position, or repetition.</p>
     </div>
-    <div class="demo"><div class="il"><div class="grid2" style="grid-template-columns:repeat(5,1fr)"><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile b"></span><span class="tile"></span><span class="tile"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Nine grey tiles and a single highlighted one, which the eye finds at once." class="il"><div class="grid2" style="grid-template-columns:repeat(5,1fr)"><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile b"></span><span class="tile"></span><span class="tile"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Signal</div><div class="value">Difference from the field</div></div>
       <div><div class="label">Strength</div><div class="value">Beats size and position</div></div>
@@ -268,7 +268,7 @@
       <h3>One Accent Only</h3>
       <p class="desc">The effect spends a budget. One highlighted element per screen is unforgettable; three compete; ten cancel out and the screen reads as noise. Every emphasis you add taxes every emphasis already there.</p>
     </div>
-    <div class="demo"><div class="il split"><div class="col"><div class="row"><i class="w-30"></i></div><div class="row hot"><i class="w-34"></i></div><div class="row"><i class="w-26"></i></div></div><div class="col" style="opacity:0.8"><div class="row hot"><i class="w-30"></i></div><div class="row hot"><i class="w-34"></i></div><div class="row hot"><i class="w-26"></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="One highlighted row stands out above, while three highlighted rows below blur together." class="il split"><div class="col"><div class="row"><i class="w-30"></i></div><div class="row hot"><i class="w-34"></i></div><div class="row"><i class="w-26"></i></div></div><div class="col" style="opacity:0.8"><div class="row hot"><i class="w-30"></i></div><div class="row hot"><i class="w-34"></i></div><div class="row hot"><i class="w-26"></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Rule</div><div class="value">One per screen</div></div>
       <div><div class="label">Two+</div><div class="value">They compete</div></div>
@@ -282,7 +282,7 @@
       <h3>Primary Actions Earn the Color</h3>
       <p class="desc">This is the theory beneath the primary button. One filled, colored action against quiet neighbors gets found, chosen, and remembered. Secondary actions stay grey precisely so the primary one can differ.</p>
     </div>
-    <div class="demo"><div class="il" style="gap:12px;padding:18px 34px"><div style="display:flex;gap:12px"><span style="height:26px;flex:1.2;border-radius:9px;background:var(--il-accent);display:block"></span><span style="height:26px;flex:1;border-radius:9px;background:var(--surface);display:block"></span><span style="height:26px;flex:1;border-radius:9px;background:var(--surface);display:block"></span></div><span class="ln faint w-70"></span></div></div>
+    <div class="demo"><div role="img" aria-label="One filled highlighted button stands beside two quiet grey ones." class="il" style="gap:12px;padding:18px 34px"><div style="display:flex;gap:12px"><span style="height:26px;flex:1.2;border-radius:9px;background:var(--il-accent);display:block"></span><span style="height:26px;flex:1;border-radius:9px;background:var(--surface);display:block"></span><span style="height:26px;flex:1;border-radius:9px;background:var(--surface);display:block"></span></div><span class="ln faint w-70"></span></div></div>
     <div class="meta">
       <div><div class="label">Primary</div><div class="value">The one that differs</div></div>
       <div><div class="label">Secondary</div><div class="value">Deliberately quiet</div></div>
@@ -296,7 +296,7 @@
       <h3>Don’t Isolate the Wrong Thing</h3>
       <p class="desc">The effect works on whatever differs — including a promo banner, a decorative badge, or an ad. If the most distinctive element on the screen isn’t the most important one, you’ve aimed the isolation effect at your own foot.</p>
     </div>
-    <div class="demo"><div class="il gap-8"><div class="row" style="background:rgba(56,189,248,0.15)"><i style="width:24%;background:var(--il-accent);opacity:1"></i></div><div class="row ghost"></div><div class="row"><i class="w-36"></i></div><div class="row ghost"></div></div></div>
+    <div class="demo"><div role="img" aria-label="The highlight lands on a short top row, away from the longer text below." class="il gap-8"><div class="row" style="background:rgba(56,189,248,0.15)"><i style="width:24%;background:var(--il-accent);opacity:1"></i></div><div class="row ghost"></div><div class="row"><i class="w-36"></i></div><div class="row ghost"></div></div></div>
     <div class="meta">
       <div><div class="label">Ask</div><div class="value">What differs most?</div></div>
       <div><div class="label">Answer should be</div><div class="value">What matters most</div></div>
@@ -310,7 +310,7 @@
       <h3>Never Color Alone</h3>
       <p class="desc">For color-blind and low-vision users, an isolation built purely on hue disappears. Pair the color difference with a second channel — weight, an icon, a fill, position — so the distinct item stays distinct for everyone.</p>
     </div>
-    <div class="demo"><div class="il gap-8"><div class="row"><span class="dot"></span><i class="w-30"></i></div><div class="row hot"><span class="dot b" style="border-radius:3px"></span><i class="w-34"></i></div><div class="row"><span class="dot"></span><i class="w-26"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="The highlighted row also differs in shape, with a square marker among round ones." class="il gap-8"><div class="row"><span class="dot"></span><i class="w-30"></i></div><div class="row hot"><span class="dot b" style="border-radius:3px"></span><i class="w-34"></i></div><div class="row"><span class="dot"></span><i class="w-26"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Rule</div><div class="value">Two channels minimum</div></div>
       <div><div class="label">Pair color with</div><div class="value">Shape · weight · icon</div></div>
@@ -324,7 +324,7 @@
       <h3>The Highlighted Plan</h3>
       <p class="desc">Pricing tables run on von Restorff: the recommended tier gets the border, the badge, and the tint, and it converts far beyond its share. Isolate the plan you’d honestly recommend — users notice when the emphasis is cynical.</p>
     </div>
-    <div class="demo"><div class="il split"><div class="col"><span class="tile s flex-1"></span></div><div class="col"><span class="tile" style="flex:1;background:rgba(56,189,248,0.18);opacity:1"></span></div><div class="col"><span class="tile s flex-1"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three stacked plan blocks, with only the middle one tinted as the pick." class="il split"><div class="col"><span class="tile s flex-1"></span></div><div class="col"><span class="tile" style="flex:1;background:rgba(56,189,248,0.18);opacity:1"></span></div><div class="col"><span class="tile s flex-1"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Pattern</div><div class="value">One featured tier</div></div>
       <div><div class="label">Effect</div><div class="value">Outsized selection</div></div>
@@ -345,7 +345,7 @@
       <h3>The Sparkle Stopped Sparkling</h3>
       <p class="desc">When AI arrived, the ✦ sparkle was isolated — one glowing feature in a familiar UI. Now every toolbar has one. A distinctiveness signal adopted by everyone is a distinctiveness signal for no one.</p>
     </div>
-    <div class="demo"><div class="il gap-8"><div class="row"><i class="w-30"></i><span class="dot b" style="width:10px;height:10px;margin-left:auto"></span></div><div class="row"><i class="w-34"></i><span class="dot b" style="width:10px;height:10px;margin-left:auto"></span></div><div class="row"><i class="w-26"></i><span class="dot b" style="width:10px;height:10px;margin-left:auto"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Every row carries the same highlighted dot, so none of them stands out." class="il gap-8"><div class="row"><i class="w-30"></i><span class="dot b" style="width:10px;height:10px;margin-left:auto"></span></div><div class="row"><i class="w-34"></i><span class="dot b" style="width:10px;height:10px;margin-left:auto"></span></div><div class="row"><i class="w-26"></i><span class="dot b" style="width:10px;height:10px;margin-left:auto"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Lesson</div><div class="value">Shared signals fade</div></div>
       <div><div class="label">Counter</div><div class="value">Differ in behavior, not badge</div></div>
@@ -358,7 +358,7 @@
       <h3>Machine-Chosen Emphasis</h3>
       <p class="desc">Models can now decide which item to highlight — per user, per moment. That puts the isolation effect on autopilot: powerful when the model highlights what the user needs, corrosive when it highlights what the business wants clicked.</p>
     </div>
-    <div class="demo"><div class="il gap-7"><div class="row"><i class="w-30"></i></div><div class="row hot"><i class="w-36"></i><span class="chk"></span></div><div class="row"><i class="w-28"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="In a list of three, the middle row is picked out with highlight and dot." class="il gap-7"><div class="row"><i class="w-30"></i></div><div class="row hot"><i class="w-36"></i><span class="chk"></span></div><div class="row"><i class="w-28"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Upside</div><div class="value">Right thing, right time</div></div>
       <div><div class="label">Risk</div><div class="value">Dark-pattern autopilot</div></div>

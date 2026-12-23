@@ -73,7 +73,7 @@
   .nx .piece { height: 26px; flex: 0 0 34%; border-radius: 8px; background: var(--skel-strong); opacity: 0.6; }
   .nx .arrowline { stroke: var(--il-accent); stroke-width: 4; stroke-linecap: round; fill: none; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -277,7 +277,7 @@
       <h3>Affordances</h3>
       <p class="desc">The properties of an object that suggest how it can be used. A handle affords pulling, a button affords pushing, a knob affords turning. In software, affordances are mostly perceived — a button “looks clickable” because its shape echoes a physical one. When the affordance lies, the user fails.</p>
     </div>
-    <div class="demo"><div class="nx">
+    <div class="demo"><div role="img" aria-label="Four blocks in a grid, the two on the left raised like buttons you can press." class="nx">
       <div class="roww"><span class="btn3d hot"></span><span class="flat"></span></div>
       <div class="roww"><span class="btn3d"></span><span class="flat"></span></div>
     </div></div>
@@ -295,7 +295,7 @@
       <h3>Signifiers</h3>
       <p class="desc">Norman added “signifier” to the second edition because “affordance” had been overloaded. A signifier is the visible signal — a label, an underline, an arrow — that points to where action is possible. Affordance is the underlying capability; signifier is what the user can actually see.</p>
     </div>
-    <div class="demo"><div class="nx">
+    <div class="demo"><div role="img" aria-label="A list whose first item carries a highlighted marker, above a highlighted button and a grey one." class="nx">
       <div class="roww"><span class="hot" style="width:14px;height:14px;border-radius:50%;flex:none"></span><span class="b" style="height:8px;flex:1"></span></div>
       <div class="roww"><span class="b" style="width:14px;height:14px;border-radius:50%;flex:none;opacity:0.3"></span><span class="b faint" style="height:8px;flex:1"></span></div>
       <div class="roww"><span class="b" style="width:14px;height:14px;border-radius:50%;flex:none;opacity:0.3"></span><span class="b faint" style="height:8px;flex:1"></span></div>
@@ -314,7 +314,7 @@
       <h3>Mapping</h3>
       <p class="desc">The relationship between controls and their effects. Light switches that match the position of the bulbs they control; stove knobs aligned with their burners; volume sliders that go up when sound goes up. Bad mapping is why hotel showers and laundry machines are the running joke of UX.</p>
     </div>
-    <div class="demo"><div class="nx" style="flex-direction:row;align-items:center;gap:24px;justify-content:center">
+    <div class="demo"><div role="img" aria-label="Two sets of four circles in the same square layout, each with its top left highlighted." class="nx" style="flex-direction:row;align-items:center;gap:24px;justify-content:center">
       <div style="display:flex;flex-direction:column;gap:14px"><span class="burner hot"></span><span class="burner"></span></div>
       <div style="display:flex;flex-direction:column;gap:14px"><span class="burner"></span><span class="burner"></span></div>
       <div style="display:flex;flex-direction:column;gap:14px"><span class="knob hot"></span><span class="knob"></span></div>
@@ -333,7 +333,7 @@
       <h3>Feedback</h3>
       <p class="desc">Every action gets a visible, audible, or tactile response. Without feedback, the user is left guessing whether anything happened, and starts re-clicking, re-submitting, and double-paying. Spinners, toasts, ripple effects, haptic taps, sound — small cues, huge confidence.</p>
     </div>
-    <div class="demo"><div class="nx">
+    <div class="demo"><div role="img" aria-label="A switch turned on, a progress bar partly filled and a status dot with a line." class="nx">
       <div class="roww"><span class="toggle"></span><span class="b" style="height:8px;flex:0 0 34%"></span></div>
       <div class="track"><div class="fill"></div></div>
       <div class="roww"><span class="hot" style="width:10px;height:10px;border-radius:50%;flex:none"></span><span class="b faint" style="height:6px;flex:0 0 46%"></span></div>
@@ -351,7 +351,7 @@
       <h3>Constraints</h3>
       <p class="desc">Limits that prevent invalid actions before they happen. A USB plug that only fits one way, a date picker that won’t let you pick before today, a tax form that grays out fields irrelevant to your filing status. Good constraints prevent errors invisibly; bad ones just frustrate.</p>
     </div>
-    <div class="demo"><div class="nx">
+    <div class="demo"><div role="img" aria-label="Three rows of paired blocks in different widths and shades, the darkest at top left." class="nx">
       <div class="roww"><span class="piece"></span><span class="slot" style="border-color:var(--il-accent)"></span></div>
       <div class="roww"><span class="slot"></span><span class="piece" style="flex:0 0 50%;opacity:0.25"></span></div>
       <div class="roww"><span class="b faint" style="height:22px;flex:1"></span><span class="b faint" style="height:22px;flex:1;opacity:0.1"></span></div>
@@ -369,7 +369,7 @@
       <h3>Conceptual Model</h3>
       <p class="desc">The simplified picture of how the thing works that the user carries in their head. The folder metaphor on the desktop, the page metaphor in a browser, the chain of messages in chat. When the system’s actual behavior diverges from the user’s conceptual model, every action becomes a guess.</p>
     </div>
-    <div class="demo"><div class="nx" style="flex-direction:row;gap:16px;align-items:center">
+    <div class="demo"><div role="img" aria-label="A grey outline of lines on the left points by arrow to a highlighted matching one." class="nx" style="flex-direction:row;gap:16px;align-items:center">
       <div style="flex:1;display:flex;flex-direction:column;gap:8px">
         <span class="b" style="height:10px;width:60%"></span>
         <span class="b faint" style="height:6px;width:90%"></span>
@@ -395,7 +395,7 @@
       <h3>Visibility and Discoverability</h3>
       <p class="desc">Whatever can be done should be visible. Hidden controls, ⌘-only shortcuts, and “if you knew where to look” features all violate this. The user shouldn’t have to remember; the interface should show. Discoverability is what turns a powerful product into a usable one.</p>
     </div>
-    <div class="demo"><div class="nx">
+    <div class="demo"><div role="img" aria-label="A top row of three highlighted buttons in plain view above three faded ones." class="nx">
       <div class="roww"><span class="hot" style="height:22px;flex:1;border-radius:11px"></span><span class="hot" style="height:22px;flex:1;border-radius:11px;opacity:0.6"></span><span class="hot" style="height:22px;flex:1;border-radius:11px;opacity:0.6"></span></div>
       <div class="roww" style="margin-top:10px"><span class="b faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span><span class="b faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span><span class="b faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span></div>
     </div></div>
@@ -412,7 +412,7 @@
       <h3>Consistency</h3>
       <p class="desc">The same thing should always look the same and behave the same. Across screens, across products, and against the platform conventions users have already learned. Inconsistency forces users to constantly re-learn, undermining every other principle on this page.</p>
     </div>
-    <div class="demo"><div class="nx" style="flex-direction:row;gap:14px">
+    <div class="demo"><div role="img" aria-label="Two panels side by side with the same headings and a highlighted button in the same spot." class="nx" style="flex-direction:row;gap:14px">
       <div style="flex:1;background:var(--surface);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:8px">
         <span class="b" style="height:7px;width:55%"></span><span class="b faint" style="height:6px;width:85%"></span>
         <span class="hot" style="height:16px;width:56px;border-radius:8px;margin-top:auto"></span>
@@ -441,7 +441,7 @@
       <h3>The Gulf of Execution Returns</h3>
       <p class="desc">Norman’s “gulf of execution” — the distance between what you want to do and how to do it — was nearly closed by direct manipulation interfaces. A blank chat box reopens it. There’s no signifier for what the model can do. Show the affordances back to the user: examples, suggested prompts, capability hints.</p>
     </div>
-    <div class="demo"><div class="nx">
+    <div class="demo"><div role="img" aria-label="An empty input with a send button and only a few faint lines below." class="nx">
       <div class="chat-input"><span class="box"></span><span class="send"></span></div>
       <div class="roww" style="margin-top:6px"><span class="b faint" style="height:6px;width:30%"></span></div>
       <div class="roww"><span class="b faint" style="height:6px;width:44%"></span></div>
@@ -460,7 +460,7 @@
       <h3>Feedback for Generated Output</h3>
       <p class="desc">When the model returns an answer, the user’s gulf of evaluation reopens — “did it understand me, did it use the right sources?” Norman’s feedback principle still applies. Surface the reasoning, the sources, the confidence. A clean answer with no scaffolding feels fast but breaks trust on first error.</p>
     </div>
-    <div class="demo"><div class="nx">
+    <div class="demo"><div role="img" aria-label="Lines of generated text followed by three small response controls, the first highlighted." class="nx">
       <span class="b" style="height:6px;width:92%"></span>
       <span class="b" style="height:6px;width:84%"></span>
       <span class="b faint" style="height:6px;width:60%"></span>

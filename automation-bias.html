@@ -58,7 +58,7 @@
   .ab-seg { width: 26px; height: 10px; border-radius: 5px; background: var(--skel); opacity: 0.25; }
   .ab-seg.on { background: var(--il-accent); opacity: 0.9; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -263,7 +263,7 @@
       <h3>The Cockpit Studies</h3>
       <p class="desc">Trained pilots in simulators followed false automated warnings — shutting down healthy engines — and overlooked failures the automation never announced. Expertise did not protect them; the presence of an automated aid changed how carefully they looked.</p>
     </div>
-    <div class="demo"><div class="il-stage ab-rows">
+    <div class="demo"><div role="img" aria-label="A highlighted system message with a check mark outweighs the faint lines below it." class="il-stage ab-rows">
       <div class="ab-row"><span class="ab-chip" style="width:46%"></span><span class="ab-check"></span></div>
       <div class="ab-row"><span class="ab-line" style="width:60%"></span></div>
       <div class="ab-row"><span class="ab-line" style="width:48%"></span></div>
@@ -282,7 +282,7 @@
       <h3>Commission and Omission</h3>
       <p class="desc">Commission: doing what the machine wrongly suggests. Omission: missing what the machine failed to flag. The second is quieter and worse — nothing on the screen ever asked to be doubted.</p>
     </div>
-    <div class="demo"><div class="il-stage ab-rows">
+    <div class="demo"><div role="img" aria-label="A checked faded item sits above an even fainter one that nothing has flagged." class="il-stage ab-rows">
       <div class="ab-row"><span class="ab-chip ghost" style="width:44%"></span><span class="ab-check"></span></div>
       <div class="ab-row"><span class="ab-line" style="width:52%;opacity:0.15"></span><span class="ab-dot"></span></div>
     </div></div>
@@ -299,7 +299,7 @@
       <h3>Suggestions Become Answers</h3>
       <p class="desc">A pre-filled field, a ranked first result, a highlighted recommendation — whatever the system offers first is what most users submit. Automation bias is why default quality is a safety property, not a convenience.</p>
     </div>
-    <div class="demo"><div class="il-stage ab-rows">
+    <div class="demo"><div role="img" aria-label="One bold highlighted suggestion leads, with two faint alternatives trailing below it." class="il-stage ab-rows">
       <div class="ab-row"><span class="ab-chip" style="width:52%"></span></div>
       <div class="ab-row"><span class="ab-line" style="width:44%"></span></div>
       <div class="ab-row"><span class="ab-line" style="width:38%"></span></div>
@@ -319,7 +319,7 @@
       <h3>Calibrate the Trust</h3>
       <p class="desc">The goal is not less trust — it is accurate trust. Show confidence levels, show what the system checked and did not check, and let reliability be felt. A system that admits uncertainty earns better decisions than one that always sounds sure.</p>
     </div>
-    <div class="demo"><div class="il-stage" style="display:flex;align-items:center;justify-content:center"><div class="ab-gauge">
+    <div class="demo"><div role="img" aria-label="A five segment meter with three filled, showing a measured level of confidence." class="il-stage" style="display:flex;align-items:center;justify-content:center"><div class="ab-gauge">
       <span class="ab-seg on"></span><span class="ab-seg on"></span><span class="ab-seg on"></span><span class="ab-seg"></span><span class="ab-seg"></span>
     </div></div></div>
     <div class="meta">
@@ -335,7 +335,7 @@
       <h3>Friction Where It Counts</h3>
       <p class="desc">One-tap accept is right for low-stakes suggestions and wrong for consequential ones. Match the effort to the cost of being wrong: a deliberate confirmation, a diff to review, a second source — friction as a feature, applied sparingly.</p>
     </div>
-    <div class="demo"><div class="il-stage ab-rows">
+    <div class="demo"><div role="img" aria-label="A minor item gets a faint check, while the weightier action gets a large button." class="il-stage ab-rows">
       <div class="ab-row"><span class="ab-line" style="width:40%"></span><span class="ab-check" style="opacity:0.35"></span></div>
       <div class="ab-row"><span class="ab-chip" style="width:40%"></span><span class="ab-dot"></span><span class="ab-dot"></span></div>
     </div></div>
@@ -352,7 +352,7 @@
       <h3>Vigilance Decays</h3>
       <p class="desc">The better the automation, the less people check it — right up until the failure that matters. Reviews that are always rubber-stamped stop being reviews. If a human is the safety net, the interface has to keep them genuinely engaged.</p>
     </div>
-    <div class="demo"><div class="il-stage ab-rows">
+    <div class="demo"><div role="img" aria-label="Three check marks in a column grow fainter from top to bottom." class="il-stage ab-rows">
       <div class="ab-row"><span class="ab-check"></span><span class="ab-line" style="width:52%"></span></div>
       <div class="ab-row"><span class="ab-check" style="opacity:0.5"></span><span class="ab-line" style="width:46%"></span></div>
       <div class="ab-row"><span class="ab-check" style="opacity:0.2"></span><span class="ab-line" style="width:49%"></span></div>
@@ -378,7 +378,7 @@
       <h3>The Accept-All Era</h3>
       <p class="desc">Model output arrives fluent, confident, and formatted — every surface cue says finished. Users accept code they did not read and prose they did not check. Interfaces that make review easier than acceptance are the counterweight.</p>
     </div>
-    <div class="demo"><div class="il-stage ab-rows">
+    <div class="demo"><div role="img" aria-label="Three highlighted blocks of output in a row, each already checked off as accepted." class="il-stage ab-rows">
       <div class="ab-row"><span class="ab-chip" style="width:56%"></span><span class="ab-check"></span></div>
       <div class="ab-row"><span class="ab-chip" style="width:48%"></span><span class="ab-check"></span></div>
       <div class="ab-row"><span class="ab-chip" style="width:52%"></span><span class="ab-check"></span></div>
@@ -397,7 +397,7 @@
       <h3>Show the Seams</h3>
       <p class="desc">Expose sources, show what was checked, mark the uncertain parts, and make disagreeing with the model a first-class action. An AI interface that hides its seams invites blind trust; one that shows them invites judgment.</p>
     </div>
-    <div class="demo"><div class="il-stage ab-rows">
+    <div class="demo"><div role="img" aria-label="A highlighted line, then plainer ones with one faint fragment set apart." class="il-stage ab-rows">
       <div class="ab-row"><span class="ab-line" style="width:56%;background:var(--il-accent);opacity:0.85"></span></div>
       <div class="ab-row"><span class="ab-line" style="width:40%"></span><span class="ab-line" style="width:14%;opacity:0.15"></span></div>
       <div class="ab-row"><span class="ab-line" style="width:48%"></span></div>

@@ -71,7 +71,7 @@
   .hl .grid3 span { border-radius: 6px; background: var(--skel); opacity: 0.3; }
   .hl .grid3 span.b { background: var(--il-accent); opacity: 1; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -274,7 +274,7 @@
       <h3>In, On, or Out of the Loop</h3>
       <p class="desc">Three postures: a person approves every action, supervises a stream of them, or is absent entirely. Which one a feature uses is a decision to write down, not a property of the model.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="row"><span class="person"></span><span class="arrow"></span><div class="box b"><i></i></div></div><div class="row"><span class="person g"></span><span class="arrow"></span><div class="box"><i></i></div></div><div class="row"><span class="arrow" style="opacity:0.2"></span><div class="box"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three rows show a person highlighted beside an action, a greyed one, then none." class="hl"><div class="row"><span class="person"></span><span class="arrow"></span><div class="box b"><i></i></div></div><div class="row"><span class="person g"></span><span class="arrow"></span><div class="box"><i></i></div></div><div class="row"><span class="arrow" style="opacity:0.2"></span><div class="box"><i></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Scoping an automated feature</div></div>
       <div><div class="label">Use when</div><div class="value">Autonomy is being decided</div></div>
@@ -290,7 +290,7 @@
       <h3>Propose, Then Commit</h3>
       <p class="desc">The model drafts and a person commits. The draft saves the work; the commit keeps the accountability with someone who can be asked why the action was taken.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="row"><div class="col"><span class="ln"></span><span class="ln" style="width:80%"></span></div><span class="gate"></span><div class="col"><span class="ln b"></span><span class="ln b" style="width:70%"></span></div></div><div class="row" style="justify-content:center"><span class="person"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A grey draft turns into highlighted text, with a person at the dividing point." class="hl"><div class="row"><div class="col"><span class="ln"></span><span class="ln" style="width:80%"></span></div><span class="gate"></span><div class="col"><span class="ln b"></span><span class="ln b" style="width:70%"></span></div></div><div class="row" style="justify-content:center"><span class="person"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Irreversible actions</div></div>
       <div><div class="label">Use when</div><div class="value">A mistake costs money or trust</div></div>
@@ -305,7 +305,7 @@
       <h3>Confidence Thresholds</h3>
       <p class="desc">Send the confident cases straight through and route the rest to a person. The threshold is a product decision tuned to the cost of a wrong answer, not a model setting left at its default.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="stack"><div class="chip b"><i></i></div><div class="chip b"><i></i></div><div class="chip"><i></i></div></div><div class="meter"><i style="width:72%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Two rows pass highlighted and one stays grey, above a bar marking the threshold." class="hl"><div class="stack"><div class="chip b"><i></i></div><div class="chip b"><i></i></div><div class="chip"><i></i></div></div><div class="meter"><i style="width:72%"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Classification at volume</div></div>
       <div><div class="label">Use when</div><div class="value">Confidence scores are calibrated</div></div>
@@ -320,7 +320,7 @@
       <h3>Escalation with Context</h3>
       <p class="desc">When the system hands a case to a person it must hand over the context too: what it tried, what it is unsure about, and what happens if nobody acts on it.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="col"><span class="ln" style="width:92%"></span><span class="ln" style="width:76%"></span><span class="ln b" style="width:58%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A case reaches a highlighted person, followed by lines of context, the last one emphasised." class="hl"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="col"><span class="ln" style="width:92%"></span><span class="ln" style="width:76%"></span><span class="ln b" style="width:58%"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Support and moderation queues</div></div>
       <div><div class="label">Use when</div><div class="value">Cases arrive mid-flow</div></div>
@@ -335,7 +335,7 @@
       <h3>Corrections as Training Data</h3>
       <p class="desc">Every correction a reviewer makes is a labeled example. Capture it deliberately, with the reason attached, or the loop teaches the system nothing and the same case returns next week.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="row"><span class="person g"></span><span class="arrow"></span><div class="box b"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="An item goes to a reviewer, and a highlighted correction comes back from another dot." class="hl"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="row"><span class="person g"></span><span class="arrow"></span><div class="box b"><i></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Models that keep learning</div></div>
       <div><div class="label">Use when</div><div class="value">Reviewers already fix output</div></div>
@@ -350,7 +350,7 @@
       <h3>The Rubber Stamp</h3>
       <p class="desc">A reviewer who approves nine hundred correct suggestions will approve the next one without reading it. Review that is never wrong has stopped being review.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="grid3"><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Ten tiles in two rows, nine approved in highlight and only the last still grey." class="hl"><div class="grid3"><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Auditing a loop that looks healthy</div></div>
       <div><div class="label">Use when</div><div class="value">Approval rates approach 100 percent</div></div>
@@ -366,7 +366,7 @@
       <h3>Review Does Not Scale</h3>
       <p class="desc">A person in every loop sets the ceiling on throughput. Measure seconds per review and queue depth before promising a human check on everything.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="stack"><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div></div><div class="row"><span class="person"></span><div class="meter" style="flex:1"><i style="width:28%"></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Four items wait in a queue while one reviewer’s progress bar is barely started." class="hl"><div class="stack"><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div></div><div class="row"><span class="person"></span><div class="meter" style="flex:1"><i style="width:28%"></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Capacity planning</div></div>
       <div><div class="label">Use when</div><div class="value">Volume grows faster than the team</div></div>
@@ -382,7 +382,7 @@
       <h3>Someone Owns the Outcome</h3>
       <p class="desc">Log what the system proposed, who approved it, and what they could see at the time. Without that trail the loop cannot be audited and nobody can answer for the result.</p>
     </div>
-    <div class="demo"><div class="hl"><div class="col"><span class="ln" style="width:88%"></span><span class="ln" style="width:64%"></span></div><div class="row"><span class="person"></span><div class="box"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Far below a short text, one highlighted person sits beside a record of the decision." class="hl"><div class="col"><span class="ln" style="width:88%"></span><span class="ln" style="width:64%"></span></div><div class="row"><span class="person"></span><div class="box"><i></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Regulated workflows</div></div>
       <div><div class="label">Use when</div><div class="value">Decisions affect people</div></div>
@@ -397,7 +397,7 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div class="hl"><div class="row"><div class="box"><i></i></div><span class="gate"></span><span class="person"></span></div><div class="row"><div class="box b"><i></i></div><span class="arrow"></span><div class="box"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A bar blocks an action until a person approves, above two linked follow-up steps." class="hl"><div class="row"><div class="box"><i></i></div><span class="gate"></span><span class="person"></span></div><div class="row"><div class="box b"><i></i></div><span class="arrow"></span><div class="box"><i></i></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <span class="num">09 / 10</span>
@@ -412,7 +412,7 @@
     </div>
   </article>
   <article class="card">
-    <div class="demo"><div class="hl"><div class="grid3"><span></span><span class="b"></span><span></span><span></span><span></span><span></span><span></span><span class="b"></span><span></span><span></span></div><div class="meter"><i style="width:18%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Ten tiles with just two picked out in highlight, above a short progress bar." class="hl"><div class="grid3"><span></span><span class="b"></span><span></span><span></span><span></span><span></span><span></span><span class="b"></span><span></span><span></span></div><div class="meter"><i style="width:18%"></i></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <span class="num">10 / 10</span>

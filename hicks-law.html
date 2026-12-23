@@ -111,7 +111,7 @@
   .kx .row-item .chk { width: 10px; height: 10px; border-radius: 50%; background: var(--il-accent); margin-left: auto; flex: none; }
   .kx .row-item.ghost { background: var(--skel); opacity: 0.12; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -318,7 +318,7 @@
       <h3>Fewer Options, Faster Choice</h3>
       <p class="desc">The clearest single application of the law: a menu of 4 is faster to navigate than a menu of 12 — even though the 12 might cover more ground. Reduce what’s not essential and the rest gets faster.</p>
     </div>
-    <div class="demo"><div class="kx split">
+    <div class="demo"><div role="img" aria-label="A long stack of identical rows runs down to three larger choices, one of them highlighted." class="kx split">
       <div class="col dense">
         <span class="opt faint"></span><span class="opt faint"></span><span class="opt faint"></span><span class="opt faint"></span>
         <span class="opt faint"></span><span class="opt faint"></span><span class="opt faint"></span><span class="opt faint"></span>
@@ -340,7 +340,7 @@
       <h3>Group Related Items</h3>
       <p class="desc">A flat list of 16 is a Hick’s Law nightmare. The same 16 split into 4 groups of 4 is two faster decisions in a row — a 4-way pick, then another 4-way pick. The logarithms add up to the same total; the gain is that each pick is a quick scan of four items instead of a search through sixteen.</p>
     </div>
-    <div class="demo"><div class="kx">
+    <div class="demo"><div role="img" aria-label="Three labelled panels hold groups of three, two and four items." class="kx">
       <div class="grp"><span class="lab"></span><div class="roww"><span class="opt"></span><span class="opt"></span><span class="opt"></span></div></div>
       <div class="grp"><span class="lab w-26"></span><div class="roww"><span class="opt"></span><span class="opt"></span></div></div>
       <div class="grp"><span class="lab w-40"></span><div class="roww"><span class="opt"></span><span class="opt"></span><span class="opt"></span><span class="opt"></span></div></div>
@@ -360,7 +360,7 @@
       <h3><a href="progressive-disclosure.html">Progressive Disclosure</a></h3>
       <p class="desc">Hide advanced or rarely-used options behind an expander. Most users see only the common 5; power users open the full set when they need it. Same UI, two different decision trees.</p>
     </div>
-    <div class="demo"><div class="kx gap-7">
+    <div class="demo"><div role="img" aria-label="The third of three rows is highlighted and opened to reveal two indented items." class="kx gap-7">
       <div class="row-item"><i class="w-36"></i></div>
       <div class="row-item"><i class="w-28"></i></div>
       <div class="row-item sel"><i class="w-32"></i><span class="chev" style="margin-left:auto"></span></div>
@@ -382,7 +382,7 @@
       <h3>Smart Defaults</h3>
       <p class="desc">A well-chosen default removes the decision entirely. If 90% of users pick the same value, make it the default — they get to skip the choice altogether, and the law no longer applies.</p>
     </div>
-    <div class="demo"><div class="kx gap-7">
+    <div class="demo"><div role="img" aria-label="One of four options is already highlighted and marked with a dot." class="kx gap-7">
       <div class="row-item"><i class="w-30"></i></div>
       <div class="row-item sel"><i class="w-38"></i><span class="chk"></span></div>
       <div class="row-item"><i class="w-26"></i></div>
@@ -403,7 +403,7 @@
       <h3>Categories vs Long Lists</h3>
       <p class="desc">At small n, a flat list is fastest. Past ~7 items, breaking into a 2-level hierarchy beats scrolling. Past ~50, hierarchy alone isn’t enough — you need search.</p>
     </div>
-    <div class="demo"><div class="kx split">
+    <div class="demo"><div role="img" aria-label="A long flat list sits above two grouped categories, the second one highlighted." class="kx split">
       <div class="col gap-5">
         <span class="opt faint hpx-11"></span><span class="opt faint hpx-11"></span><span class="opt faint hpx-11"></span>
         <span class="opt faint hpx-11"></span><span class="opt faint hpx-11"></span><span class="opt faint hpx-11"></span>
@@ -430,7 +430,7 @@
       <h3>Search Beats Browse at Scale</h3>
       <p class="desc">Browsing forces every user through the full Hick’s curve. Search collapses it to one decision: type the thing you want. For catalogs of hundreds, a search input is the most accessibility win you can ship.</p>
     </div>
-    <div class="demo"><div class="kx">
+    <div class="demo"><div role="img" aria-label="A search field with a highlighted button sits above a grid of nine items." class="kx">
       <div class="chat-input"><span class="box"></span><span class="send"></span></div>
       <div class="roww"><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span></div>
       <div class="roww"><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span></div>
@@ -451,7 +451,7 @@
       <h3>Visual Distinction Speeds Choice</h3>
       <p class="desc">Hick’s Law assumes equally probable choices. In practice, making options visually distinct (icon, color, size) cuts the search space — users discard wrong options before reading them.</p>
     </div>
-    <div class="demo"><div class="kx">
+    <div class="demo"><div role="img" aria-label="Six choices in two columns, one highlighted so it stands out at once." class="kx">
       <div class="roww"><span class="opt hpx-26"></span><span class="opt hpx-26"></span></div>
       <div class="roww"><span class="opt hot hpx-26"></span><span class="opt hpx-26"></span></div>
       <div class="roww"><span class="opt hpx-26"></span><span class="opt hpx-26"></span></div>
@@ -471,7 +471,7 @@
       <h3>Decision Fatigue</h3>
       <p class="desc">Hick’s Law applies once. Decision fatigue is the cumulative cost — every choice adds to the effort of the session. A wizard of 12 short steps is harder than the math predicts.</p>
     </div>
-    <div class="demo"><div class="kx gap-6">
+    <div class="demo"><div role="img" aria-label="Twenty identical faded options fill a grid, with nothing to set any apart." class="kx gap-6">
       <div class="roww"><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span></div>
       <div class="roww"><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span></div>
       <div class="roww"><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span><span class="opt faint hpx-14"></span></div>
@@ -493,7 +493,7 @@
       <h3>The Sweet Spot</h3>
       <p class="desc">Hick’s Law doesn’t say “show one option.” Too few choices feels arbitrary or constraining. The right number is the smallest set that still covers the user’s real intent — often 3 to 7 for primary actions.</p>
     </div>
-    <div class="demo"><div class="kx">
+    <div class="demo"><div role="img" aria-label="Six options in two tidy rows of three, with one highlighted." class="kx">
       <div class="roww"><span class="opt"></span><span class="opt hot"></span><span class="opt"></span></div>
       <div class="roww"><span class="opt"></span><span class="opt"></span><span class="opt"></span></div>
     </div></div>
@@ -511,7 +511,7 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div class="kx">
+    <div class="demo"><div role="img" aria-label="Eight faded menu items sit above a single input field with a highlighted send button." class="kx">
       <div class="roww"><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span></div>
       <div class="roww"><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span><span class="opt faint hpx-12"></span></div>
       <div class="chat-input" style="margin-top:14px"><span class="box"></span><span class="send"></span></div>
@@ -527,7 +527,7 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div class="kx">
+    <div class="demo"><div role="img" aria-label="Five faded options sit above one large highlighted button." class="kx">
       <div class="roww"><span class="opt faint"></span><span class="opt faint"></span><span class="opt faint"></span><span class="opt faint"></span><span class="opt faint"></span></div>
       <div class="roww" style="justify-content:center"><span class="opt hot" style="flex:0 0 55%;height:28px;border-radius:14px"></span></div>
     </div></div>

@@ -191,7 +191,7 @@
   .aix .bars i.b { background: var(--il-accent); opacity: 1; }
   .aix .l { height: 5px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -380,7 +380,7 @@
       <p class="desc">Horizontal bars excel at ranking. Long category names read naturally left-to-right, and dozens of items stack tidily down the page without sacrificing label clarity.</p>
     </div>
 
-    <div class="chart"><svg viewBox="80.0 20.0 220.0 128.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="Six horizontal bars, sorted from longest at the top to shortest at the bottom." viewBox="80.0 20.0 220.0 128.0" preserveAspectRatio="none">
         <g fill="var(--skel)" font-family="Helvetica" font-size="9" text-anchor="end"></g>
         <!-- vertical axis -->
         
@@ -411,7 +411,7 @@
       <p class="desc">The workhorse of comparison. Vertical columns let the eye judge length along a common baseline — one of the most accurate visual encodings for categorical data with short labels.</p>
     </div>
 
-    <div class="chart"><svg viewBox="40.0 38.0 330.0 122.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="Eight columns of different heights stand side by side on a shared baseline." viewBox="40.0 38.0 330.0 122.0" preserveAspectRatio="none">
         <g fill="var(--skel)" font-family="Helvetica" font-size="9" text-anchor="middle"></g>
         <!-- gridlines -->
         <!-- columns — pitch 42 = width 36 + gap 6 -->
@@ -441,7 +441,7 @@
       <p class="desc">The clearest way to show change over a continuous variable — usually time. Slope tells you direction, steepness tells you rate, crossings tell you where one series overtakes another.</p>
     </div>
 
-    <div class="chart"><svg viewBox="7.0 24.0 309.0 109.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="A jagged line with dots along it climbs from lower left to upper right." viewBox="7.0 24.0 309.0 109.0" preserveAspectRatio="xMidYMid meet">
         <g fill="var(--skel)" font-family="Helvetica" font-size="9" text-anchor="middle"></g>
         <path class="draw-line"
               d="M10 130 L40 115 L70 120 L100 95 L130 105 L160 80 L190 70 L220 55 L250 60 L280 40 L310 30"
@@ -471,7 +471,7 @@
       <h3>Radar Chart</h3>
       <p class="desc">Plots several quantitative variables on spokes radiating from a shared center. Best for comparing the overall “shape” of a few items across the same set of metrics.</p>
     </div>
-    <div class="chart"><svg viewBox="99.0 9.0 113.0 141.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="A five-sided shape is plotted on five spokes inside a slightly larger outline." viewBox="99.0 9.0 113.0 141.0" preserveAspectRatio="xMidYMid meet">
         <g stroke="var(--border)" stroke-width="1" opacity="0.8" fill="none"><polygon points="160,9 212,74 203,150 134,128 99,72"/><line x1="161" y1="86" x2="160" y2="9"/><line x1="161" y1="86" x2="212" y2="74"/><line x1="161" y1="86" x2="203" y2="150"/><line x1="161" y1="86" x2="134" y2="128"/><line x1="161" y1="86" x2="99" y2="72"/></g>
         <g fill="var(--skel)" font-family="Helvetica" font-size="9"></g>
         <polygon class="fade-in fi-d2" points="160,27 200,77 193,135 140,118 113,75" fill="var(--skel-strong)" fill-opacity="0.28" stroke="var(--skel-strong)" stroke-width="2" stroke-linejoin="round"/>
@@ -501,7 +501,7 @@
       <p class="desc">Each point is one observation across two variables. Reveals correlation, clusters, and outliers — the chart that lets the data’s structure show itself, rather than imposing one.</p>
     </div>
 
-    <div class="chart"><svg viewBox="26.0 41.0 283.0 103.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="A cloud of dots rises from left to right, with two outliers far from the trend." viewBox="26.0 41.0 283.0 103.0" preserveAspectRatio="xMidYMid meet">
         <!-- scatter dots — correlation cloud -->
         <g fill="var(--skel-strong)">
           <circle class="fade-in fi-d1" cx="30"  cy="130" r="4"/>
@@ -541,7 +541,7 @@
       <h3>Bubble Chart</h3>
       <p class="desc">A scatter plot with a third variable encoded as dot size. Reveals relationships across three dimensions at once — x position, y position, and magnitude.</p>
     </div>
-    <div class="chart"><svg viewBox="36.0 40.0 270.0 96.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="Six circles of different sizes sit at different positions, generally rising to the right." viewBox="36.0 40.0 270.0 96.0" preserveAspectRatio="xMidYMid meet">
         <g fill="var(--skel-strong)">
           <circle class="fade-in fi-d1" cx="50" cy="122" r="14"/>
           <circle class="fade-in fi-d2" cx="105" cy="92" r="22"/>
@@ -564,7 +564,7 @@
       <h3>Connected Scatter</h3>
       <p class="desc">A scatter plot whose points are joined in time order. Shows how the relationship between two variables evolves — tracing a path rather than a static cloud.</p>
     </div>
-    <div class="chart"><svg viewBox="20.0 39.0 285.0 105.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="A single line joins scattered dots in sequence, tracing a path upward to the right." viewBox="20.0 39.0 285.0 105.0" preserveAspectRatio="xMidYMid meet">
         <path class="draw-line" d="M24 140 L70 118 L112 128 L150 86 L196 104 L244 58 L300 44" fill="none" stroke="var(--skel-strong)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         <g fill="var(--skel-strong)">
           <circle class="fade-in fi-d2" cx="24" cy="140" r="4"/><circle class="fade-in fi-d3" cx="112" cy="128" r="4"/>
@@ -586,7 +586,7 @@
       <p class="desc">A grid where color intensity encodes a third value across two dimensions. Excellent for spotting density and pattern at a glance — calendar usage, correlation matrices, geographic clusters.</p>
     </div>
 
-    <div class="chart"><svg viewBox="40.0 20.0 270.0 138.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="A grid of 56 equal cells, arranged in seven rows and eight columns." viewBox="40.0 20.0 270.0 138.0" preserveAspectRatio="none">
         <g fill="var(--skel)" font-family="Helvetica" font-size="8.5" text-anchor="end"></g>
         <g fill="var(--skel)" font-family="Helvetica" font-size="8.5" text-anchor="middle"></g>
         <!-- 7 days × 8 hours = 56 cells -->
@@ -680,7 +680,7 @@
       <p class="desc">A bar chart for a single continuous variable, binned into ranges. Reveals the shape of a distribution — where the mass is, whether it’s skewed, whether you’re looking at one population or several.</p>
     </div>
 
-    <div class="chart"><svg viewBox="14.0 38.0 286.0 122.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="Twelve adjoining columns rise to a peak near the middle and fall again, like a bell." viewBox="14.0 38.0 286.0 122.0" preserveAspectRatio="none">
         <!-- 12 bars, touching, roughly bell-shaped -->
         <g fill="var(--skel-strong)">
           <rect class="bar-rect d1" x="14"  y="140" width="22" height="20" rx="3"/>
@@ -713,7 +713,7 @@
       <p class="desc">A compact summary of a distribution: median, quartiles, range, and outliers — all in one mark. Indispensable when comparing the spread of many groups side-by-side.</p>
     </div>
 
-    <div class="chart"><svg viewBox="32.0 22.0 246.0 136.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="Four box plots with whiskers and median lines stand side by side, with two outlying dots." viewBox="32.0 22.0 246.0 136.0" preserveAspectRatio="xMidYMid meet">
         <g fill="var(--skel)" font-family="Helvetica" font-size="9" text-anchor="middle"></g>
         <!-- 4 box plots -->
         <!-- box 1 -->
@@ -765,7 +765,7 @@
       <h3>Violin Plot</h3>
       <p class="desc">A box plot crossed with a density curve — the width at each value shows where data clusters. Reveals multi-modal shapes a plain box plot would hide.</p>
     </div>
-    <div class="chart"><svg viewBox="48.0 28.0 218.0 122.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="Three violin shapes of varying width, the middle one bulging in two separate places." viewBox="48.0 28.0 218.0 122.0" preserveAspectRatio="xMidYMid meet">
         <g fill="var(--skel)" font-family="Helvetica" font-size="9" text-anchor="middle"></g>
         <path class="fade-in fi-d1" d="M70 28 C 48 60, 50 110, 70 148 C 90 110, 92 60, 70 28 Z" fill="var(--skel-strong)" fill-opacity="0.3" stroke="var(--skel-strong)" stroke-width="1.5"/>
         <line class="fade-in fi-d2" x1="70" y1="55" x2="70" y2="135" stroke="var(--skel-strong)" stroke-width="1.5"/><circle class="fade-in fi-d2" cx="70" cy="95" r="3.5" fill="var(--skel-strong)"/>
@@ -788,7 +788,7 @@
       <h3>Strip Plot</h3>
       <p class="desc">Every observation plotted along one axis, jittered to avoid overlap. Honest about sample size and outliers — you see the real data points, not a summary of them.</p>
     </div>
-    <div class="chart"><svg viewBox="44.5 46.5 223.0 99.0" preserveAspectRatio="xMidYMid meet">
+    <div class="chart"><svg role="img" aria-label="Individual dots form three loose vertical strips, jittered sideways so they don’t overlap." viewBox="44.5 46.5 223.0 99.0" preserveAspectRatio="xMidYMid meet">
         <g fill="var(--skel)" font-family="Helvetica" font-size="9" text-anchor="middle"></g>
         <g fill="var(--skel-strong)" fill-opacity="0.6">
           <circle class="fade-in fi-d1" cx="58" cy="70" r="3.5"/><circle class="fade-in fi-d1" cx="68" cy="92" r="3.5"/><circle class="fade-in fi-d1" cx="50" cy="108" r="3.5"/><circle class="fade-in fi-d1" cx="64" cy="120" r="3.5"/><circle class="fade-in fi-d2" cx="56" cy="138" r="3.5"/><circle class="fade-in fi-d2" cx="72" cy="60" r="3.5"/><circle class="fade-in fi-d2" cx="48" cy="86" r="3.5"/>
@@ -818,7 +818,7 @@
     </div>
 
     <div class="chart" style="flex-direction:row;align-items:center;justify-content:center;gap:28px">
-      <svg viewBox="0 0 200 200" style="height:70%;width:auto;aspect-ratio:1;flex:none" preserveAspectRatio="xMidYMid meet">
+      <svg role="img" aria-label="A pie and a donut side by side, each split into the same three unequal slices." viewBox="0 0 200 200" style="height:70%;width:auto;aspect-ratio:1;flex:none" preserveAspectRatio="xMidYMid meet">
         <!-- pie: three slices, 50/30/20 -->
         <circle cx="100" cy="100" r="50" fill="none" stroke="#bdbdbd"
                 stroke-width="100" stroke-dasharray="157 314"
@@ -867,7 +867,7 @@
       <p class="desc">A line chart with the area below filled in. Adds visual weight that emphasizes volume or cumulative magnitude — useful for showing how a total accumulates or how parts stack up.</p>
     </div>
 
-    <div class="chart"><svg viewBox="0.0 0.0 310.0 160.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="A filled area under a zigzag line climbs steadily from left to right." viewBox="0.0 0.0 310.0 160.0" preserveAspectRatio="none">
         <path class="fade-in fi-d1"
               d="M10 120 L50 100 L90 110 L130 80 L170 90 L210 60 L250 70 L290 40 L310 50 L310 160 L10 160 Z"
               fill="var(--skel-strong)"/>
@@ -887,7 +887,7 @@
       <p class="desc">Hierarchical proportions packed into a rectangle. Each block’s area represents its value, and nesting shows containment — efficient for showing both share and structure in a single dense view.</p>
     </div>
 
-    <div class="chart"><svg viewBox="0.0 0.0 320.0 180.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="A rectangle packed with six tiles of different sizes, the largest at the top left." viewBox="0.0 0.0 320.0 180.0" preserveAspectRatio="none">
         <!-- beige ramp, dark → light · 4px gaps show the demo bg between tiles -->
         <!-- Engineering 42% -->
         <rect class="fade-in fi-d1" x="0" y="0" width="176" height="116" fill="#e9e9e9" rx="3"/>
@@ -919,7 +919,7 @@
       <p class="desc">Shows flow between states. Thickness of each ribbon represents quantity transferred — the best chart for tracing how a user, a dollar, or an electron moves through a system.</p>
     </div>
 
-    <div class="chart"><svg viewBox="10.0 20.0 300.0 140.0" preserveAspectRatio="none">
+    <div class="chart"><svg role="img" aria-label="One tall bar on the left fans out in three ribbons of decreasing thickness to three bars." viewBox="10.0 20.0 300.0 140.0" preserveAspectRatio="none">
         <defs>
           <linearGradient id="sankeyA" x1="0" x2="1" y1="0" y2="0">
             <stop offset="0%" stop-color="var(--skel-strong)" stop-opacity="0.55"/>
@@ -974,7 +974,7 @@
   </div>
   <div class="grid">
   <article class="card">
-    <div class="demo"><div class="aix"><div class="bars" style="flex:0 0 46%"><i style="height:40%"></i><i style="height:66%"></i><i class="b" style="height:90%"></i><i style="height:52%"></i><i style="height:74%"></i></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A column chart with one column highlighted sits above a text field and send button." class="aix"><div class="bars" style="flex:0 0 46%"><i style="height:40%"></i><i style="height:66%"></i><i class="b" style="height:90%"></i><i style="height:52%"></i><i style="height:74%"></i></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>Describe, Don’t Configure</h3>
@@ -986,7 +986,7 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div class="aix"><div class="bars" style="flex:0 0 46%"><i style="height:30%"></i><i style="height:48%"></i><i style="height:62%"></i><i class="b" style="height:84%"></i></div><span class="l" style="width:78%;background:var(--il-accent);opacity:1"></span><span class="l w-56"></span></div></div>
+    <div class="demo"><div role="img" aria-label="Four rising columns, the tallest highlighted, with two lines of summary text underneath." class="aix"><div class="bars" style="flex:0 0 46%"><i style="height:30%"></i><i style="height:48%"></i><i style="height:62%"></i><i class="b" style="height:84%"></i></div><span class="l" style="width:78%;background:var(--il-accent);opacity:1"></span><span class="l w-56"></span></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>AI Picks the Encoding</h3>

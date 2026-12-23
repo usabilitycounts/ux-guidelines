@@ -130,7 +130,7 @@
   .mx .chev { width: 12px; height: 12px; border-radius: 4px; background: var(--skel); opacity: 0.35; margin-left: auto; flex: none; }
   .mx .block { border-radius: 10px; background: var(--surface); }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -339,7 +339,7 @@
       <h3>The Magical Number Seven</h3>
       <p class="desc">Miller surveyed studies on pitch perception, taste discrimination, and short-term recall — and the same ceiling kept showing up: about seven items. He never argued this should set menu length; that’s a misreading that became gospel.</p>
     </div>
-    <div class="demo"><div class="mx"><div class="slots"><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot ghost"></span><span class="slot ghost"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Nine small squares in a row, the first seven solid and the last two faded." class="mx"><div class="slots"><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot ghost"></span><span class="slot ghost"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Original</div><div class="value">Pitch · taste · recall</div></div>
       <div><div class="label">Range</div><div class="value">5–9 chunks</div></div>
@@ -354,7 +354,7 @@
       <h3>Chunking</h3>
       <p class="desc">The way around the limit. Group raw items into meaningful chunks and you fit more in memory. A 10-digit phone number is hard; (555) 867-5309 is easy — three chunks instead of ten digits, and the chunks themselves are familiar shapes.</p>
     </div>
-    <div class="demo"><div class="mx gap-16"><div class="slots gap-6"><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span></div><div class="chunkrow"><div class="chunk"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk" style="background:rgba(56,189,248,0.12)"><span class="d fill-accent"></span><span class="d fill-accent"></span><span class="d fill-accent"></span><span class="d fill-accent"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Ten loose dots above the same dots grouped as three, three and a highlighted four." class="mx gap-16"><div class="slots gap-6"><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span><span class="slot" style="width:12px;height:12px;border-radius:50%"></span></div><div class="chunkrow"><div class="chunk"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk" style="background:rgba(56,189,248,0.12)"><span class="d fill-accent"></span><span class="d fill-accent"></span><span class="d fill-accent"></span><span class="d fill-accent"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Mechanism</div><div class="value">Group into meaning</div></div>
       <div><div class="label">Classic</div><div class="value">Phone · IBAN · dates</div></div>
@@ -369,7 +369,7 @@
       <h3>Recognition Over Recall</h3>
       <p class="desc">Even when memory is bounded, recognition is far cheaper than recall. Show the options on screen and let the user point at the right one. Menus, autocomplete, breadcrumbs, recently-used lists, and saved searches are all Miller workarounds dressed as features.</p>
     </div>
-    <div class="demo"><div class="mx gap-7"><div class="row"><i class="w-34"></i></div><div class="row"><i class="w-28"></i></div><div class="row hot"><i class="w-38"></i></div><div class="row"><i class="w-24"></i></div><div class="row"><i class="w-31"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="A list of five options with the middle one highlighted, ready to be picked on sight." class="mx gap-7"><div class="row"><i class="w-34"></i></div><div class="row"><i class="w-28"></i></div><div class="row hot"><i class="w-38"></i></div><div class="row"><i class="w-24"></i></div><div class="row"><i class="w-31"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Cheaper</div><div class="value">Recognition</div></div>
       <div><div class="label">Costly</div><div class="value">Recall from blank</div></div>
@@ -384,7 +384,7 @@
       <h3>Format Numbers Into Chunks</h3>
       <p class="desc">The textbook example. (555) 867-5309 is three chunks; 5558675309 is one ten-digit blur. The same logic applies to credit cards, IBANs, dates, reference numbers, and OTP codes — format for the eye and the memory, not for the database column.</p>
     </div>
-    <div class="demo"><div class="mx" style="gap:16px;padding:18px 40px"><div class="blur"></div><div class="chunkrow"><div class="chunk" style="padding:8px 14px"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk" style="padding:8px 14px"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk" style="padding:8px 14px"><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="One long unbroken bar above the same content split into groups of three, three and four dots." class="mx" style="gap:16px;padding:18px 40px"><div class="blur"></div><div class="chunkrow"><div class="chunk" style="padding:8px 14px"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk" style="padding:8px 14px"><span class="d"></span><span class="d"></span><span class="d"></span></div><div class="chunk" style="padding:8px 14px"><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Pattern</div><div class="value">Group digits</div></div>
       <div><div class="label">Apply to</div><div class="value">Phone · card · IBAN · OTP</div></div>
@@ -399,7 +399,7 @@
       <h3>Group Information Architecture</h3>
       <p class="desc">Navigation works best when each level has a small, scannable set. Card-sorting research points to whatever grouping users find natural, not to a fixed count. Beyond that, users start to lose the map of where things sit, and back-tracking spikes.</p>
     </div>
-    <div class="demo"><div class="mx" style="flex-direction:row;gap:14px;align-items:stretch"><div style="flex:0 0 44%;display:flex;flex-direction:column;gap:8px;justify-content:center"><div class="grp"><span class="lab"></span><span class="it"></span><span class="it w-80"></span></div><div class="grp" style="background:rgba(56,189,248,0.12)"><span class="lab fill-accent"></span><span class="it"></span><span class="it w-70"></span><span class="it w-85"></span></div><div class="grp"><span class="lab w-28"></span><span class="it"></span><span class="it w-75"></span></div></div><div class="block flex-1"></div></div></div>
+    <div class="demo"><div role="img" aria-label="A sidebar of three grouped blocks, the middle one highlighted, beside a large content panel." class="mx" style="flex-direction:row;gap:14px;align-items:stretch"><div style="flex:0 0 44%;display:flex;flex-direction:column;gap:8px;justify-content:center"><div class="grp"><span class="lab"></span><span class="it"></span><span class="it w-80"></span></div><div class="grp" style="background:rgba(56,189,248,0.12)"><span class="lab fill-accent"></span><span class="it"></span><span class="it w-70"></span><span class="it w-85"></span></div><div class="grp"><span class="lab w-28"></span><span class="it"></span><span class="it w-75"></span></div></div><div class="block flex-1"></div></div></div>
     <div class="meta">
       <div><div class="label">Target</div><div class="value">5–9 per level</div></div>
       <div><div class="label">Research</div><div class="value">Card sorting</div></div>
@@ -415,7 +415,7 @@
       <h3><a href="progressive-disclosure.html">Progressive Disclosure</a></h3>
       <p class="desc">Show the few choices that matter now, reveal the rest on demand. Settings panels, forms, and onboarding all benefit — keeping any one screen under the working-memory ceiling without hiding what advanced users need a click away.</p>
     </div>
-    <div class="demo"><div class="mx gap-7"><div class="row"><i class="w-36"></i></div><div class="row hot"><i class="w-30"></i><span class="chev"></span></div><div class="row ghost" style="margin-left:20px"></div><div class="row ghost" style="margin-left:20px"></div><div class="row"><i class="w-26"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="A list where the highlighted second row is opened to show two indented items beneath it." class="mx gap-7"><div class="row"><i class="w-36"></i></div><div class="row hot"><i class="w-30"></i><span class="chev"></span></div><div class="row ghost" style="margin-left:20px"></div><div class="row ghost" style="margin-left:20px"></div><div class="row"><i class="w-26"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Show</div><div class="value">The 5–9 that matter</div></div>
       <div><div class="label">Reveal</div><div class="value">On request</div></div>
@@ -430,7 +430,7 @@
       <h3>Multi-step Wizards</h3>
       <p class="desc">Long forms collapse into wizards for Miller-shaped reasons. Each step asks for a chunk small enough to hold while deciding — the alternative is a forty-field page where users lose track of what they’ve already answered halfway down.</p>
     </div>
-    <div class="demo"><div class="mx gap-14"><div class="steps"><span class="nd b"></span><span class="ln fill-accent"></span><span class="nd b"></span><span class="ln"></span><span class="nd"></span><span class="ln"></span><span class="nd"></span></div><div class="field"><i class="w-42"></i></div><div class="field"><i class="w-28"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="A four-step progress line with two steps reached, above just two form fields." class="mx gap-14"><div class="steps"><span class="nd b"></span><span class="ln fill-accent"></span><span class="nd b"></span><span class="ln"></span><span class="nd"></span><span class="ln"></span><span class="nd"></span></div><div class="field"><i class="w-42"></i></div><div class="field"><i class="w-28"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Pattern</div><div class="value">One chunk per step</div></div>
       <div><div class="label">Best for</div><div class="value">Long forms · setup flows</div></div>
@@ -445,7 +445,7 @@
       <h3>The Common Misuse</h3>
       <p class="desc">“Menus should have at most seven items” — Miller never said this. His work was about chunks in working memory, not interface element counts. Menus are scanned visually, not held in memory. The 7 ± 2 number is a guide to grouping, not a hard ceiling on what’s on screen.</p>
     </div>
-    <div class="demo"><div class="mx gap-5"><div class="row hpx-14"><i class="w-30"></i></div><div class="row hpx-14"><i class="w-24"></i></div><div class="row hpx-14"><i class="w-34"></i></div><div class="row hpx-14"><i class="w-22"></i></div><div class="row hpx-14"><i class="w-28"></i></div><div class="row hpx-14"><i class="w-32"></i></div><div class="row hpx-14"><i class="w-26"></i></div><div class="row hpx-14"><i class="w-30"></i></div><div class="row hpx-14"><i class="w-24"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Nine similar rows stacked in one long list, all visible at once and none highlighted." class="mx gap-5"><div class="row hpx-14"><i class="w-30"></i></div><div class="row hpx-14"><i class="w-24"></i></div><div class="row hpx-14"><i class="w-34"></i></div><div class="row hpx-14"><i class="w-22"></i></div><div class="row hpx-14"><i class="w-28"></i></div><div class="row hpx-14"><i class="w-32"></i></div><div class="row hpx-14"><i class="w-26"></i></div><div class="row hpx-14"><i class="w-30"></i></div><div class="row hpx-14"><i class="w-24"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Myth</div><div class="value">7-item menus</div></div>
       <div><div class="label">Reality</div><div class="value">Chunking, not counting</div></div>
@@ -460,7 +460,7 @@
       <h3>Chunk Size, Not Item Count</h3>
       <p class="desc">The right read: when a user must hold something in mind across a task — a code, a step, a comparison — keep the chunk at five or fewer. When they’re scanning with the screen as memory, the limit doesn’t apply. Distinguish “carry it” from “see it.”</p>
     </div>
-    <div class="demo"><div class="mx gap-12"><div class="chunk" style="justify-content:flex-start;padding:12px 14px"><span class="d fill-accent"></span><span class="d fill-accent"></span><span class="d fill-accent"></span></div><div class="chunk" style="justify-content:flex-start;padding:12px 14px"><span class="d"></span><span class="d"></span></div><div class="chunk" style="justify-content:flex-start;padding:12px 14px"><span class="d"></span><span class="d"></span><span class="d"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three separate blocks holding three, two and three dots, with the first set highlighted." class="mx gap-12"><div class="chunk" style="justify-content:flex-start;padding:12px 14px"><span class="d fill-accent"></span><span class="d fill-accent"></span><span class="d fill-accent"></span></div><div class="chunk" style="justify-content:flex-start;padding:12px 14px"><span class="d"></span><span class="d"></span></div><div class="chunk" style="justify-content:flex-start;padding:12px 14px"><span class="d"></span><span class="d"></span><span class="d"></span></div></div></div>
     <div class="meta">
       <div><div class="label">In memory</div><div class="value">≤ 5–9 chunks</div></div>
       <div><div class="label">On screen</div><div class="value">No hard cap</div></div>
@@ -475,7 +475,7 @@
       <h3>The Number Got Smaller</h3>
       <p class="desc">Decades of follow-on research narrowed the figure — Cowan’s 2001 paper suggests closer to four chunks for genuine working memory. The principle holds, only sharper: memory is small, expensive, and the design’s job is to protect it.</p>
     </div>
-    <div class="demo"><div class="mx"><div class="slots"><span class="slot b"></span><span class="slot b"></span><span class="slot b"></span><span class="slot b"></span><span class="slot ghost"></span><span class="slot ghost"></span><span class="slot ghost"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Seven squares in a row where only the first four are highlighted and the rest fade out." class="mx"><div class="slots"><span class="slot b"></span><span class="slot b"></span><span class="slot b"></span><span class="slot b"></span><span class="slot ghost"></span><span class="slot ghost"></span><span class="slot ghost"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Original</div><div class="value">Miller, 1956 · ~7</div></div>
       <div><div class="label">Refined</div><div class="value">Cowan, 2001 · ~4</div></div>
@@ -497,7 +497,7 @@
       <h3>The Assistant Holds Context for You</h3>
       <p class="desc">A model can carry the full set of variables a user can’t. “What was that customer’s plan?” or “remind me which file we last edited” no longer demands the user keep it in head — the assistant remembers across the session and surfaces it on cue.</p>
     </div>
-    <div class="demo"><div class="mx gap-12"><div class="chunkrow" style="justify-content:flex-start;gap:8px"><span class="chip"><i></i></span><span class="chip"><i style="width:34px"></i></span><span class="chip"><i style="width:20px"></i></span><span class="chip"><i style="width:28px"></i></span></div><div class="block" style="flex:0 0 34%"></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Four highlighted tags sit above a reply area and a message box with a send button." class="mx gap-12"><div class="chunkrow" style="justify-content:flex-start;gap:8px"><span class="chip"><i></i></span><span class="chip"><i style="width:34px"></i></span><span class="chip"><i style="width:20px"></i></span><span class="chip"><i style="width:28px"></i></span></div><div class="block" style="flex:0 0 34%"></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Shift</div><div class="value">User → assistant memory</div></div>
       <div><div class="label">Helps</div><div class="value">Long multi-step tasks</div></div>
@@ -512,7 +512,7 @@
       <h3>The Risk: Trusting What You Can’t Hold</h3>
       <p class="desc">When the model handles the chunks the user can’t, the user loses the ability to verify. Surface sources, intermediate steps, and undo so people can re-establish ground truth — don’t let “I can’t hold it all” become “I never had to check.”</p>
     </div>
-    <div class="demo"><div class="mx gap-12"><div class="block" style="flex:0 0 44%"></div><div class="chunkrow" style="justify-content:flex-start;gap:8px"><span class="chip"><i style="width:20px"></i></span><span class="chip"><i style="width:26px"></i></span><span class="chip"><i style="width:16px"></i></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A large blank answer block with three small highlighted source tags underneath." class="mx gap-12"><div class="block" style="flex:0 0 44%"></div><div class="chunkrow" style="justify-content:flex-start;gap:8px"><span class="chip"><i style="width:20px"></i></span><span class="chip"><i style="width:26px"></i></span><span class="chip"><i style="width:16px"></i></span></div></div></div>
     <div class="meta">
       <div><div class="label">Risk</div><div class="value">Unverifiable answers</div></div>
       <div><div class="label">Surface</div><div class="value">Sources and steps</div></div>

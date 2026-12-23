@@ -283,7 +283,7 @@
   .aix .cite { height: 16px; border-radius: 8px; background: rgba(56,189,248,0.2); padding: 0 10px; display: flex; align-items: center; flex: none; }
   .aix .cite i { height: 4px; width: 18px; border-radius: 2px; background: var(--il-accent); display: block; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -487,7 +487,7 @@
       <p class="desc">Users read the top of a page across, drop down a bit and scan part of the next line, then trail their eyes down the left edge — describing the shape of an F. Dominant on text-heavy pages with weak visual hierarchy.</p>
     </div>
 
-    <div class="demo"><div class="art"><div class="art-col">
+    <div class="demo"><div role="img" aria-label="Sweeps across the top lines shorten going down, plus one stroke down the left edge." class="art"><div class="art-col">
         <div class="art-head">
           <div class="art-cap"></div>
           <div class="art-head-lines"><span class="w-96"></span><span class="w-88"></span><span class="w-92"></span></div>
@@ -516,7 +516,7 @@
       <h3>Z Pattern</h3>
       <p class="desc">Eyes travel across the top, diagonally down to the lower-left, then across the bottom — tracing a Z. Common on sparse pages with a few focal elements and a clear call-to-action.</p>
     </div>
-    <div class="demo"><div class="hp2">
+    <div class="demo"><div role="img" aria-label="A path runs across the top, diagonally down to the left, then across the bottom." class="hp2">
         <div class="hp2-nav"><span class="hp2-logo"></span><span class="hp2-logo-line"></span><div class="hp2-nav-links"><span></span><span></span><span></span></div></div>
         <div class="hp2-hero">
           <div class="hp2-hero-text"><div class="hp2-headline"></div><div class="hp2-line"></div><div class="hp2-line short"></div><div class="hp2-cta"></div></div>
@@ -549,7 +549,7 @@
       <h3>Marking Pattern</h3>
       <p class="desc">A reader’s gaze sticks to one vertical band while scrolling — typically the center column. Common on mobile and during continuous-scroll reading where the cursor or thumb leads the eye.</p>
     </div>
-    <div class="demo"><div class="hp2">
+    <div class="demo"><div role="img" aria-label="One vertical line with four stops runs down the middle of the page." class="hp2">
         <div class="hp2-nav"><span class="hp2-logo"></span><span class="hp2-logo-line"></span><div class="hp2-nav-links"><span></span><span></span><span></span></div></div>
         <div class="hp2-hero">
           <div class="hp2-hero-text"><div class="hp2-headline"></div><div class="hp2-line"></div><div class="hp2-line short"></div><div class="hp2-cta"></div></div>
@@ -579,7 +579,7 @@
       <h3>Spotted Pattern</h3>
       <p class="desc">Users skip large sections of content and land on visually distinct spots — buttons, prices, numbers, or boldface — like finding islands of meaning across a sea of text.</p>
     </div>
-    <div class="demo"><div class="pricing">
+    <div class="demo"><div role="img" aria-label="Six separate dots land on a heading, column tops and buttons, skipping everything between." class="pricing">
         <div class="pr-eyebrow"></div>
         <div class="pr-headline"></div>
         <div class="pr-table">
@@ -604,7 +604,7 @@
       <h3>Layer-Cake Pattern</h3>
       <p class="desc">Eyes glide from heading to heading down the page, skipping body text entirely — only diving in when a heading promises something relevant. Hierarchy carries the entire experience.</p>
     </div>
-    <div class="demo"><div class="hp2">
+    <div class="demo"><div role="img" aria-label="Only two horizontal sweeps cross the headings, leaving the body text between them unread." class="hp2">
         <div class="hp2-nav"><span class="hp2-logo"></span><span class="hp2-logo-line"></span><div class="hp2-nav-links"><span></span><span></span><span></span></div></div>
         <div class="hp2-hero">
           <div class="hp2-hero-text"><div class="hp2-headline"></div><div class="hp2-line"></div><div class="hp2-line short"></div><div class="hp2-cta"></div></div>
@@ -638,7 +638,7 @@
       <h3>Bypassing Pattern</h3>
       <p class="desc">When lines share repeated openings — “Step 1:”, “Note:”, or the identical leading word in every row of a table — readers skip the prefix entirely and jump straight to the unique content. It’s the dominant pattern for scanning tables and lists of structured information, where the eye bypasses the redundant text down each column.</p>
     </div>
-    <div class="demo"><div class="by">
+    <div class="demo"><div role="img" aria-label="A zigzag path jumps past the identical start of every row in a list." class="by">
       <svg class="scan-svg" viewBox="0 0 380 210" preserveAspectRatio="none">
         <rect class="by-start" x="16" y="20.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="20.5" width="268" height="9" rx="4.5"/><rect class="by-start" x="16" y="52.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="52.5" width="232" height="9" rx="4.5"/><rect class="by-start" x="16" y="84.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="84.5" width="280" height="9" rx="4.5"/><rect class="by-start" x="16" y="116.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="116.5" width="214" height="9" rx="4.5"/><rect class="by-start" x="16" y="148.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="148.5" width="252" height="9" rx="4.5"/><rect class="by-start" x="16" y="180.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="180.5" width="226" height="9" rx="4.5"/>
         <path class="scan-path" d="M78 25 H170 L78 57 H158 L78 89 H176 L78 121 H150 L78 153 H166 L78 185 H204" style="stroke-dasharray:1017;stroke-dashoffset:1017;animation:dash 2.2s 0.4s ease forwards"/>
@@ -658,7 +658,7 @@
   </div>
 
     <article class="card">
-    <div class="demo"><div class="aix"><div class="ans"><span class="l w-94"></span><span class="l w-86"></span><span class="l w-58"></span></div><span class="ln" style="width:70%;margin-top:6px"></span><span class="ln w-88"></span><span class="ln w-80"></span><span class="ln w-62"></span></div></div>
+    <div class="demo"><div role="img" aria-label="A highlighted summary box sits on top, above faint text likely to be skipped." class="aix"><div class="ans"><span class="l w-94"></span><span class="l w-86"></span><span class="l w-58"></span></div><span class="ln" style="width:70%;margin-top:6px"></span><span class="ln w-88"></span><span class="ln w-80"></span><span class="ln w-62"></span></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>AI Summaries Short-Circuit Scanning</h3>
@@ -671,7 +671,7 @@
 
 
   <article class="card">
-    <div class="demo"><div class="aix"><div class="ans" style="background:var(--surface)"><span class="l" style="width:94%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="l" style="width:52%;background:var(--skel-strong);opacity:0.5"></span><span class="cite"><i></i></span></div><span class="l" style="width:80%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="l" style="width:38%;background:var(--skel-strong);opacity:0.5"></span><span class="cite"><i style="width:14px"></i></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Two small highlighted source tags stand out inside an otherwise grey answer." class="aix"><div class="ans" style="background:var(--surface)"><span class="l" style="width:94%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="l" style="width:52%;background:var(--skel-strong);opacity:0.5"></span><span class="cite"><i></i></span></div><span class="l" style="width:80%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="l" style="width:38%;background:var(--skel-strong);opacity:0.5"></span><span class="cite"><i style="width:14px"></i></span></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>Scanning for Citations</h3>

@@ -52,7 +52,7 @@
   .cw .edge.hot { stroke: var(--il-accent); opacity: 1; stroke-width: 3; }
   .cw .edge.dashed { stroke-dasharray: 4 5; }
   .cw .arrow { stroke: var(--il-accent); stroke-width: 4; stroke-linecap: round; fill: none; }
-</style><script defer src="tokens.js?v=158"></script>
+</style><script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 <nav class="topnav"><div class="brand-row"><button class="hamburger" aria-label="Open menu"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button><a href="index.html" class="brand">UX Guidelines</a></div></nav>
@@ -239,7 +239,7 @@
 <h2 class="visually-hidden examples-head">Examples</h2>
 
 <article class="card"><div class="card-header"><span class="tag">Definition</span><h3>Organizations Ship Their Org Chart</h3><p class="desc">The seams in your product are the seams in your team. The hand-offs in your team are the hand-offs in your code. The model still holds half a century after Conway wrote it because the underlying mechanism — humans coordinate through the channels their org gives them — hasn’t changed.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="Three linked dots each map straight down to their own block." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <circle class="node" cx="100" cy="45" r="16"/><circle class="node" cx="190" cy="45" r="16"/><circle class="node" cx="280" cy="45" r="16"/>
    <line class="edge" x1="116" y1="45" x2="174" y2="45"/><line class="edge" x1="206" y1="45" x2="264" y2="45"/>
    <line class="edge dashed" x1="100" y1="65" x2="100" y2="115"/><line class="edge dashed" x1="190" y1="65" x2="190" y2="115"/><line class="edge dashed" x1="280" y1="65" x2="280" y2="115"/>
@@ -248,7 +248,7 @@
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Mirror</span><h3>The Microservices Mirror</h3><p class="desc">Why is your monolith hard to split? Because the team is one team. Why are the microservices hard to merge? Because the teams are four teams. Conway’s law shows up most clearly in service architecture: the boundaries you carved in the code mirror the ones the org chart drew years ago.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="Four separate dots, with no links between them, each sit above a separate block." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <circle class="node" cx="70" cy="40" r="13"/><circle class="node" cx="150" cy="40" r="13"/><circle class="node" cx="230" cy="40" r="13"/><circle class="node" cx="310" cy="40" r="13"/>
    <line class="edge dashed" x1="70" y1="58" x2="70" y2="118"/><line class="edge dashed" x1="150" y1="58" x2="150" y2="118"/><line class="edge dashed" x1="230" y1="58" x2="230" y2="118"/><line class="edge dashed" x1="310" y1="58" x2="310" y2="118"/>
    <rect class="blk" x="40" y="122" width="60" height="58" rx="8"/><rect class="blk" x="120" y="122" width="60" height="58" rx="8"/><rect class="blk" x="200" y="122" width="60" height="58" rx="8"/><rect class="blk" x="280" y="122" width="60" height="58" rx="8"/></svg></div></div>
@@ -256,7 +256,7 @@
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Tactic</span><h3>The Inverse Conway Maneuver</h3><p class="desc">Want a particular architecture? Build the org that would produce it. Want a clean monolith with a strong shared domain model? One team. Want independent platform services? Independent teams with independent on-call. Designing the team first is cheaper than fighting Conway later.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="A block of three parts points down to three linked dots, shaping the team from the design." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <rect class="blk hot" x="70" y="20" width="240" height="52" rx="8"/>
    <rect class="blk" x="86" y="34" width="60" height="24" rx="5"/><rect class="blk" x="160" y="34" width="60" height="24" rx="5"/><rect class="blk" x="234" y="34" width="60" height="24" rx="5"/>
    <path class="arrow" d="M190 86 L190 116"/><path class="arrow" d="M182 108 L190 118 L198 108"/>
@@ -266,7 +266,7 @@
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Pattern</span><h3>Team Topologies</h3><p class="desc">Skelton and Pais’s 2019 book makes the rule operational. Four team types — stream-aligned, enabling, complicated-subsystem, platform — and three interaction modes. It’s Conway turned into an actual playbook you can run.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="A highlighted wide band sits over two side by side blocks and a wide base." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <rect class="blk hot" x="30" y="30" width="320" height="34" rx="8"/>
    <rect class="blk" x="30" y="76" width="150" height="46" rx="8"/>
    <rect class="blk" x="200" y="76" width="150" height="46" rx="8"/>
@@ -275,7 +275,7 @@
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Daily</span><h3>Conway in Design Reviews</h3><p class="desc">It shows up in design too. A settings page owned by four teams reads like four pages. A checkout co-owned by mobile and web has subtle behavior drift no spec will fix. When a review surfaces those seams, ask who owns the seam. If no one does, that is the bug.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="none">
+<div class="demo"><div role="img" aria-label="Two mismatched panels meet at a dotted highlighted line, exposing the seam between them." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="none">
    <rect class="blk" x="30" y="30" width="150" height="150" rx="8"/>
    <rect class="blk" x="200" y="46" width="150" height="150" rx="8" style="opacity:0.25"/>
    <line class="edge hot dashed" x1="190" y1="20" x2="190" y2="195"/></svg></div></div>
@@ -283,7 +283,7 @@
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Sibling law</span><h3>Communication Overhead</h3><p class="desc">Brooks’s Law follows from Conway: adding people to a late project makes it later because the new edges of the communication graph cost more than the new throughput. Conway tells you the org shape that ships; Brooks tells you the cost of changing it midstream.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="Three fully linked dots have three lines, while six dots form a dense web." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <circle class="node" cx="60" cy="60" r="11"/><circle class="node" cx="130" cy="60" r="11"/><circle class="node" cx="95" cy="130" r="11"/>
    <line class="edge" x1="71" y1="60" x2="119" y2="60"/><line class="edge" x1="65" y1="70" x2="90" y2="120"/><line class="edge" x1="125" y1="70" x2="100" y2="120"/>
    <circle class="node" cx="250" cy="40" r="11"/><circle class="node" cx="320" cy="40" r="11"/><circle class="node" cx="225" cy="105" r="11"/><circle class="node" cx="345" cy="105" r="11"/><circle class="node" cx="250" cy="170" r="11"/><circle class="node" cx="320" cy="170" r="11"/>
@@ -292,7 +292,7 @@
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Two-pizza</span><h3>Small Teams, Tight Loops</h3><p class="desc">Amazon’s two-pizza team rule is Conway turned into a metric: if a team cannot be fed by two pizzas, it is too big to ship cleanly. Small teams own narrow services, communicate fast inside, slowly across — and the product picks up exactly that grain.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="Two tight triangles of dots, joined to each other only by a faint dotted line." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <circle class="node hot" cx="70" cy="80" r="13"/><circle class="node hot" cx="130" cy="60" r="13"/><circle class="node hot" cx="120" cy="130" r="13"/>
    <line class="edge hot" x1="82" y1="75" x2="118" y2="64"/><line class="edge hot" x1="78" y1="90" x2="110" y2="122"/><line class="edge hot" x1="128" y1="73" x2="122" y2="117"/>
    <line class="edge dashed" x1="145" y1="95" x2="235" y2="95"/>
@@ -302,7 +302,7 @@
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Caution</span><h3>Re-Orgs Ship as Re-Designs</h3><p class="desc">Conway runs both directions. If you re-organize the company, expect the product to drift toward the new shape — slowly, sometimes silently, but reliably. A re-org is a design decision in disguise. The org chart is the longest spec in the company.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="An arrow turns one layout of blocks into a new, differently arranged highlighted one." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <rect class="blk" x="30" y="40" width="60" height="40" rx="6"/><rect class="blk" x="30" y="90" width="60" height="80" rx="6"/><rect class="blk" x="100" y="40" width="60" height="130" rx="6"/>
    <path class="arrow" d="M180 105 L212 105"/><path class="arrow" d="M204 97 L214 105 L204 113"/>
    <rect class="blk hot" x="232" y="40" width="118" height="50" rx="6"/><rect class="blk hot" x="232" y="100" width="55" height="70" rx="6"/><rect class="blk hot" x="295" y="100" width="55" height="70" rx="6"/></svg></div></div>
@@ -312,7 +312,7 @@
 <div class="ai-divider"><span class="spark">✦</span><h2>Conway’s Law in the Age of AI</h2><p>AI shifts where the communication happens — and that quietly shifts the org chart, then the product.</p></div>
 
 <article class="card"><div class="card-header"><span class="tag ai-tag">✦ AI Era</span><h3>AI Lowers Coordination Cost</h3><p class="desc">Models can carry cross-team context the humans could not. Code review across services, design review across surfaces, support across teams — all become tractable for smaller orgs. Conway’s law is not repealed, but the cost of a wider team graph drops, and product shapes that used to require many teams become accessible to fewer.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="A highlighted central dot links out to five others, acting as their shared go-between." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <circle class="node hot" cx="190" cy="105" r="18"/>
    <circle class="node" cx="80" cy="45" r="12"/><circle class="node" cx="300" cy="45" r="12"/><circle class="node" cx="60" cy="150" r="12"/><circle class="node" cx="320" cy="150" r="12"/><circle class="node" cx="190" cy="30" r="12"/>
    <line class="edge hot" x1="92" y1="52" x2="174" y2="97"/><line class="edge hot" x1="288" y1="52" x2="206" y2="97"/><line class="edge hot" x1="74" y1="143" x2="173" y2="112"/><line class="edge hot" x1="306" y1="143" x2="207" y2="112"/><line class="edge hot" x1="190" y1="42" x2="190" y2="87"/></svg></div></div>
@@ -320,7 +320,7 @@
   </article>
 
 <article class="card"><div class="card-header"><span class="tag ai-tag">✦ AI Era</span><h3>The Assistant Becomes a Team Member</h3><p class="desc">Conway’s law assumes the nodes are human. Models are nodes now too — they generate code, write specs, run tests. Whatever communication path the assistant sits on becomes part of the org graph, and product seams form around it. A team of three plus a model is not the same team as a team of three.</p></div>
-<div class="demo"><div class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
+<div class="demo"><div role="img" aria-label="A chain of four dots, with one highlighted member linked in among the others." class="cw"><svg viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet">
    <circle class="node" cx="90" cy="105" r="16"/><circle class="node" cx="160" cy="105" r="16"/><circle class="node hot" cx="230" cy="105" r="16"/><circle class="node" cx="300" cy="105" r="16"/>
    <line class="edge" x1="106" y1="105" x2="144" y2="105"/><line class="edge hot" x1="176" y1="105" x2="214" y2="105"/><line class="edge hot" x1="246" y1="105" x2="284" y2="105"/></svg></div></div>
 <div class="meta"><div><div class="label">Read</div><div class="value">Assistant as a node</div></div><div><div class="label">Watch for</div><div class="value">Invisible team member</div></div></div>

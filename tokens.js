@@ -1141,9 +1141,9 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     a.textContent = 'Skip to content';
     document.body.insertBefore(a, document.body.firstChild);
   }
-  // Each drawing is hidden piece by piece, so the copy buttons that sit in its
-  // corner stay available to screen readers.
-  document.querySelectorAll('.demo > *, .chart > *').forEach(el => { if (!el.classList.contains('il-copy')) el.setAttribute('aria-hidden', 'true'); });
+  // The drawing carries its description (role="img", from py/alts); anything else
+  // in the box is hidden, except the copy buttons in its corner.
+  document.querySelectorAll('.demo > *, .chart > *').forEach(el => { if (el.getAttribute('role') !== 'img' && !el.classList.contains('il-copy')) el.setAttribute('aria-hidden', 'true'); });
   document.querySelectorAll('.hamburger svg, .menu-close svg, .settings-btn svg, .footer-social svg, .elsewhere svg, .search-ico, .search-clear svg, .ref-list svg, .arrow svg, .pp-term .li svg').forEach(el => {
     el.setAttribute('aria-hidden', 'true');
     el.setAttribute('focusable', 'false');

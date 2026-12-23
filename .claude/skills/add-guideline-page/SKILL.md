@@ -57,6 +57,7 @@ Each of the ten cards has a small abstract drawing that follows the theme.
 1. **Format.** Inline SVG, `viewBox="0 0 220 120"`, inside `<div class="demo"><div class="gx">`, with `aria-hidden="true"`. No images, and no text longer than a word or two.
 2. **Shapes and colors.** Only the shared classes, so the drawing works in all four themes: `a` accent fill; `g` and `b` grey fills; `ln` and `lg` accent and grey lines; `ax` axes; `ol` outlines; `ga` and `gh` dashed lines; `t` and `ta` short labels. One accent element per drawing.
 3. **Look at them.** Open every new page in the browser in the light and dark themes. Shapes must not touch the edges or overlap.
+4. **Describe them.** Screen readers read one sentence for each drawing. Write `py/alts/<page>.json`, one object per drawing in page order: `{"card": "the card's English title", "en": "…", "fr": "…", "de": "…", "sv": "…", "es": "…", "ja": "…", "zh": "…"}`. Say what is drawn and what it shows, in 8 to 20 words. Say "highlighted" for the accent, because the color changes with the theme. No colons and no "Illustration of". Then run `py/gen_alts.py`. The preflight stops the deploy if a drawing has no description or a card was moved.
 
 ## Wire it into the site
 
@@ -83,7 +84,7 @@ French, German, Swedish, Spanish, Japanese, Chinese. A missing or misaligned tra
 ## Regenerate and check
 
 1. **Bump cache versions.** For each shared file that changed, raise its number on every page with a glob replace: `tokens.css?v=`, `tokens.js?v=`, `i18n.js?v=` (in tokens.js and each page head), and the overlay `.json?v=` (in i18n.js and each page head). An overlay change bumps all three of overlay, i18n.js, and tokens.js.
-2. **Run the generators.** `gen_slugs`, `gen_release_log`, `gen_meta` (titles, descriptions, author, and dates), `gen_pages` (every translated page as finished HTML), `gen_sitemap`, `gen_search`, `gen_llms`, `gen_rss`, `gen_admin`, each as `python3 py/<name>.py`, in that order. Start `gen_og` in the background; it is slow.
+2. **Run the generators.** `gen_slugs`, `gen_release_log`, `gen_meta` (titles, descriptions, author, and dates), `gen_alts` (illustration descriptions), `gen_pages` (every translated page as finished HTML), `gen_sitemap`, `gen_search`, `gen_llms`, `gen_rss`, `gen_admin`, each as `python3 py/<name>.py`, in that order. Start `gen_og` in the background; it is slow.
 3. **Preflight.** `python3 py/check.py` must print "Preflight clean". Fix the cause of any failure; there is no skip flag.
 4. **Every language.** `python3 py/check_live.py --base http://localhost:4178` must report every page found in every language.
 5. **Read the pages.** Open each new page in the browser, in English and at least one other language, and look at every illustration.

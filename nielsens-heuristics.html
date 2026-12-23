@@ -361,7 +361,7 @@
   .hx .think b:nth-child(3) { animation-delay: 0.4s; }
   @keyframes dot-think { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -568,7 +568,7 @@
       <p class="desc">The system should always keep users informed about what is going on, through appropriate feedback within reasonable time.</p>
     </div>
 
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="A partly filled progress bar with labels and a status dot shows how far things are." class="hx">
       <span class="b dark" style="height:8px;width:38%"></span>
       <div class="track"><div class="fill"></div></div>
       <div class="row"><span class="b faint" style="height:6px;width:26%"></span><span class="flex-1"></span><span class="b" style="height:6px;width:12%"></span></div>
@@ -591,7 +591,7 @@
       <p class="desc">Speak the user’s language. Use words, phrases, and concepts familiar to them, not system-oriented terms. Follow real-world conventions.</p>
     </div>
 
-    <div class="demo"><div class="hx" style="flex-direction:row;gap:14px;align-items:center">
+    <div class="demo"><div role="img" aria-label="Three cards in a row, each with a different simple shape like a familiar object." class="hx" style="flex-direction:row;gap:14px;align-items:center">
       <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="b dark" style="width:34px;height:26px;border-radius:4px 10px 4px 4px"></span><span class="b faint" style="height:5px;width:60%"></span></div>
       <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="b dark" style="width:30px;height:26px;border-radius:6px"></span><span class="b faint" style="height:5px;width:55%"></span></div>
       <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="circ b dark" style="width:26px;height:26px"></span><span class="b faint" style="height:5px;width:50%"></span></div>
@@ -613,7 +613,7 @@
       <p class="desc">Users often choose system functions by mistake and need a clearly marked “emergency exit” to leave the unwanted state — support undo and redo.</p>
     </div>
 
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="A closable panel sits above a dark message bar offering a highlighted button to undo." class="hx">
       <div class="panel" style="width:80%;align-self:center">
         <div class="row"><span class="b dark" style="height:8px;width:40%"></span><span class="flex-1"></span><span class="b" style="width:10px;height:10px"></span></div>
         <span class="b faint" style="height:6px;width:90%"></span><span class="b faint" style="height:6px;width:70%"></span>
@@ -637,7 +637,7 @@
       <p class="desc">Users should not have to wonder whether different words, situations, or actions mean the same thing. Follow platform and industry conventions.</p>
     </div>
 
-    <div class="demo"><div class="hx" style="flex-direction:row;gap:14px">
+    <div class="demo"><div role="img" aria-label="Two side-by-side cards share the same layout, with their buttons in identical places." class="hx" style="flex-direction:row;gap:14px">
       <div class="panel flex-1"><span class="b" style="height:7px;width:60%"></span><span class="b faint" style="height:6px;width:85%"></span><div class="btnrow" style="margin-top:auto"><span class="btn hot"></span><span class="btn"></span></div></div>
       <div class="panel flex-1"><span class="b" style="height:7px;width:50%"></span><span class="b faint" style="height:6px;width:80%"></span><div class="btnrow" style="margin-top:auto"><span class="btn hot"></span><span class="btn"></span></div></div>
     </div></div>
@@ -658,7 +658,7 @@
       <p class="desc">Better than good error messages is a careful design that prevents the problem from occurring in the first place — guard rails over guides.</p>
     </div>
 
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="A form field with a notice below it, placed before the buttons that confirm the action." class="hx">
       <span class="b faint" style="height:6px;width:24%"></span>
       <span class="field w-100"></span>
       <div class="panel" style="flex-direction:row;align-items:center;gap:10px">
@@ -684,7 +684,7 @@
       <p class="desc">Minimize memory load by making objects, actions, and options visible. Users should not have to remember information from one part of the interface to another.</p>
     </div>
 
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="An open dropdown lists four options, with the second one highlighted." class="hx">
       <span class="field" style="width:100%;border-radius:6px 6px 0 0;border-bottom:0"></span>
       <div class="list-open" style="margin-top:-10px;border-radius:0 0 6px 6px">
         <div class="opt"><i></i></div>
@@ -711,7 +711,7 @@
       <p class="desc">Accelerators — unseen by novices — may speed up interaction for experts so the system serves both. Let users tailor frequent actions.</p>
     </div>
 
-    <div class="demo"><div class="hx gap-12">
+    <div class="demo"><div role="img" aria-label="Four rows of items, each with faint shortcut buttons tucked at the right edge." class="hx gap-12">
       <div class="row"><span class="b" style="height:7px;width:38%"></span><span class="flex-1"></span><span class="kbd"></span><span class="kbd"></span></div>
       <div class="row"><span class="b" style="height:7px;width:30%"></span><span class="flex-1"></span><span class="kbd"></span><span class="kbd"></span></div>
       <div class="row"><span class="b" style="height:7px;width:44%"></span><span class="flex-1"></span><span class="kbd"></span><span class="kbd"></span><span class="kbd"></span></div>
@@ -734,7 +734,7 @@
       <p class="desc">Interfaces should not contain information that is irrelevant or rarely needed. Every extra unit of information competes with the relevant units and diminishes their visibility.</p>
     </div>
 
-    <div class="demo"><div class="hx" style="align-items:center;gap:14px">
+    <div class="demo"><div role="img" aria-label="Only a headline, one line of text and a highlighted button, surrounded by empty space." class="hx" style="align-items:center;gap:14px">
       <span class="b dark" style="height:12px;width:46%"></span>
       <span class="b faint" style="height:6px;width:60%"></span>
       <span class="hot" style="height:18px;width:64px;border-radius:9px;margin-top:6px"></span>
@@ -756,7 +756,7 @@
       <p class="desc">Error messages should be expressed in plain language, precisely indicate the problem, and constructively suggest a solution. Tell the user what’s wrong and how to fix it.</p>
     </div>
 
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="An outlined problem field sits above a message with a highlighted button to fix it." class="hx">
       <span class="b faint" style="height:6px;width:22%"></span>
       <span class="field err w-100"></span>
       <div class="panel" style="flex-direction:row;align-items:center;gap:10px;border-color:var(--skel-strong)">
@@ -782,7 +782,7 @@
       <p class="desc">Even though it’s better if the system can be used without documentation, it may be necessary to provide help. Any such information should be easy to search and focused on the user’s task.</p>
     </div>
 
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="A search box with a highlighted button sits above four lines of help text." class="hx">
       <div class="chat-input"><span class="box"></span><span class="send"></span></div>
       <div class="row"><span class="b" style="height:6px;width:64%"></span></div>
       <div class="row"><span class="b" style="height:6px;width:52%"></span></div>
@@ -804,7 +804,7 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="A reply bubble with typing dots and faint lines shows the answer still being produced." class="hx">
       <div class="panel w-80">
         <div class="think"><b></b><b></b><b></b></div>
         <span class="b faint" style="height:5px;width:80%"></span>
@@ -824,7 +824,7 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div class="hx">
+    <div class="demo"><div role="img" aria-label="Below a few lines of answer sit two buttons, an outlined one and a highlighted one." class="hx">
       <span class="b" style="height:6px;width:92%"></span>
       <span class="b" style="height:6px;width:85%"></span>
       <span class="b faint" style="height:6px;width:52%"></span>

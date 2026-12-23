@@ -60,7 +60,7 @@
   .gx .t { fill: var(--skel-strong); opacity: 0.7; font: 600 9px/1 var(--font-sans, system-ui, sans-serif); }
   .gx .ta { fill: var(--il-accent); font: 700 10px/1 var(--font-sans, system-ui, sans-serif); }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -263,7 +263,7 @@
       <h3>Reserve the Space</h3>
       <p class="desc">An image without dimensions loads at zero height, then pushes everything down when it arrives. Width and height attributes, or the CSS aspect-ratio property, let the browser hold the space, which keeps Cumulative Layout Shift low.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="40" y="8" width="140" height="104" rx="5" class="ol"/><rect x="52" y="18" width="116" height="50" rx="3" class="ga"/><circle cx="110" cy="43" r="7" class="a"/><rect x="52" y="78" width="116" height="5" rx="2.5" class="b"/><rect x="52" y="88" width="116" height="5" rx="2.5" class="b"/><rect x="52" y="98" width="69.6" height="5" rx="2.5" class="b"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A dashed box holds a picture’s place above lines of text before it arrives." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="40" y="8" width="140" height="104" rx="5" class="ol"/><rect x="52" y="18" width="116" height="50" rx="3" class="ga"/><circle cx="110" cy="43" r="7" class="a"/><rect x="52" y="78" width="116" height="5" rx="2.5" class="b"/><rect x="52" y="88" width="116" height="5" rx="2.5" class="b"/><rect x="52" y="98" width="69.6" height="5" rx="2.5" class="b"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Images, video, and embeds</div></div>
       <div><div class="label">Use when</div><div class="value">The media size is known in advance</div></div>
@@ -278,7 +278,7 @@
       <h3>One Ratio per Grid</h3>
       <p class="desc">Thumbnails in mixed shapes make a grid ragged and hard to scan. Crop every image in a component to the same ratio with object-fit: cover, and set a focal point so faces and products stay in the frame.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="16" width="40" height="40" rx="4" class="b"/><circle cx="40" cy="34" r="4" class="a"/><rect x="66" y="16" width="40" height="40" rx="4" class="b"/><circle cx="86" cy="34" r="4" class="a"/><rect x="112" y="16" width="40" height="40" rx="4" class="b"/><circle cx="132" cy="34" r="4" class="a"/><rect x="158" y="16" width="40" height="40" rx="4" class="b"/><circle cx="178" cy="34" r="4" class="a"/><rect x="20" y="62" width="40" height="40" rx="4" class="b"/><circle cx="40" cy="80" r="4" class="a"/><rect x="66" y="62" width="40" height="40" rx="4" class="b"/><circle cx="86" cy="80" r="4" class="a"/><rect x="112" y="62" width="40" height="40" rx="4" class="b"/><circle cx="132" cy="80" r="4" class="a"/><rect x="158" y="62" width="40" height="40" rx="4" class="b"/><circle cx="178" cy="80" r="4" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Eight tiles of identical shape, each with a centred dot, make a tidy grid." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="16" width="40" height="40" rx="4" class="b"/><circle cx="40" cy="34" r="4" class="a"/><rect x="66" y="16" width="40" height="40" rx="4" class="b"/><circle cx="86" cy="34" r="4" class="a"/><rect x="112" y="16" width="40" height="40" rx="4" class="b"/><circle cx="132" cy="34" r="4" class="a"/><rect x="158" y="16" width="40" height="40" rx="4" class="b"/><circle cx="178" cy="34" r="4" class="a"/><rect x="20" y="62" width="40" height="40" rx="4" class="b"/><circle cx="40" cy="80" r="4" class="a"/><rect x="66" y="62" width="40" height="40" rx="4" class="b"/><circle cx="86" cy="80" r="4" class="a"/><rect x="112" y="62" width="40" height="40" rx="4" class="b"/><circle cx="132" cy="80" r="4" class="a"/><rect x="158" y="62" width="40" height="40" rx="4" class="b"/><circle cx="178" cy="80" r="4" class="a"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Product grids, galleries, and feeds</div></div>
       <div><div class="label">Use when</div><div class="value">Sources come in many shapes</div></div>
@@ -294,7 +294,7 @@
       <h3>Crop, Box, or Stretch</h3>
       <p class="desc">When content and frame disagree there are three options: crop to fill, add bars (letterboxing or pillarboxing), or stretch. Crop when the edges don’t matter, add bars when nothing may be cut, and avoid stretching, which distorts everything.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="12" y="36" width="60" height="40" rx="2" class="b"/><circle cx="42" cy="56" r="16" class="a"/><rect x="80" y="36" width="60" height="40" rx="2" class="g"/><rect x="96" y="36" width="28" height="40" rx="0" class="b"/><circle cx="110" cy="56" r="12" class="a"/><rect x="148" y="36" width="60" height="40" rx="2" class="b"/><path d="M150 56a28 14 0 1 0 56 0a28 14 0 1 0 -56 0" class="a"/><text x="42" y="94" text-anchor="middle" class="t">crop</text><text x="110" y="94" text-anchor="middle" class="t">box</text><text x="178" y="94" text-anchor="middle" class="t">stretch</text></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A circle is shown cropped to fill, boxed between side bars, and stretched into an oval." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="12" y="36" width="60" height="40" rx="2" class="b"/><circle cx="42" cy="56" r="16" class="a"/><rect x="80" y="36" width="60" height="40" rx="2" class="g"/><rect x="96" y="36" width="28" height="40" rx="0" class="b"/><circle cx="110" cy="56" r="12" class="a"/><rect x="148" y="36" width="60" height="40" rx="2" class="b"/><path d="M150 56a28 14 0 1 0 56 0a28 14 0 1 0 -56 0" class="a"/><text x="42" y="94" text-anchor="middle" class="t">crop</text><text x="110" y="94" text-anchor="middle" class="t">box</text><text x="178" y="94" text-anchor="middle" class="t">stretch</text></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Video players and embeds</div></div>
       <div><div class="label">Use when</div><div class="value">Source and frame ratios differ</div></div>
@@ -309,7 +309,7 @@
       <h3>Wide on Desktop, Tall on Phones</h3>
       <p class="desc">Desktop monitors are mostly 16:9 or 16:10, while an upright phone is closer to 9:19.5. A hero composed for one is wrong for the other, so serve a different crop at each breakpoint.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="16" y="24" width="128" height="72" rx="5" class="ol"/><rect x="24" y="32" width="112" height="56" rx="3" class="b"/><rect x="162" y="12" width="44" height="96" rx="8" class="ol"/><rect x="168" y="20" width="32" height="80" rx="4" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A wide desktop screen stands beside a tall phone screen that is highlighted." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="16" y="24" width="128" height="72" rx="5" class="ol"/><rect x="24" y="32" width="112" height="56" rx="3" class="b"/><rect x="162" y="12" width="44" height="96" rx="8" class="ol"/><rect x="168" y="20" width="32" height="80" rx="4" class="a"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Hero images and banners</div></div>
       <div><div class="label">Use when</div><div class="value">The layout spans phones and desktops</div></div>
@@ -324,7 +324,7 @@
       <h3>Vertical Video Is Native</h3>
       <p class="desc">Square video spread with Instagram and Vine, and stories, Shorts, and Reels made 9:16 the standard on phones. Shoot and edit for the frame people actually hold, not the one you are used to.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="84" y="6" width="52" height="108" rx="8" class="ol"/><rect x="90" y="14" width="40" height="92" rx="4" class="a"/><circle cx="110" cy="60" r="8" class="b"/><rect x="20" y="42" width="50" height="36" rx="3" class="gh"/><rect x="150" y="42" width="50" height="36" rx="3" class="gh"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Upright video fills a phone, flanked by two small dashed landscape frames." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="84" y="6" width="52" height="108" rx="8" class="ol"/><rect x="90" y="14" width="40" height="92" rx="4" class="a"/><circle cx="110" cy="60" r="8" class="b"/><rect x="20" y="42" width="50" height="36" rx="3" class="gh"/><rect x="150" y="42" width="50" height="36" rx="3" class="gh"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Social and mobile video</div></div>
       <div><div class="label">Use when</div><div class="value">Viewers watch on phones</div></div>
@@ -340,7 +340,7 @@
       <h3>Know the Camera Ratios</h3>
       <p class="desc">Most cameras shoot 3:2 or 4:3. Cropping those photos into 16:9 heroes or 1:1 thumbnails throws away part of the shot, so plan the crop when choosing the image, not after.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="30" y="14" width="160" height="91.76" rx="3" class="b"/><rect x="30" y="25" width="160" height="72" rx="2" class="ga"/><circle cx="120" cy="58" r="10" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A dashed wider crop lies over a photo, cutting off its top and bottom." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="30" y="14" width="160" height="91.76" rx="3" class="b"/><rect x="30" y="25" width="160" height="72" rx="2" class="ga"/><circle cx="120" cy="58" r="10" class="a"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Choosing and cropping photos</div></div>
       <div><div class="label">Use when</div><div class="value">Photos must fill fixed slots</div></div>
@@ -355,7 +355,7 @@
       <h3>Diagonal Isn’t Size</h3>
       <p class="desc">Screens are sold by their diagonal, but at the same diagonal a 16:9 screen has about 11 percent less area than a 4:3 one, and much less height. Height decides how much of a page fits, so compare screens by their dimensions.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="30" width="96" height="54" rx="3" class="b"/><path d="M20 84L116 30" class="lg"/><rect x="130" y="24" width="80" height="60" rx="3" class="b"/><path d="M130 84L210 24" class="lg"/><text x="68" y="100" text-anchor="middle" class="t">16:9</text><text x="170" y="100" text-anchor="middle" class="t">4:3</text></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Two screens with drawn diagonals, one 16 by 9 and one taller 4 by 3." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="30" width="96" height="54" rx="3" class="b"/><path d="M20 84L116 30" class="lg"/><rect x="130" y="24" width="80" height="60" rx="3" class="b"/><path d="M130 84L210 24" class="lg"/><text x="68" y="100" text-anchor="middle" class="t">16:9</text><text x="170" y="100" text-anchor="middle" class="t">4:3</text></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Choosing target screens and devices</div></div>
       <div><div class="label">Use when</div><div class="value">Comparing displays by diagonal</div></div>
@@ -370,7 +370,7 @@
       <h3>Ratios Carry a Mood</h3>
       <p class="desc">1:1 feels stable, 4:3 practical, 16:9 cinematic, and 2.39:1 epic. The 16:10 of many laptops is 1.6:1, close to the golden ratio’s 1.618. Choose a frame for the feeling as well as the fit.</p>
     </div>
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="10" y="44" width="32" height="32" rx="3" class="b"/><rect x="50" y="44" width="42.7" height="32" rx="3" class="b"/><rect x="100" y="44" width="56.9" height="32" rx="3" class="b"/><rect x="164" y="44" width="45.9" height="19.2" rx="3" class="a"/><text x="26" y="92" text-anchor="middle" class="t">1:1</text><text x="71" y="92" text-anchor="middle" class="t">4:3</text><text x="128" y="92" text-anchor="middle" class="t">16:9</text><text x="187" y="92" text-anchor="middle" class="t">2.39</text></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Four frames grow ever wider from square to 2.39, with the widest highlighted." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="10" y="44" width="32" height="32" rx="3" class="b"/><rect x="50" y="44" width="42.7" height="32" rx="3" class="b"/><rect x="100" y="44" width="56.9" height="32" rx="3" class="b"/><rect x="164" y="44" width="45.9" height="19.2" rx="3" class="a"/><text x="26" y="92" text-anchor="middle" class="t">1:1</text><text x="71" y="92" text-anchor="middle" class="t">4:3</text><text x="128" y="92" text-anchor="middle" class="t">16:9</text><text x="187" y="92" text-anchor="middle" class="t">2.39</text></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Art direction and hero imagery</div></div>
       <div><div class="label">Use when</div><div class="value">Setting the tone of a page</div></div>
@@ -386,7 +386,7 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="60" y="10" width="100" height="100" rx="4" class="b"/><circle cx="110" cy="46" r="14" class="a"/><rect x="60" y="28" width="100" height="56" rx="2" class="ga"/><rect x="70" y="74" width="80" height="30" rx="4" class="g"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A dashed wide crop over a tall composition slices through the block near its bottom." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="60" y="10" width="100" height="100" rx="4" class="b"/><circle cx="110" cy="46" r="14" class="a"/><rect x="60" y="28" width="100" height="56" rx="2" class="ga"/><rect x="70" y="74" width="80" height="30" rx="4" class="g"/></svg></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <span class="num">09 / 10</span>
@@ -400,7 +400,7 @@
     </div>
   </article>
   <article class="card">
-    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="60" cy="56" r="15" class="g"/><rect x="42" y="76" width="36" height="30" rx="10" class="g"/><circle cx="110" cy="56" r="15" class="b"/><rect x="92" y="76" width="36" height="30" rx="10" class="b"/><circle cx="160" cy="56" r="15" class="g"/><rect x="142" y="76" width="36" height="30" rx="10" class="g"/><rect x="84" y="30" width="52" height="58" rx="3" class="ga"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A dashed crop frames only the faded middle figure of three, leaving the others out." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="60" cy="56" r="15" class="g"/><rect x="42" y="76" width="36" height="30" rx="10" class="g"/><circle cx="110" cy="56" r="15" class="b"/><rect x="92" y="76" width="36" height="30" rx="10" class="b"/><circle cx="160" cy="56" r="15" class="g"/><rect x="142" y="76" width="36" height="30" rx="10" class="g"/><rect x="84" y="30" width="52" height="58" rx="3" class="ga"/></svg></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <span class="num">10 / 10</span>

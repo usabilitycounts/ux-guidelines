@@ -62,7 +62,7 @@
   .uv-bubble.me { align-self: flex-end; background: var(--il-accent); opacity: 0.85; width: 44%; }
   .uv-bubble.off { border-radius: 13px 13px 13px 3px; opacity: 0.18; width: 62%; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -267,7 +267,7 @@
       <h3>The Shape of the Valley</h3>
       <p class="desc">Affinity climbs as a figure gains human likeness — a toy robot beats an industrial arm. Then, just short of convincing, the curve plunges: the figure stops reading as a charming machine and starts reading as a wrong human.</p>
     </div>
-    <div class="demo"><div class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
+    <div class="demo"><div role="img" aria-label="A rising curve plunges into a sharp dip, marked with a dot, then climbs higher." class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
       <path class="il-stroke" d="M16 168 C70 156 112 108 150 78 C168 64 184 56 196 68 C210 84 218 148 230 164 C242 178 254 132 270 96 C292 48 332 26 364 20" style="stroke-dasharray:520;stroke-dashoffset:520;animation:dash 2s 0.4s ease forwards"/>
       <circle class="uv-dot" cx="231" cy="164" r="7"/>
     </svg></div></div>
@@ -284,7 +284,7 @@
       <h3>Movement Deepens the Valley</h3>
       <p class="desc">Mori’s second observation: motion amplifies everything. A still figure that is slightly off is unsettling; the same figure moving — with dead eyes or mistimed gestures — is far worse. Animation raises the peaks and digs the valley deeper.</p>
     </div>
-    <div class="demo"><div class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
+    <div class="demo"><div role="img" aria-label="Two valley curves, the highlighted one rising higher and dipping far deeper than the grey." class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
       <path class="uv-ghost" d="M16 156 C70 146 116 112 156 90 C174 80 188 76 200 86 C212 96 220 128 232 138 C244 148 258 118 276 94 C300 62 336 44 364 38"/>
       <path class="il-stroke" d="M16 168 C70 154 112 100 150 68 C168 54 184 46 196 60 C210 78 218 162 230 176 C242 188 254 134 270 94 C292 44 332 22 364 16" style="stroke-dasharray:560;stroke-dashoffset:560;animation:dash 2s 0.5s ease forwards"/>
     </svg></div></div>
@@ -301,7 +301,7 @@
       <h3>Stylize or Perfect</h3>
       <p class="desc">The valley has two safe shores. Deliberate stylization — Pixar faces, cartoon mascots, obvious robots — sits happily on the near side. Flawless realism sits on the far side. The expensive mistake is stopping in between.</p>
     </div>
-    <div class="demo"><div class="uv-row3"><span class="uv-face"></span><span class="uv-face off"></span><span class="uv-face strong"></span></div></div>
+    <div class="demo"><div role="img" aria-label="Three figures in a row, a plain circle, a pale irregular blob and a darker circle." class="uv-row3"><span class="uv-face"></span><span class="uv-face off"></span><span class="uv-face strong"></span></div></div>
     <div class="meta">
       <div><div class="label">Near shore</div><div class="value">Honest stylization</div></div>
       <div><div class="label">Far shore</div><div class="value">Flawless realism</div></div>
@@ -315,7 +315,7 @@
       <h3>Faces, Avatars, and CGI</h3>
       <p class="desc">Audiences flinched at the near-human faces of early CGI films while cheerfully loving stylized ones. Product avatars follow the same rule: a friendly illustrated character outperforms a photoreal face that blinks a little wrong.</p>
     </div>
-    <div class="demo"><div class="uv-row3">
+    <div class="demo"><div role="img" aria-label="Three labelled avatars, the middle one pale and oddly shaped between two round ones." class="uv-row3">
       <div class="uv-person"><span class="uv-face" style="width:44px;height:44px"></span><i></i></div>
       <div class="uv-person"><span class="uv-face off" style="width:44px;height:44px"></span><i></i></div>
       <div class="uv-person"><span class="uv-face strong" style="width:44px;height:44px"></span><i></i></div>
@@ -333,7 +333,7 @@
       <h3>Why It Happens</h3>
       <p class="desc">The leading explanations agree on the mechanism: a near-human figure makes the brain predict a human, and every subtle miss — skin, gaze, rhythm — is a prediction error. The figure is judged as a defective person, not an impressive machine.</p>
     </div>
-    <div class="demo"><div class="il split"><div class="col"><div class="row"><i class="w-34"></i></div><div class="row"><i class="w-28"></i></div><div class="row"><i class="w-31"></i></div></div><div class="col"><div class="row"><i style="width:34%;margin-left:12%"></i></div><div class="row"><i class="w-28"></i></div><div class="row"><i style="width:31%;margin-left:8%"></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A list of six rows in two groups, with a couple of lines knocked out of alignment." class="il split"><div class="col"><div class="row"><i class="w-34"></i></div><div class="row"><i class="w-28"></i></div><div class="row"><i class="w-31"></i></div></div><div class="col"><div class="row"><i style="width:34%;margin-left:12%"></i></div><div class="row"><i class="w-28"></i></div><div class="row"><i style="width:31%;margin-left:8%"></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Expectation</div><div class="value">A human</div></div>
       <div><div class="label">Perception</div><div class="value">Almost a human</div></div>
@@ -347,7 +347,7 @@
       <h3>Designing Around the Valley</h3>
       <p class="desc">Pick a shore before you build. Set expectations early — a machine that announces itself as a machine is judged as one. And when realism is the goal, budget for the last five percent, because that is where the valley lives.</p>
     </div>
-    <div class="demo"><div class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
+    <div class="demo"><div role="img" aria-label="A grey valley curve with highlighted dots on both sides of the dip, never inside it." class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
       <path class="uv-ghost" d="M16 168 C70 156 112 108 150 78 C168 64 184 56 196 68 C210 84 218 148 230 164 C242 178 254 132 270 96 C292 48 332 26 364 20"/>
       <circle class="uv-dot" cx="150" cy="78" r="7"/>
       <circle class="uv-dot" cx="352" cy="23" r="7"/>
@@ -372,7 +372,7 @@
       <h3>The Voice Valley</h3>
       <p class="desc">Synthetic voices with human fillers — breaths, “um,” warm hesitation — triggered the same recoil as near-human faces: people felt tricked, not charmed. A capable voice that is honestly synthetic sits safely on the near shore.</p>
     </div>
-    <div class="demo"><div class="uv-wave">
+    <div class="demo"><div role="img" aria-label="A sound waveform with a faded, faltering gap between two lively highlighted bursts." class="uv-wave">
       <span class="hpx-22"></span><span class="hpx-44"></span><span class="hpx-30"></span><span class="hpx-56"></span><span class="hpx-38"></span><span class="hpx-50"></span>
       <span class="off hpx-14"></span><span class="off hpx-10"></span><span class="off hpx-16"></span><span class="off hpx-9"></span>
       <span class="hpx-46"></span><span class="hpx-28"></span><span class="hpx-52"></span><span class="hpx-34"></span><span class="hpx-20"></span>
@@ -389,7 +389,7 @@
       <h3>The Text Valley</h3>
       <p class="desc">AI prose falls into the valley too: generic warmth, hedged symmetry, empathy with nobody behind it. Readers sense the almost-human rhythm before they can name it. Honest, plainly machine-assisted writing reads better than an imitation of a person.</p>
     </div>
-    <div class="demo"><div class="uv-chat">
+    <div class="demo"><div role="img" aria-label="A chat of three message bubbles, with the middle reply on the right highlighted." class="uv-chat">
       <span class="uv-bubble"></span>
       <span class="uv-bubble me"></span>
       <span class="uv-bubble off"></span>

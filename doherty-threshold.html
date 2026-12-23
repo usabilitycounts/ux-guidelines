@@ -48,7 +48,7 @@
 <style>
 
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -254,7 +254,7 @@
       <h3>The 400 Millisecond Line</h3>
       <p class="desc">Doherty and Thadani measured transactions per hour as response time fell. The curve isn’t linear — under 400ms, users stop batching their thinking around the machine’s pauses and productivity jumps.</p>
     </div>
-    <div class="demo"><div class="il"><div class="plot"><svg viewBox="0 0 200 120" preserveAspectRatio="none"><line x1="76" y1="8" x2="76" y2="112" stroke="var(--il-accent)" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linecap="round"/><path d="M12,20 C 40,26 60,38 76,58 C 110,92 160,102 188,106" fill="none" stroke="#9a9a9a" stroke-width="3" opacity="0.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></div></div></div>
+    <div class="demo"><div role="img" aria-label="A falling curve is crossed by a highlighted vertical line marking the threshold." class="il"><div class="plot"><svg viewBox="0 0 200 120" preserveAspectRatio="none"><line x1="76" y1="8" x2="76" y2="112" stroke="var(--il-accent)" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linecap="round"/><path d="M12,20 C 40,26 60,38 76,58 C 110,92 160,102 188,106" fill="none" stroke="#9a9a9a" stroke-width="3" opacity="0.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></div></div></div>
     <div class="meta">
       <div><div class="label">Threshold</div><div class="value">About 400 ms</div></div>
       <div><div class="label">Below it</div><div class="value">Flow and momentum</div></div>
@@ -269,7 +269,7 @@
       <h3>The Response Time Limits</h3>
       <p class="desc"><a href="people.html#p-jakob-nielsen">Jakob Nielsen</a>’s three limits sit alongside Doherty’s threshold: 0.1 seconds feels instant, 1 second keeps the flow of thought, and 10 seconds is the outer edge of attention — past it, users switch tasks.</p>
     </div>
-    <div class="demo"><div class="il gap-10"><div class="row hot w-14"><i class="w-60"></i></div><div class="row w-44"><i class="w-40"></i></div><div class="row ghost w-92"></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three bars grow from very short to very long, with the shortest highlighted." class="il gap-10"><div class="row hot w-14"><i class="w-60"></i></div><div class="row w-44"><i class="w-40"></i></div><div class="row ghost w-92"></div></div></div>
     <div class="meta">
       <div><div class="label">0.1 s</div><div class="value">Feels instant</div></div>
       <div><div class="label">1 s</div><div class="value">Flow survives</div></div>
@@ -283,7 +283,7 @@
       <h3>Feedback Beats Raw Speed</h3>
       <p class="desc">When the system can’t answer in 400ms, it can still acknowledge in 400ms. Skeleton screens, pressed states, and instant local echo make a slow operation feel responsive — perceived speed is a design material.</p>
     </div>
-    <div class="demo"><div class="il gap-8"><div class="row hot"><i class="w-38"></i><span class="chk"></span></div><span class="ln faint w-92"></span><span class="ln faint w-84"></span><span class="ln faint w-88"></span></div></div>
+    <div class="demo"><div role="img" aria-label="A highlighted row with a status dot responds at once, above faded content lines." class="il gap-8"><div class="row hot"><i class="w-38"></i><span class="chk"></span></div><span class="ln faint w-92"></span><span class="ln faint w-84"></span><span class="ln faint w-88"></span></div></div>
     <div class="meta">
       <div><div class="label">Rule</div><div class="value">Acknowledge instantly</div></div>
       <div><div class="label">Tools</div><div class="value">Skeletons · pressed states</div></div>
@@ -298,7 +298,7 @@
       <h3>Optimistic UI</h3>
       <p class="desc">Commit the change on screen before the network confirms it. The message appears in the thread, the toggle flips, the item files itself — and the system reconciles behind the scenes. The user never waits for a round trip.</p>
     </div>
-    <div class="demo"><div class="il gap-8"><div class="row"><i class="w-30"></i></div><div class="row hot"><i class="w-36"></i><span class="chk"></span></div><div class="row"><i class="w-26"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="In a list of three rows, the middle one is already highlighted and marked." class="il gap-8"><div class="row"><i class="w-30"></i></div><div class="row hot"><i class="w-36"></i><span class="chk"></span></div><div class="row"><i class="w-26"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Sends · toggles · saves</div></div>
       <div><div class="label">Needs</div><div class="value">Graceful rollback</div></div>
@@ -312,7 +312,7 @@
       <h3>Latency Compounds</h3>
       <p class="desc">No single delay kills a workflow — the accumulation does. A 700ms search, a 900ms filter, a 1.2s save: across a working day the pauses add up to broken concentration and batched, error-prone work.</p>
     </div>
-    <div class="demo"><div class="il" style="gap:10px;padding:18px 30px"><div style="display:flex;gap:4px"><span style="height:14px;flex:1;border-radius:7px 0 0 7px;background:var(--skel);opacity:0.45;display:block"></span><span style="height:14px;flex:1.4;background:var(--skel);opacity:0.35;display:block"></span><span style="height:14px;flex:1.8;background:var(--skel);opacity:0.25;display:block"></span><span style="height:14px;flex:2.4;border-radius:0 7px 7px 0;background:var(--skel);opacity:0.15;display:block"></span></div><div style="display:flex;gap:4px"><span style="height:14px;width:22%;border-radius:7px;background:var(--il-accent);display:block"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Four delays chained into one long bar, far longer than the single highlighted one below." class="il" style="gap:10px;padding:18px 30px"><div style="display:flex;gap:4px"><span style="height:14px;flex:1;border-radius:7px 0 0 7px;background:var(--skel);opacity:0.45;display:block"></span><span style="height:14px;flex:1.4;background:var(--skel);opacity:0.35;display:block"></span><span style="height:14px;flex:1.8;background:var(--skel);opacity:0.25;display:block"></span><span style="height:14px;flex:2.4;border-radius:0 7px 7px 0;background:var(--skel);opacity:0.15;display:block"></span></div><div style="display:flex;gap:4px"><span style="height:14px;width:22%;border-radius:7px;background:var(--il-accent);display:block"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Symptom</div><div class="value">Users batch their work</div></div>
       <div><div class="label">Fix</div><div class="value">Budget every interaction</div></div>
@@ -326,7 +326,7 @@
       <h3>Set a Performance Budget</h3>
       <p class="desc">Treat 400ms the way you treat a visual spec. Give every interaction a budget, measure the slowest real-world path — not the demo machine — and spend engineering time where users actually wait.</p>
     </div>
-    <div class="demo"><div class="il gap-9"><div class="meter"><i class="w-34"></i></div><div class="meter"><i class="w-58"></i></div><div class="meter" style="box-shadow:inset 0 0 0 2px rgba(56,189,248,0.4)"><i style="width:96%;background:var(--skel-strong);opacity:0.5"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three gauges fill to different lengths, the last grey and close to its limit." class="il gap-9"><div class="meter"><i class="w-34"></i></div><div class="meter"><i class="w-58"></i></div><div class="meter" style="box-shadow:inset 0 0 0 2px rgba(56,189,248,0.4)"><i style="width:96%;background:var(--skel-strong);opacity:0.5"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Measure</div><div class="value">Real devices, real networks</div></div>
       <div><div class="label">Budget</div><div class="value">Per interaction</div></div>
@@ -347,7 +347,7 @@
       <h3>Streaming Beats the Spinner</h3>
       <p class="desc">A model that takes eight seconds violates every limit on this page — unless it streams. Tokens appearing at reading speed keep the user inside the 400ms conversation even while the full answer is seconds away.</p>
     </div>
-    <div class="demo"><div class="il gap-10"><div class="bub w-80"><span class="l" style="width:94%;background:var(--il-accent);opacity:1"></span><span class="l" style="width:86%;background:var(--il-accent);opacity:0.65"></span><span class="l" style="width:48%;background:var(--il-accent);opacity:0.4"></span></div><div class="think"><b></b><b></b><b></b></div></div></div>
+    <div class="demo"><div role="img" aria-label="Answer lines appear one after another, fading toward the newest, with three dots below." class="il gap-10"><div class="bub w-80"><span class="l" style="width:94%;background:var(--il-accent);opacity:1"></span><span class="l" style="width:86%;background:var(--il-accent);opacity:0.65"></span><span class="l" style="width:48%;background:var(--il-accent);opacity:0.4"></span></div><div class="think"><b></b><b></b><b></b></div></div></div>
     <div class="meta">
       <div><div class="label">Pattern</div><div class="value">Stream, don’t spin</div></div>
       <div><div class="label">Effect</div><div class="value">Wait feels like reading</div></div>
@@ -360,7 +360,7 @@
       <h3>Acknowledge, Then Think</h3>
       <p class="desc">The prompt should land instantly — echoed in the thread within 100ms — while the model works. The threshold governs the acknowledgment, not the answer. Dead air after a send is the one unforgivable AI latency.</p>
     </div>
-    <div class="demo"><div class="il gap-10"><div class="bub me w-64"><span class="l w-82"></span></div><div class="think"><b></b><b></b><b></b></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A sent message appears at once on the right, with typing dots above the input box." class="il gap-10"><div class="bub me w-64"><span class="l w-82"></span></div><div class="think"><b></b><b></b><b></b></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Instant</div><div class="value">Echo the prompt</div></div>
       <div><div class="label">Honest</div><div class="value">Show thinking state</div></div>

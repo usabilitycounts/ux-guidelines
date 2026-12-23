@@ -27,6 +27,7 @@ from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content_dates as dates
+import gen_alts
 from extract import VOID, Node, matches
 from gen_meta import get_ld, public_pages, set_ld, set_meta, short_description, with_suffix
 from slugs import build as build_slugs
@@ -203,6 +204,8 @@ def render(page, lang, source):
         p.replace([sel], lambda i, n, inner: arr[i] or None)
     p.flush()
     s = p.text
+    for a in gen_alts.load(page):       # illustration descriptions
+        s = s.replace(gen_alts.attrs(a['en']), gen_alts.attrs(a[lang]), 1)
 
     # 3. links and assets work from the language folder
     parts = re.split(r'(<script\b.*?</script>|<style\b.*?</style>)', s, flags=re.S)

@@ -45,6 +45,13 @@ NOTES = {
           "キーボードショートカットを設定でオフにできるようになった。",
           "可以在设置中关闭键盘快捷键。",
           "Kortkommandon kan stängas av i inställningarna."),
+        N("Every illustration now has a short description for screen readers, in all seven languages.",
+          "Chaque illustration a désormais une courte description pour les lecteurs d’écran, dans les sept langues.",
+          "Jede Illustration hat jetzt eine kurze Beschreibung für Screenreader, in allen sieben Sprachen.",
+          "Cada ilustración tiene ahora una breve descripción para lectores de pantalla, en los siete idiomas.",
+          "すべてのイラストに、スクリーンリーダー向けの短い説明が7言語で付いた。",
+          "每幅插图现在都有供屏幕阅读器使用的简短说明，七种语言均已提供。",
+          "Varje illustration har nu en kort beskrivning för skärmläsare, på alla sju språken."),
     ],
     '2026-12-22': [
         N("Translated pages arrive already in their own language, so they open without a loading placeholder and search engines can read them.",

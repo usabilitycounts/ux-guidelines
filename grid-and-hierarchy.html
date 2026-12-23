@@ -226,7 +226,7 @@
   .vh-weight2 .subhead { height: 8px; width: 30%; border-radius: 4px; background: var(--skel-strong); opacity: 0.85; margin: 8px 0 2px; }
   .vh-weight2 .cap { height: 5px; width: 22%; border-radius: 3px; background: var(--skel); opacity: 0.25; margin-top: 2px; }
 </style>
-<script defer src="tokens.js?v=158"></script>
+<script defer src="tokens.js?v=159"></script>
 </head>
 <body>
 
@@ -417,7 +417,7 @@
       <p class="desc">The workhorse of web layout. Twelve divides evenly into 2, 3, 4, and 6 — letting a single grid host nearly any composition without breaking rhythm.</p>
     </div>
 
-    <div class="demo"><div class="colgrid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+    <div class="demo"><div role="img" aria-label="Twelve narrow columns of equal width stand side by side across the page." class="colgrid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
 
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Editorial and product layouts</div></div>
@@ -436,7 +436,7 @@
       <p class="desc">Equal cells in both axes form a chessboard of modules. Content sits in one cell or spans many — perfect for card-based UIs, dashboards, and image-heavy layouts.</p>
     </div>
 
-    <div class="demo"><div class="glay"><div class="g-modular"><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Twelve equal blocks form a grid of four columns and three rows." class="glay"><div class="g-modular"><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span></div></div></div>
 
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Dashboards · Galleries</div></div>
@@ -454,7 +454,7 @@
       <p class="desc">Horizontal lines on which every line of text sits — vertical rhythm borrowed from print. When baselines align across columns, the whole page feels calmly composed.</p>
     </div>
 
-    <div class="demo"><div class="baseline"><div class="baseline-rows">
+    <div class="demo"><div role="img" aria-label="Evenly spaced horizontal lines run across blocks of different heights in three columns." class="baseline"><div class="baseline-rows">
         <span class="bl-a" style="grid-column:1"></span>
         <span class="bl-c" style="grid-column:2"></span>
         <span class="bl-a" style="grid-column:3"></span>
@@ -480,7 +480,7 @@
       <p class="desc">A proportion (≈1.618) long favored in design and often, if loosely, claimed for nature. Divide your canvas in this ratio and the parts feel inherently balanced — useful for hero blocks, sidebars, and image crops.</p>
     </div>
 
-    <div class="demo"><div class="glay"><div class="g-golden">
+    <div class="demo"><div role="img" aria-label="A large block sits beside a narrower column split into progressively smaller blocks." class="glay"><div class="g-golden">
       <span class="gb maj"></span>
       <div class="minr"><span class="gb top"></span><div class="bot"><span class="gb l"></span><span class="gb r"></span></div></div>
     </div></div></div>
@@ -502,7 +502,7 @@
       <p class="desc">Divide the canvas into three columns and three rows. Place focal elements at the four intersections — they read as natural anchors for the eye, not as the dead center.</p>
     </div>
 
-    <div class="demo"><div class="glay"><div class="g-thirds3">
+    <div class="demo"><div role="img" aria-label="Nine blocks in three columns and three rows divide the page into thirds." class="glay"><div class="g-thirds3">
       <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span>
     </div></div></div>
 
@@ -530,7 +530,7 @@
       <p class="desc">Size signals importance before anything else. A clear 3-step scale — heading, subhead, body — tells readers what to look at first, second, and last, with no other formatting needed.</p>
     </div>
 
-    <div class="demo"><div class="vh vh-scale">
+    <div class="demo"><div role="img" aria-label="Two thick dark bars sit above a thinner grey one and two columns of fine lines." class="vh vh-scale">
       <span class="b ink head"></span><span class="b ink head2"></span>
       <span class="b strong sub"></span>
       <div class="cols">
@@ -557,7 +557,7 @@
       <p class="desc">Same size, different weight. A bold word inside a paragraph pulls focus instantly — and lets you create hierarchy without resorting to a second font size or color.</p>
     </div>
 
-    <div class="demo"><div class="vh vh-weight2">
+    <div class="demo"><div role="img" aria-label="Darker, heavier segments stand out as headings and key words among pale lines of text." class="vh vh-weight2">
       <span class="title"></span>
       <div class="seg"><i class="w-24"></i><i class="bold w-18"></i><i class="w-34"></i></div>
       <div class="seg"><i class="w-40"></i><i class="w-28"></i></div>
@@ -586,7 +586,7 @@
       <p class="desc">High contrast pulls attention; muted tones recede. Use this sparingly — one accent against many neutrals reads loud and clear. Two competing accents read like noise.</p>
     </div>
 
-    <div class="demo"><div class="vh vh-contrast">
+    <div class="demo"><div role="img" aria-label="In a faded form, one highlighted button stands out beside two pale ones." class="vh vh-contrast">
       <span class="b lab"></span><span class="field"></span>
       <span class="b lab w-30"></span><span class="field"></span>
       <div class="btns"><span class="btn-b"></span><span class="btn-g"></span><span class="btn-g"></span></div>
@@ -608,7 +608,7 @@
       <p class="desc">Negative space isn’t empty — it’s the breathing room that makes content feel premium and helps the eye separate one group from the next. The fastest design upgrade is usually more space.</p>
     </div>
 
-    <div class="demo"><div class="vh vh-space">
+    <div class="demo"><div role="img" aria-label="A crowded panel of text sits beside a roomy one with just a heading, line and button." class="vh vh-space">
       <div class="mini dense">
         <span class="b strong bar w-60"></span>
         <span class="b w-95"></span><span class="b w-90"></span><span class="b w-92"></span>
@@ -641,7 +641,7 @@
       <p class="desc">Every element should align with something else — there’s no element placed arbitrarily. When edges line up, the eye perceives a hidden vertical (or horizontal) line, and the whole layout feels intentional even before content is read.</p>
     </div>
 
-    <div class="demo"><div class="vh vh-align">
+    <div class="demo"><div role="img" aria-label="Labels, fields and a button line up between two vertical guide lines." class="vh vh-align">
       <span class="rule-l"></span><span class="rule-r"></span>
       <div class="grp"><span class="b lab"></span><span class="field"></span></div>
       <div class="grp"><span class="b lab w-28"></span><span class="field"></span></div>
@@ -666,7 +666,7 @@
 
   <div class="grid">
   <article class="card">
-    <div class="demo"><div class="glay"><div class="g-gen">
+    <div class="demo"><div role="img" aria-label="Three panels arrange the same kinds of blocks in different orders, with the middle one highlighted." class="glay"><div class="g-gen">
       <div class="thumb"><i class="bar"></i><i></i><i class="bar"></i></div>
       <div class="thumb hot"><i class="bar"></i><i class="bar"></i><i></i></div>
       <div class="thumb"><i></i><i class="bar"></i><i class="bar"></i></div>
@@ -682,7 +682,7 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div class="glay"><div class="g-gen">
+    <div class="demo"><div role="img" aria-label="Three matching columns each highlight a different part, at the top, middle and bottom." class="glay"><div class="g-gen">
       <div class="thumb"><i class="bar fill-accent"></i><i></i><i class="bar"></i></div>
       <div class="thumb"><i class="bar"></i><i class="fill-accent"></i><i class="bar"></i></div>
       <div class="thumb"><i class="bar"></i><i></i><i class="bar fill-accent"></i></div>
