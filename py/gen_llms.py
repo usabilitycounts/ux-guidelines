@@ -35,7 +35,7 @@ def main():
         out.append('')
     out.append('## Reference')
     out.append('')
-    for p, label in [('glossary', 'Glossary of UX terms'), ('people', 'The researchers behind the laws'), ('by-year', 'Chronological timeline of the laws'), ('release-log', 'New pages and improvements, by date'), ('about', 'About the site')]:
+    for p, label in [('glossary', 'Glossary of UX terms'), ('people', 'The researchers behind the laws'), ('by-year', 'Chronological timeline of the laws'), ('release-log', 'New pages and improvements, by date'), ('about', 'About the site'), ('privacy', 'What the site records, and who receives it')]:
         out.append(f'- [{label}]({BASE}{p}.html)')
     with open(f'{SITE}/llms.txt', 'w') as f:
         f.write('\n'.join(out) + '\n')

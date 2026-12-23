@@ -114,6 +114,16 @@ def get_ld(s):
     return json.loads(m.group(1)) if m else None
 
 
+def footer_date(s, iso):
+    """The day this page's content last changed, at the end of its copyright line."""
+    y, m, d = iso.split('-')
+    stamp = f' · <time datetime="{iso}">Updated {m}/{d}/{y[2:]}</time>'
+    s = re.sub(r' · <time datetime="[^"]*">Updated [^<]*</time>(?=</div>)', '', s)
+    s, n = re.subn(r'(<div class="copyright">[^<]*)(</div>)', lambda k: k.group(1) + stamp + k.group(2), s, count=1)
+    assert n, 'no copyright line to date'
+    return s
+
+
 def main():
     changed = 0
     for page in public_pages():
@@ -147,6 +157,7 @@ def main():
                 'mainEntity': {**AUTHOR, 'jobTitle': 'UX and product design leader'}}]}
         if ld:
             s = set_ld(s, ld)
+        s = footer_date(s, dates.modified(page))
         if s != orig:
             open(path, 'w').write(s)
             changed += 1

@@ -169,6 +169,21 @@ def page_url(lang, page):
     return f'{BASE}{lang}/' + ('' if page == 'index' else f'{slugs()[lang].get(page, page)}.html')
 
 
+UPDATED = {   # the footer's date, as each language writes one
+    'fr': ('Mis à jour le {}', '{2}/{1}/{0}'),
+    'de': ('Aktualisiert am {}', '{2}.{1}.{0}'),
+    'sv': ('Uppdaterad {}', '{0}-{1}-{2}'),
+    'es': ('Actualizado el {}', '{2}/{1}/{0}'),
+    'ja': ('更新日: {}', '{0}/{1}/{2}'),
+    'zh': ('更新于 {}', '{0}/{1}/{2}'),
+}
+
+
+def footer_date(lang, iso):
+    words, order = UPDATED[lang]
+    return f'<time datetime="{iso}">' + words.format(order.format(*iso.split('-'))) + '</time>'
+
+
 def render(page, lang, source):
     t = tables()
     chrome, idx = t['CHROME'][lang], t['IDX'][lang]
@@ -204,6 +219,7 @@ def render(page, lang, source):
         p.replace([sel], lambda i, n, inner: arr[i] or None)
     p.flush()
     s = p.text
+    s = re.sub(r'<time datetime="[^"]*">Updated [^<]*</time>(?=</div>)', lambda m: footer_date(lang, dates.modified(page, lang)), s, count=1)
     for a in gen_alts.load(page):       # illustration descriptions
         s = s.replace(gen_alts.attrs(a['en']), gen_alts.attrs(a[lang]), 1)
 

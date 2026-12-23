@@ -258,6 +258,16 @@ def check_structure():
             fail(f'structure: {page}.html has content outside <main>: "{outside[:50]}"')
 
 
+def check_events():
+    """Every event the code can send is described in py/events.md, which the
+    admin page Amplitude Events is built from."""
+    listed = set(re.findall(r'`([a-z]+_[a-z_]+)`', '\n'.join(l.split('|')[1] for l in open(f'{SITE}/py/events.md') if l.startswith('| `'))))
+    verbs = '|'.join(sorted({n.split('_')[0] for n in listed}))
+    code = open(f'{SITE}/tokens.js').read()
+    for n in sorted(set(re.findall(rf"'((?:{verbs})_[a-z_]+)'", code)) - listed):
+        fail(f'events: tokens.js sends {n}, which py/events.md does not list')
+
+
 def check_illustrations():
     from gen_alts import problems
     from gen_meta import public_pages
@@ -270,7 +280,7 @@ def main():
     for check in (check_div_balance, check_overlay_counts,
                   check_related_bidirectional, check_people_anchors,
                   check_home_count, check_menu_consistency,
-                  check_preload_versions, check_language_coverage, check_metadata, check_structure, check_illustrations):
+                  check_preload_versions, check_language_coverage, check_metadata, check_structure, check_illustrations, check_events):
         check()
     if failures:
         print(f'PREFLIGHT FAILED — {len(failures)} problem(s):')
@@ -281,7 +291,7 @@ def main():
           'bidirectional, anchors resolve, counts agree, menus consistent, '
           'preload versions match, every page built and current in every language, '
           'titles, authors, and dates in place, headings in order, '
-          'every illustration described.')
+          'every illustration described, every event listed.')
 
 
 if __name__ == '__main__':

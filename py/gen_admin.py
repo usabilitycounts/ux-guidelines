@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Generate admin.html from the add-guideline-page skill.
+"""Generate admin.html from the add-guideline-page skill, and
+admin-amplitude-events.html from py/events.md.
 
 The skill (.claude/skills/add-guideline-page/SKILL.md) is the source of truth:
 Claude runs it to add pages, and this script renders the same text as the
@@ -17,6 +18,7 @@ import re
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = f'{SITE}/.claude/skills/add-guideline-page/SKILL.md'
+EVENTS_PAGE = 'admin-amplitude-events.html'
 
 
 def inline(s):
@@ -127,6 +129,104 @@ document.addEventListener('DOMContentLoaded', function () {
 '''
 
 
+def events():
+    """[(section, [(name, when, details)])] from the tables in py/events.md, one
+    entry per event."""
+    out = []
+    for part in open(f'{SITE}/py/events.md', encoding='utf-8').read().split('\n## ')[1:]:
+        title, _, text = part.partition('\n')
+        rows = [[c.strip() for c in l.strip('|').split('|')] for l in text.split('\n') if l.startswith('| `')]
+        items = []
+        for names, when, details in rows:
+            when = re.sub(r' \(Amplitude only: [^)]*\)', '', when)
+            items += [(n, when, details) for n in re.findall(r'`(\w+)`', names)]
+        if items:
+            out.append((title.strip(), items))
+    return out
+
+
+# rows that cover several events get a line of their own for each
+ONE = {
+    'add_bookmark': 'A page is bookmarked', 'remove_bookmark': 'A bookmark is removed',
+    'copy_svg': 'An illustration is copied as SVG', 'copy_png': 'An illustration is copied as PNG',
+    'change_theme': 'A new theme is chosen, on the home page or in Settings',
+    'change_language': 'A new language is chosen, on the home page or in Settings',
+    'change_font': 'A new font is saved in Settings', 'change_shortcuts': 'Keyboard shortcuts are turned on or off in Settings',
+    'save_settings': 'Save is pressed in Settings', 'cancel_settings': 'Cancel is pressed in Settings',
+    'expand_group': 'One group opens, in the menu or on By Year', 'collapse_group': 'One group closes, in the menu or on By Year',
+    'expand_groups': 'Expand all is pressed on By Year', 'collapse_groups': 'Collapse all is pressed on By Year',
+}
+PANELS = {'menu': 'The menu', 'settings': 'Settings', 'help': 'Help', 'bookmarks': 'The bookmarks panel', 'share': 'The share menu', 'list': 'The copy menu on the site map'}
+
+
+def amplitude_page(head, menu):
+    groups = events()
+    total = sum(len(i) for _, i in groups)
+    head = head.replace('https://www.ux-guidelines.com/admin.html', f'https://www.ux-guidelines.com/{EVENTS_PAGE}')
+    head = re.sub(r'<title>[^<]*</title>', '<title>Admin: Amplitude Events — UX Guidelines</title>', head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: every event the site sends to Amplitude.">', head)
+    nav = ''.join(f'      <li><a href="#{slug(t)}">{html.escape(t)}</a></li>\n' for t, _ in groups)
+    body = f'''<header>
+  <h1>Amplitude Events</h1>
+  <p class="tagline">All {total} events the site sends, each named <em>verb_noun</em>.</p>
+  <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
+</header>
+
+<main>
+<div class="rm-layout">
+<nav class="rm-nav" aria-label="On this page">
+  <div class="rm-nav-sticky">
+    <ul>
+{nav}      <li><a href="#read-the-details">Read the details</a></li>
+      <li><a href="#see-admin-pages">See other admin pages</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="rm-content">
+<div class="rm-intro">
+  <p>Every event also carries <code>page</code>, the English name of the page it happened on, and <code>language</code>. An event appears in Amplitude the first time it is sent; nothing has to be created there first.</p>
+</div>
+'''
+    for title, items in groups:
+        body += f'\n<section class="rm-group" id="{slug(title)}">\n  <h2 class="cat-label">{html.escape(title)}</h2>\n  <ul class="ad-list">\n'
+        for n, when, details in items:
+            verb, _, noun = n.partition('_')
+            when = ONE.get(n) or (f"{PANELS[noun]} {'opens' if verb == 'open' else 'closes'}, by any route" if verb in ('open', 'close') and noun in PANELS else when)
+            body += f'    <li><strong><code>{n}</code></strong> {inline(when)}.' + (f' Sends {inline(details)}.' if details else '') + '</li>\n'
+        body += '  </ul>\n</section>\n'
+    body += '''
+<section class="rm-group" id="read-the-details">
+  <h2 class="cat-label">Read the details</h2>
+  <ul class="ad-list">
+    <li><strong><code>content_id</code></strong> What was used: a page, section, setting, or drawing.</li>
+    <li><strong><code>content_type</code></strong> What kind of search result was opened.</li>
+    <li><strong><code>method</code></strong> Where on the site it happened, or how it was done.</li>
+    <li><strong><code>link_url</code></strong> The address of a link that leaves the site.</li>
+    <li><strong><code>search_term</code></strong> The words typed into search, in lowercase. Email addresses and long numbers are removed first.</li>
+    <li><strong><code>results_count</code></strong> How many results a search found. Zero means nothing matched.</li>
+    <li><strong><code>result_position</code></strong> How far down the list the opened result was.</li>
+    <li><strong><code>percent_scrolled</code></strong> How far down the page the reader got.</li>
+  </ul>
+</section>
+
+<section class="rm-group" id="see-admin-pages">
+  <h2 class="cat-label">See other admin pages</h2>
+  <p>Generated from <code>py/events.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
+  <div class="ad-links">
+    <a href="admin.html"><strong>Admin</strong><span>The skill that adds a guideline page, from research to live.</span></a>
+    <a href="roadmap.html"><strong>Roadmap</strong><span>Everything the site does, where it lives, and ideas for what comes next.</span></a>
+    <a href="design-system.html"><strong>Design System</strong><span>Tokens, type, and components, rendered live.</span></a>
+  </div>
+</section>
+</div>
+</div>
+</main>
+'''
+    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Amplitude Events</div>\n</footer>\n\n</body>\n</html>\n'
+    open(f'{SITE}/{EVENTS_PAGE}', 'w', encoding='utf-8').write(head + menu + body + NAV_SCRIPT + footer)
+    print(f'{EVENTS_PAGE}: {total} events')
+
+
 def main():
     meta, title, intro, sections = parse(open(SKILL, encoding='utf-8').read())
     name = meta.get('name', 'add-guideline-page')
@@ -180,6 +280,7 @@ def main():
   <h2 class="cat-label">See other admin pages</h2>
   <p>Generated from <code>.claude/skills/{name}/SKILL.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
   <div class="ad-links">
+    <a href="{EVENTS_PAGE}"><strong>Amplitude Events</strong><span>Every event the site sends to Amplitude, when it is sent, and what comes with it.</span></a>
     <a href="roadmap.html"><strong>Roadmap</strong><span>Everything the site does, where it lives, and ideas for what comes next.</span></a>
     <a href="design-system.html"><strong>Design System</strong><span>Tokens, type, and components, rendered live.</span></a>
   </div>
@@ -194,9 +295,11 @@ def main():
     assert '&' not in text, 'ampersand in admin copy: write "and"'
     open(f'{SITE}/admin.html', 'w', encoding='utf-8').write(out)
     for old in os.listdir(SITE):
-        if old.startswith('admin-') and old.endswith('.html'):
+        if old.startswith('admin-') and old.endswith('.html') and old != EVENTS_PAGE:
             os.remove(f'{SITE}/{old}')
     print(f'admin.html: {len(sections)} sections, {sum(len(s["items"]) for s in sections)} steps from {os.path.relpath(SKILL, SITE)}')
+
+    amplitude_page(head, menu)
 
 
 if __name__ == '__main__':

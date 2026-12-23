@@ -4,14 +4,20 @@ Every event is sent by `window.uxTrack(name, details)` in `tokens.js`, and every
 name is `verb_noun`. New pages are covered automatically: one listener reads the
 links and buttons on whatever page it is on.
 
+Every event goes to Google Analytics and to Amplitude, search words included.
+Amplitude also gets `page` and `language` with each one. `privacy.html` describes all
+of this to readers, so change it when this changes.
+
 Events are only sent from ux-guidelines.com. Anywhere else they collect in
-`window.uxEvents`, so type that in the browser console to see them locally.
+`window.uxEvents`, so type that in the browser console to see them locally. To send
+them to Amplitude from this computer, run `localStorage.setItem('ux-amplitude-test', '1')`
+and reload; remove it afterwards.
 
 Pages are always named by their English address (`hicks-law`), so one page is one
 row in the reports whatever language it was read in. The language is in the page
 address Google records with every event (`/sv/...`).
 
-## Search
+## Search the site
 
 | Event | When | Details |
 |---|---|---|
@@ -24,11 +30,12 @@ Keywords are lowercased, so "Hick" and "hick" count together. Email addresses an
 numbers of nine or more digits are replaced with `[email]` and `[number]` first:
 Google does not allow personal details in its reports.
 
-## Pages and links
+## Open pages and links
 
 | Event | When | Details |
 |---|---|---|
-| `select_page` | A link to another page here | `content_id`, `method` (menu, brand, card, related, text, reading, bookmarks, footer, people, glossary, by_year, site_map, release_log, missing_page) |
+| `view_page` | A page opens (Amplitude only: Google counts its own `page_view`) | `content_id` |
+| `select_page` | A link to another page here | `content_id`, `method` (menu, brand, card, related, text, reading, bookmarks, footer, people, glossary, by_year, site_map, release_log, privacy, missing_page) |
 | `select_person` | A link to someone on the People page | `content_id`, `method` |
 | `jump_section` | A letter, month, or other link within a page | `content_id` |
 | `turn_page` | The left or right arrow key | `method` (next, previous), `content_id` |
@@ -41,7 +48,7 @@ Google does not allow personal details in its reports.
 | `skip_navigation` | The skip to content link | |
 | `view_missing_page` | The page not found screen | `content_id` (the address that failed) |
 
-## Saving, sharing, and copying
+## Save, share, and copy
 
 | Event | When | Details |
 |---|---|---|
@@ -52,7 +59,7 @@ Google does not allow personal details in its reports.
 | `copy_svg`, `copy_png` | An illustration is copied | `content_id` (page and card number, `hicks-law-3`) |
 | `copy_list` | The site map's page list is copied | `content_id` (language) |
 
-## Settings and panels
+## Use settings and panels
 
 | Event | When | Details |
 |---|---|---|
