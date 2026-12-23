@@ -19,7 +19,7 @@ SELECTORS = [
     ".card .tag", ".card h3", ".card .desc",
     ".meta .label", ".meta .value",
     ".meta-cell .label", ".meta-cell .value",
-    ".ai-divider h3", ".ai-divider p",
+    ".ai-divider h2", ".ai-divider p",
     ".cat-label",
     ".gl-term .label", ".gl-term p",
     ".pp-term .label", ".pp-term p", ".pp-term .where",

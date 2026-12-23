@@ -30,6 +30,22 @@ LABELS = {
 N = lambda en, fr, de, es, ja, zh, sv: {'en': en, 'fr': fr, 'de': de, 'es': es, 'ja': ja, 'zh': zh, 'sv': sv}
 
 NOTES = {
+    '2026-12-23': [
+        N("Easier to use with a screen reader or keyboard: headings in order, panels that keep focus, and button names in every language.",
+          "Plus facile à utiliser avec un lecteur d’écran ou au clavier : titres dans l’ordre, panneaux qui gardent le focus et noms de boutons dans chaque langue.",
+          "Leichter mit Screenreader oder Tastatur zu bedienen: geordnete Überschriften, Bereiche, die den Fokus halten, und Schaltflächennamen in jeder Sprache.",
+          "Más fácil de usar con lector de pantalla o teclado: encabezados en orden, paneles que conservan el foco y nombres de botones en cada idioma.",
+          "スクリーンリーダーやキーボードで使いやすくなった。見出しの順序を整え、パネル内にフォーカスを保ち、ボタン名を各言語に翻訳した。",
+          "使用屏幕阅读器或键盘更方便：标题层级有序，面板会保持焦点，按钮名称也有各语言版本。",
+          "Lättare att använda med skärmläsare eller tangentbord: rubriker i ordning, paneler som behåller fokus och knappnamn på varje språk."),
+        N("Keyboard shortcuts can be turned off in Settings.",
+          "Les raccourcis clavier peuvent être désactivés dans les réglages.",
+          "Tastenkürzel lassen sich in den Einstellungen ausschalten.",
+          "Los atajos de teclado se pueden desactivar en los ajustes.",
+          "キーボードショートカットを設定でオフにできるようになった。",
+          "可以在设置中关闭键盘快捷键。",
+          "Kortkommandon kan stängas av i inställningarna."),
+    ],
     '2026-12-22': [
         N("Translated pages arrive already in their own language, so they open without a loading placeholder and search engines can read them.",
           "Les pages traduites arrivent directement dans leur langue : elles s'ouvrent sans écran d'attente et les moteurs de recherche peuvent les lire.",

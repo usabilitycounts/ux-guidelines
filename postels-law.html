@@ -2,7 +2,7 @@
 <html lang="en" data-page="postel">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/postels-law.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/postels-law.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Postel’s Law: The Robustness Principle in Interface Design">
 <meta name="twitter:description" content="Jon Postel&#x27;s 1980 robustness principle came out of the TCP specification — a rule for letting networks tolerate sloppy peers without becoming sloppy themselves. The same rule maps cleanly onto interfaces: be strict about what you produce, forgiving of what users hand you.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Postel’s Law: The Robustness Principle in Interface Design", "description": "Jon Postel's 1980 robustness principle came out of the TCP specification — a rule for letting networks tolerate sloppy peers without becoming sloppy themselves. The same rule maps cleanly onto interfaces: be strict about what you produce, forgiving of what users hand you.", "url": "https://www.ux-guidelines.com/postels-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/postels-law.html", "image": "https://www.ux-guidelines.com/og/en/postels-law.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems"}, {"@type": "ListItem", "position": 3, "name": "Postel’s Law: The Robustness Principle in Interface Design", "item": "https://www.ux-guidelines.com/postels-law.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   :root {
     --p1: #6b6b6b; --p2: #6b6b6b; --p3: #6b6b6b; --p4: #6b6b6b; --p5: #6b6b6b;
@@ -81,7 +81,7 @@
   .px .bub i { height: 5px; border-radius: 2px; background: var(--skel-strong); opacity: 0.6; display: block; }
   .px .chip { display: inline-block; height: 8px; border-radius: 4px; background: rgba(56,189,248,0.45); }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -241,14 +241,15 @@
   <img class="hero-img" src="images/jon-postel.jpg" alt="Jon Postel" width="240" height="240" loading="eager" decoding="async">
 </header>
 
+<main>
 <section class="law-feature">
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text"><a href="https://en.wikipedia.org/wiki/Jon_Postel" target="_blank" rel="noopener">Jon Postel</a> was an American computer scientist who edited the RFC series and stewarded core internet standards for decades. His robustness principle — be conservative in what you send, liberal in what you accept — appeared in his 1980 TCP specification.</p>
     <p class="body-text">Postel ran IANA — the Internet Assigned Numbers Authority — essentially by himself for more than a quarter of a century, earning the informal title ‘god of the internet.’ The robustness principle remains debated in protocol design: too much liberality in what you accept can ossify bugs into de facto standards.</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">The Law</div>
+    <h2 class="feature-label">The Law</h2>
     <p class="body-text law-desc">A system should send clean, strict output but accept generous, messy input. On the network this kept incompatible TCP implementations talking; on the interface, it keeps humans from being punished for typing things in their own format.</p>
     <div class="law-meta">
       <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-jon-postel">Jon Postel</a> (1980)</div></div>
@@ -259,7 +260,7 @@
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>A signup form rejects phone numbers with spaces or dots, and support keeps hearing that people cannot get past the field.</li>
       <li>Hundreds of old links, bookmarks, and saved files point at URLs a restructure is about to change.</li>
@@ -267,7 +268,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Specify the accepted input formats per field, then normalize to one canonical stored value rather than sending the user back to retype.</li>
       <li>Hold outputs to a strict contract in the API spec, using ISO 8601 dates and a stable schema downstream systems can rely on.</li>
@@ -276,7 +277,8 @@
   </div>
 </section>
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
   <article class="card p1">
     <div class="card-header">
@@ -463,7 +465,7 @@
 
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>Postel’s Law in the Age of AI</h3>
+    <h2>Postel’s Law in the Age of AI</h2>
     <p>Models are the most liberal input parsers ever built — and the strictest committee about which interpretation they commit to.</p>
   </div>
 
@@ -505,10 +507,10 @@
     </div>
   </article>
 
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group">
       <h3 class="label ref-source-label">Original Source</h3>
@@ -532,6 +534,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Postel’s Law</div>

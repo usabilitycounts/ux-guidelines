@@ -238,11 +238,31 @@ def check_metadata():
             fail(f'metadata: {page}.html has no author or dates (run gen_meta.py)')
 
 
+def check_structure():
+    """What screen readers steer by: one h1, no skipped heading level, and all
+    of the content inside <main>, where the skip link lands."""
+    from gen_meta import public_pages
+    for page in public_pages():
+        s = open(f'{SITE}/{page}.html').read()
+        s = re.sub(r'<aside class="menu-panel".*?</aside>|<script.*?</script>|<!--.*?-->', '', s, flags=re.S)
+        levels = [int(n) for n in re.findall(r'<h([1-6])\b', s)]
+        if levels.count(1) != 1:
+            fail(f'structure: {page}.html has {levels.count(1)} h1 headings')
+        jump = next((b for a, b in zip([0] + levels, levels) if b > a + 1), None)
+        if jump:
+            fail(f'structure: {page}.html skips a heading level before an h{jump}')
+        if s.count('<main') != 1:
+            fail(f'structure: {page}.html has {s.count("<main")} <main> elements')
+        outside = re.sub(r'<main.*?</main>|<nav.*?</nav>|<[^>]+>', '', s[s.find('</header>'):s.find('<footer')], flags=re.S).strip()
+        if outside:
+            fail(f'structure: {page}.html has content outside <main>: "{outside[:50]}"')
+
+
 def main():
     for check in (check_div_balance, check_overlay_counts,
                   check_related_bidirectional, check_people_anchors,
                   check_home_count, check_menu_consistency,
-                  check_preload_versions, check_language_coverage, check_metadata):
+                  check_preload_versions, check_language_coverage, check_metadata, check_structure):
         check()
     if failures:
         print(f'PREFLIGHT FAILED — {len(failures)} problem(s):')
@@ -252,7 +272,7 @@ def main():
     print('Preflight clean: divs balanced, overlays aligned, related links '
           'bidirectional, anchors resolve, counts agree, menus consistent, '
           'preload versions match, every page built and current in every language, '
-          'titles, authors, and dates in place.')
+          'titles, authors, and dates in place, headings in order.')
 
 
 if __name__ == '__main__':

@@ -2,7 +2,7 @@
 <html lang="en" data-page="tognazzini">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/tognazzinis-first-principles.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/tognazzinis-first-principles.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Tognazzini’s First Principles of Interaction Design">
 <meta name="twitter:description" content="Bruce &quot;Tog&quot; Tognazzini&#x27;s First Principles of Interaction Design, written and refined on AskTog.com over decades at Apple, Sun, and Nielsen Norman Group. Less a catechism than a working set of rules — each one earned from products that shipped and patterns that scaled.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Tognazzini’s First Principles of Interaction Design", "description": "Bruce \"Tog\" Tognazzini's First Principles of Interaction Design, written and refined on AskTog.com over decades at Apple, Sun, and Nielsen Norman Group. Less a catechism than a working set of rules — each one earned from products that shipped and patterns that scaled.", "url": "https://www.ux-guidelines.com/tognazzinis-first-principles.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/tognazzinis-first-principles.html", "image": "https://www.ux-guidelines.com/og/en/tognazzinis-first-principles.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Apply Standards"}, {"@type": "ListItem", "position": 3, "name": "Tognazzini’s First Principles of Interaction Design", "item": "https://www.ux-guidelines.com/tognazzinis-first-principles.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   :root {
 --ai: #0d9488;
@@ -90,7 +90,7 @@
   .tx .bub { border-radius: 10px; background: var(--surface); padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; }
   .tx .bub .l { height: 5px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -249,14 +249,15 @@
   </div>
   <img class="hero-img" src="images/bruce-tognazzini.jpg" alt="Bruce Tognazzini" width="240" height="240" loading="eager" decoding="async">
 </header>
+<main>
 <section class="law-feature">
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text">Bruce ‘Tog’ Tognazzini was Apple employee number 66, wrote the company’s first human interface guidelines, and shaped Apple’s human interface across fourteen years and eight editions of the guidelines.</p>
     <p class="body-text">After Apple he worked at Sun and WebMD before joining Nielsen and Norman as the third principal of Nielsen Norman Group. His First Principles of Interaction Design, published on his site AskTog in the early 2000s and expanded in 2014, collect the craft into one canonical list.</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">The Principles</div>
+    <h2 class="feature-label">The Principles</h2>
     <p class="body-text law-desc">A living checklist of interaction design fundamentals — anticipation, autonomy, consistency, discoverability, efficiency, explorable interfaces, Fitts’s law, latency reduction, learnability, and more.</p>
     <div class="law-meta">
       <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-bruce-tognazzini">Bruce Tognazzini</a></div></div>
@@ -267,7 +268,7 @@
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>A flow loses the user’s document, filter, or scroll position every time they come back the next morning.</li>
       <li>An AI answer takes four seconds and the screen sits silent while people wonder whether it broke.</li>
@@ -275,7 +276,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Audit a flow against the nineteen principles, starting with protecting work: auto-save, version history, crash recovery.</li>
       <li>Add bulk actions, keyboard shortcuts, and recent items, then time the task run one hundred times.</li>
@@ -285,7 +286,8 @@
 </section>
 
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
   <article class="card t1">
     <div class="card-header">
@@ -429,7 +431,7 @@
 
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>Tog’s Principles in the Age of AI</h3>
+    <h2>Tog’s Principles in the Age of AI</h2>
     <p>Anticipation and latency reduction — two of Tog’s oldest principles — are exactly the levers a model gives you, and exactly the levers it threatens to break.</p>
   </div>
 
@@ -461,10 +463,10 @@
     </div>
   </article>
 
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group">
       <h3 class="label ref-source-label">Original</h3>
@@ -486,6 +488,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Tognazzini’s First Principles</div>

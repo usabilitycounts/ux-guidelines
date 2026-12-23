@@ -2,7 +2,7 @@
 <html lang="en" data-page="grid">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/grid-and-hierarchy.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/grid-and-hierarchy.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Grid and Hierarchy: The Scaffolding of Interface Design">
 <meta name="twitter:description" content="Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it&#x27;s right.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Grid and Hierarchy: The Scaffolding of Interface Design", "description": "Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it's right.", "url": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "image": "https://www.ux-guidelines.com/og/en/grid-and-hierarchy.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Compose Pages"}, {"@type": "ListItem", "position": 3, "name": "Grid and Hierarchy: The Scaffolding of Interface Design", "item": "https://www.ux-guidelines.com/grid-and-hierarchy.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   :root {
     --grid-l: #d8d1c0;
@@ -226,7 +226,7 @@
   .vh-weight2 .subhead { height: 8px; width: 30%; border-radius: 4px; background: var(--skel-strong); opacity: 0.85; margin: 8px 0 2px; }
   .vh-weight2 .cap { height: 5px; width: 22%; border-radius: 3px; background: var(--skel); opacity: 0.25; margin-top: 2px; }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -383,9 +383,10 @@
   <p class="byline">By <a href="about.html" rel="author">Patrick Neeman</a> · <time datetime="2026-09-16">Updated 09/16/26</time></p>
 </header>
 
+<main>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>A dashboard of cards has drifted over three releases and tiles now start at four different left edges.</li>
       <li>Marketing wants a second accent color on a page that already has an orange primary button competing with a red banner.</li>
@@ -393,7 +394,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Adopt a 12-column grid in the spec so the same structure hosts two, three, four, and six column compositions.</li>
       <li>Set a 3-step type scale for headings, subheads, and body, and let one accent color carry emphasis so nothing competes.</li>
@@ -402,7 +403,7 @@
   </div>
 </section>
 
-<main>
+<div>
 
   <section class="cat">
     <h2 class="cat-label">Grid Systems</h2>
@@ -660,7 +661,7 @@
 
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>Layout in the Age of AI</h3>
+    <h2>Layout in the Age of AI</h2>
     <p>Grids and hierarchy are starting to be generated per-user and per-intent rather than authored once as a fixed template.</p>
   </div>
 
@@ -697,10 +698,10 @@
     </div>
   </article>
   </div>
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group">
       <h3 class="label ref-source-label">Wikipedia</h3>
@@ -734,6 +735,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Grid and Hierarchy</div>

@@ -2,7 +2,7 @@
 <html lang="en" data-page="gall">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/galls-law.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/galls-law.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RYQWVH971M"></script>
@@ -38,7 +38,7 @@
 <meta name="twitter:title" content="Gall’s Law: Working Complex Systems Grow from Simple Ones">
 <meta name="twitter:description" content="John Gall&#x27;s 1975 observation, from Systemantics: you can&#x27;t design a complex system from scratch and have it work. The complex ones are descendants of simple ones that were shipped and used. Skip the simple ancestor and the descendant never breathes.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Gall’s Law: Working Complex Systems Grow from Simple Ones", "description": "John Gall's 1975 observation, from Systemantics: you can't design a complex system from scratch and have it work. The complex ones are descendants of simple ones that were shipped and used. Skip the simple ancestor and the descendant never breathes.", "url": "https://www.ux-guidelines.com/galls-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/galls-law.html", "image": "https://www.ux-guidelines.com/og/en/galls-law.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems"}, {"@type": "ListItem", "position": 3, "name": "Gall’s Law: Working Complex Systems Grow from Simple Ones", "item": "https://www.ux-guidelines.com/galls-law.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   :root {--ai:#0d9488; }
   h1 { font-size: var(--fs-h1); font-weight:700; line-height: var(--lh-tight); max-width:1000px; }
@@ -89,7 +89,7 @@
   .ga .tilerow { display: flex; gap: 8px; align-items: center; }
   .ga .check { width: 14px; height: 14px; border-radius: 50%; background: var(--il-accent); flex: none; }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -245,14 +245,15 @@
   <img class="hero-img" src="images/jphn-gall.jpg" alt="John Gall" width="240" height="240" loading="eager" decoding="async">
 </header>
 
+<main>
 <section class="law-feature">
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text"><a href="https://en.wikipedia.org/wiki/John_Gall_(author)" target="_blank" rel="noopener">John Gall</a> was an American pediatrician and systems theorist. His 1975 book Systemantics collected wry observations on why systems fail; its best-known passage — complex systems that work evolve from simple systems that worked — became Gall’s Law.</p>
     <p class="body-text">Gall practiced pediatrics in Ann Arbor, Michigan for decades while writing wry systems theory on the side. Systemantics went through three editions, the third retitled The Systems Bible; its axioms — like ‘a complex system designed from scratch never works’ — are quoted in software engineering far more than in medicine.</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">The Law</div>
+    <h2 class="feature-label">The Law</h2>
     <p class="body-text law-desc">Big systems are grown, not designed. Start with the smallest thing that works end-to-end, ship it, learn from it, then grow it. The grand design built from scratch — the one no simple version ever shipped — rarely survives contact with the real world.</p>
     <div class="law-meta">
       <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-john-gall">John Gall</a> (1975)</div></div>
@@ -263,7 +264,7 @@
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>A team proposes a two-year rewrite of the billing system with no working version shipping before the end.</li>
       <li>You are scoping a design system and someone wants full token coverage for screens nobody has built yet.</li>
@@ -271,7 +272,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Ship a walking skeleton that does one thing end-to-end, skipping polish, scale, and edge cases until it runs.</li>
       <li>Ask what the smallest shippable version is next sprint whenever a grand plan arrives at the review.</li>
@@ -280,7 +281,8 @@
   </div>
 </section>
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
   <article class="card">
     <div class="card-header"><span class="tag">Start small</span><h3>Ship the Walking Skeleton</h3>
@@ -370,7 +372,7 @@
     </div>
   </article>
 
-  <div class="ai-divider"><span class="spark">✦</span><h3>Gall’s Law in the Age of AI</h3><p>AI lets you generate a “complete” system in a day — and then ship something that has no working ancestor to grow from.</p></div>
+  <div class="ai-divider"><span class="spark">✦</span><h2>Gall’s Law in the Age of AI</h2><p>AI lets you generate a “complete” system in a day — and then ship something that has no working ancestor to grow from.</p></div>
 
   <article class="card">
     <div class="card-header"><span class="tag ai-tag">✦ AI Era</span><h3>AI Generates Skipping the Ancestor</h3>
@@ -395,10 +397,10 @@
         </div>
   </article>
 
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group"><h3 class="label ref-source-label">Original</h3>
       <ul class="ref-list">
@@ -411,6 +413,7 @@
       </ul></div>
   </div>
 </section>
+</main>
 
 <footer><div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Gall’s Law</div><div class="meta-info">Gall, 1975 · Systemantics</div></footer>
 

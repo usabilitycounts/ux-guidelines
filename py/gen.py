@@ -250,14 +250,15 @@ def build_page(d):
   <p class="subtitle">{d['sub']}</p>
 </header>
 
+<main>
 <section class="law-feature">
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text">{d['origin_p1']}</p>
     <p class="body-text">{d['origin_p2']}</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">{d['law_label'].split(' · ')[0]}</div>
+    <h2 class="feature-label">{d['law_label'].split(' · ')[0]}</h2>
     <p class="body-text law-desc">{d['law_body']}</p>
     <div class="law-meta">
       {law_meta}
@@ -265,26 +266,28 @@ def build_page(d):
   </div>
 </section>
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
 {chr(10).join(cards)}
 
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>{d['ai_title']}</h3>
+    <h2>{d['ai_title']}</h2>
     <p>{d['ai_intro']}</p>
   </div>
 
 {chr(10).join(ai_cards)}
 
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
 {chr(10).join(refs)}
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · {d['title']}</div>

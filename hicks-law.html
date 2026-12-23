@@ -2,7 +2,7 @@
 <html lang="en" data-page="hick">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/hicks-law.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/hicks-law.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Hick’s Law: More Choices, Longer Decision Times">
 <meta name="twitter:description" content="The more choices you present, the longer every decision takes. Hick&#x27;s Law shapes menus, settings, and onboarding — along with the techniques that work around it.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Hick’s Law: More Choices, Longer Decision Times", "description": "The more choices you present, the longer every decision takes. Hick's Law shapes menus, settings, and onboarding — along with the techniques that work around it.", "url": "https://www.ux-guidelines.com/hicks-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/hicks-law.html", "image": "https://www.ux-guidelines.com/og/en/hicks-law.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Shape Choices"}, {"@type": "ListItem", "position": 3, "name": "Hick’s Law: More Choices, Longer Decision Times", "item": "https://www.ux-guidelines.com/hicks-law.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   :root {
     --h1c: #6b6b6b;   /* the law */
@@ -111,7 +111,7 @@
   .kx .row-item .chk { width: 10px; height: 10px; border-radius: 50%; background: var(--il-accent); margin-left: auto; flex: none; }
   .kx .row-item.ghost { background: var(--skel); opacity: 0.12; }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -268,18 +268,19 @@
   <p class="byline">By <a href="about.html" rel="author">Patrick Neeman</a> · <time datetime="2026-09-16">Updated 09/16/26</time></p>
 </header>
 
+<main>
 <section class="law-feature">
   <div class="law-formula">
     <div class="law-formula-eq">RT = a + b · log₂(n + 1)</div>
     <div class="law-formula-note">reaction time grows with the log of the number of choices (n).</div>
   </div>
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text"><a href="https://en.wikipedia.org/wiki/William_Edmund_Hick" target="_blank" rel="noopener">William Edmund Hick</a>, a British psychologist, and <a href="https://en.wikipedia.org/wiki/Ray_Hyman" target="_blank" rel="noopener">Ray Hyman</a>, an American psychologist, showed in the early 1950s — Hick in 1952, Hyman extending it in 1953 — that reaction time grows logarithmically with the number of choices — work that became the Hick-Hyman Law.</p>
     <p class="body-text">Hick conducted his experiments at Cambridge’s Applied Psychology Unit using telegraph keys and lamps; Hyman, at Johns Hopkins, confirmed the logarithmic relationship with different stimuli a year later. Hyman later became a noted skeptic of parapsychology and a founding fellow of CSICOP.</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">The Law</div>
+    <h2 class="feature-label">The Law</h2>
     <p class="body-text law-desc">Reaction time grows with the logarithm of the number of equally probable choices. Double the number of options, and decision time goes up by a fixed amount — not double, because the brain searches the set, it doesn’t read it linearly.</p>
     <div class="law-meta">
       <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-william-edmund-hick">William Hick</a> and <a href="people.html#p-ray-hyman">Ray Hyman</a> (1952–53)</div></div>
@@ -290,7 +291,7 @@
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>A settings page has grown to 16 flat toggles and new requests keep arriving with nowhere sensible to put them.</li>
       <li>Onboarding asks the user to pick a plan, a workspace, and a template before anything useful appears on screen.</li>
@@ -298,7 +299,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Split a flat list of 16 into four groups of four, keeping the hierarchy at 2 levels so nothing gets buried.</li>
       <li>Set a default wherever 90 percent of users choose the same value, which removes the decision instead of merely speeding it up.</li>
@@ -307,7 +308,8 @@
   </div>
 </section>
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
 <!-- 2. Fewer Options -->
   <article class="card">
@@ -505,7 +507,7 @@
 
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>Hick’s Law in the Age of AI</h3>
+    <h2>Hick’s Law in the Age of AI</h2>
     <p>The prompt and the agent both attack decision cost from a new angle — replacing the menu with language, or removing the choice entirely.</p>
   </div>
 
@@ -540,10 +542,10 @@
     
       <div class="related"><span class="related-label">Related</span><a href="zipfs-law.html">Zipf’s Law</a></div></div>
   </article>
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group">
       <h3 class="label ref-source-label">Wikipedia</h3>
@@ -570,6 +572,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Hick’s Law</div>

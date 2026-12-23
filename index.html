@@ -2,7 +2,7 @@
 <html lang="en" data-page="index">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/index.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/index.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="UX Guidelines: Research-Backed UX Laws and Design Patterns">
 <meta name="twitter:description" content="A library of research-backed design references: eye-scanning patterns, cognitive laws, usability heuristics, grids, icons, and data visualization — each explained with origins, practice, and what changes in the age of AI.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://www.ux-guidelines.com/?q={search_term_string}"}, "query-input": "required name=search_term_string"}, "@id": "https://www.ux-guidelines.com/#website", "inLanguage": "en", "description": "A library of research-backed design references: eye-scanning patterns, cognitive laws, usability heuristics, grids, icons, and data visualization — each explained with origins, practice, and what changes in the age of AI.", "publisher": {"@id": "https://www.ux-guidelines.com/#organization"}}, {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   
 
@@ -254,12 +254,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   .lang-tab .lang-full { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .lang-tab .lang-abbr { display: inline; }
   /* The two tab groups fold into a pair of dropdowns, language then theme */
-  header .lang-tabs[aria-label="Language"], header .theme-tabs { display: none; }
+  header .lang-switch, header .theme-tabs { display: none; }
   header .hero-dropdowns { display: flex; gap: 8px; margin: 0 0 16px; text-align: left; }
   .hero-dropdowns .dropdown { flex: 1 1 0; min-width: 0; }
 }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -410,7 +410,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 </aside>
 
 <header>
-  <div class="lang-tabs" aria-label="Language">
+  <div class="lang-tabs lang-switch" role="group" aria-label="Language">
     <button type="button" class="lang-tab" data-lang="en" lang="en"><span class="lang-full">English</span><span class="lang-abbr" aria-hidden="true">EN</span></button>
     <button type="button" class="lang-tab" data-lang="de" lang="de"><span class="lang-full">Deutsch</span><span class="lang-abbr" aria-hidden="true">DE</span></button>
     <button type="button" class="lang-tab" data-lang="sv" lang="sv"><span class="lang-full">Svenska</span><span class="lang-abbr" aria-hidden="true">SV</span></button>
@@ -425,7 +425,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     <span class="beta-pill">Beta</span>
   </div>
   <p class="subtitle">A growing library of 99 research-backed UX references for designers, researchers, and engineers.</p>
-  <div class="lang-tabs theme-tabs" aria-label="Theme">
+  <div class="lang-tabs theme-tabs" role="group" aria-label="Theme">
     <button type="button" class="lang-tab theme-tab" data-theme="light">Light</button>
     <button type="button" class="lang-tab theme-tab" data-theme="dark">Dark</button>
     <button type="button" class="lang-tab theme-tab" data-theme="beige">Beige</button>
@@ -546,7 +546,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   }
   var GLOBE = '<svg class="dropdown-ico" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>';
   var SUN = '<svg class="dropdown-ico" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
-  var langTabs = document.querySelector('header .lang-tabs[aria-label="Language"]');
+  var langTabs = document.querySelector('header .lang-switch');
   var themeTabs = document.querySelector('header .theme-tabs');
   if (langTabs && themeTabs) {
     var row = document.createElement('div');
@@ -620,9 +620,9 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 <main>
 <div class="home-layout">
 <div class="home-main">
-<div class="lang-tabs view-tabs" aria-label="View">
-  <button type="button" class="lang-tab view-tab active" data-view="type">Page Type</button>
-  <button type="button" class="lang-tab view-tab" data-view="task">Task Type</button>
+<div class="lang-tabs view-tabs" role="group" aria-label="View">
+  <button type="button" class="lang-tab view-tab active" data-view="type" aria-pressed="true">Page Type</button>
+  <button type="button" class="lang-tab view-tab" data-view="task" aria-pressed="false">Task Type</button>
 </div>
 <section class="section">
   <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="14" y="3" rx="1"/><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"/></svg><h2 class="category-label">Build Systems</h2><span class="pt-desc">The laws behind the architecture, governing how teams, systems, and estimates really behave.</span></div>
@@ -1732,6 +1732,11 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       a.className = 'section-pill';
       a.href = '#' + it.id;
       a.setAttribute('role', 'tab');
+      // the tab names the section it shows, and the section names it back
+      a.id = 'tab-' + it.id;
+      a.setAttribute('aria-controls', it.id);
+      var sec = document.getElementById(it.id);
+      if (sec) { sec.setAttribute('role', 'tabpanel'); sec.setAttribute('aria-labelledby', a.id); }
       a.textContent = it.label;
       a.addEventListener('click', function (e) { e.preventDefault(); select(it.id); });
       pillWrap.appendChild(a);
@@ -1749,6 +1754,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     syncStickyHeight();
   }
   pillWrap.addEventListener('keydown', function (e) {
+    if (e.key === ' ' && document.activeElement.click) { e.preventDefault(); document.activeElement.click(); return; }
     var keys = { ArrowRight: 1, ArrowLeft: -1, Home: 'first', End: 'last' };
     if (!(e.key in keys) || !pills.length) return;
     e.preventDefault();
@@ -1772,6 +1778,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { placeInd(false); });
   function setView(v) {
     var byType = v === 'type';
+    group.querySelectorAll('.view-tab').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === v)); });
     if (byType) build();
     taskSections.forEach(function (sec) { sec.style.display = byType ? 'none' : ''; });
     typeWrap.style.display = byType ? '' : 'none';
@@ -1785,6 +1792,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   try { saved = localStorage.getItem('ux-home-view') === 'task' ? 'task' : 'type'; } catch (e) {}
   group.querySelectorAll('.view-tab').forEach(function (b) {
     b.classList.toggle('active', b.dataset.view === saved);
+    b.setAttribute('aria-pressed', String(b.dataset.view === saved));
     b.addEventListener('click', function () { setView(b.dataset.view); });
   });
   if (saved === 'type') { setView('type'); setTimeout(build, 1600); }

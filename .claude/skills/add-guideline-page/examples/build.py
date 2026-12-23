@@ -95,14 +95,15 @@ def page_html(p):
   <p class="tagline">{p['tagline']}</p>
   <p class="subtitle">{p['subtitle']}</p>
 </header>
+<main>
 <section class="law-feature">
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text">{p['origin'][0]}</p>
     <p class="body-text">{p['origin'][1]}</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">{p['feature']}</div>
+    <h2 class="feature-label">{p['feature']}</h2>
     <p class="body-text law-desc">{p['law']}</p>
     <div class="law-meta">{lm}
     </div>
@@ -110,19 +111,20 @@ def page_html(p):
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">{li(p['when'])}
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">{li(p['how'])}
     </ul>
   </div>
 </section>
 
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
 '''
     for i, c in enumerate(p['cards'], 1):
@@ -130,20 +132,20 @@ def page_html(p):
     body += f'''
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>{p['ai_h']}</h3>
+    <h2>{p['ai_h']}</h2>
     <p>{p['ai_p']}</p>
   </div>
 
 '''
     for i, c in enumerate(p['ai_cards'], 9):
         body += card_html(i, c, ai=True)
-    body += '</main>\n\n<section class="references">\n  <div class="ref-label">Further Reading</div>\n  <div class="ref-groups">\n'
+    body += '</div>\n\n<section class="references">\n  <h2 class="ref-label">Further Reading</h2>\n  <div class="ref-groups">\n'
     for label, items in p['refs']:
         body += f'    <div class="ref-group">\n      <h3 class="label ref-source-label">{label}</h3>\n      <ul class="ref-list">\n'
         for url, t in items:
             body += f'        <li><a href="{url}" target="_blank" rel="noopener"><span class="title">{t}</span>{ARROW_REF}</a></li>\n'
         body += '      </ul>\n    </div>\n'
-    body += '  </div>\n</section>\n\n'
+    body += '  </div>\n</section>\n</main>\n\n'
     f = foot.replace('· Decision Fatigue', '· ' + p['title'])
     return h + body + f
 

@@ -2,7 +2,7 @@
 <html lang="en" data-page="miller">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/millers-law.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/millers-law.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Miller’s Law: The Magical Number Seven and Chunking">
 <meta name="twitter:description" content="George Miller&#x27;s 1956 paper put a number on working memory — about seven chunks. The number itself is fuzzy; the lesson is that memory is small, and the design&#x27;s job is to group information so users can hold it without strain.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Miller’s Law: The Magical Number Seven and Chunking", "description": "George Miller's 1956 paper put a number on working memory — about seven chunks. The number itself is fuzzy; the lesson is that memory is small, and the design's job is to group information so users can hold it without strain.", "url": "https://www.ux-guidelines.com/millers-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/millers-law.html", "image": "https://www.ux-guidelines.com/og/en/millers-law.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Explain Data"}, {"@type": "ListItem", "position": 3, "name": "Miller’s Law: The Magical Number Seven and Chunking", "item": "https://www.ux-guidelines.com/millers-law.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   :root {
     --ai: #0d9488;
@@ -130,7 +130,7 @@
   .mx .chev { width: 12px; height: 12px; border-radius: 4px; background: var(--skel); opacity: 0.35; margin-left: auto; flex: none; }
   .mx .block { border-radius: 10px; background: var(--surface); }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -290,18 +290,19 @@
   <img class="hero-img" src="images/george-miller.jpg" alt="George A. Miller" width="240" height="240" loading="eager" decoding="async">
 </header>
 
+<main>
 <section class="law-feature">
   <div class="law-formula">
     <div class="law-formula-eq">Capacity ≈ 7 ± 2 chunks</div>
     <div class="law-formula-note">the working-memory span Miller observed across tasks.</div>
   </div>
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text"><a href="https://en.wikipedia.org/wiki/George_Armitage_Miller" target="_blank" rel="noopener">George A. Miller</a> was an American cognitive psychologist at Harvard and Princeton and a founder of cognitive science. His 1956 paper The Magical Number Seven, Plus or Minus Two examined the limits of short-term memory — and became one of psychology’s most cited works.</p>
     <p class="body-text">Miller co-founded the Harvard Center for Cognitive Studies with <a href="https://en.wikipedia.org/wiki/Jerome_Bruner" target="_blank" rel="noopener">Jerome Bruner</a> in 1960, helping end behaviorism’s dominance in American psychology. He later created WordNet at Princeton, a lexical database that became foundational to computational linguistics. He was careful to note that ‘seven’ was a rhetorical device — the real lesson is chunking.</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">The Law</div>
+    <h2 class="feature-label">The Law</h2>
     <p class="body-text law-desc">There’s a small ceiling to how much a person can hold in working memory at one moment. The trick isn’t to shrink interfaces to that ceiling — it’s to group information into chunks the user can fit under it.</p>
     <div class="law-meta">
       <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-george-a-miller">George A. Miller</a> (1956)</div></div>
@@ -312,7 +313,7 @@
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>A signup form has forty fields on one page and the team is deciding whether to split it into steps.</li>
       <li>Support tickets show users mistyping a confirmation code they had to carry from an email into another screen.</li>
@@ -320,7 +321,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Format codes, card numbers, and IBANs into groups so the eye reads chunks instead of one run-on string.</li>
       <li>Plan around four chunks rather than seven, the figure Cowan’s later research supports, whenever the user must carry something across steps.</li>
@@ -329,7 +330,8 @@
   </div>
 </section>
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
   <!-- 1. The Magical Number Seven -->
   <article class="card m1">
@@ -485,7 +487,7 @@
   <!-- AI DIVIDER -->
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>Miller’s Law in the Age of AI</h3>
+    <h2>Miller’s Law in the Age of AI</h2>
     <p>The assistant can hold the chunks a user can’t — but the user still has to verify what they couldn’t keep in mind themselves.</p>
   </div>
 
@@ -519,10 +521,10 @@
     <div class="related"><span class="related-label">Related</span><a href="teslers-law.html">Tesler’s Law</a></div></div>
   </article>
 
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group">
       <h3 class="label ref-source-label">Laws of UX</h3>
@@ -547,6 +549,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Miller’s Law</div>

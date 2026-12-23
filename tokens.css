@@ -14,6 +14,7 @@ html, body {
   -webkit-font-smoothing: antialiased;
 }
 h1, h2, .card h3 { letter-spacing: -1px; }
+.ai-divider h2 { letter-spacing: normal; }
 :focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; }
 
 /* ---------- Top nav ---------- */
@@ -566,7 +567,7 @@ main > .ai-divider, body > .ai-divider, section > .ai-divider { margin: 0; }
 
 /* True paragraph breaks in origin and law content */
 .law-origin p + p, .law-content p + p { margin-top: 14px; }
-.ai-divider h3 { font-size: var(--fs-body); font-weight: 600; color: var(--text-inverse); }
+.ai-divider h2 { font-size: var(--fs-body); font-weight: 600; color: var(--text-inverse); }
 
 /* =====================================================
    Single-div screen frame — the whole chrome on one div.
@@ -870,6 +871,14 @@ header:has(.hero-img) { display: flex; flex-direction: row-reverse; align-items:
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 1000; background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 0 0 8px 0; font-size: var(--fs-ui); }
 .skip-link:focus { left: 0; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.nt-note { user-select: none; -webkit-user-select: none; }
+/* Links in running text that open a new tab carry an arrow (Lucide arrow-up-right).
+   Spaces that cannot break keep it attached to the last word. */
+:is(.body-text, .pp-term p, .pp-term .label, .about-section p) a[target="_blank"]:not(.li)::after {
+  content: '\00a0\00a0\00a0\00a0'; font-size: 0.75em; background: currentColor;
+  -webkit-mask: var(--ico-newtab) right center / 1em 1em no-repeat; mask: var(--ico-newtab) right center / 1em 1em no-repeat;
+}
+:root { --ico-newtab: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10'/%3E%3Cpath d='M7 17 17 7'/%3E%3C/svg%3E"); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
@@ -938,7 +947,7 @@ footer .copyright, footer .meta-info { color: #9a9a9a; }
 .sheet-select { display: none; }
 @media (max-width: 600px) {
   .sheet-body { grid-template-columns: 1fr 1fr; gap: 8px 12px; padding: 0 14px; }
-  .sheet-section.sheet-font-section { grid-column: 1 / -1; }
+  .sheet-section.sheet-font-section, .sheet-section.sheet-keys-section { grid-column: 1 / -1; }
   .sheet-section .sheet-opt { display: none; }
   .sheet-section .sheet-label { padding: 12px 0 8px; }
   .sheet-select {
@@ -949,9 +958,10 @@ footer .copyright, footer .meta-info { color: #9a9a9a; }
     -webkit-appearance: none; appearance: none; outline: none;
   }
   .sheet-select:focus { box-shadow: 0 0 0 4px rgba(0,0,0,0.05); }
+  .sheet-select:focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; }
   .sheet-font { padding: 6px 0; }
 }
-.sheet-section { margin-bottom: 0; display: flex; flex-direction: column; }
+.sheet-section, .sheet-opts { margin-bottom: 0; display: flex; flex-direction: column; }
 .sheet-label {
   font-size: var(--fs-body); font-weight: 600; color: var(--text-primary);
   text-transform: none; letter-spacing: 0; line-height: var(--lh-base);
@@ -969,6 +979,7 @@ footer .copyright, footer .meta-info { color: #9a9a9a; }
 .sheet-font { display: flex; align-items: center; gap: 10px; padding: 6px 14px; }
 .sheet-font-val { font-size: var(--fs-ui); font-weight: 500; color: var(--text-secondary); min-width: 36px; }
 .sheet-font input[type="range"] { flex: 1; -webkit-appearance: none; appearance: none; height: 4px; background: var(--border); border-radius: 2px; outline: none; }
+.sheet-font input[type="range"]:focus-visible { outline: 2px solid var(--purple); outline-offset: 6px; }
 .sheet-font input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%; background: var(--text-primary); cursor: pointer; }
 .sheet-font input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border: none; border-radius: 50%; background: var(--text-primary); cursor: pointer; }
 .sheet-foot { display: flex; gap: 8px; justify-content: flex-start; padding: 0 14px; margin-top: 28px; border-top: none; flex-shrink: 0; }
@@ -1274,7 +1285,7 @@ html.i18n-wait .meta .label,
 html.i18n-wait .meta .value,
 html.i18n-wait .meta-cell .label,
 html.i18n-wait .meta-cell .value,
-html.i18n-wait .ai-divider h3,
+html.i18n-wait .ai-divider h2,
 html.i18n-wait .ai-divider p,
 html.i18n-wait .cat-label,
 html.i18n-wait .gl-term .label,
@@ -1302,7 +1313,7 @@ html.i18n-wait .meta .label *,
 html.i18n-wait .meta .value *,
 html.i18n-wait .meta-cell .label *,
 html.i18n-wait .meta-cell .value *,
-html.i18n-wait .ai-divider h3 *,
+html.i18n-wait .ai-divider h2 *,
 html.i18n-wait .ai-divider p *,
 html.i18n-wait .cat-label *,
 html.i18n-wait .gl-term .label *,

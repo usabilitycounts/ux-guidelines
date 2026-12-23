@@ -2,7 +2,7 @@
 <html lang="en" data-page="stroop-effect">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/stroop-effect.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/stroop-effect.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Stroop Effect: When a Label and Its Color Disagree on Screen">
 <meta name="twitter:description" content="Reading is automatic; naming a color is not. When a label and its color carry different meanings — a green Delete button, a red success badge — the two readings collide and the person slows down, hesitates, and misclicks more often.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Stroop Effect: When a Label and Its Color Disagree on Screen", "description": "Reading is automatic; naming a color is not. When a label and its color carry different meanings — a green Delete button, a red success badge — the two readings collide and the person slows down, hesitates, and misclicks more often.", "url": "https://www.ux-guidelines.com/stroop-effect.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/stroop-effect.html", "image": "https://www.ux-guidelines.com/og/en/stroop-effect.png", "datePublished": "2026-09-16", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Design Controls"}, {"@type": "ListItem", "position": 3, "name": "Stroop Effect: When a Label and Its Color Disagree on Screen", "item": "https://www.ux-guidelines.com/stroop-effect.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   
 
@@ -74,7 +74,7 @@
   .st .bars i { flex: 1; border-radius: 5px 5px 0 0; display: block; background: var(--skel); opacity: 0.4; }
   .st .bars i.b { background: var(--il-accent); opacity: 1; }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -233,14 +233,15 @@
   </div>
   <img class="hero-img" src="images/john-ridley-stroop.jpg" alt="John Ridley Stroop" width="240" height="240" loading="eager" decoding="async">
 </header>
+<main>
 <section class="law-feature">
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text">John Ridley Stroop published the experiment in the Journal of Experimental Psychology in 1935, as part of his doctoral work at George Peabody College. Participants named the ink colors of words, and when the word named a different color the task took them far longer than naming the colors of plain squares.</p>
     <p class="body-text">The explanation that stuck is automaticity: reading a familiar word happens whether you intend it or not, so the printed meaning arrives before the color does and has to be suppressed. The finding is among the most replicated in psychology, and it transfers to any interface where two channels of meaning point in different directions.</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">The Effect</div>
+    <h2 class="feature-label">The Effect</h2>
     <p class="body-text law-desc">When two signals about the same element carry conflicting meanings, the reader has to resolve the conflict before acting, and that resolution costs time and accuracy. On screen the two signals are usually the words and the color.</p>
     <div class="law-meta">
       <div><div class="label">Origin</div><div class="value"><a href="people.html#p-john-ridley-stroop">John Ridley Stroop</a> (1935)</div></div>
@@ -251,7 +252,7 @@
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>A destructive or irreversible action is getting a color, and the brand palette does not match the convention people expect.</li>
       <li>Status badges, toasts, or table rows are being designed for a screen that people scan rather than read.</li>
@@ -259,7 +260,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Write the semantic colors into the design system as meanings rather than as hues: destructive, success, warning, informational.</li>
       <li>Pair every color signal with a word, an icon, or a shape, so the meaning survives both the conflict and color blindness.</li>
@@ -269,7 +270,8 @@
 </section>
 
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
   <!-- 1. The Green Delete Button -->
   <article class="card">
@@ -398,7 +400,7 @@
 
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>Stroop in the Age of AI</h3>
+    <h2>Stroop in the Age of AI</h2>
     <p>Generated interfaces choose colors from style, not from meaning, so the agreement between a label and its color is now something to check rather than something to assume.</p>
   </div>
 
@@ -430,10 +432,10 @@
       <div><div class="label">Watch for</div><div class="value">Reassuring color over hedged words</div></div>
     </div>
   </article>
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group">
       <h3 class="label ref-source-label">Original</h3>
@@ -459,6 +461,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Stroop Effect</div>

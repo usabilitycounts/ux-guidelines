@@ -2,7 +2,7 @@
 <html lang="en" data-page="choice-overload">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=95','script');pl('i18n/'+eff+'/paradox-of-choice.json?v=55','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=96','script');pl('i18n/'+eff+'/paradox-of-choice.json?v=56','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Paradox of Choice: Choice Overload and Decision Paralysis">
 <meta name="twitter:description" content="More options can mean fewer decisions. The research behind choice overload — and the patterns that get people past decision paralysis.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Paradox of Choice: Choice Overload and Decision Paralysis", "description": "More options can mean fewer decisions. The research behind choice overload — and the patterns that get people past decision paralysis.", "url": "https://www.ux-guidelines.com/paradox-of-choice.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/paradox-of-choice.html", "image": "https://www.ux-guidelines.com/og/en/paradox-of-choice.png", "datePublished": "2026-08-23", "dateModified": "2026-12-17", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Shape Choices"}, {"@type": "ListItem", "position": 3, "name": "Paradox of Choice: Choice Overload and Decision Paralysis", "item": "https://www.ux-guidelines.com/paradox-of-choice.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=185">
+<link rel="stylesheet" href="tokens.css?v=186">
 <style>
   :root {
     --c1: #6b6b6b;   /* paradox */
@@ -115,7 +115,7 @@
   .co .track .band { position: absolute; top: 0; bottom: 0; border-radius: 4px; background: rgba(56,189,248,0.35); }
   .co .track .knob { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: var(--il-accent); transform: translate(-50%,-50%); }
 </style>
-<script defer src="tokens.js?v=157"></script>
+<script defer src="tokens.js?v=158"></script>
 </head>
 <body>
 
@@ -275,14 +275,15 @@
   <img class="hero-img" src="images/barry-schwartz.jpg" alt="Barry Schwartz" width="240" height="240" loading="eager" decoding="async">
 </header>
 
+<main>
 <section class="law-feature">
   <div class="law-origin">
-    <div class="feature-label">Origin</div>
+    <h2 class="feature-label">Origin</h2>
     <p class="body-text"><a href="https://en.wikipedia.org/wiki/Barry_Schwartz_(psychologist)" target="_blank" rel="noopener">Barry Schwartz</a> is an American psychologist who spent his career at Swarthmore College studying the intersection of psychology and economics. His 2004 book The Paradox of Choice argued that beyond a modest threshold, adding options makes people less satisfied, not more.</p>
     <p class="body-text">Trained at NYU and the University of Pennsylvania, Schwartz spent four decades teaching psychology at Swarthmore. His TED talk on the paradox became one of the most-watched ever, and his later work explored how defaults, satisficing, and ‘good enough’ choices protect people from decision fatigue.</p>
   </div>
   <div class="law-content">
-    <div class="feature-label">The Paradox</div>
+    <h2 class="feature-label">The Paradox</h2>
     <p class="body-text law-desc"><a href="hicks-law.html">Hick’s Law</a> tells you a decision gets slower. The paradox of choice tells you it can fail to happen at all. Once a set crosses a threshold (the number varies with the task), users feel overwhelmed, defer, and convert less.</p>
     <div class="law-meta">
       <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-barry-schwartz">Barry Schwartz</a> (2004)</div></div>
@@ -293,7 +294,7 @@
 </section>
 <section class="apply-feature">
   <div class="apply-when">
-    <div class="feature-label">When to Use</div>
+    <h2 class="feature-label">When to Use</h2>
     <ul class="apply-list">
       <li>You are designing a pricing page and the team wants to ship every plan variant the sales org has ever sold.</li>
       <li>A catalog of 2,000 SKUs converts badly, and analytics show long sessions that end in abandoned carts rather than orders.</li>
@@ -301,7 +302,7 @@
     </ul>
   </div>
   <div class="apply-how">
-    <div class="feature-label">How to Use</div>
+    <h2 class="feature-label">How to Use</h2>
     <ul class="apply-list">
       <li>Cut any visible option set to the working range of 3 to 10, and group or filter whatever is left over.</li>
       <li>Mark one option as recommended and pre-select it, so the default carries users who do not want to compare.</li>
@@ -310,7 +311,8 @@
   </div>
 </section>
 
-<main class="grid">
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
 
 <!-- 2. Iyengar Jam Study -->
   <article class="card">
@@ -458,7 +460,7 @@
 
   <div class="ai-divider">
     <span class="spark">✦</span>
-    <h3>The Paradox of Choice in the Age of AI</h3>
+    <h2>The Paradox of Choice in the Age of AI</h2>
     <p>AI promises to cure overload by deciding for you — which trades the paralysis of too many options for the question of whether to trust the pick.</p>
   </div>
 
@@ -485,10 +487,10 @@
       <div><div class="label">Trades</div><div class="value">Paralysis → trust</div></div><div><div class="label">Use when</div><div class="value">Decisions are low-stakes</div></div><div><div class="label">Watch for</div><div class="value">Irreversible auto-choices</div></div>
     </div>
   </article>
-</main>
+</div>
 
 <section class="references">
-  <div class="ref-label">Further Reading</div>
+  <h2 class="ref-label">Further Reading</h2>
   <div class="ref-groups">
     <div class="ref-group">
       <h3 class="label ref-source-label">Wikipedia</h3>
@@ -516,6 +518,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Paradox of Choice</div>

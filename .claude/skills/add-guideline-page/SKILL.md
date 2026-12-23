@@ -48,6 +48,7 @@ Sections in page order. `build.py` produces this markup from `content.py`; match
 5. **Eight cards.** Numbered `01 / 10` to `08 / 10`. Each has a one- or two-word tag (the first is always "The classic"), a title, a one- or two-sentence description, an illustration, and the meta rows Best for, Use when, Avoid when. Each card has at least one Related chip to another page.
 6. **The AI section.** A divider with ✦, the heading "[Title] in the Age of AI", and one sentence on why the idea matters more, or differently, with AI. Then two cards, `09 / 10` and `10 / 10`, tagged "✦ AI Era", illustration above the text, with the meta rows Shift (written "old → new"), Use when, Watch for.
 7. **Further Reading.** The link groups from research, each link opening in a new tab with the outbound arrow.
+8. **Headings and main area.** Everything between the header and the footer goes inside one `<main>`. Origin, the feature label, When to Use, How to Use, the AI divider, and Further Reading are `<h2>`; card titles are `<h3>`. A visually hidden `<h2>` "Examples" opens the card grid. The preflight stops the deploy if a heading level is skipped.
 
 ## Draw the illustrations
 

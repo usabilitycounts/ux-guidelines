@@ -46,6 +46,10 @@ window.uxEnFile = href => {
   scroller.focus({ preventScroll: true });
 })();
 
+// Keyboard shortcuts can be switched off in Settings (WCAG 2.1.4): single keys
+// misfire for people who use speech input. Escape always works.
+window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'; } catch (e) { return true; } };
+
 // Arrow keys step through the reference pages in hamburger-menu order.
 // The order is read from UX_MENU_TYPES so it cannot drift from the menu itself,
 // and the current page comes from the file name rather than data-page: the two
@@ -70,6 +74,7 @@ window.uxEnFile = href => {
     '.menu-panel.open, .search-sheet.open, .settings-sheet.open, .bm-sheet.open, .share-menu.open');
   document.addEventListener('keydown', e => {
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    if (e.defaultPrevented || !window.uxKeysOn()) return;   // a tab row or list used the key
     if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
     const t = e.target;
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
@@ -90,6 +95,9 @@ window.uxEnFile = href => {
   const panel = document.getElementById('menu-panel');
   const closeBtn = document.querySelector('.menu-close');
   if (!hamburger || !overlay || !panel || !closeBtn) return;
+  panel.setAttribute('role', 'dialog');
+  panel.setAttribute('aria-modal', 'true');
+  panel.setAttribute('aria-label', 'Menu');
   const open = () => {
     const nav = document.querySelector('.topnav');
     const h = nav ? Math.round(nav.getBoundingClientRect().bottom) : 0;
@@ -99,8 +107,11 @@ window.uxEnFile = href => {
     overlay.classList.add('open');
     hamburger.setAttribute('aria-expanded', 'true');
     panel.setAttribute('aria-hidden', 'false');
+    panel.inert = false;   // the observer that tracks .open runs too late for focus()
+    closeBtn.focus({ preventScroll: true });
   };
   const close = () => {
+    if (panel.contains(document.activeElement)) hamburger.focus({ preventScroll: true });
     panel.classList.remove('open');
     overlay.classList.remove('open');
     hamburger.setAttribute('aria-expanded', 'false');
@@ -218,7 +229,8 @@ window.uxEnFile = href => {
   const cur = () => ({
     theme: localStorage.getItem('ux-theme') || 'light',
     lang: localStorage.getItem('ux-lang') || 'en',
-    font: parseInt(localStorage.getItem('ux-font') || '100', 10)
+    font: parseInt(localStorage.getItem('ux-font') || '100', 10),
+    keys: window.uxKeysOn() ? 'on' : 'off'
   });
   // apply saved font scale on load
   const applyFont = pct => { document.documentElement.style.fontSize = pct === 100 ? '' : (pct + '%'); };
@@ -238,6 +250,7 @@ window.uxEnFile = href => {
   const sheet = document.createElement('div');
   sheet.className = 'settings-sheet';
   sheet.setAttribute('role', 'dialog');
+  sheet.setAttribute('aria-modal', 'true');
   sheet.setAttribute('aria-label', 'Settings');
   document.body.appendChild(sheet);
 
@@ -264,24 +277,49 @@ window.uxEnFile = href => {
     body.className = 'sheet-body';
     const section = (label, items, key) => {
       const sec = document.createElement('div');
-      sec.className = 'sheet-section';
+      sec.className = 'sheet-section' + (key === 'keys' ? ' sheet-keys-section' : '');
       const h = document.createElement('h3');
       h.className = 'sheet-label';
       h.textContent = T(label);
       sec.appendChild(h);
+      const group = document.createElement('div');
+      group.className = 'sheet-opts';
+      group.setAttribute('role', 'radiogroup');
+      group.setAttribute('aria-label', T(label));
+      const named = name => (key === 'lang' ? name : T(name));
+      const opts = [];
+      const pick = code => {
+        staged[key] = code;
+        opts.forEach(b => {
+          const on = b.dataset.code === code;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-checked', String(on));
+          b.tabIndex = on ? 0 : -1;
+        });
+        sel.value = code;
+      };
       items.forEach(([code, name]) => {
         const b = document.createElement('button');
-        b.className = 'sheet-opt' + (staged[key] === code ? ' active' : '');
+        b.type = 'button';
+        b.className = 'sheet-opt';
         b.setAttribute('role', 'radio');
-        b.setAttribute('aria-checked', String(staged[key] === code));
         b.dataset.code = code;
-        b.textContent = key === 'theme' ? T(name) : name;
-        b.addEventListener('click', () => {
-          staged[key] = code;
-          render();
-        });
-        sec.appendChild(b);
+        if (key === 'lang') b.lang = code === 'zh' ? 'zh-Hans' : code;
+        b.textContent = named(name);
+        b.addEventListener('click', () => pick(code));
+        opts.push(b);
+        group.appendChild(b);
       });
+      // One Tab stop per group; the arrow keys move between its choices
+      group.addEventListener('keydown', e => {
+        const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+        if (!step) return;
+        e.preventDefault();
+        const next = opts[(opts.indexOf(document.activeElement) + step + opts.length) % opts.length];
+        pick(next.dataset.code);
+        next.focus();
+      });
+      sec.appendChild(group);
       // On phones the same choice is a dropdown, the two sitting side by side
       const sel = document.createElement('select');
       sel.className = 'sheet-select';
@@ -289,18 +327,11 @@ window.uxEnFile = href => {
       items.forEach(([code, name]) => {
         const o = document.createElement('option');
         o.value = code;
-        o.textContent = key === 'theme' ? T(name) : name;
-        o.selected = staged[key] === code;
+        o.textContent = named(name);
         sel.appendChild(o);
       });
-      sel.addEventListener('change', () => {
-        staged[key] = sel.value;
-        sec.querySelectorAll('.sheet-opt').forEach(b => {
-          const on = b.dataset.code === sel.value;
-          b.classList.toggle('active', on);
-          b.setAttribute('aria-checked', String(on));
-        });
-      });
+      sel.addEventListener('change', () => pick(sel.value));
+      pick(staged[key]);
       sec.appendChild(sel);
       body.appendChild(sec);
     };
@@ -324,15 +355,18 @@ window.uxEnFile = href => {
     range.max = '130';
     range.step = '5';
     range.value = String(staged.font);
-    range.setAttribute('aria-label', 'Font size');
+    range.setAttribute('aria-label', T('Font Size'));
+    range.setAttribute('aria-valuetext', staged.font + '%');
     range.addEventListener('input', () => {
       staged.font = parseInt(range.value, 10);
+      range.setAttribute('aria-valuetext', staged.font + '%');
       fval.textContent = staged.font + '%';
     });
     frow.appendChild(fval);
     frow.appendChild(range);
     fsec.appendChild(frow);
     body.appendChild(fsec);
+    section('Keyboard shortcuts', [['on', 'On'], ['off', 'Off']], 'keys');
     sheet.appendChild(body);
 
     const foot = document.createElement('div');
@@ -345,6 +379,7 @@ window.uxEnFile = href => {
       localStorage.setItem('ux-theme', staged.theme);
       localStorage.setItem('ux-lang', staged.lang);
       localStorage.setItem('ux-font', String(staged.font));
+      localStorage.setItem('ux-keys', staged.keys);
       const root = document.documentElement;
       window.uxFadeTheme(() => {
         root.classList.remove('light', 'dark', 'beige', 'blue');
@@ -369,8 +404,9 @@ window.uxEnFile = href => {
     const nav = document.querySelector('.topnav');
     sheet.style.top = (nav ? Math.round(nav.getBoundingClientRect().bottom) : 0) + 'px';
     sheet.classList.add('open');
-    const f = sheet.querySelector('.sheet-opt');
-    if (f) f.focus();
+    sheet.inert = false;   // the observer that tracks .open runs too late for focus()
+    const f = sheet.querySelector('.sheet-close');
+    if (f) f.focus({ preventScroll: true });
     btn.setAttribute('aria-expanded', 'true');
   }
   function close() {
@@ -383,6 +419,7 @@ window.uxEnFile = href => {
     e.stopPropagation();
     sheet.classList.contains('open') ? close() : open();
   });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) close(); });
 })();
 
 // ---- Help panel (Help / Keyboard shortcuts), to the right of Settings ----
@@ -410,7 +447,7 @@ window.uxEnFile = href => {
     ['Reference pages', 'Each page opens with the origin of the idea and the law stated plainly, followed by cards showing how to apply it, a section on AI interfaces, and further reading. Chips on a card link to the most relevant neighboring page.'],
     ['Copying illustrations', 'Hover any illustration for a copy button that places it on your clipboard as an SVG, named after its card, ready for Figma or a document.'],
     ['Bookmarks', 'The bookmark button beside a page title keeps the page in this browser only. Open your list from the bookmark icon in the top bar, where you can revisit or remove pages.'],
-    ['Settings', 'Choose a theme, language, and font size. Changes apply when you save; a new language opens the same page at its translated address.']
+    ['Settings', 'Choose a theme, language, and font size, or turn keyboard shortcuts off. Changes apply when you save; a new language opens the same page at its translated address.']
   ];
   const isByYear = !!document.querySelector('.yr-ctl');
   const clickIf = sel => { const el = document.querySelector(sel); if (el) el.click(); };
@@ -433,6 +470,7 @@ window.uxEnFile = href => {
   const sheet = document.createElement('div');
   sheet.className = 'settings-sheet help-sheet';
   sheet.setAttribute('role', 'dialog');
+  sheet.setAttribute('aria-modal', 'true');
   sheet.setAttribute('aria-label', 'Help');
   const head = document.createElement('div');
   head.className = 'sheet-head';
@@ -491,10 +529,17 @@ window.uxEnFile = href => {
   document.body.appendChild(sheet);
 
   const setView = v => {
-    tabs.querySelectorAll('.sheet-tab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.view === v)));
+    tabs.querySelectorAll('.sheet-tab').forEach(b => { b.setAttribute('aria-selected', String(b.dataset.view === v)); b.tabIndex = b.dataset.view === v ? 0 : -1; });
     helpPanel.hidden = v !== 'help'; keysPanel.hidden = v !== 'keys';
   };
   tabs.addEventListener('click', e => { const b = e.target.closest('.sheet-tab'); if (b) setView(b.dataset.view); });
+  tabs.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    e.preventDefault();
+    const other = tabs.querySelector('.sheet-tab[aria-selected="false"]');
+    setView(other.dataset.view);
+    other.focus();
+  });
   setView('help');
 
   const isOpen = () => sheet.classList.contains('open');
@@ -512,8 +557,9 @@ window.uxEnFile = href => {
     const nav = document.querySelector('.topnav');
     sheet.style.top = (nav ? Math.round(nav.getBoundingClientRect().bottom) : 0) + 'px';
     sheet.classList.add('open');
+    sheet.inert = false;
     btn.setAttribute('aria-expanded', 'true');
-    x.focus();
+    x.focus({ preventScroll: true });
   }
   function close() {
     const had = sheet.contains(document.activeElement);
@@ -528,6 +574,7 @@ window.uxEnFile = href => {
   let pending = null, pendingTimer = 0;
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') { if (isOpen()) close(); return; }
+    if (!window.uxKeysOn()) return;
     const tgt = e.target;
     if (tgt && (tgt.tagName === 'INPUT' || tgt.tagName === 'TEXTAREA' || tgt.isContentEditable)) return;
     if (e.metaKey || e.ctrlKey || e.altKey) return;
@@ -621,7 +668,7 @@ window.uxEnFile = href => {
   const lang = localStorage.getItem('ux-lang');
   if (!lang || lang === 'en') return;
   const s = document.createElement('script');
-  s.src = '/i18n.js?v=95';
+  s.src = '/i18n.js?v=96';
   document.head.appendChild(s);
 })();
 
@@ -695,7 +742,23 @@ window.uxEnFile = href => {
 // close function having to remember.
 (() => {
   const SEL = '.menu-panel, .settings-sheet, .bm-sheet, .share-menu';
-  const sync = el => { el.inert = !el.classList.contains('open'); };
+  // These cover the whole page under the bar, so while one is open the page
+  // behind it is out of reach too. Search keeps focus in its field, in the bar.
+  const FULL = '.menu-panel.open, .settings-sheet.open';
+  const sync = el => {
+    el.inert = !el.classList.contains('open');
+    if (window.uxScroller) window.uxScroller.inert = !!document.querySelector(FULL);
+  };
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Tab') return;
+    const box = document.activeElement && document.activeElement.closest('.menu-panel.open, .settings-sheet.open:not(.search-sheet)');
+    if (!box) return;
+    const stops = [...box.querySelectorAll('a[href], button, input, select, summary')]
+      .filter(el => el.tabIndex >= 0 && !el.disabled && el.getClientRects().length);
+    const first = stops[0], last = stops[stops.length - 1];
+    const edge = e.shiftKey ? first : last;
+    if (edge && document.activeElement === edge) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+  });
   const watch = el => {
     sync(el);
     new MutationObserver(() => sync(el)).observe(el, { attributes: true, attributeFilter: ['class'] });
@@ -833,6 +896,7 @@ window.uxEnFile = href => {
   const wrap = document.createElement('div');
   wrap.className = 'search-wrap';
   wrap.id = 'search-wrap';
+  wrap.setAttribute('role', 'search');
   wrap.innerHTML = '<svg aria-hidden="true" class="search-ico" ' + LUCIDE + '>' + SEARCH_ICO + '</svg>' +
     '<input class="search-input" type="search" placeholder="Search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Search the site" role="combobox" aria-expanded="false" aria-controls="search-listbox" aria-autocomplete="list">' +
     '<button class="search-clear" type="button" aria-label="Clear search"><svg aria-hidden="true" ' + LUCIDE + '>' + CLOSE_ICO + '</svg></button>';
@@ -1077,7 +1141,9 @@ window.uxEnFile = href => {
     a.textContent = 'Skip to content';
     document.body.insertBefore(a, document.body.firstChild);
   }
-  document.querySelectorAll('.demo, .chart').forEach(el => el.setAttribute('aria-hidden', 'true'));
+  // Each drawing is hidden piece by piece, so the copy buttons that sit in its
+  // corner stay available to screen readers.
+  document.querySelectorAll('.demo > *, .chart > *').forEach(el => { if (!el.classList.contains('il-copy')) el.setAttribute('aria-hidden', 'true'); });
   document.querySelectorAll('.hamburger svg, .menu-close svg, .settings-btn svg, .footer-social svg, .elsewhere svg, .search-ico, .search-clear svg, .ref-list svg, .arrow svg, .pp-term .li svg').forEach(el => {
     el.setAttribute('aria-hidden', 'true');
     el.setAttribute('focusable', 'false');
@@ -1340,6 +1406,7 @@ window.uxEnFile = href => {
     const sheet = document.createElement('div');
     sheet.className = 'settings-sheet bm-sheet';
     sheet.setAttribute('role', 'dialog');
+    sheet.setAttribute('aria-modal', 'true');
     sheet.setAttribute('aria-label', 'Bookmarks');
     const head = document.createElement('div');
     head.className = 'sheet-head';
@@ -1435,8 +1502,9 @@ window.uxEnFile = href => {
       build();
       sheet.style.top = Math.round(topnav.getBoundingClientRect().bottom) + 'px';
       sheet.classList.add('open');
+      sheet.inert = false;
       btn.setAttribute('aria-expanded', 'true');
-      x.focus();
+      x.focus({ preventScroll: true });
     };
     const close = () => {
       const was = isOpen();
@@ -1631,7 +1699,7 @@ window.uxEnFile = href => {
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'il-copy';
-    btn.setAttribute('aria-label', 'Copy SVG');
+    btn.setAttribute('aria-label', 'Copy SVG' + (h3 ? ': ' + h3.textContent.trim() : ''));
     btn.title = 'Copy SVG';
     btn.innerHTML = COPY_ICON;
     btn.addEventListener('click', function (e) {
@@ -1664,7 +1732,7 @@ window.uxEnFile = href => {
     var png = document.createElement('button');
     png.type = 'button';
     png.className = 'il-copy il-png';
-    png.setAttribute('aria-label', 'Copy PNG');
+    png.setAttribute('aria-label', 'Copy PNG' + (h3 ? ': ' + h3.textContent.trim() : ''));
     png.title = 'Copy PNG';
     png.innerHTML = IMAGE_ICON;
     png.addEventListener('click', function (e) {
@@ -1690,12 +1758,6 @@ window.uxEnFile = href => {
     demo.appendChild(png);
     demo.appendChild(btn);
   });
-  setTimeout(function () {
-    if (!window.uxT) return;
-    var l = window.uxT('Copy SVG'), lp = window.uxT('Copy PNG');
-    document.querySelectorAll('.il-copy:not(.il-png)').forEach(function (b) { b.setAttribute('aria-label', l); b.title = l; });
-    if (lp) document.querySelectorAll('.il-png').forEach(function (b) { b.setAttribute('aria-label', lp); b.title = lp; });
-  }, 1600);
 })();
 
 // ---- Back to top ----
@@ -1751,4 +1813,30 @@ window.uxEnFile = href => {
   new ResizeObserver(() => requestAnimationFrame(fit)).observe(text);
   mq.addEventListener('change', fit);
   if (img.complete) fit(); else img.addEventListener('load', fit);
+})();
+
+// ---- Links that open a new tab say so ----
+// Screen readers get the words; tokens.css adds the arrow to links in running
+// text. i18n.js calls this once its labels are in place, in every language.
+window.uxNewTabs = () => {
+  const note = (window.uxT && window.uxT('(opens in a new tab)')) || '(opens in a new tab)';
+  const hidden = (text, cls) => {
+    const s = document.createElement('span');
+    s.className = 'visually-hidden ' + cls;
+    s.textContent = text;
+    return s;
+  };
+  document.querySelectorAll('a[target="_blank"]').forEach(a => {
+    if (a.querySelector('.nt-note')) return;
+    // an aria-label replaces the link's text, so spell the name out instead
+    const name = a.getAttribute('aria-label');
+    if (name) { a.removeAttribute('aria-label'); a.appendChild(hidden(name, 'nt-name')); }
+    a.appendChild(hidden(' ' + note, 'nt-note'));
+  });
+};
+// English pages never load i18n.js, so nothing else would call it for them.
+(() => {
+  let l = null;
+  try { l = localStorage.getItem('ux-lang'); } catch (e) {}
+  if (!l || l === 'en') window.uxNewTabs();
 })();
