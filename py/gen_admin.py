@@ -6,7 +6,8 @@ page there. admin/claude.html comes from the add-guideline-page skill
 (.claude/skills/add-guideline-page/SKILL.md): Claude runs that file to add pages, and
 this renders the same text, so the two never drift. admin/amplitude-events.html and
 admin/google-analytics-events.html come from py/events.md. admin/design-system.html comes from
-gen_design_system.py and tokens.css. admin/roadmap.html is written by hand;
+gen_design_system.py and tokens.css. admin/roadmap.html comes from
+admin/roadmap.md, which stays off GitHub like the rest of that folder;
 this keeps its menu, theme script, and file versions the same as the rest of the site,
 taking them from about.html.
 
@@ -18,6 +19,7 @@ headings, paragraphs, numbered and bulleted lists whose items start with
 """
 import glob
 import html
+import json
 import os
 import re
 
@@ -349,6 +351,85 @@ def front_page(head, menu):
     print(f'admin/index.html: {len(PAGES)} pages')
 
 
+def counts():
+    """The numbers in admin/roadmap.md, read from the site."""
+    def read(name):
+        return open(f'{SITE}/{name}', encoding='utf-8').read()
+    pages = {os.path.basename(p): open(p, encoding='utf-8').read() for p in glob.glob(f'{SITE}/*.html') if not p.endswith('/404.html')}
+    groups = json.loads(re.search(r'UX_MENU_TYPES = (\[\{.*?\}\]);', read('tokens.js'))[1])
+    out = {
+        'pages': len(pages),
+        'guidelines': sum('class="references"' in s for s in pages.values()),
+        'cards': sum(s.count('<article class="card"') for s in pages.values()),
+        'languages': 1 + sum(os.path.isdir(f'{SITE}/{d}') for d in ('fr', 'de', 'sv', 'es', 'ja', 'zh')),
+        'search': len(json.loads(read('search-index.json'))),
+        'people': pages['people.html'].count('class="pp-term" id="p-'),
+        'terms': len(re.findall(r'"@type": ?"DefinedTerm"', pages['glossary.html'])),
+        'types': len(groups),
+        'tasks': len(re.findall(r'<section class="section" data-name', pages['index.html'].split('data-view="task"')[1])),
+        'urls': read('sitemap.xml').count('<url>'),
+        'events': sum(len(i) for t, i in events('Google', 'Amplitude') if t not in ('Send with every event', 'Count automatically')),
+    }
+    words = 'zero one two three four five six seven eight nine ten'.split()
+    return {k: words[n] if n <= 10 else f'{n:,}' for k, n in out.items()}
+
+
+def roadmap_page():
+    path = f'{ADMIN}/roadmap.html'
+    page = open(path, encoding='utf-8').read()
+    n = counts()
+    intro, *parts = open(f'{ADMIN}/roadmap.md', encoding='utf-8').read().strip().split('\n## ')
+
+    def text(s):
+        s = re.sub(r'\{(\w+)\}', lambda m: n[m[1]], s)
+        return re.sub(r'^(<strong>.*?</strong>) \[(Small|Medium|Large)\]', r'\1 <span class="tag">\2</span>', inline(s))
+
+    def cap(s):   # a count spelled out at the start of a sentence
+        return re.sub(r'(^|</strong> |\. )([a-z])', lambda m: m[1] + m[2].upper(), s)
+    secs = []
+    for part in parts:
+        title, _, rest = part.partition('\n')
+        body = ''
+        for block in rest.strip().split('\n\n'):
+            if block.startswith('- '):
+                body += '  <ul class="ad-list">\n' + ''.join(f'    <li>{cap(text(i))}</li>\n' for i in block[2:].split('\n- ')) + '  </ul>\n'
+            else:
+                body += f'  <p>{text(block)}</p>\n'
+        secs.append((title.strip(), body))
+    nav = ''.join(f'      <li><a href="#{slug(t)}">{t}</a></li>\n' for t, _ in secs)
+    main = f'''<header>
+  <h1>Roadmap</h1>
+  <p class="tagline">Everything the site does, where it lives, and what could come <em>next</em>.</p>
+  <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
+</header>
+
+<main>
+<div class="rm-layout">
+<nav class="rm-nav" aria-label="On this page">
+  <div class="rm-nav-sticky">
+    <ul>
+{nav}      <li><a href="#see-admin-pages">See other admin pages</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="rm-content">
+<div class="rm-intro">
+{"".join(f"  <p>{text(p)}</p>" + chr(10) for p in intro.strip().split(chr(10) * 2))}</div>
+''' + ''.join(f'\n<section class="rm-group" id="{slug(t)}">\n  <h2 class="cat-label">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
+<section class="rm-group" id="see-admin-pages">
+  <h2 class="cat-label">See other admin pages</h2>
+  <p>Generated from <code>admin/roadmap.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
+{page_links('roadmap.html')}
+</section>
+</div>
+</div>
+</main>
+'''
+    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Roadmap</div>\n</footer>\n\n</body>\n</html>\n'
+    open(path, 'w', encoding='utf-8').write(page[:page.index('<header>')] + main + NAV_SCRIPT + footer)
+    print(f'admin/roadmap.html: {len(secs)} sections, {n["guidelines"]} guidelines')
+
+
 def design_page(head, menu):
     head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{DESIGN_PAGE}')
     head = re.sub(r'<title>[^<]*</title>', '<title>Design System: Admin — UX Guidelines</title>', head)
@@ -458,6 +539,7 @@ def main():
 
     for service in SERVICES:
         service_page(service, head, menu)
+    roadmap_page()
     design_page(head, menu)
     front_page(head, menu)
 
