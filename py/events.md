@@ -142,17 +142,32 @@ tab, or group is one row in the reports.
 
 ## Register the values in Google Analytics
 
-In Google Analytics, open Admin, then Data display, then Custom definitions, and choose Create custom dimension. Add each of these five, with the scope set to Event. Type the event parameter exactly as shown: it and the scope cannot be changed after saving. Names cannot contain hyphens. Values appear 24 to 48 hours later, and only from that day on.
+In Google Analytics, open Admin, then Data display, then Custom definitions, and choose Create custom dimension. Add each of these five, with the scope set to Event. The dimension name is what you will see in reports, and can be changed later. Type the event parameter exactly as shown: it and the scope cannot be changed after saving. Values appear 24 to 48 hours later, and only from that day on.
 
-- **Method.** Event parameter `method`. Where a link was, which share option was used, or which set of tabs was switched.
-- **Site search term.** Event parameter `search_term`. What people typed.
-- **Search results count.** Event parameter `results_count`. How many results they got. `0` means nothing was found.
-- **Search result position.** Event parameter `result_position`. Which result they opened. `1` is the first.
-- **Scroll depth.** Event parameter `percent_scrolled`. One of `25`, `50`, `75`, `90`.
+- **Where something was done**
+  - Dimension name: `Event method`
+  - Event parameter: `method`
+  - What it holds: where a link was, which share option was used, or which set of tabs was switched
+- **What people searched for**
+  - Dimension name: `Site search term`
+  - Event parameter: `search_term`
+  - What it holds: the words typed
+- **Whether they found anything**
+  - Dimension name: `Search results count`
+  - Event parameter: `results_count`
+  - What it holds: how many results they got. `0` means nothing was found.
+- **Which result they chose**
+  - Dimension name: `Search result position`
+  - Event parameter: `result_position`
+  - What it holds: the place in the list. `1` is the first.
+- **How far they read**
+  - Dimension name: `Scroll depth`
+  - Event parameter: `percent_scrolled`
+  - What it holds: one of `25`, `50`, `75`, `90`
 
 Before adding anything else:
 
 - **Use dimensions for the numbers too.** A metric adds them up, which gives a total of all scroll percentages instead of how many people reached 75%.
 - **Leave out the content values.** Do not register `content_id` or `content_type`. Google already has dimensions for them, called Content ID and Content type, and advises against duplicates.
-- **Check the link address first.** Google has a Link URL dimension that depends on Enhanced measurement. Register `link_url` only if Link URL is still empty for `open_source` and `open_site` after a couple of days.
+- **Check the link address first.** Google has a Link URL dimension that depends on Enhanced measurement. If Link URL is still empty for `open_source` and `open_site` after a couple of days, add a dimension named `Link address` with the event parameter `link_url`.
 - **Do not rely on Google’s own versions of the rest.** Its Method, Search term, and Percent scrolled only fill in for Google’s own events, such as `share` and `scroll`.

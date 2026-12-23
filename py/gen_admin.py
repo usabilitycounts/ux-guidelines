@@ -167,7 +167,7 @@ def events(service, other):
                 if keep:
                     when = re.sub(rf' {service} only(: [^.]*(`[^`]*`)?[^.]*)?\.', '', m.group(2))
                     items.append((m.group(1), when, []))
-            elif keep and line.startswith('  - '):
+            elif keep and items and line.startswith('  - '):
                 items[-1][2].append(line[4:])
         if items:
             out.append((title.strip(), items))
@@ -186,10 +186,14 @@ SERVICES = {
 def register():
     """The section of py/events.md on what to set up in Google Analytics."""
     text = open(f'{SITE}/py/events.md', encoding='utf-8').read().split('\n## Register the values in Google Analytics\n')[1]
+    def item(i):
+        first, *values = i.split('\n  - ')
+        more = '\n      <ul class="ad-values">\n' + ''.join(f'        <li>{inline(v)}</li>\n' for v in values) + '      </ul>\n    ' if values else ''
+        return f'    <li>{inline(first)}{more}</li>\n'
     body = ''
     for part in text.strip().split('\n\n'):
         if part.startswith('- '):
-            body += '  <ul class="ad-list">\n' + ''.join(f'    <li>{inline(i)}</li>\n' for i in part[2:].split('\n- ')) + '  </ul>\n'
+            body += '  <ul class="ad-list">\n' + ''.join(item(i) for i in part[2:].split('\n- ')) + '  </ul>\n'
         else:
             body += f'  <p{" style=" + chr(34) + "margin-top:24px" + chr(34) if body else ""}>{inline(part)}</p>\n'
     return f'''
