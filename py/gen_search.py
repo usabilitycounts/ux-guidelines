@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from extract import TreeBuilder  # mini-DOM
 
 SITE = "/Users/patrickneeman/Claude/UX Guidelines"
-SKIP = {'design-system.html', 'roadmap.html', 'admin.html', '404.html'}
+SKIP = {'404.html'}
 
 def text_of(node):
     out = []
@@ -27,7 +27,7 @@ def inside(node, ancestor):
 entries = []
 for f in sorted(glob.glob(f'{SITE}/*.html')):
     base = os.path.basename(f)
-    if base in SKIP or base.startswith('admin-'): continue
+    if base in SKIP: continue
     tb = TreeBuilder()
     tb.feed(open(f).read())
 

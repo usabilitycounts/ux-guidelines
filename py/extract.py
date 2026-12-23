@@ -105,11 +105,11 @@ def extract(path):
 
 def main():
     os.makedirs(f'{SITE}/i18n/src', exist_ok=True)
-    skip = {'design-system.html', 'roadmap.html', 'admin.html', '404.html'}
+    skip = {'404.html'}
     total_units = 0
     for f in sorted(glob.glob(f'{SITE}/*.html')):
         base = os.path.basename(f)
-        if base in skip or base.startswith('admin-'): continue
+        if base in skip: continue
         units = extract(f)
         if not units: continue
         key = base[:-5]

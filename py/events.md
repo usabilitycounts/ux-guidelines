@@ -2,80 +2,130 @@
 
 Every event is sent by `window.uxTrack(name, details)` in `tokens.js`, and every
 name is `verb_noun`. New pages are covered automatically: one listener reads the
-links and buttons on whatever page it is on.
+links and buttons on whatever page it is on. `py/gen_admin.py` turns this file into
+the admin page Amplitude Events, and `py/check.py` stops the deploy if the code sends
+an event that is not here.
 
 Every event goes to Google Analytics and to Amplitude, search words included.
-Amplitude also gets `page` and `language` with each one. `privacy.html` describes all
-of this to readers, so change it when this changes.
+`privacy.html` describes all of this to readers, so change it when this changes.
 
 Events are only sent from ux-guidelines.com. Anywhere else they collect in
 `window.uxEvents`, so type that in the browser console to see them locally. To send
 them to Amplitude from this computer, run `localStorage.setItem('ux-amplitude-test', '1')`
 and reload; remove it afterwards.
 
-Pages are always named by their English address (`hicks-law`), so one page is one
-row in the reports whatever language it was read in. The language is in the page
-address Google records with every event (`/sv/...`).
+Values are always in English, whatever language the page was read in, so one page,
+tab, or group is one row in the reports.
+
+## Send with every event
+
+- **`page`** The page it happened on, by its English address: `hicks-law`, `index` for the home page. Amplitude only: Google records the full address instead.
+- **`language`** The language the page was read in: `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`. Amplitude only.
 
 ## Search the site
 
-| Event | When | Details |
-|---|---|---|
-| `open_search` | The search field is entered | |
-| `search_keyword` | Typing pauses for a second, or the reader picks a result, presses Enter, clears, or leaves | `search_term`, `results_count` (0 means nothing was found) |
-| `select_result` | A result is opened | `search_term`, `content_type` (page, section, person, term, bookmark, recent), `content_id`, `result_position` |
-| `clear_search` | The field is cleared | `search_term` |
-
-Keywords are lowercased, so "Hick" and "hick" count together. Email addresses and
-numbers of nine or more digits are replaced with `[email]` and `[number]` first:
-Google does not allow personal details in its reports.
+- **`open_search`** The search field is entered.
+- **`search_keyword`** Typing pauses for a second, or the reader picks a result, presses Enter, clears, or leaves.
+  - `search_term`: the words typed, in lowercase, such as `hicks law`. Email addresses become `[email]` and numbers of nine or more digits become `[number]`, because Google does not allow personal details.
+  - `results_count`: a number. `0` means nothing was found.
+- **`select_result`** A search result is opened.
+  - `search_term`: the words typed, or nothing when the result came from the bookmarks or recent list
+  - `content_type`: one of `page`, `section`, `person`, `term`, `bookmark`, `recent`
+  - `content_id`: the page opened, such as `millers-law`, or a person, such as `people#p-ray-hyman`
+  - `result_position`: a number. `1` is the first result.
+- **`clear_search`** The search field is cleared.
+  - `search_term`: the words that were cleared
 
 ## Open pages and links
 
-| Event | When | Details |
-|---|---|---|
-| `view_page` | A page opens (Amplitude only: Google counts its own `page_view`) | `content_id` |
-| `select_page` | A link to another page here | `content_id`, `method` (menu, brand, card, related, text, reading, bookmarks, footer, people, glossary, by_year, site_map, release_log, privacy, missing_page) |
-| `select_person` | A link to someone on the People page | `content_id`, `method` |
-| `jump_section` | A letter, month, or other link within a page | `content_id` |
-| `turn_page` | The left or right arrow key | `method` (next, previous), `content_id` |
-| `open_source` | A link to a study, book, or article | `link_url` |
-| `open_profile` | A person's or Patrick's profile elsewhere | `link_url` |
-| `open_site` | A sister site in the footer | `link_url` |
-| `open_notebook` | The NotebookLM banner | `link_url` |
-| `scroll_page` | 25, 50, 75, and 90 percent of the way down | `percent_scrolled` |
-| `scroll_top` | The back to top button | |
-| `skip_navigation` | The skip to content link | |
-| `view_missing_page` | The page not found screen | `content_id` (the address that failed) |
+- **`view_page`** A page opens. Amplitude only: Google counts its own `page_view`.
+  - `content_id`: the page, such as `hicks-law`
+- **`select_page`** A link to another page on the site is used.
+  - `content_id`: the page it leads to, such as `fitts-law`
+  - `method`: where the link was, one of `menu`, `brand`, `card`, `related`, `text`, `reading`, `bookmarks`, `footer`, `people`, `glossary`, `by_year`, `site_map`, `release_log`, `privacy`, `missing_page`
+- **`select_person`** A link to someone on the People page is used.
+  - `content_id`: the person, such as `paul-fitts`
+  - `method`: where the link was, with the same values as `select_page`
+- **`jump_section`** A letter, a month, or another link within the page is used.
+  - `content_id`: the place it jumps to, such as `gl-a` on the Glossary, `pp-a` on People, or `m-2026-11` on the Release Log
+- **`turn_page`** The left or right arrow key is used to change page.
+  - `method`: one of `next`, `previous`
+  - `content_id`: the page it leads to, such as `information-foraging-theory`
+- **`open_source`** A link to a study, book, or article is opened.
+  - `link_url`: the address, up to 100 characters
+- **`open_profile`** A link to someone’s profile elsewhere is opened.
+  - `link_url`: the address, such as `https://www.linkedin.com/in/patrick-neeman-ux/`
+- **`open_site`** A sister site in the footer is opened.
+  - `link_url`: the address, such as `https://www.ux-components.com/`
+- **`open_notebook`** The NotebookLM banner is used.
+  - `link_url`: the address of the notebook
+- **`scroll_page`** The reader gets this far down the page. Sent once for each mark.
+  - `percent_scrolled`: a number, one of `25`, `50`, `75`, `90`
+- **`scroll_top`** The back to top button is used.
+- **`skip_navigation`** The skip to content link is used.
+- **`view_missing_page`** The page not found screen is shown.
+  - `content_id`: the address that failed, such as `/no-such-page.html`
 
 ## Save, share, and copy
 
-| Event | When | Details |
-|---|---|---|
-| `add_bookmark`, `remove_bookmark` | A bookmark is added or removed | `content_id`, `method` (page, bookmarks) |
-| `clear_bookmarks` | Clear all | |
-| `share_page` | A share option is chosen | `method` (x, linkedin, facebook, bluesky, email), `content_id` |
-| `copy_link` | Copy link in the share menu | `content_id` |
-| `copy_svg`, `copy_png` | An illustration is copied | `content_id` (page and card number, `hicks-law-3`) |
-| `copy_list` | The site map's page list is copied | `content_id` (language) |
+- **`add_bookmark`** A page is bookmarked.
+  - `content_id`: the page, such as `hicks-law`
+  - `method`: always `page`
+- **`remove_bookmark`** A bookmark is removed.
+  - `content_id`: the page, such as `hicks-law`
+  - `method`: one of `page`, `bookmarks`
+- **`clear_bookmarks`** Every bookmark is removed with Clear all.
+- **`share_page`** A share option is chosen.
+  - `method`: one of `x`, `linkedin`, `facebook`, `bluesky`, `email`
+  - `content_id`: the page, such as `hicks-law`
+- **`copy_link`** Copy link is chosen in the share menu.
+  - `content_id`: the page, such as `hicks-law`
+- **`copy_svg`** An illustration is copied as SVG.
+  - `content_id`: the page and the illustration’s number on it, such as `hicks-law-3`
+- **`copy_png`** An illustration is copied as PNG.
+  - `content_id`: the page and the illustration’s number on it, such as `hicks-law-3`
+- **`copy_list`** The list of pages on the Site Map is copied.
+  - `content_id`: the language of the list, one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`
 
 ## Use settings and panels
 
-| Event | When | Details |
-|---|---|---|
-| `change_theme`, `change_language` | A new choice, on the home page or saved in Settings | `content_id`, `method` (home, settings) |
-| `change_font`, `change_shortcuts` | A new choice saved in Settings | `content_id`, `method` |
-| `save_settings`, `cancel_settings` | The two buttons in Settings | |
-| `switch_tab` | Any tab, by click, tap, arrow key, or the phone dropdown | `content_id` (the tab opened), `method` (sections, home, menu, help) |
-| `use_shortcut` | A keyboard shortcut | `content_id` (the keys) |
-| `expand_group`, `collapse_group` | One group in the menu or on By Year | `content_id` |
-| `expand_groups`, `collapse_groups` | Expand all or Collapse all on By Year | |
-| `open_menu`, `open_settings`, `open_help`, `open_bookmarks`, `open_share`, `open_list` | A panel opens, however it was opened | |
-| `close_menu`, `close_settings`, `close_help`, `close_bookmarks`, `close_share`, `close_list` | A panel closes, however it was closed | |
-
-For `switch_tab`, `sections` is the row of section tabs on the home page, `home` is
-Page Type or Task Type on the home page, `menu` is the same pair in the menu, and
-`help` is Help or Keyboard shortcuts. A press on the tab already open is not counted.
+- **`switch_tab`** A tab is opened, by click, tap, arrow key, or the phone dropdown. A press on the tab already open is not counted.
+  - `method`: which set of tabs, one of `sections`, `home`, `menu`, `help`
+  - `content_id`: with `home` or `menu`, one of `type`, `task`; with `help`, one of `help`, `keys`; with `sections`, one of `every-page`, `chat`, `dashboards`, `detail-pages`, `flows`, `forms`, `landing-pages`, `navigation`, `tables`, `other` under Page Type, or `build-systems`, `apply-standards`, `design-controls`, `retain-users`, `compose-pages`, `explain-data`, `shape-choices` under Task Type
+- **`change_theme`** A new theme is chosen.
+  - `content_id`: one of `light`, `dark`, `beige`, `blue`
+  - `method`: one of `home`, `settings`
+- **`change_language`** A new language is chosen.
+  - `content_id`: one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`
+  - `method`: one of `home`, `settings`
+- **`change_font`** A new font size is saved.
+  - `content_id`: the size in percent, from `85` to `130` in steps of 5
+  - `method`: always `settings`
+- **`change_shortcuts`** Keyboard shortcuts are turned on or off.
+  - `content_id`: one of `on`, `off`
+  - `method`: always `settings`
+- **`save_settings`** Save is pressed in Settings.
+- **`cancel_settings`** Cancel is pressed in Settings.
+- **`use_shortcut`** A keyboard shortcut is used.
+  - `content_id`: the keys, one of `/`, `?`, `m`, `b`, `s`, `e`, `c`, `g h`, `g p`, `g y`
+- **`expand_group`** One group opens, in the phone menu or on By Year.
+  - `content_id`: a menu group, with the same values as the `sections` tabs plus `site`, or a decade, such as `1950s`
+- **`collapse_group`** One group closes, in the phone menu or on By Year.
+  - `content_id`: a menu group or a decade, as for `expand_group`
+- **`expand_groups`** Expand all is pressed on By Year.
+- **`collapse_groups`** Collapse all is pressed on By Year.
+- **`open_menu`** The menu opens, by any route.
+- **`open_settings`** Settings opens, by any route.
+- **`open_help`** Help opens, by any route.
+- **`open_bookmarks`** The bookmarks panel opens, by any route.
+- **`open_share`** The share menu opens, by any route.
+- **`open_list`** The copy menu on the Site Map opens, by any route.
+- **`close_menu`** The menu closes, by any route.
+- **`close_settings`** Settings closes, by any route.
+- **`close_help`** Help closes, by any route.
+- **`close_bookmarks`** The bookmarks panel closes, by any route.
+- **`close_share`** The share menu closes, by any route.
+- **`close_list`** The copy menu on the Site Map closes, by any route.
 
 ## Seeing the details in Google Analytics
 

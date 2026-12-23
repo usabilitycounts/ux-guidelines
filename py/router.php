@@ -66,6 +66,12 @@ if (preg_match('#^/(fr|de|sv|es|ja|zh)(?:/(.*))?$#', $uri, $m)) {
   return is_file($page) ? send_file($page, $mime) : not_found($root, $mime);
 }
 
+// Where the admin pages were before they had a folder
+if (preg_match('#^/(?:(admin)|admin-(amplitude-events)|(roadmap|design-system))\.html$#', $uri, $m)) {
+  header('Location: /admin/' . ($m[1] ? '' : end($m) . '.html'), true, 302);
+  return true;
+}
+
 // Extensionless and trailing-slash English URLs: /fitts-law, /fitts-law/
 if (preg_match('#^/([a-z0-9-]+)/?$#', $uri, $m) && !is_file($root . $uri) && !is_dir($root . $uri)) {
   $page = $root . '/' . $m[1] . '.html';

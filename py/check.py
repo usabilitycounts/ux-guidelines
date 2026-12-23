@@ -34,7 +34,7 @@ from extract import TreeBuilder, matches  # mini-DOM with the site's selector en
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
-SKIP = {'design-system.html', '404.html'}
+SKIP = {'404.html'}
 
 failures = []
 
@@ -261,8 +261,8 @@ def check_structure():
 def check_events():
     """Every event the code can send is described in py/events.md, which the
     admin page Amplitude Events is built from."""
-    listed = set(re.findall(r'`([a-z]+_[a-z_]+)`', '\n'.join(l.split('|')[1] for l in open(f'{SITE}/py/events.md') if l.startswith('| `'))))
-    verbs = '|'.join(sorted({n.split('_')[0] for n in listed}))
+    listed = set(re.findall(r'^- \*\*`(\w+)`\*\*', open(f'{SITE}/py/events.md').read(), re.M))
+    verbs = '|'.join(sorted({n.split('_')[0] for n in listed if '_' in n}))
     code = open(f'{SITE}/tokens.js').read()
     for n in sorted(set(re.findall(rf"'((?:{verbs})_[a-z_]+)'", code)) - listed):
         fail(f'events: tokens.js sends {n}, which py/events.md does not list')

@@ -37,7 +37,6 @@ BASE = 'https://www.ux-guidelines.com/'
 LANGS = ['fr', 'de', 'sv', 'es', 'ja', 'zh']
 CODE = {'zh': 'zh-Hans'}
 NODE = next((p for p in ('/opt/homebrew/bin/node', '/usr/local/bin/node') if os.path.exists(p)), 'node')
-INTERNAL = re.compile(r'^(roadmap|design-system|admin(-[a-z0-9-]+)?)$')
 
 HOME_TITLE = {
     'fr': 'UX Guidelines : lois UX, heuristiques et design patterns',
@@ -158,7 +157,7 @@ def local_href(lang, href):
     if not href or re.match(r'(?:[a-z]+:|#|/|\.\.|\$|\')', href):
         return href
     m = re.match(r'^([a-z0-9-]+)\.html((?:\?[^#]*)?(?:#.*)?)$', href)
-    if m and not INTERNAL.match(m.group(1)):
+    if m:
         if m.group(1) == 'index':
             return f'/{lang}/{m.group(2)}'
         return f'/{lang}/{slugs()[lang].get(m.group(1), m.group(1))}.html{m.group(2)}'

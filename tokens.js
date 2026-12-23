@@ -72,7 +72,7 @@ window.uxAmplitude = (() => {
     document.head.appendChild(s);
   };
   return (name, params) => {
-    const p = Object.assign({}, params, { page: window.uxPageId(location.pathname), language: document.documentElement.lang || 'en' });
+    const p = Object.assign({}, params, { page: window.uxPageId(location.pathname), language: (document.documentElement.lang || 'en').slice(0, 2) });
     const item = [name, p, Date.now()];
     if (!waiting) return void send(item);
     waiting.push(item);
@@ -83,8 +83,10 @@ window.uxAmplitude = (() => {
 })();
 // The English file name behind any address, so one page is one entry in the
 // reports whatever language it was read in: '/sv/hicks-lag.html' -> 'hicks-law'
+window.uxAdmin = /^\/admin(\/|$)/.test(location.pathname);
 window.uxPageId = path => {
   const home = /^\/(fr|de|sv|es|ja|zh)\/?$/.test(path || '');
+  path = (path || '').replace(/^\/admin\/?$/, '/admin/index');
   return home ? 'index' : (window.uxEnFile(path || '').replace(/^\//, '').replace(/\.html$/, '') || 'index');
 };
 
@@ -137,6 +139,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
 (() => {
   const order = () => ['index'].concat((window.UX_MENU_TYPES || []).flatMap(g => g.slugs));
   const currentSlug = () => {
+    if (window.uxAdmin) return '';   // internal pages are not in the reading order
     let en = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
     const here = location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(?:\/|$)/);
     // /fr with no trailing slash leaves the language code as the last segment,
@@ -203,7 +206,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     const loose = Array.from(links.children).filter(el => el.classList.contains('menu-link'));
     if (loose.length) {
       const site = document.createElement('details');
-      site.className = 'menu-group';
+      site.className = 'menu-group'; site.dataset.name = 'site';
       site.open = true;
       const sum = document.createElement('summary');
       sum.className = 'menu-group-label';
@@ -226,7 +229,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     taskWrap.querySelectorAll('.menu-link').forEach(a => { titleOf[window.uxEnFile(a.getAttribute('href'))] = a.textContent; });
     MENU_TYPES.forEach(g => {
       const d = document.createElement('details');
-      d.className = 'menu-group';
+      d.className = 'menu-group'; d.dataset.name = g.label.toLowerCase().replace(/ /g, '-');
       d.open = true;
       const sum = document.createElement('summary');
       sum.className = 'menu-group-label';
@@ -710,13 +713,15 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   // home view clones) are caught by the observer.
   (() => {
     const m = location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(?:\/|$)/);
-    if (!m) { window.uxLocalHref = h => h; return; }
-    const lang = m[1];
+    if (!m && !window.uxAdmin) { window.uxLocalHref = h => h; return; }
+    const lang = m ? m[1] : '';
     const S = (window.UX_SLUGS && window.UX_SLUGS[lang]) || {};
     const local = href => {
       if (!href || /^(https?:|mailto:|tel:|#|\/|\.\.)/.test(href)) return href;
+      // From the admin folder, links to the site start at the top of it
+      if (window.uxAdmin || /^admin\//.test(href)) return '/' + href;
       const mm = href.match(/^([a-z0-9-]+)\.html((?:\?[^#]*)?(?:#.*)?)$/);
-      if (!mm || /^(roadmap|design-system|admin(-[a-z0-9-]+)?)$/.test(mm[1])) return href;
+      if (!mm) return href;
       return '/' + lang + '/' + (S[mm[1]] || mm[1]) + '.html' + mm[2];
     };
     window.uxLocalHref = local;
@@ -732,6 +737,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       .observe(document.documentElement, { childList: true, subtree: true });
   })();
   window.uxLangUrl = code => {
+    if (window.uxAdmin) return location.pathname + location.hash;   // English only
     // Work from the file name, not data-page: the two differ on most pages
     // (power-law-of-practice.html is data-page="power-law"), and the slug map
     // and the URL are both keyed by the file name.
@@ -750,7 +756,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     return (en === 'index' ? '/' + code + '/' : '/' + code + '/' + (S[en] || en) + '.html') + hash;
   };
   const lang = localStorage.getItem('ux-lang');
-  if (!lang || lang === 'en') return;
+  if (!lang || lang === 'en' || window.uxAdmin) return;
   const s = document.createElement('script');
   s.src = '/i18n.js?v=97';
   document.head.appendChild(s);
@@ -1988,7 +1994,7 @@ window.uxNewTabs = () => {
   const link = a => {
     if (a.closest('.search-sheet')) return;   // search reports its own results
     if (a.matches('.skip-link')) return track('skip_navigation');
-    if (a.matches('.section-pill')) { if (a.getAttribute('aria-selected') !== 'true') track('switch_tab', { content_id: a.hash.slice(1), method: 'sections' }); return; }
+    if (a.matches('.section-pill')) { if (a.getAttribute('aria-selected') !== 'true') track('switch_tab', { content_id: (document.getElementById(a.hash.slice(1)) || a).dataset.name || a.hash.slice(1), method: 'sections' }); return; }
     if (a.matches('.share-item')) return track('share_page', { method: SHARE[a.hostname] || 'email', content_id: here });
     if (a.matches('.nb-cta')) return track('open_notebook', { link_url: a.href });
     if (a.host !== location.host) {
@@ -2020,7 +2026,7 @@ window.uxNewTabs = () => {
     ['.settings-sheet .btn-cancel', () => track('cancel_settings')],
     ['.yr-ctl', b => track(b.dataset.act + '_groups')],
     ['.to-top', () => track('scroll_top')],
-    ['summary', b => track(b.parentNode.open ? 'collapse_group' : 'expand_group', { content_id: b.textContent })]
+    ['summary', b => track(b.parentNode.open ? 'collapse_group' : 'expand_group', { content_id: b.parentNode.dataset.name || b.textContent })]
   ];
   document.addEventListener('click', e => {
     const el = e.target.closest && e.target.closest('a[href], button, summary');

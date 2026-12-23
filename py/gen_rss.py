@@ -22,7 +22,7 @@ from slugs import build as build_slugs, en_titles, local_file  # noqa: E402
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
-SKIP = {'design-system.html', 'roadmap.html', 'admin.html', 'sitemap.html', '404.html'}
+SKIP = {'sitemap.html', '404.html'}
 GIT = next((g for g in ('/Applications/Xcode.app/Contents/Developer/usr/bin/git', '/usr/bin/git') if os.path.exists(g)), 'git')
 LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
 RSS_LANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-cn', 'sv': 'sv'}
@@ -105,7 +105,7 @@ def main():
     items, tagged = [], 0
     for f in sorted(glob.glob(f'{SITE}/*.html')):
         base = os.path.basename(f)
-        if base in SKIP or base.startswith('admin-'):
+        if base in SKIP:
             continue
         s = open(f).read()
         if '<link rel="canonical"' in s and LINK_BLOCK not in s:

@@ -69,7 +69,7 @@ TITLES = {
 
 def public_pages():
     return [b for b in sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{SITE}/*.html'))
-            if b not in ('404', 'admin', 'roadmap', 'design-system') and not b.startswith('admin-')]
+            if b != '404']
 
 
 def with_suffix(title, limit=LIMIT):

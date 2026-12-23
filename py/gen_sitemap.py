@@ -18,7 +18,7 @@ BASE = 'https://www.ux-guidelines.com/'
 CODES = [('en', ''), ('es', 'es/'), ('de', 'de/'), ('sv', 'sv/'), ('fr', 'fr/'),
          ('zh-Hans', 'zh/'), ('ja', 'ja/')]
 LANG_OF = {'en': None, 'es': 'es', 'de': 'de', 'sv': 'sv', 'fr': 'fr', 'zh-Hans': 'zh', 'ja': 'ja'}
-SKIP = {'design-system.html', 'roadmap.html', 'admin.html', '404.html'}
+SKIP = {'404.html'}
 
 
 # The day crawlers first got the translated pages as finished HTML, rather than
@@ -32,7 +32,7 @@ def lastmod(page, lang):
 
 def main():
     pages = sorted(os.path.basename(p) for p in glob.glob(f'{SITE}/*.html')
-                   if os.path.basename(p) not in SKIP and not os.path.basename(p).startswith('admin-'))
+                   if os.path.basename(p) not in SKIP)
     pages.remove('index.html')
     pages.insert(0, 'index.html')
 
