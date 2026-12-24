@@ -6,14 +6,14 @@
   "Ocho reglas que gobiernan el diseño de interfaces desde 1987."
  ],
  "header .subtitle": [
-  "Las ocho reglas de oro del diseño de interfaces de Ben Shneiderman, de Designing the User Interface, destilan décadas de investigación en HCI en reglas que aún gobiernan cada pantalla: consistencia, atajos, retroalimentación, cierre, gestión de errores, reversibilidad, control y carga de memoria."
+  "Las ocho reglas de oro del diseño de interfaces de Ben Shneiderman proceden de Designing the User Interface. Condensan décadas de investigación en interacción persona-ordenador en reglas que aún gobiernan cada pantalla. Abarcan consistencia, atajos, retroalimentación, cierre, gestión de errores, reversibilidad, control y carga de memoria."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Ben_Shneiderman\" target=\"_blank\" rel=\"noopener\">Ben Shneiderman</a> es un científico de la computación de la Universidad de Maryland y figura fundadora de la interacción humano-computadora — fundó su laboratorio de HCI en 1983, y sus estudiantes y colaboradores dieron forma a los métodos del campo.",
+  "<a href=\"https://en.wikipedia.org/wiki/Ben_Shneiderman\" target=\"_blank\" rel=\"noopener\">Ben Shneiderman</a> es un científico de la computación de la Universidad de Maryland y figura fundadora de la interacción persona-ordenador (HCI). Fundó el laboratorio de HCI de la universidad en 1983, y sus estudiantes y colaboradores dieron forma a los métodos del campo.",
   "Las ocho reglas de oro aparecieron en Designing the User Interface (1987), hoy en su sexta edición. Junto a ellas, el concepto de manipulación directa de Shneiderman y su trabajo en visualización de información («primero la vista general, zoom y filtro, detalles bajo demanda») recorren las interfaces modernas."
  ],
  ".law-content .law-desc": [
-  "Ocho reglas prácticas para sistemas interactivos: buscar la consistencia, perseguir la usabilidad universal, ofrecer retroalimentación informativa, diseñar diálogos que produzcan cierre, prevenir errores, permitir revertir acciones con facilidad, mantener al usuario en control y reducir la carga de la memoria a corto plazo."
+  "Son ocho reglas prácticas para sistemas interactivos. Las cuatro primeras son buscar la consistencia, perseguir la usabilidad universal, ofrecer retroalimentación informativa y diseñar diálogos que produzcan cierre. Las cuatro últimas son prevenir errores, permitir revertir acciones con facilidad, mantener al usuario en control y reducir la carga de la memoria a corto plazo."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -50,16 +50,16 @@
   "Reversibilidad para el trabajo generado"
  ],
  ".card .desc": [
-  "Situaciones similares deberían requerir acciones similares: terminología, disposiciones y secuencias de comandos idénticas en todo el producto. Cada inconsistencia es un pequeño impuesto que el usuario paga en cada visita.",
-  "Diseña para todo el espectro de usuarios: los novatos necesitan guía y explicaciones, los expertos necesitan atajos y aceleradores, y todos necesitan que la interfaz respete las diferencias de capacidad, edad, idioma y tecnología.",
+  "Situaciones similares deberían requerir acciones similares: terminología, disposiciones y secuencias de comandos idénticas en todo el producto. Cada inconsistencia es un pequeño coste que el usuario paga en cada visita.",
+  "Diseña para todo el espectro de usuarios. Los novatos necesitan guía y explicaciones, y los expertos necesitan atajos y aceleradores. Todos necesitan que la interfaz respete las diferencias de capacidad, edad, idioma y tecnología.",
   "Cada acción recibe una respuesta proporcional a su importancia: un cambio de estado sutil para un clic, una confirmación clara para una compra. El silencio tras una acción es el equivalente en la interfaz a ser ignorado.",
-  "Las secuencias de acciones necesitan un principio, un medio y un final. La página de confirmación, el estado «enviado», la lista completada — el cierre le dice al usuario que puede dejar de estar pendiente y seguir adelante.",
-  "El mejor mensaje de error es el que nunca aparece: desactiva las opciones inválidas, restringe los formatos en la entrada, confirma lo destructivo. Cuando los errores ocurren de todos modos, ofrece una recuperación simple y constructiva.",
-  "Deshacer es la licencia para explorar. Cuando las acciones son reversibles, la ansiedad baja y los usuarios prueban cosas — el producto se descubre en lugar de estudiarse. La reversión debería extenderse a grupos de acciones, no solo a la última.",
-  "Los usuarios experimentados quieren sentir que la interfaz responde a su iniciativa — no que ellos responden a la de ella. Sorpresas, interrupciones, recorridos forzados y cambios no solicitados erosionan la sensación de propiedad.",
-  "Los humanos retienen un puñado de bloques a la vez. Mantén la información visible entre pasos, prefiere el reconocimiento al recuerdo y nunca pidas al usuario que recuerde algo que la interfaz acaba de decirle.",
-  "Un modelo puede formular la misma respuesta de diez maneras — encantador en un chat, corrosivo en una interfaz. Restringe la interfaz y los textos generados a tus patrones y tu vocabulario: el modelo improvisa, el sistema de diseño mantiene la línea.",
-  "Cuando la IA edita tu documento o tu código, la regla seis se vuelve existencial: cada cambio generado necesita un diff inspeccionable y un deshacer de un solo paso. El control y la reversibilidad son lo que hace segura la delegación."
+  "Las secuencias de acciones necesitan un principio, un medio y un final. La página de confirmación, el estado «enviado» y la lista completada dan cierre. El cierre le dice al usuario que puede dejar de estar pendiente y seguir adelante.",
+  "El mejor mensaje de error es el que nunca aparece: desactiva las opciones inválidas, restringe los formatos en la entrada y confirma las acciones destructivas. Cuando los errores ocurren de todos modos, ofrece una recuperación simple y constructiva.",
+  "Deshacer es la licencia para explorar. Cuando las acciones son reversibles, la ansiedad baja y los usuarios prueban cosas. Descubren el producto en lugar de estudiarlo. La reversión debería extenderse a grupos de acciones, no solo a la última.",
+  "Los usuarios experimentados quieren sentir que la interfaz responde a su iniciativa, no que ellos responden a la de ella. Las sorpresas, las interrupciones, los recorridos forzados y los cambios no solicitados erosionan la sensación de propiedad.",
+  "La gente retiene en la memoria solo unos pocos bloques de información a la vez. Mantén la información visible entre pasos, prefiere el reconocimiento al recuerdo y nunca pidas al usuario que recuerde algo que la interfaz acaba de decirle.",
+  "Un modelo puede formular la misma respuesta de 10 maneras. Esa variedad es encantadora en un chat, pero dañina en una interfaz. Restringe la interfaz y los textos generados a tus patrones y tu vocabulario. El modelo improvisa, pero el sistema de diseño se mantiene consistente.",
+  "Cuando la IA edita tu documento o tu código, la regla seis se vuelve esencial: cada cambio generado necesita un diff inspeccionable y un deshacer de un solo paso. El control y la reversibilidad son lo que hace segura la delegación."
  ],
  ".meta .label": [
   "Misma acción",
@@ -94,7 +94,7 @@
  ".meta .value": [
   "Mismo aspecto, mismo lugar",
   "Palabras · disposición · orden",
-  "Un impuesto recurrente",
+  "Un coste recurrente",
   "Guía",
   "Aceleradores",
   "Acceso",
@@ -117,7 +117,7 @@
   "Reconocimiento sobre recuerdo",
   "Pedir volver a recordar",
   "Improvisa",
-  "Mantiene la línea",
+  "Se mantiene consistente",
   "Diff y deshacer",
   "Delegación segura"
  ],
@@ -125,14 +125,14 @@
   "Las reglas de oro en la era de la IA"
  ],
  ".ai-divider p": [
-  "Las interfaces probabilísticas doblan todas las reglas — consistencia, reversibilidad y control significan algo nuevo cuando el sistema improvisa."
+  "Las interfaces probabilísticas ponen a prueba todas las reglas. La consistencia, la reversibilidad y el control significan algo nuevo cuando el sistema improvisa."
  ],
  ".apply-list li": [
   "Una versión está a punto de salir y nadie ha contrastado las pantallas nuevas con un estándar común.",
-  "Los tickets de soporte se concentran en una acción destructiva que nadie puede deshacer tras confirmarla.",
+  "Los tickets de soporte se concentran en una acción destructiva que los usuarios no pueden deshacer tras confirmarla.",
   "Dos equipos lanzaron la misma acción con etiquetas, ubicaciones y confirmaciones distintas dentro de un mismo producto.",
-  "Recorre las ocho reglas como una lista de comprobación previa al vuelo en la revisión de diseño.",
-  "Acompaña cada acción destructiva primero con prevención, desactivando opciones inválidas, y después con un deshacer inmediato.",
-  "Define en la especificación la respuesta de cada acción: cambio sutil al hacer clic, confirmación clara al comprar."
+  "Recorre las ocho reglas como una lista de comprobación previa en la revisión de diseño, y marca cada pantalla como aprobada o no aprobada.",
+  "En cada acción destructiva, empieza por la prevención y desactiva las opciones inválidas. Después ofrece un deshacer de un solo paso para el resto.",
+  "Define en la especificación la respuesta de cada acción: un cambio de estado sutil para los clics, una confirmación clara para las compras."
  ]
 }

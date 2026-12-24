@@ -6,14 +6,14 @@
   "One error, and <em>the machine is out</em>."
  ],
  "header .subtitle": [
-  "People lose confidence in an algorithm faster than in a person who makes the same mistake, and often choose worse human judgment instead. Giving them some control brings them back."
+  "People lose confidence in an algorithm faster than in a person who makes the same mistake, and they often choose worse human judgment instead. Some control over the output brings them back."
  ],
  ".law-origin .body-text": [
-  "Paul Meehl showed in 1954 that simple statistical rules usually predict outcomes as well as or better than expert judgment, yet professionals kept preferring their own judgment for decades.",
-  "<a href=\"people.html#p-berkeley-dietvorst\">Berkeley Dietvorst</a>, <a href=\"people.html#p-joseph-simmons\">Joseph Simmons</a> and <a href=\"people.html#p-cade-massey\">Cade Massey</a> named the effect in 2015. Across five studies, people who watched an algorithm forecast and make mistakes were less likely to choose it over a human, even after seeing it outperform the human. In 2018 they found a remedy: people used an imperfect algorithm far more when they could adjust its forecasts, even slightly."
+  "In 1954 Paul Meehl showed that simple statistical rules usually predict outcomes as well as or better than expert judgment. Even so, professionals kept preferring their own judgment for decades.",
+  "<a href=\"people.html#p-berkeley-dietvorst\">Berkeley Dietvorst</a>, <a href=\"people.html#p-joseph-simmons\">Joseph Simmons</a>, and <a href=\"people.html#p-cade-massey\">Cade Massey</a> named the effect in 2015. Across five studies, some people watched an algorithm forecast and make mistakes. They were less likely to choose it over a human, even after they saw it outperform the human. In 2018 the researchers found a remedy: people used an imperfect algorithm far more when they could adjust its forecasts, even slightly."
  ],
  ".law-content .law-desc": [
-  "After seeing an algorithm make a mistake, people lose confidence in it more quickly than in a human who makes the same mistake, and often choose the less accurate human. They hold algorithms to a standard of perfection they don’t apply to people."
+  "After people see an algorithm make a mistake, they lose confidence in it more quickly than in a human who makes the same mistake. They often choose the less accurate human. They hold algorithms to a standard of perfection that they don’t apply to people."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -21,7 +21,7 @@
   "In practice"
  ],
  ".law-meta .value": [
-  "<a href=\"people.html#p-berkeley-dietvorst\">Dietvorst</a>, <a href=\"people.html#p-joseph-simmons\">Simmons</a> and <a href=\"people.html#p-cade-massey\">Massey</a> (2015)",
+  "<a href=\"people.html#p-berkeley-dietvorst\">Dietvorst</a>, <a href=\"people.html#p-joseph-simmons\">Simmons</a>, and <a href=\"people.html#p-cade-massey\">Massey</a> (2015)",
   "Journal of Experimental Psychology",
   "Let people adjust the output"
  ],
@@ -29,9 +29,9 @@
   "People can choose between an algorithm’s recommendation and their own judgment.",
   "Launching a forecast, score, or recommendation that will sometimes be wrong.",
   "People stop using an automated feature after a visible mistake.",
-  "Let people adjust or override the output, even within limits, so they keep a sense of control.",
+  "Let people adjust or override the output, even within limits, so that they keep a sense of control.",
   "Set expectations that the system will sometimes be wrong, and show its track record against people.",
-  "Present errors alongside overall accuracy, so one mistake isn’t the only thing people remember."
+  "Present errors alongside overall accuracy, so that one mistake isn’t the only thing people remember."
  ],
  ".card .tag": [
   "The classic",
@@ -58,16 +58,16 @@
   "Aversion and Overtrust Together"
  ],
  ".card .desc": [
-  "People who saw an algorithm make forecasting mistakes chose a human forecaster instead, even when they had just seen the algorithm beat the human. Watching it fail mattered more than how often it succeeded.",
-  "People were far more willing to use an imperfect algorithm when they could adjust its forecasts, even by a small amount. The size of the adjustment mattered less than having one at all.",
-  "People forgive human mistakes as part of the job but treat an algorithm’s mistake as proof it can’t be trusted. Expect a higher bar, and plan for how the product handles its first public error.",
-  "A single error looms large when nothing else is visible. Showing how often the system is right, and how that compares with the alternative, puts the mistake in proportion.",
+  "People who saw an algorithm make forecasting mistakes chose a human forecaster instead, even when they had just seen the algorithm beat the human. The algorithm’s failures mattered more than how often it succeeded.",
+  "People were far more willing to use an imperfect algorithm when they could adjust its forecasts, even by a small amount. The size of the adjustment mattered less than the ability to adjust at all.",
+  "People forgive human mistakes as part of the job, but they treat an algorithm’s mistake as proof that it can’t be trusted. Expect a higher standard, and plan for how the product handles its first public error.",
+  "A single error seems large when nothing else is visible. Show how often the system is right, and how that compares with the alternative, to put the mistake in proportion.",
   "Later studies found that laypeople often prefer algorithmic advice to human advice, a pattern called algorithm appreciation. Aversion is strongest among experts and after visible errors.",
   "People resist algorithms most for tasks that feel personal or subjective, such as taste, hiring, or medical care. Frame the algorithm as support for their judgment rather than a replacement.",
-  "Marketing a system as perfect sets up the very disappointment that drives people away. Describe it as good but fallible, and let its results build confidence.",
+  "Marketing that calls a system perfect creates the very disappointment that drives people away. Describe the system as good but fallible, and let its results build confidence.",
   "When people can quickly correct an algorithm’s mistake, the error costs less and they keep using the system. The fix itself becomes a form of control.",
-  "People keep using AI drafts, summaries, and suggestions when they can edit them easily. Offer the output as a starting point people shape, not a verdict they take or leave.",
-  "The same product can face aversion from people burned by an early error and overtrust from people who never saw one. Design for both groups, not an average user."
+  "People keep using AI drafts, summaries, and suggestions when they can edit them easily. Offer the output as a starting point that people shape, not a verdict that they accept or reject.",
+  "The same product can face aversion from people who saw an early error and overtrust from people who never saw one. Design for both groups, not an average user."
  ],
  ".meta .label": [
   "Best for",
@@ -137,6 +137,6 @@
   "Algorithm Aversion in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI features fail in public and in surprising ways, so aversion can set in quickly, often after a single screenshot of a wrong answer."
+  "AI features fail in public and in surprising ways, so aversion can start quickly, often after a single screenshot of a wrong answer."
  ]
 }

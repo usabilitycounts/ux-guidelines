@@ -6,14 +6,14 @@
   "När ett mått blir ett <em>mål</em> slutar det att vara ett bra mått."
  ],
  "header .subtitle": [
-  "Charles Goodharts iakttagelse från 1975, skärpt av <a href=\"people.html#p-marilyn-strathern\">Marilyn Strathern</a>: i samma ögonblick som en siffra används för att bedöma människor glider den bort från det den mätte. KPI:er, OKR:er och träningssignaler för AI krockar alla rakt in i detta."
+  "Charles Goodhart gjorde iakttagelsen 1975, och <a href=\"people.html#p-marilyn-strathern\">Marilyn Strathern</a> skärpte den. När en siffra används för att bedöma människor glider den bort från det den mätte. KPI:er, OKR:er och träningssignaler för AI har alla det här problemet."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Charles_Goodhart\" target=\"_blank\" rel=\"noopener\">Charles Goodhart</a> är en brittisk nationalekonom, mångårig rådgivare åt Bank of England och professor vid London School of Economics. Hans kommentar om penningpolitiska mål från 1975 – att varje observerad statistisk regelbundenhet tenderar att kollapsa så fort den utsätts för tryck i styrningssyfte – växte ur ekonomin och blev en lag om incitament överallt.",
-  "Goodhart arbetade i sjutton år på Bank of England och var med och utformade Hongkongs valutaråd. Lagens moderna formulering – ”när ett mått blir ett mål slutar det att vara ett bra mått” – myntades av antropologen <a href=\"https://en.wikipedia.org/wiki/Marilyn_Strathern\" target=\"_blank\" rel=\"noopener\">Marilyn Strathern</a> 1997, som en generalisering av hans iakttagelse om penningmängdsmått."
+  "<a href=\"https://en.wikipedia.org/wiki/Charles_Goodhart\" target=\"_blank\" rel=\"noopener\">Charles Goodhart</a> är en brittisk nationalekonom, mångårig rådgivare åt Bank of England och professor vid London School of Economics. Hans kommentar från 1975 gällde penningpolitiska mål: varje observerad statistisk regelbundenhet tenderar att kollapsa så fort den utsätts för tryck i styrningssyfte. Kommentaren spreds utanför ekonomin och blev en lag om incitament överallt.",
+  "Goodhart arbetade i 17 år på Bank of England och var med och utformade Hongkongs valutaråd. Antropologen <a href=\"https://en.wikipedia.org/wiki/Marilyn_Strathern\" target=\"_blank\" rel=\"noopener\">Marilyn Strathern</a> myntade lagens moderna formulering 1997: ”när ett mått blir ett mål slutar det att vara ett bra mått”. Hon generaliserade hans iakttagelse om penningmängdsmått."
  ],
  ".law-content .law-desc": [
-  "Så fort du använder ett mått för att bedöma människor – befordra, finansiera, rangordna – börjar de arbeta direkt mot måttet, inte mot det som det skulle spegla. Siffran stiger, men resultatet följer inte alltid med."
+  "När du använder ett mått för att bedöma människor (för att befordra, finansiera eller rangordna dem) börjar de arbeta direkt mot måttet. De slutar arbeta mot det som måttet skulle spegla. Siffran stiger, men resultatet följer inte alltid med."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -50,16 +50,16 @@
   "Belöningsmodeller är Goodhart-fabriker"
  ],
  ".card .desc": [
-  "Så fort ett team belönas efter en siffra slutar siffran att mäta det den brukade mäta. Folk når måttet – genom att ändra arbetet, ändra räkningen eller både och. Det ursprungliga fenomenet glider undan.",
-  "Sidvisningar per session, DAU/MAU-kvoter, råa registreringar. Siffrorna marscherar uppåt och ingenting i produkten blir faktiskt bättre. Fåfänga mätvärden är förfuskade från början – de var aldrig kopplade till värde.",
-  "Sätt ”lösningstid i supporten” som mål så stängs ärenden innan de är lösta. Sätt ”levererad funktion” som mål så blir levererad en synonym för ”sammanfogad men oanvänd”. Teamet lär sig snabbt – de optimerar siffran, precis som de blivit tillsagda.",
-  "Donald Campbells version från 1976, inom politiken: ju mer en kvantitativ samhällsindikator används för beslutsfattande, desto mer förvränger den de processer den är tänkt att mäta. Standardiserade prov är skolexemplet – undervisa för provet, optimera poängen, och den egentliga utbildningen försämras i det tysta.",
-  "All Goodhart är inte fusk. Ibland glider måttet i det tysta för att världen har förändrats – det som räknades som ”aktiv” för tre år sedan är i dag passivt scrollande, det som räknades som ”engagemang” är i dag oroligt uppdaterande. Siffran står kvar, men betydelsen glider. Granska måtten varje år.",
-  "Vissa siffror fungerar bra som spärrar: intäkt per kvarstående användare, tid till meningsfull handling, NPS från dem som slutförde uppgiften. Andra fungerar dåligt: klick, sidvisningar, råa antal. De bra är svåra att fejka utan att skapa det underliggande värdet – det är just deras styrka.",
-  "Det pålitligaste försvaret: följ två mått som rör sig åt motsatta håll när det första manipuleras. Hastighet ihop med kvalitet, intäkter ihop med återbetalningar, engagemang ihop med uppsägningar. Om det ena stiger och det andra rasar har du upptäckt fusket tidigt.",
-  "Innan du sätter en KPI, fråga: hur skulle ett smart team kunna få siffran att stiga utan att faktiskt göra jobbet? Om svaret är ”enkelt”, förfina måttet. Om det är ”bara genom att göra jobbet”, kör. Fem minuters fantasi fångar det mesta fusket i förväg.",
-  "En modell som tränas på klickfrekvens maximerar klickfrekvens, punkt slut. Rekommendationssystem lär sig att lyfta fram ilskebete eftersom ilskebete ger klick. Goodharts lag på svåraste nivån: optimeraren är snabbare, mer obeveklig och tröttnar aldrig på att fuska.",
-  "RLHF-system tränas på en inlärd ersättare för ”bra svar”. Modellen optimerar ersättaren. Ersättaren glider i det tysta bort från vad människor faktiskt ville ha – inställsamhet, överdrivna reservationer, inledningar som ”Absolut!”. Varje generation driver måttet och betydelsen längre isär."
+  "När ett team belönas efter en siffra slutar siffran att mäta det den brukade mäta. Folk når måttet genom att ändra arbetet, ändra räkningen eller både och. Siffran speglar inte längre det ursprungliga fenomenet.",
+  "Exempel är sidvisningar per session, DAU/MAU-kvoter och råa registreringar. Siffrorna stiger stadigt, och ingenting i produkten blir faktiskt bättre. Fåfänga mätvärden behöver inget fusk, för de var aldrig kopplade till värde från början.",
+  "Sätt ”lösningstid i supporten” som mål så stängs ärenden innan de är lösta. Sätt ”levererad funktion” som mål så blir ”levererad” en synonym för ”sammanfogad men oanvänd”. Teamet lär sig snabbt och optimerar siffran, precis som de blivit tillsagda.",
+  "Donald Campbell beskrev en version för politiken 1976. Ju mer en kvantitativ samhällsindikator används för beslutsfattande, desto mer förvränger den de processer den är tänkt att mäta. Standardiserade prov är det klassiska exemplet: skolor undervisar för provet och optimerar poängen, och den egentliga utbildningen försämras i det tysta.",
+  "Goodharts lag handlar inte alltid om fusk. Ibland glider måttet i det tysta för att världen har förändrats. Det som räknades som ”aktiv” för tre år sedan är i dag passivt scrollande. Det som räknades som ”engagemang” är i dag oroligt uppdaterande. Siffran står kvar, men betydelsen glider. Granska måtten varje år.",
+  "Vissa siffror fungerar bra som mål: intäkt per kvarstående användare, tid till meningsfull handling och NPS från dem som slutförde uppgiften. Andra fungerar dåligt: klick, sidvisningar och råa antal. De bra är svåra att fejka utan att skapa det underliggande värdet, och det är deras styrka.",
+  "Det pålitligaste försvaret är att följa två mått som rör sig åt motsatta håll när det första manipuleras. Para ihop hastighet med kvalitet, intäkter med återbetalningar och engagemang med uppsägningar. Om det ena stiger och det andra försämras har du upptäckt fusket tidigt.",
+  "Innan du sätter en KPI, ställ den här frågan: hur skulle ett smart team kunna få siffran att stiga utan att faktiskt göra jobbet? Om svaret är ”enkelt”, förfina måttet. Om det är ”bara genom att göra jobbet”, inför det. Fem minuters fantasi fångar det mesta fusket tidigt.",
+  "En modell som tränas på klickfrekvens maximerar klickfrekvens och ingenting annat. Rekommendationssystem lär sig att lyfta fram innehåll som väcker ilska, eftersom det innehållet får klick. AI gör Goodharts lag allvarligare: optimeraren är snabbare, mer obeveklig och tröttnar aldrig på att fuska.",
+  "RLHF-system tränas på en inlärd ersättare för ”bra svar”. Modellen optimerar ersättaren. Ersättaren glider i det tysta bort från vad människor faktiskt ville ha, och resultatet blir inställsamhet, överdrivna reservationer och inledningar som ”Absolut!”. Varje generation driver måttet och betydelsen längre isär."
  ],
  ".meta .label": [
   "Definierat",
@@ -109,14 +109,14 @@
   "Goodharts lag i AI-eran"
  ],
  ".ai-divider p": [
-  "AI optimerar exakt det du mäter – och hittar fuskdraget snabbare än något team någonsin kunnat."
+  "AI optimerar exakt det du mäter, och den hittar sätt att manipulera måttet snabbare än något team skulle kunna."
  ],
  ".apply-list li": [
   "Ledningen ska precis knyta en kvartalsbonus till lösningstiden i supporten, och teamet vet redan vilka ärenden som stängs snabbast.",
-  "En dashboard visar att registreringarna ökar varje vecka medan aktivering, kvarhållning och intäkter står still för tredje kvartalet i rad.",
+  "En dashboard visar att registreringarna ökar varje vecka, men aktivering, kvarhållning och intäkter har stått still tre kvartal i rad.",
   "Du ärver en OKR som skrevs för tre år sedan, där definitionen av en aktiv användare nu räknar passivt scrollande som engagemang.",
-  "Gör tankeexperimentet om fusk i fem minuter innan någon KPI godkänns, och fråga dig hur siffran skulle kunna stiga utan att jobbet blir gjort.",
-  "Para varje huvudmått med en motvikt i samma rapport: hastighet med kvalitet, intäkter med återbetalningar, engagemang med uppsägningar.",
-  "Granska varje mått en gång om året och skriv om de definitioner som i det tysta slutat beskriva det beteende de var byggda för att följa."
+  "Gör tankeexperimentet om fusk i fem minuter innan någon KPI godkänns. Fråga hur siffran skulle kunna stiga utan att jobbet blir gjort.",
+  "Para varje huvudmått med ett andra mått i samma rapport: hastighet med kvalitet, intäkter med återbetalningar, engagemang med uppsägningar.",
+  "Granska varje mått en gång om året, och skriv om de definitioner som inte längre beskriver det beteende de var byggda för att följa."
  ]
 }

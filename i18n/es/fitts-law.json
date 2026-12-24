@@ -6,14 +6,14 @@
   "Cuanto más grande y cercano es el objetivo, más <em>rápido</em> se acierta."
  ],
  "header .subtitle": [
-  "El tiempo para alcanzar un objetivo depende de su tamaño y distancia. La ley de Fitts gobierna cada botón, enlace y zona táctil — y explica por qué los bordes y esquinas se sienten tan rápidos."
+  "El tiempo para alcanzar un objetivo depende de su tamaño y distancia. La ley de Fitts gobierna cada botón, enlace y zona táctil. También explica por qué los bordes y esquinas se sienten tan rápidos."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Paul_Fitts\" target=\"_blank\" rel=\"noopener\">Paul Fitts</a> fue un psicólogo experimental estadounidense y pionero de la ingeniería de factores humanos en la Fuerza Aérea de Estados Unidos. Su artículo de 1954 modeló el movimiento rápido dirigido como un equilibrio entre distancia y tamaño del objetivo — la base de la investigación sobre dispositivos de puntero.",
-  "Fitts dirigió la rama de psicología de las Army Air Forces en Wright Field tras la Segunda Guerra Mundial, donde estudió por qué pilotos entrenados estrellaban aviones bien diseñados — fundando de paso los factores humanos en aviación. Su índice de dificultad sigue siendo el modelo estándar para evaluar dispositivos de puntero, del ratón a las pantallas táctiles."
+  "<a href=\"https://en.wikipedia.org/wiki/Paul_Fitts\" target=\"_blank\" rel=\"noopener\">Paul Fitts</a> fue un psicólogo experimental estadounidense y pionero de la ingeniería de factores humanos en la Fuerza Aérea de Estados Unidos. Su artículo de 1954 modeló el movimiento rápido dirigido como un equilibrio entre distancia y tamaño del objetivo. El artículo se convirtió en la base de la investigación sobre dispositivos de puntero.",
+  "Tras la Segunda Guerra Mundial, Fitts dirigió la rama de psicología de las Army Air Forces en Wright Field. Allí estudió por qué pilotos entrenados estrellaban aviones bien diseñados, y ese trabajo fundó el campo de los factores humanos en aviación. Su índice de dificultad sigue siendo el modelo estándar para evaluar dispositivos de puntero, del ratón a las pantallas táctiles."
  ],
  ".law-content .law-desc": [
-  "El tiempo para apuntar a un objetivo crece con la distancia y se reduce con el tamaño del objetivo — de forma logarítmica. Duplica la distancia y el tiempo sube una constante. Duplica el ancho y el tiempo baja la misma constante."
+  "El tiempo para apuntar a un objetivo crece con la distancia y se reduce con el tamaño del objetivo. Ambas relaciones son logarítmicas. Duplica la distancia y el tiempo sube una constante. Duplica el ancho y el tiempo baja la misma constante."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -52,17 +52,17 @@
   "La IA anticipa el próximo clic"
  ],
  ".card .desc": [
-  "Aumenta W y el tiempo de puntería cae — rápido. Los controles más grandes deberían ser los más usados. El CTA no es adorno; el tamaño es función.",
-  "La distancia aumenta el tiempo de puntería de forma logarítmica — lo que significa que el coste de cruzar la pantalla es real. Coloca la siguiente acción cerca de la anterior. No hagas viajar al usuario.",
-  "Pequeño Y lejano es la combinación más lenta posible. La mayoría de los clics accidentales ocurren aquí — un diminuto icono de «cerrar» en la esquina opuesta de la pantalla respecto a donde ya están el ojo y el puntero.",
+  "Aumenta W y el tiempo de puntería cae rápido. Los controles más usados deberían ser los más grandes. El tamaño de un CTA no es adorno: tiene una función.",
+  "La distancia aumenta el tiempo de puntería de forma logarítmica, así que cruzar la pantalla tiene un coste real. Coloca la siguiente acción cerca de la anterior. No hagas viajar al usuario.",
+  "Un objetivo pequeño y a la vez lejano es la combinación más lenta posible. Muchos clics accidentales ocurren aquí. Un ejemplo es un diminuto icono de «cerrar» en la esquina opuesta de la pantalla respecto a donde ya están el ojo y el puntero.",
   "El cursor no puede pasar del borde de la pantalla, así que cualquier objetivo pegado al borde tiene, en la práctica, un ancho infinito en ese eje. La barra de menús del Mac es más rápida que cualquier desplegable de Windows exactamente por esta razón.",
-  "Una esquina es infinita en dos dimensiones. El cursor frena en seco en ambos ejes sin importar cuánto te pases. Los menús de inicio, los botones de cerrar y las Hot Corners de macOS lo explotan — el clic más rápido posible de la pantalla.",
-  "Un menú circular coloca todas las opciones a la misma distancia del cursor — y el ancho angular de la porción se vuelve el tamaño efectivo del objetivo. Los usuarios expertos pueden crear memoria muscular de la dirección, no del destino.",
-  "Un icono pequeño puede tener un área de impacto invisible mucho mayor. Extender la región clicable con relleno mantiene el elemento visual ordenado y el objetivo real generoso — una mejora gratuita de la ley de Fitts.",
-  "En pantallas táctiles, el «cursor» es la yema de un dedo — de unos 9–10 mm de ancho. Apple recomienda un mínimo de 44 pt, Material 48 dp. Por debajo, los toques accidentales se disparan; la UI más rápida se vuelve la más frustrante.",
-  "Mover el cursor por un pasillo estrecho (submenús en cascada, menús contextuales anidados) es dramáticamente más lento que acertar a un objetivo abierto — la ley de conducción extiende la de Fitts a trayectos. Salirse del túnel devuelve al usuario al inicio.",
-  "Cuando escribes o dices una petición, no hay botón al que apuntar. La distancia y el tamaño dejan de importar — el «objetivo» se vuelve lenguaje, no una región de píxeles.",
-  "Las UI predictivas muestran la siguiente acción probable como una sugerencia grande y cercana. Es la ley de Fitts automatizada — el objetivo viaja hacia el cursor en lugar de al revés."
+  "Una esquina es infinita en dos dimensiones. El cursor se detiene en ambos ejes, sin importar cuánto se pase el usuario. Los menús de inicio, los botones de cerrar y las Hot Corners de macOS usan este efecto para ofrecer el clic más rápido posible de la pantalla.",
+  "Un menú circular coloca todas las opciones a la misma distancia del cursor. El ancho angular de cada porción se vuelve el tamaño efectivo del objetivo. Los usuarios expertos pueden crear memoria muscular de la dirección, no del destino.",
+  "Un icono pequeño puede tener un área de impacto invisible mucho mayor. El relleno extiende la región clicable, así que el elemento visual queda ordenado y el objetivo real es grande. Ese relleno es una mejora gratuita según la ley de Fitts.",
+  "En pantallas táctiles, el «cursor» es la yema de un dedo, de unos 9–10 mm de ancho. Apple recomienda un mínimo de 44 pt, y Material, 48 dp. Por debajo de ese tamaño, los toques accidentales aumentan mucho, y la UI más rápida se vuelve la más frustrante.",
+  "Mover el cursor por un pasillo estrecho (submenús en cascada, menús contextuales anidados) es muchísimo más lento que acertar a un objetivo abierto. La ley de conducción extiende la de Fitts a trayectos. Si el cursor se sale del túnel, el usuario tiene que empezar de nuevo.",
+  "Cuando escribes o dices una petición, no hay botón al que apuntar. La distancia y el tamaño dejan de importar, porque el «objetivo» se vuelve lenguaje, no una región de píxeles.",
+  "Las UI predictivas muestran la siguiente acción probable como una sugerencia grande y cercana. Esa sugerencia es la ley de Fitts automatizada: el objetivo viaja hacia el cursor en lugar de al revés."
  ],
  ".meta .label": [
   "Ideal para",
@@ -138,17 +138,20 @@
   "La ley de Fitts en la era de la IA"
  ],
  ".ai-divider p": [
-  "Las interfaces conversacionales y predictivas cambian la geometría — a veces no hay objetivo al que apuntar; a veces el objetivo viene a ti."
+  "Las interfaces conversacionales y predictivas cambian la geometría. A veces no hay objetivo al que apuntar. A veces el objetivo viene a ti."
  ],
  ".law-formula-note": [
   "el tiempo de movimiento crece con la distancia (D) y se reduce con el ancho del objetivo (W)."
  ],
  ".apply-list li": [
   "Una versión móvil va a salir con un botón de icono de 32px que los participantes fallan en el primer toque.",
-  "Estás colocando una acción destructiva de borrado y la maqueta actual la deja diminuta en la esquina opuesta.",
+  "Estás colocando un control destructivo de borrado, y la maqueta actual lo hace diminuto y lo pone en la esquina más lejana.",
   "Se rediseña una barra de herramientas para usuarios avanzados y hay que decidir qué merece un borde o una esquina.",
   "Dimensiona los objetivos táctiles principales a 44px como mínimo y deja al menos 8pt de espacio libre entre controles contiguos.",
   "Amplía el área de pulsación de los iconos pequeños con padding invisible para que lo visual siga compacto y el objetivo no.",
   "Coloca la siguiente acción probable junto a la que se acaba de hacer en lugar de cruzar el puntero por toda la pantalla."
+ ],
+ ".law-formula-eq": [
+  "MT = a + b · log₂(2D / W)"
  ]
 }

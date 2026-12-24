@@ -13,7 +13,7 @@ SITE = "/Users/patrickneeman/Claude/UX Guidelines"
 # We implement a tiny DOM with descendant matching for the selectors we use.
 SELECTORS = [
     "header h1", "header .tagline", "header .subtitle",
-    ".law-origin .body-text", ".law-content .law-desc", ".law-equation",
+    ".law-origin .body-text", ".law-content .law-desc", ".law-equation", ".law-formula-eq", ".law-formula-note",
     ".law-meta .label", ".law-meta .value",
     ".apply-list li",
     ".card .tag", ".card h3", ".card .desc",

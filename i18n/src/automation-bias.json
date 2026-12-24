@@ -6,14 +6,14 @@
   "If the machine said it, it must be right."
  ],
  "header .subtitle": [
-  "Mosier and Skitka showed in the 1990s that people over-trust automated suggestions — following them when wrong and missing what the machine misses. In the age of AI, this is the bias every interface has to design against."
+  "In the 1990s, Mosier and Skitka showed that people trust automated suggestions too much. People follow wrong suggestions and miss what the machine misses. In the age of AI, every interface has to be designed against this bias."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> and Kathleen Mosier studied flight crews working with cockpit automation in the 1990s. Given a faulty automated cue, experienced pilots followed it into errors they would never have made unaided — and when automation stayed silent, they missed events they were trained to catch.",
-  "Their work named automation bias and split it into two failures: errors of commission — doing what the machine wrongly suggests — and errors of omission — not doing what the machine failed to flag. The findings moved from aviation into medicine, security screening, and every interface that offers an automated answer."
+  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> and Kathleen Mosier studied flight crews working with cockpit automation in the 1990s. When an automated cue was faulty, experienced pilots followed it into errors that they would never have made unaided. When the automation stayed silent, they missed events that they were trained to catch.",
+  "Their work named automation bias and split it into two failures. Errors of commission mean doing what the machine wrongly suggests. Errors of omission mean not doing what the machine failed to flag. The findings moved from aviation into medicine, security screening, and every interface that offers an automated answer."
  ],
  ".law-content .law-desc": [
-  "People treat automated suggestions as a replacement for their own vigilance rather than one more input. Trust in the machine rises above its actual reliability, attention decays, and both wrong suggestions and silent misses go unchallenged."
+  "People treat automated suggestions as a replacement for their own vigilance rather than as one more input. Trust in the machine rises above its actual reliability, attention decays, and both wrong suggestions and silent misses go unchallenged."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -46,13 +46,13 @@
   "Show the Seams"
  ],
  ".card .desc": [
-  "Trained pilots in simulators followed false automated warnings — shutting down healthy engines — and overlooked failures the automation never announced. Expertise did not protect them; the presence of an automated aid changed how carefully they looked.",
-  "Commission: doing what the machine wrongly suggests. Omission: missing what the machine failed to flag. The second is quieter and worse — nothing on the screen ever asked to be doubted.",
-  "A pre-filled field, a ranked first result, a highlighted recommendation — whatever the system offers first is what most users submit. Automation bias is why default quality is a safety property, not a convenience.",
-  "The goal is not less trust — it is accurate trust. Show confidence levels, show what the system checked and did not check, and let reliability be felt. A system that admits uncertainty earns better decisions than one that always sounds sure.",
-  "One-tap accept is right for low-stakes suggestions and wrong for consequential ones. Match the effort to the cost of being wrong: a deliberate confirmation, a diff to review, a second source — friction as a feature, applied sparingly.",
-  "The better the automation, the less people check it — right up until the failure that matters. Reviews that are always rubber-stamped stop being reviews. If a human is the safety net, the interface has to keep them genuinely engaged.",
-  "Model output arrives fluent, confident, and formatted — every surface cue says finished. Users accept code they did not read and prose they did not check. Interfaces that make review easier than acceptance are the counterweight.",
+  "Trained pilots in simulators followed false automated warnings and shut down healthy engines. They also overlooked failures that the automation never announced. Expertise did not protect them, because the presence of an automated aid changed how carefully they looked.",
+  "Commission means doing what the machine wrongly suggests. Omission means missing what the machine failed to flag. Omission is quieter and worse, because nothing on the screen prompts any doubt.",
+  "Most users submit whatever the system offers first: a prefilled field, the top-ranked result, or a highlighted recommendation. Automation bias is why default quality is a safety property, not a convenience.",
+  "The goal is not less trust, but accurate trust. Show confidence levels, and show what the system checked and did not check, so that people can judge its reliability. People make better decisions with a system that shows uncertainty than with one that always sounds sure.",
+  "One-tap accept is right for low-stakes suggestions and wrong for consequential ones. Match the effort to the cost of being wrong. Ask for a deliberate confirmation, a review of the diff, or a second source. Friction can be a feature when you apply it sparingly.",
+  "The better the automation, the less people check it, right up until the failure that matters. Reviews stop being reviews when people always approve without checking. If a human is the safety net, the interface has to keep that person genuinely engaged.",
+  "Model output is fluent, confident, and formatted, so every surface cue says that it is finished. Users accept code that they did not read and prose that they did not check. The counterweight is an interface that makes review easier than acceptance.",
   "Expose sources, show what was checked, mark the uncertain parts, and make disagreeing with the model a first-class action. An AI interface that hides its seams invites blind trust; one that shows them invites judgment."
  ],
  ".meta .label": [
@@ -85,10 +85,10 @@
   "Did not protect them",
   "Following the wrong advice",
   "Missing the silent failure",
-  "Omission — nothing prompts doubt",
+  "Omission: nothing prompts doubt",
   "Chosen most",
   "A safety property",
-  "What do we pre-select?",
+  "What do we preselect?",
   "Accurate trust, not blind trust",
   "Confidence and coverage",
   "Better human decisions",
@@ -107,13 +107,13 @@
   "Automation Bias in the Age of AI"
  ],
  ".ai-divider p": [
-  "Mosier and Skitka studied a cockpit. Now every writing tool, code editor, and search box offers automated answers — and the accept button is always one tap away."
+  "Mosier and Skitka studied a cockpit. Now every writing tool, code editor, and search box offers automated answers, and the accept button is always one tap away."
  ],
  ".apply-list li": [
   "You are adding a model suggestion to a field that an operator used to fill in by hand from their own judgment.",
   "A compliance workflow requires human review, and the audit log shows reviewers approving nearly every item within a few seconds.",
-  "The team is deciding which of three ranked results to pre-select as the default in a search or recommendation surface.",
-  "Audit every pre-filled value and pre-selected default in the spec, and treat its accuracy as a safety requirement, not a convenience.",
+  "The team is deciding which of three ranked results to preselect as the default in a search or recommendation surface.",
+  "Audit every prefilled value and preselected default in the spec, and treat its accuracy as a safety requirement, not a convenience.",
   "Match confirmation effort to the cost of being wrong: one tap for low-stakes suggestions, a reviewable diff for consequential ones.",
   "Show sources, confidence, and what the system did not check, and make disagreeing with the suggestion a first-class action."
  ]

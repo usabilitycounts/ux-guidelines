@@ -6,14 +6,14 @@
   "Ett <em>fåtal</em> saker står för det mesta av användningen."
  ],
  "header .subtitle": [
-  "Rangordna vad som helst efter hur ofta det används så faller siffrorna längs en brant, förutsägbar kurva: det andra objektet får ungefär hälften så mycket trafik som det första, det tredje ungefär en tredjedel. Navigering, sökrankning och prioritering av funktioner ligger alla på den kurvan."
+  "Rangordna vad som helst efter hur ofta det används så faller siffrorna längs en brant, förutsägbar kurva. Det andra objektet får ungefär hälften så mycket trafik som det första, och det tredje får ungefär en tredjedel. Navigering, sökrankning och prioritering av funktioner följer alla den kurvan."
  ],
  ".law-origin .body-text": [
-  "George Kingsley Zipf, lingvist vid Harvard, beskrev mönstret i The Psycho-Biology of Language 1935 och utvecklade det i Human Behavior and the Principle of Least Effort 1949. Räkna hur ofta varje ord förekommer i en textmassa, rangordna orden efter antalet, så visar det sig att ett ords frekvens är ungefär omvänt proportionell mot dess rang.",
+  "George Kingsley Zipf, lingvist vid Harvard, beskrev mönstret i The Psycho-Biology of Language 1935. Han utvecklade det i Human Behavior and the Principle of Least Effort 1949. Räkna hur ofta varje ord förekommer i en textmassa och rangordna orden efter antalet. Ett ords frekvens visar sig vara ungefär omvänt proportionell mot dess rang.",
   "Zipf var inte först med att se det. Jean-Baptiste Estoup hade sett det i fransk stenografi 1916, och Felix Auerbach hittade samma form i städers befolkningstal 1913. Det Zipf tillförde var en föreslagen orsak, principen om minsta ansträngning, och argumentet att kurvan sträcker sig långt bortom språket."
  ],
  ".law-content .law-desc": [
-  "Rangordna en mängd objekt efter hur ofta de används så hamnar siffrorna på en brant kurva. Objektet på andra plats används ungefär hälften så ofta som det första, objektet på tredje plats ungefär en tredjedel så ofta. Ett kort huvud står för det mesta av trafiken och en mycket lång svans för resten."
+  "Rangordna en mängd objekt efter hur ofta de används så hamnar siffrorna på en brant kurva. Objektet på andra plats används ungefär hälften så ofta som det första. Objektet på tredje plats används ungefär en tredjedel så ofta. Ett kort huvud står för det mesta av trafiken, och en mycket lång svans står för resten."
  ],
  ".law-equation": [
   "f(r) ∝ 1 / r – objektet på rang r används ungefär en r:tedel så ofta som det första."
@@ -33,7 +33,7 @@
   "En meny, ett verktygsfält eller en inställningsskärm har vuxit ur sitt utrymme och något måste flyttas till en sekundär nivå.",
   "Någon föreslår att sällan använda funktioner tas bort, och teamet behöver en bild av vad svansen faktiskt är värd.",
   "Rangordna mängden efter verklig användning innan ni diskuterar den, och läs kurvans form snarare än genomsnittet.",
-  "Ge huvudet så billig åtkomst du kan, och lägg svansen bakom sökning eller en tydligt märkt Mer i stället för att ta bort den.",
+  "Ge huvudet så enkel åtkomst du kan, och lägg svansen bakom sökning eller en tydligt märkt Mer-meny i stället för att ta bort den.",
   "Rangordna om efter varje ändring i navigeringen, eftersom placeringen formar den trafik du mäter."
  ],
  ".card .tag": [
@@ -63,14 +63,14 @@
  ".card .desc": [
   "Rangordna dina sidor, funktioner eller sökfrågor efter användning så står den översta handfullen för det mesta av totalen. Det huvudet är där layout, hastighet och finputs betalar tillbaka insatsen.",
   "En navigeringsrad rymmer en handfull destinationer. Fyll den från toppen av den rangordnade listan snarare än från organisationsschemat, så behöver de flesta aldrig öppna en meny.",
-  "Sökloggar har också Zipf-form. Ett litet antal sökningar upprepas i det oändliga, så att handjustera resultaten för de hundra vanligaste slår att justera algoritmen för allt annat.",
+  "Sökloggar har också Zipf-form. Ett litet antal sökningar upprepas i det oändliga, så att handjustera de 100 främsta resultaten är bättre än att justera algoritmen för allt annat.",
   "Objekten under huvudet är var för sig sällsynta och tillsammans många. Att skära bort dem för att vart och ett ser litet ut tar bort en betydande del av den totala användningen.",
-  "Hicks lag säger att färre alternativ går snabbare att välja mellan. Zipf säger vilka du ska behålla: huvudet förblir synligt och svansen flyttas bakom en Mer.",
+  "Hicks lag säger att färre alternativ går snabbare att välja mellan. Zipf säger vilka du ska behålla: huvudet förblir synligt och svansen flyttas bakom en Mer-meny.",
   "Mönstret började i språket. Ett litet ordförråd täcker det mesta av det människor läser, så text byggd av vanliga ord läses snabbare och översätts renare.",
   "Rankningen du mäter är delvis rankningen du orsakade. Något som ligger begravt tre nivåer ner är sällsynt för att det är begravt, inte för att ingen ville ha det.",
-  "Kurvan beskriver stora, obegränsade mängder: ord, sidor, sökfrågor, städer. En inställningsskärm med tio alternativ som används av ett team har varken något huvud eller någon svans värd namnet.",
-  "En modell har mött det vanliga fallet om och om igen och det sällsynta knappt alls. Språkflytet avtar inte med frekvensen, så svaren i svansen kommer säkra och felaktiga.",
-  "Det människor skriver till en assistent har Zipf-form precis som vilken söklogg som helst. Att medvetet hantera de hundra vanligaste prompterna slår att optimera för ett genomsnitt som ingen skickar."
+  "Kurvan beskriver stora, obegränsade mängder: ord, sidor, sökfrågor, städer. En inställningsskärm med 10 alternativ som används av ett team har varken något verkligt huvud eller någon verklig svans.",
+  "En modells träningsdata upprepar det vanliga fallet i det oändliga och innehåller knappt det sällsynta. Språkflytet avtar inte med frekvensen, så svar om svansen kan låta säkra och vara fel.",
+  "Det människor skriver till en assistent har Zipf-form precis som vilken söklogg som helst. Att medvetet hantera de 100 vanligaste prompterna är bättre än att optimera för ett genomsnitt som ingen skickar."
  ],
  ".meta .label": [
   "Bäst för",
@@ -140,6 +140,6 @@
   "Zipfs lag i AI-eran"
  ],
  ".ai-divider p": [
-  "Modeller ser huvudet tusentals gånger och svansen två gånger, så det sällsynta fallet är just där ett genererat svar blir tunt utan att det låter så."
+  "Modeller ser huvudet tusentals gånger och svansen två gånger. Det sällsynta fallet är alltså just där ett genererat svar är svagast, även om det inte låter svagt."
  ]
 }

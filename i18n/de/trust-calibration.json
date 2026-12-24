@@ -6,11 +6,11 @@
   "Vertrauen Sie ihm <em>genau so viel, wie es verdient</em>."
  ],
  "header .subtitle": [
-  "Menschen verlassen sich gut auf Automatisierung, wenn ihr Vertrauen deren tatsächlichen Fähigkeiten entspricht. Vertrauen sie zu sehr, übersehen sie ihre Fehler; vertrauen sie zu wenig, verschenken sie ihre Hilfe."
+  "Menschen verlassen sich gut auf Automatisierung, wenn ihr Vertrauen deren tatsächlichen Fähigkeiten entspricht. Vertrauen sie zu sehr, übersehen sie ihre Fehler. Vertrauen sie zu wenig, verschenken sie ihre Hilfe."
  ],
  ".law-origin .body-text": [
-  "Die Ingenieurin Bonnie Muir argumentierte Ende der 1980er, dass Vertrauen in Maschinen ihrer tatsächlichen Vertrauenswürdigkeit folgen sollte und dass das Vertrauen von Bedienern gut oder schlecht kalibriert sein kann. 1997 ordneten Raja Parasuraman und Victoria Riley die Fehlformen in Fehlgebrauch, das übermäßige Verlassen auf Automatisierung, und Nichtgebrauch, das Ignorieren der Automatisierung, wo sie helfen würde.",
-  "<a href=\"people.html#p-john-d-lee\">John D. Lee</a> und Katrina See führten die Ideen 2004 zusammen. Sie definierten Kalibrierung als die Übereinstimmung zwischen dem Vertrauen einer Person und den Fähigkeiten des Systems und argumentierten, dass Designer ein angemessenes Sich-Verlassen anstreben sollten statt mehr Vertrauen, indem sie zeigen, wie ein System abschneidet, wie es funktioniert und wofür es gedacht ist."
+  "Die Ingenieurin Bonnie Muir argumentierte Ende der 1980er, dass Vertrauen in Maschinen ihrer tatsächlichen Vertrauenswürdigkeit entsprechen sollte. Muir argumentierte auch, dass das Vertrauen von Bedienern gut oder schlecht kalibriert sein kann. 1997 ordneten Raja Parasuraman und Victoria Riley die Fehlformen in Fehlgebrauch und Nichtgebrauch. Fehlgebrauch ist das übermäßige Verlassen auf Automatisierung. Nichtgebrauch ist das Ignorieren der Automatisierung, wo sie helfen würde.",
+  "<a href=\"people.html#p-john-d-lee\">John D. Lee</a> und Katrina See führten die Ideen 2004 zusammen. Sie definierten Kalibrierung als die Übereinstimmung zwischen dem Vertrauen einer Person und den Fähigkeiten des Systems. Sie argumentierten, dass Designer ein angemessenes Sich-Verlassen anstreben sollten statt mehr Vertrauen. Dafür sollten Designer zeigen, wie ein System abschneidet, wie es funktioniert und wofür es gedacht ist."
  ],
  ".law-content .law-desc": [
   "Das Verlassen auf Automatisierung funktioniert am besten, wenn das Vertrauen der Menschen dem entspricht, was das System tatsächlich kann. Übervertrauen führt zu Fehlgebrauch, wenn Menschen Fehler hinnehmen, die sie erkennen sollten; Misstrauen führt zu Nichtgebrauch, wenn Menschen Hilfe ignorieren, die sie annehmen sollten. Design sollte kalibriertes Vertrauen anstreben, nicht maximales."
@@ -27,7 +27,7 @@
  ],
  ".apply-list li": [
   "Sie gestalten ein System, das empfiehlt, vorhersagt oder im Namen von Menschen handelt.",
-  "Menschen winken die Ausgabe eines Systems entweder ungeprüft durch oder weigern sich ganz, es zu nutzen.",
+  "Menschen akzeptieren die Ausgabe eines Systems entweder ungeprüft oder weigern sich ganz, es zu nutzen.",
   "Das System ist in manchen Situationen zuverlässig und in anderen nicht.",
   "Zeigen Sie Konfidenz und Unsicherheit, damit Menschen eine sichere Antwort von einer Vermutung unterscheiden können.",
   "Erklären Sie früh und im Kontext, worin das System gut ist und wo es scheitert.",
@@ -58,13 +58,13 @@
   "Über viele Nutzungen kalibrieren"
  ],
  ".card .desc": [
-  "Zu viel Vertrauen lässt Menschen die Fehler der Automatisierung hinnehmen; zu wenig lässt sie Hilfe ignorieren, die richtig gewesen wäre. Beides sind Fehler der Kalibrierung, nicht der beteiligten Menschen.",
-  "Ein Konfidenzwert, eine Spanne oder ein Label wie wahrscheinlich oder unsicher sagt Menschen, wann sie nachprüfen sollten. Ohne das wirkt jede Antwort gleich sicher, und Menschen vertrauen allen gleichermaßen.",
+  "Zu viel Vertrauen lässt Menschen die Fehler der Automatisierung hinnehmen. Zu wenig lässt sie Hilfe ignorieren, die richtig gewesen wäre. Beides sind Fehler der Kalibrierung, nicht der beteiligten Menschen.",
+  "Ein Konfidenzwert, eine Spanne oder ein Label wie „wahrscheinlich“ oder „unsicher“ sagt Menschen, wann sie nachprüfen sollten. Ohne dieses Signal wirkt jede Antwort gleich sicher, und Menschen vertrauen allen gleichermaßen.",
   "Menschen kalibrieren schneller, wenn sie die Grenzen eines Systems im Voraus kennen, etwa welche Eingaben, Bedingungen oder Fragen es schlecht bewältigt. Früh genannte Grenzen kosten weniger Vertrauen als Grenzen, die man erst durch Versagen entdeckt.",
-  "Wenn Menschen sehen, wie frühere Vorhersagen ausgegangen sind, nähert sich ihr Vertrauen der echten Genauigkeit des Systems. Verborgene Ergebnisse lassen das Vertrauen dort stecken, wo der erste Eindruck es hingesetzt hat.",
-  "Lee und See fanden, dass Vertrauen auf Leistung, Prozess und Zweck beruht. Zeigt ein System seine Schritte oder die Daten, die es genutzt hat, haben Menschen einen Grund zu vertrauen, der nicht von einer Glückssträhne abhängt.",
-  "Ein System, das einen Fehler zugibt und ihn leicht behebbar macht, hält das Vertrauen näher an der Wirklichkeit als eines, das ihn verbirgt. Stilles Versagen lehrt Menschen, entweder blind oder gar nicht zu vertrauen.",
-  "Dasselbe System kann für eine Aufgabe Vertrauen verdienen und für eine andere nicht, wie eine Karte, die bei Straßen richtig und bei Öffnungszeiten falsch liegt. Kalibrieren Sie pro Aufgabe, statt Menschen zu bitten, dem ganzen Produkt zu vertrauen.",
+  "Wenn Menschen sehen, wie frühere Vorhersagen ausgegangen sind, nähert sich ihr Vertrauen der echten Genauigkeit des Systems. Verborgene Ergebnisse halten das Vertrauen auf dem Niveau, das der erste Eindruck gesetzt hat.",
+  "Lee und See fanden, dass Vertrauen auf Leistung, Prozess und Zweck beruht. Zeigt ein System seine Schritte oder die Daten, die es genutzt hat, haben Menschen einen Grund zu vertrauen, der nicht vom Glück abhängt.",
+  "Ein System, das einen Fehler meldet und ihn leicht behebbar macht, hält das Vertrauen genauer als eines, das ihn verbirgt. Stilles Versagen lehrt Menschen, entweder blind oder gar nicht zu vertrauen.",
+  "Dasselbe System kann für eine Aufgabe Vertrauen verdienen und für eine andere nicht. Ein Beispiel ist eine Karte, die bei Straßen richtig und bei Öffnungszeiten falsch liegt. Kalibrieren Sie pro Aufgabe, statt Menschen zu bitten, dem ganzen Produkt zu vertrauen.",
   "Je öfter ein System richtig liegt, desto weniger beobachten Menschen es, und seine seltenen Fehler rutschen durch. Hochzuverlässige Automatisierung braucht Hinweise, die Menschen beteiligt halten, wenn es darauf ankommt.",
   "Sprachmodelle schreiben wohlgeformte Antworten, auch wenn die Fakten falsch sind, sodass sprachlicher Schliff kein Qualitätssignal mehr ist. Ergänzen Sie Quellen, Unsicherheit und Prüfschritte, mit denen Menschen den Inhalt beurteilen können, nicht die Formulierung.",
   "Menschen bilden ihr Vertrauen in einen KI-Assistenten über Dutzende Interaktionen, nicht über eine. Verfolgen Sie, ob Menschen seine Fehler erkennen und seine richtigen Antworten annehmen, und gestalten Sie für beides."

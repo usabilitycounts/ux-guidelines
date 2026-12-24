@@ -6,14 +6,14 @@
   "El sistema propone; una <em>persona</em> decide."
  ],
  "header .subtitle": [
-  "Mantener a una persona dentro de una decisión automatizada por diseño y no por casualidad. El patrón señala dónde se sitúa el criterio humano — aprobar cada acción, supervisar un flujo de ellas o no intervenir en absoluto — y lo que cuesta cada opción."
+  "Mantener a una persona dentro de una decisión automatizada por diseño y no por casualidad. El patrón señala dónde se sitúa el criterio humano y lo que cuesta cada opción. Una persona puede aprobar cada acción, supervisar un flujo de acciones o no intervenir en absoluto."
  ],
  ".law-origin .body-text": [
-  "La expresión nació de la ingeniería de control y de la simulación militar, donde man-in-the-loop designaba un sistema cuyo funcionamiento depende de un operador humano: un misil guiado por alguien a los mandos, o un simulador de vuelo cuyo realismo procede de que lo pilota una persona real. No hay artículo fundacional. El término se difundió como nombre de una decisión de diseño, no de un descubrimiento.",
-  "Thomas Sheridan y William Verplank dieron estructura a la idea en un informe del MIT de 1978, al graduar la automatización en diez niveles que van desde un ordenador que no ofrece ayuda alguna hasta uno que actúa solo y no avisa a nadie. El aprendizaje automático tomó prestada la expresión en la década de 2010 para los flujos de etiquetado y corrección, y los sistemas generativos la convirtieron en una cuestión de producto: qué acciones puede emprender un modelo por su cuenta."
+  "La expresión nació de la ingeniería de control y de la simulación militar. Allí, man-in-the-loop designaba un sistema cuyo funcionamiento depende de un operador humano. Un ejemplo es un misil guiado por alguien a los mandos. Otro es un simulador de vuelo cuyo realismo procede de que lo pilota una persona real. No hay artículo fundacional. El término se difundió como nombre de una decisión de diseño, no de un descubrimiento.",
+  "Thomas Sheridan y William Verplank dieron estructura a la idea en un informe del MIT de 1978. Graduaron la automatización en 10 niveles, desde un ordenador que no ofrece ayuda alguna hasta uno que actúa solo y no avisa a nadie. En la década de 2010, el aprendizaje automático tomó prestada la expresión para los flujos de etiquetado y corrección. Después, los sistemas generativos la convirtieron en una cuestión de producto: ¿qué acciones puede emprender un modelo por su cuenta?"
  ],
  ".law-content .law-desc": [
-  "Mantén a una persona en el bucle siempre que una acción sea costosa de revertir, difícil de verificar o de la que alguien deba responder. El sistema propone y la persona decide, y el relevo entre ambos se diseña en lugar de darse por supuesto."
+  "Mantén a una persona en el bucle siempre que una acción sea costosa de revertir, sea difícil de verificar o necesite que alguien responda por ella. El sistema propone y la persona decide. El relevo entre ambos se diseña en lugar de darse por supuesto."
  ],
  ".law-meta .label": [
   "Origen",
@@ -27,11 +27,11 @@
  ],
  ".apply-list li": [
   "Una función automatizada está a punto de gastar dinero, enviar un mensaje o hacer algo que no se puede deshacer.",
-  "La salida del modelo va directa a un cliente y nadie ha decidido quién la comprueba antes de que llegue.",
+  "La salida del modelo va directa a un cliente y nadie ha decidido quién la comprueba antes.",
   "Quienes revisan aprueban casi todo lo que el sistema sugiere, y la comprobación se ha convertido en un trámite sin que nadie lo note.",
   "Escribe la postura en la especificación: en el bucle, sobre el bucle o fuera de él, con la consecuencia que justifica la elección.",
-  "Filtra por consecuencia y no por confianza, para que los pasos irreversibles se detengan ante una persona incluso cuando el modelo esté seguro.",
-  "Sigue la tasa de aprobación y los segundos por revisión, y cuando las aprobaciones se acerquen al 100 por cien, cambia al muestreo y mide los errores directamente."
+  "Filtra por consecuencia y no por confianza, para que los pasos irreversibles se detengan ante una persona incluso cuando el modelo indique una confianza alta.",
+  "Sigue la tasa de aprobación y los segundos por revisión. Cuando las aprobaciones se acerquen al 100 %, cambia al muestreo y mide los errores directamente."
  ],
  ".card .tag": [
   "Posturas",
@@ -61,13 +61,13 @@
   "Tres posturas: una persona aprueba cada acción, supervisa un flujo de ellas o no interviene en absoluto. Cuál adopta una función es una decisión que se deja por escrito, no una propiedad del modelo.",
   "El modelo redacta y una persona confirma. El borrador ahorra el trabajo; la confirmación deja la responsabilidad en alguien a quien se puede preguntar por qué se llevó a cabo la acción.",
   "Deja pasar directamente los casos seguros y deriva el resto a una persona. El umbral es una decisión de producto ajustada al coste de una respuesta equivocada, no un parámetro del modelo dejado por defecto.",
-  "Cuando el sistema entrega un caso a una persona, debe entregar también el contexto: qué intentó, sobre qué duda y qué ocurre si nadie actúa.",
-  "Cada corrección de quien revisa es un ejemplo etiquetado. Recógela a propósito, con el motivo adjunto, o el bucle no enseñará nada al sistema y el mismo caso volverá la semana siguiente.",
-  "Quien aprueba novecientas sugerencias correctas aprobará la siguiente sin leerla. Una revisión que nunca encuentra nada ha dejado de ser una revisión.",
-  "Una persona en cada bucle fija el techo del rendimiento. Mide los segundos por revisión y la longitud de la cola antes de prometer una comprobación humana de todo.",
-  "Registra qué propuso el sistema, quién lo aprobó y qué podía ver en ese momento. Sin ese rastro el bucle no se puede auditar y nadie puede responder del resultado.",
+  "Cuando el sistema entrega un caso a una persona, debe entregar también el contexto. La persona necesita saber qué intentó el sistema, dónde es baja su confianza y qué ocurre si nadie actúa.",
+  "Cada corrección de quien revisa es un ejemplo etiquetado. Recógela a propósito, con el motivo adjunto. De lo contrario, el bucle no enseñará nada al sistema y el mismo caso volverá la semana siguiente.",
+  "Quien aprueba 900 sugerencias correctas aprobará la siguiente sin leerla. Una revisión que nunca encuentra un error ha dejado de ser una revisión.",
+  "Una persona en cada bucle limita el rendimiento. Mide los segundos por revisión y la longitud de la cola antes de prometer una comprobación humana de todo.",
+  "Registra qué propuso el sistema, quién lo aprobó y qué podía ver en ese momento. Sin ese registro, nadie puede auditar el bucle ni responder del resultado.",
   "Un agente que puede enviar, comprar, borrar o desplegar debería detenerse en esos pasos y preguntar. Filtra por la consecuencia y no por la confianza del modelo, y haz que cada pausa sea rápida de resolver.",
-  "Cuando el volumen supera la capacidad de revisión, pasa de estar en el bucle a estar sobre el bucle: muestrea el flujo, vigila la tasa de error y tira del hilo en cuanto se mueva."
+  "Cuando el volumen supera la capacidad de revisión, pasa de estar en el bucle a estar sobre el bucle. Muestrea el flujo, vigila la tasa de error e investiga en cuanto la tasa se mueva."
  ],
  ".meta .label": [
   "Ideal para",
@@ -118,7 +118,7 @@
   "Quienes revisan ya corrigen la salida",
   "Las correcciones no se pueden atribuir",
   "Auditar un bucle que parece sano",
-  "Las tasas de aprobación rozan el 100 por cien",
+  "Las tasas de aprobación se acercan al 100 %",
   "El muestreo ya detecta los errores",
   "Planificación de capacidad",
   "El volumen crece más rápido que el equipo",
@@ -137,6 +137,6 @@
   "El humano en el bucle en la era de la IA"
  ],
  ".ai-divider p": [
-  "Los agentes actúan en secuencias, así que la pregunta pasa de aprobar una salida a aprobar un paso, y de revisarlo todo a elegir qué puede ejecutarse sin vigilancia."
+  "Los agentes actúan en secuencias, así que la pregunta cambia. Pasa de aprobar una salida a aprobar un paso, y de revisarlo todo a elegir qué puede ejecutarse sin vigilancia."
  ]
 }

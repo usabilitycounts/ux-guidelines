@@ -6,14 +6,14 @@
   "Einen Zaun erst abreißen, wenn klar ist, warum er errichtet wurde."
  ],
  "header .subtitle": [
-  "G. K. Chestertons Regel für Reformer: Der Zaun, der sinnlos erscheint, wurde von jemandem mit einem Grund gebaut. Erst den Grund verstehen — dann ist das Recht verdient, ihn zu entfernen."
+  "G. K. Chestertons Regel für Reformer: Der Zaun, der sinnlos erscheint, wurde von jemandem mit einem Grund gebaut. Erst den Grund verstehen. Dann ist das Recht verdient, ihn zu entfernen."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/G._K._Chesterton\" target=\"_blank\" rel=\"noopener\">G. K. Chesterton</a>, der englische Schriftsteller und Kritiker, formulierte die Parabel in The Thing (1929): Ein Reformer findet einen Zaun quer über einer Straße und schlägt vor, ihn wegzuräumen — gerade weil er keinen Nutzen darin erkennt.",
+  "<a href=\"https://en.wikipedia.org/wiki/G._K._Chesterton\" target=\"_blank\" rel=\"noopener\">G. K. Chesterton</a>, der englische Schriftsteller und Kritiker, formulierte die Parabel in The Thing (1929). Ein Reformer findet einen Zaun quer über einer Straße. Er schlägt vor, ihn wegzuräumen, gerade weil er keinen Nutzen darin erkennt.",
   "Chestertons Antwort wurde zum Prinzip: „Wenn du den Nutzen nicht siehst, lasse ich dich ihn gewiss nicht wegräumen. Geh und denk nach. Wenn du dann zurückkommst und mir sagen kannst, dass du den Nutzen siehst, erlaube ich dir vielleicht, ihn zu zerstören.“"
  ],
  ".law-content .law-desc": [
-  "Niemals etwas entfernen, dessen Zweck man nicht versteht. Unkenntnis über die Funktion einer Sache ist ein Argument für Untersuchung, nicht für Löschung — der Zaunbauer wusste etwas, und bis man es auch weiß, bleibt der Zaun stehen."
+  "Niemals etwas entfernen, dessen Zweck man nicht versteht. Unkenntnis über die Funktion einer Sache ist ein Grund zu untersuchen, kein Grund zu löschen. Der Zaunbauer wusste etwas, und bis man es auch weiß, bleibt der Zaun stehen."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -22,7 +22,7 @@
  ],
  ".law-meta .value": [
   "G. K. Chesterton (1929)",
-  "The Thing — „The Drift from Domesticity“",
+  "The Thing: „The Drift from Domesticity“",
   "Erst untersuchen, dann löschen"
  ],
  ".card .tag": [
@@ -46,14 +46,14 @@
   "Den Zaun sich selbst erklären lassen"
  ],
  ".card .desc": [
-  "Der Instinkt „Ich sehe nicht, wozu das existiert, also kann es weg“ kehrt die Logik um: Dinge, die überdauern, verdienen sich ihren Platz meist auf Weisen, die von der Straße aus nicht sichtbar sind. Rätselhaft ist nicht dasselbe wie nutzlos.",
-  "Jedes reife Produkt hat Features ohne Fürsprecher und ohne erkennbaren Zweck — bis zum Tag der Entfernung, an dem die Rechnungen, die Auditoren oder die zwei Enterprise-Kunden auftauchen, die damit arbeiten. Geringe Nutzung ist nicht keine Nutzung.",
-  "Das Prinzip ist eine Abfolge, kein Verbot: git blame, das alte Ticket, die Person, die dabei war, die Analytics zum seltsamen Pfad. Sobald der Grund bekannt ist — und sich als überholt erweist — ist die Entfernung nicht nur erlaubt, sondern überfällig.",
-  "Redesigns von Grund auf mähen Zäune hektarweise nieder: den seltsamen Abstand, der einem Browser-Bug auswich, die doppelte Bestätigung, die einen Support-Brand beendete. Das alte Design ist ein Protokoll gelöster Probleme — erst lesen, dann ersetzen.",
-  "Das sleep(100), die scheinbar redundante Prüfung, der Retry, an dessen Hinzufügen sich niemand erinnert — die seltsamsten Zeilen im Produktionscode sind oft Flicken über unsichtbaren Fehlermodi. Erst verstehen, dann löschen: hinter einem Flag, mit einem Rollback.",
-  "Das Prinzip wirkt in beide Richtungen: Ein Team, das nie etwas entfernt, hortet, statt zu bewahren. Chesterton lizenziert den Abriss — er bepreist ihn nur mit einer Untersuchung. Den Preis zahlen und frei zurückschneiden.",
-  "Ein KI-Refactoring beurteilt Code nach dem, was geschrieben steht, aber Zäune rechtfertigen sich aus der Geschichte — dem Ausfall, dem Kunden, der Regulierung. Institutionelles Gedächtnis lebt in Tickets und Köpfen, nicht in der Datei, die das Modell liest.",
-  "Die dauerhafte Lösung: den Grund dort niederschreiben, wo der Entferner hinschaut. Kommentare, die das Warum nennen, ADRs und verlinkte Tickets machen aus jedem Zaun einen mit Schild — lesbar für den nächsten Entwickler und das nächste Modell gleichermaßen."
+  "Der Instinkt „Ich sehe nicht, wozu das existiert, also kann es weg“ kehrt die Logik um. Dinge, die überdauern, sind meist auf Weisen nützlich, die von der Straße aus nicht sichtbar sind. Rätselhaft ist nicht dasselbe wie nutzlos.",
+  "Jedes reife Produkt hat Features ohne Fürsprecher und ohne erkennbaren Zweck. Dann kommt der Tag der Entfernung, und die Rechnungen, die Auditoren oder die zwei Enterprise-Kunden tauchen auf, die auf das Feature angewiesen sind. Geringe Nutzung ist nicht keine Nutzung.",
+  "Das Prinzip ist eine Abfolge, kein Verbot. Erst git blame, das alte Ticket und die Analytics zum seltsamen Pfad prüfen und die Person fragen, die dabei war. Sobald der Grund bekannt ist und sich als überholt erweist, ist die Entfernung nicht nur erlaubt, sondern überfällig.",
+  "Redesigns von Grund auf entfernen viele Zäune gleichzeitig. Beispiele sind der seltsame Abstand, der einem Browser-Bug auswich, und die doppelte Bestätigung, die eine Welle von Support-Anfragen beendete. Das alte Design ist ein Protokoll gelöster Probleme: erst lesen, dann ersetzen.",
+  "Die seltsamsten Zeilen im Produktionscode sind oft Flicken über unsichtbaren Fehlermodi: das sleep(100), die scheinbar redundante Prüfung, der Retry, an dessen Hinzufügen sich niemand erinnert. Erst verstehen, dann löschen, hinter einem Flag und mit einem Rollback.",
+  "Das Prinzip wirkt in beide Richtungen: Ein Team, das nie etwas entfernt, hortet, statt zu bewahren. Chesterton erlaubt den Abriss, aber der Preis ist eine Untersuchung. Den Preis zahlen und frei zurückschneiden.",
+  "Ein KI-Refactoring beurteilt Code nach dem, was geschrieben steht, aber Zäune rechtfertigen sich aus der Geschichte: dem Ausfall, dem Kunden, der Regulierung. Institutionelles Gedächtnis lebt in Tickets und Köpfen, nicht in der Datei, die das Modell liest.",
+  "Die dauerhafte Lösung ist, den Grund dort niederzuschreiben, wo der Entferner hinschaut. Kommentare, die das Warum nennen, Architecture Decision Records (ADRs) und verlinkte Tickets machen aus jedem Zaun einen mit Schild. Der nächste Entwickler und das nächste Modell können es beide lesen."
  ],
  ".meta .label": [
   "Instinkt",
@@ -80,7 +80,7 @@
   "Lesbar für"
  ],
  ".meta .value": [
-  "„Nutzlos — weg damit“",
+  "„Nutzlos – weg damit“",
   "Zweck ist unsichtbar",
   "≠ nutzlos",
   "Nicht keine Nutzung",
@@ -92,7 +92,7 @@
   "Protokoll gelöster Probleme",
   "Oft tragend",
   "Dann ersetzen",
-  "Flicken über Geistern",
+  "Flicken über verborgenen Fehlern",
   "Hinter einem Flag",
   "Einen Rollback-Pfad",
   "Ist Horten",
@@ -107,14 +107,14 @@
   "Chestertons Zaun im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Modelle refaktorieren Code und gestalten Screens neu — ohne die Meeting-Notizen. Der Grund für den Zaun lebt oft nirgendwo, wo die Maschine lesen kann."
+  "Modelle refaktorieren Code und gestalten Screens neu, ohne die Meeting-Notizen zu kennen. Der Grund für den Zaun steht oft nirgendwo, wo die Maschine ihn lesen kann."
  ],
  ".apply-list li": [
   "Im Backlog-Refinement steht der Vorschlag, ein kaum genutztes Feature zu löschen, für das im Team niemand verantwortlich ist.",
-  "Ihr steckt ein Redesign von Grund auf ab, und der alte Screen trägt seltsame Bestätigungen, Warnungen und Abstände ohne Erklärung.",
+  "Sie stecken ein Redesign von Grund auf ab, und der alte Screen trägt seltsame Bestätigungen, Warnungen und Abstände ohne Erklärung.",
   "Ein vom Modell vorgeschlagenes Refactoring will einen Retry, ein Sleep oder eine scheinbar redundante Prüfung entfernen.",
-  "Rekonstruiert den Grund über git blame, das ursprüngliche Ticket und die Person von damals, bevor die Löschung in einen Sprint wandert.",
-  "Liefert die Löschung hinter einem Feature-Flag mit Rollback aus, damit eine übersehene Abhängigkeit ein Schalter bleibt und kein Incident wird.",
-  "Haltet das Warum als Kommentar, ADR oder verlinktes Ticket fest, wenn ein Zaun stehen bleibt, damit die Nächsten das Schild finden."
+  "Rekonstruieren Sie den Grund über git blame, das ursprüngliche Ticket und die Person von damals, bevor die Löschung in einen Sprint wandert.",
+  "Liefern Sie die Löschung hinter einem Feature-Flag mit Rollback aus, damit eine übersehene Abhängigkeit zu einem Umschalten führt und nicht zu einem Incident.",
+  "Halten Sie das Warum als Kommentar, ADR oder verlinktes Ticket fest, wenn ein Zaun stehen bleibt, damit die Nächsten das Schild finden."
  ]
 }

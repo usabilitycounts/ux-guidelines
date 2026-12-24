@@ -6,7 +6,7 @@
   "Charts That Actually <em>Communicate</em>"
  ],
  "header .subtitle": [
-  "Sixteen chart types grouped by the question they answer — comparison, relationship, distribution, and composition. Pick the chart that fits the question, not the one that looks impressive."
+  "Sixteen chart types grouped by the question they answer: comparison, relationship, distribution, and composition. Pick the chart that fits the question, not the one that looks impressive."
  ],
  ".card .tag": [
   "Ranking",
@@ -50,23 +50,23 @@
  ],
  ".card .desc": [
   "Horizontal bars excel at ranking. Long category names read naturally left-to-right, and dozens of items stack tidily down the page without sacrificing label clarity.",
-  "The workhorse of comparison. Vertical columns let the eye judge length along a common baseline — one of the most accurate visual encodings for categorical data with short labels.",
-  "The clearest way to show change over a continuous variable — usually time. Slope tells you direction, steepness tells you rate, crossings tell you where one series overtakes another.",
-  "Plots several quantitative variables on spokes radiating from a shared center. Best for comparing the overall “shape” of a few items across the same set of metrics.",
-  "Each point is one observation across two variables. Reveals correlation, clusters, and outliers — the chart that lets the data’s structure show itself, rather than imposing one.",
-  "A scatter plot with a third variable encoded as dot size. Reveals relationships across three dimensions at once — x position, y position, and magnitude.",
-  "A scatter plot whose points are joined in time order. Shows how the relationship between two variables evolves — tracing a path rather than a static cloud.",
-  "A grid where color intensity encodes a third value across two dimensions. Excellent for spotting density and pattern at a glance — calendar usage, correlation matrices, geographic clusters.",
-  "A bar chart for a single continuous variable, binned into ranges. Reveals the shape of a distribution — where the mass is, whether it’s skewed, whether you’re looking at one population or several.",
-  "A compact summary of a distribution: median, quartiles, range, and outliers — all in one mark. Indispensable when comparing the spread of many groups side-by-side.",
-  "A box plot crossed with a density curve — the width at each value shows where data clusters. Reveals multi-modal shapes a plain box plot would hide.",
-  "Every observation plotted along one axis, jittered to avoid overlap. Honest about sample size and outliers — you see the real data points, not a summary of them.",
-  "Parts of a whole, expressed as angle. Reliable only for two or three slices — beyond that, eyes can’t distinguish small angular differences and a bar chart will read clearer.",
-  "A line chart with the area below filled in. Adds visual weight that emphasizes volume or cumulative magnitude — useful for showing how a total accumulates or how parts stack up.",
-  "Hierarchical proportions packed into a rectangle. Each block’s area represents its value, and nesting shows containment — efficient for showing both share and structure in a single dense view.",
-  "Shows flow between states. Thickness of each ribbon represents quantity transferred — the best chart for tracing how a user, a dollar, or an electron moves through a system.",
+  "The standard chart for comparison. Vertical columns let the eye judge length along a common baseline. Length is one of the most accurate visual encodings for categorical data with short labels.",
+  "The clearest way to show change over a continuous variable, usually time. Slope tells you direction, steepness tells you rate, and crossings tell you where one series overtakes another.",
+  "A radar chart plots several quantitative variables on spokes that extend from a shared center. It is best for comparing the overall “shape” of a few items across the same set of metrics.",
+  "Each point is one observation across two variables. A scatter plot reveals correlation, clusters, and outliers. It lets the data’s structure show itself, rather than imposing one.",
+  "A scatter plot with a third variable encoded as dot size. It reveals relationships across three dimensions at once: x position, y position, and magnitude.",
+  "A scatter plot whose points are joined in time order. It shows how the relationship between two variables evolves, as a path rather than a static cloud.",
+  "A grid where color intensity encodes a third value across two dimensions. It is excellent for spotting density and patterns at a glance, as in calendar usage, correlation matrices, and geographic clusters.",
+  "A bar chart for a single continuous variable, binned into ranges. It reveals the shape of a distribution: where the mass is, whether it’s skewed, and whether you’re looking at one population or several.",
+  "A compact summary of a distribution: median, quartiles, range, and outliers, all in one mark. It is indispensable when you compare the spread of many groups side by side.",
+  "A box plot combined with a density curve. The width at each value shows where data clusters. A violin plot reveals multimodal shapes that a plain box plot would hide.",
+  "Every observation is plotted along one axis and jittered to avoid overlap. A strip plot is honest about sample size and outliers, because you see the real data points, not a summary of them.",
+  "Parts of a whole, expressed as angles. Pie and donut charts are reliable only for two or three slices. Beyond that number, eyes can’t distinguish small differences in angle, and a bar chart is clearer.",
+  "A line chart with the area below it filled in. The fill adds visual weight that emphasizes volume or cumulative magnitude. It is useful for showing how a total accumulates or how stacked parts add up.",
+  "Hierarchical proportions packed into a rectangle. Each block’s area represents its value, and nesting shows containment. A treemap is efficient for showing both share and structure in a single dense view.",
+  "A Sankey diagram shows flow between states. The thickness of each ribbon represents the quantity transferred. It is the best chart for tracing how a user, a dollar, or an electron moves through a system.",
   "Natural-language charting: “show revenue by region as bars” produces the chart. The prompt replaces the chart-type picker and the axis menus.",
-  "Given raw data, a model can suggest the right chart type and narrate the takeaway in plain language above it — a first draft a human still edits."
+  "Given raw data, a model can suggest the right chart type and narrate the takeaway in plain language above the chart. The result is a first draft that a human still edits."
  ],
  ".meta .label": [
   "Best for",
@@ -184,7 +184,7 @@
   "Data Viz in the Age of AI"
  ],
  ".ai-divider p": [
-  "Charts are increasingly generated from a sentence — and the model can pick the encoding and narrate the insight for you."
+  "People increasingly generate charts from a sentence. The model can pick the encoding and narrate the insight for you."
  ],
  ".section-heading": [
   "Comparison",
@@ -196,8 +196,8 @@
   "A dashboard review turns into an argument because the pie chart has nine slices and nobody can rank them.",
   "You are specifying an analytics screen and must decide whether the question is comparison, relationship, distribution, or composition.",
   "The team wants to show how users move through a funnel, and a stacked column is hiding the drop-off.",
-  "Write the question the chart answers above it in the spec, then pick the encoding that answers that question.",
-  "Cap pie and donut charts at 3 slices, and move anything longer into a ranked horizontal bar chart.",
-  "Check every AI-generated chart against the question asked, since a model can narrate a confident takeaway from the wrong encoding."
+  "In the spec, write the question that the chart answers above the chart. Then pick the encoding that answers that question.",
+  "Cap pie and donut charts at three slices, and move anything longer into a ranked horizontal bar chart.",
+  "Check every AI-generated chart against the question asked, because a model can narrate a confident takeaway from the wrong encoding."
  ]
 }

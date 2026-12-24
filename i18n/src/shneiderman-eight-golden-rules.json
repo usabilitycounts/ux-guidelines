@@ -6,14 +6,14 @@
   "Eight rules that have governed interface design since 1987."
  ],
  "header .subtitle": [
-  "Ben Shneiderman’s Eight Golden Rules of Interface Design, from Designing the User Interface, distill decades of HCI research into rules that still govern every screen: consistency, shortcuts, feedback, closure, error handling, reversal, control, and memory load."
+  "Ben Shneiderman’s Eight Golden Rules of Interface Design come from Designing the User Interface. They distill decades of human-computer interaction research into rules that still govern every screen. They cover consistency, shortcuts, feedback, closure, error handling, reversal, control, and memory load."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Ben_Shneiderman\" target=\"_blank\" rel=\"noopener\">Ben Shneiderman</a> is a computer scientist at the University of Maryland and a founding figure of human-computer interaction — he founded its HCI lab in 1983, and his students and collaborators shaped the field’s methods.",
+  "<a href=\"https://en.wikipedia.org/wiki/Ben_Shneiderman\" target=\"_blank\" rel=\"noopener\">Ben Shneiderman</a> is a computer scientist at the University of Maryland and a founding figure of human-computer interaction (HCI). He founded the university’s HCI lab in 1983, and his students and collaborators shaped the field’s methods.",
   "The Eight Golden Rules appeared in Designing the User Interface (1987), now in its sixth edition. Alongside them, Shneiderman’s direct-manipulation concept and his work on information visualization (“overview first, zoom and filter, details on demand”) run through modern interfaces."
  ],
  ".law-content .law-desc": [
-  "Eight working rules for interactive systems: strive for consistency, seek universal usability, offer informative feedback, design dialogs to yield closure, prevent errors, permit easy reversal of actions, keep users in control, and reduce short-term memory load."
+  "These are eight working rules for interactive systems. The first four are: strive for consistency, seek universal usability, offer informative feedback, and design dialogs to yield closure. The last four are: prevent errors, permit easy reversal of actions, keep users in control, and reduce short-term memory load."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -23,7 +23,7 @@
  ".law-meta .value": [
   "<a href=\"people.html#p-ben-shneiderman\">Ben Shneiderman</a> (1987)",
   "Designing the User Interface",
-  "The pre-flight checklist"
+  "The preflight checklist"
  ],
  ".card .tag": [
   "Rule 1",
@@ -50,16 +50,16 @@
   "Reversal for Generated Work"
  ],
  ".card .desc": [
-  "Similar situations should require similar actions: identical terminology, layouts, and command sequences across the product. Every inconsistency is a small tax the user pays on every visit.",
-  "Design for the full range of users: novices need guidance and explanations, experts need shortcuts and accelerators, and everyone needs the interface to respect ability, age, language, and technology differences.",
+  "Similar situations should require similar actions: identical terminology, layouts, and command sequences across the product. Every inconsistency is a small cost that the user pays on every visit.",
+  "Design for the full range of users. Novices need guidance and explanations, and experts need shortcuts and accelerators. Everyone needs the interface to respect differences in ability, age, language, and technology.",
   "Every action gets a response scaled to its importance: a subtle state change for a click, a clear confirmation for a purchase. Silence after an action is the interface equivalent of being ignored.",
-  "Sequences of actions need a beginning, middle, and end. The confirmation page, the “sent” state, the completed checklist — closure tells users they can stop tracking and move on.",
-  "The best error message is the one that never appears: disable invalid options, constrain formats at the input, confirm the destructive. When errors happen anyway, offer simple, constructive recovery.",
-  "Undo is the license to explore. When actions are reversible, anxiety drops and users try things — the product gets discovered instead of studied. Reversal should extend to groups of actions, not just the last one.",
-  "Experienced users want to feel the interface responds to their initiative — not that they’re responding to its. Surprises, interruptions, forced tours, and unrequested changes all erode the sense of ownership.",
-  "Humans hold a handful of chunks at a time. Keep information visible across steps, prefer recognition to recall, and never ask users to remember something the interface just told them.",
-  "A model can phrase the same answer ten ways — charming in chat, corrosive in an interface. Constrain generated UI and copy to your patterns and vocabulary: the model improvises, the design system holds the line.",
-  "When AI edits your document or your code, rule six becomes existential: every generated change needs an inspectable diff and a one-step undo. Control and reversal are what make delegation safe."
+  "Sequences of actions need a beginning, middle, and end. The confirmation page, the “sent” state, and the completed checklist all give closure. Closure tells users that they can stop tracking and move on.",
+  "The best error message is the one that never appears: Disable invalid options, constrain formats at the input, and confirm destructive actions. When errors happen anyway, offer simple, constructive recovery.",
+  "Undo is the license to explore. When actions are reversible, anxiety drops and users try things. They discover the product instead of studying it. Reversal should extend to groups of actions, not just the last one.",
+  "Experienced users want to feel that the interface responds to their initiative, not that they respond to its initiative. Surprises, interruptions, forced tours, and unrequested changes all erode the sense of ownership.",
+  "People hold only a few chunks of information in memory at a time. Keep information visible across steps, prefer recognition to recall, and never ask users to remember something the interface just told them.",
+  "A model can phrase the same answer 10 ways. That variety is charming in chat but harmful in an interface. Constrain generated UI and copy to your patterns and vocabulary. The model improvises, but the design system stays consistent.",
+  "When AI edits your document or your code, rule six becomes essential: Every generated change needs an inspectable diff and a one-step undo. Control and reversal are what make delegation safe."
  ],
  ".meta .label": [
   "Same action",
@@ -94,7 +94,7 @@
  ".meta .value": [
   "Same look, same place",
   "Words · layout · order",
-  "A recurring tax",
+  "A recurring cost",
   "Guidance",
   "Accelerators",
   "Access",
@@ -117,7 +117,7 @@
   "Recognition over recall",
   "Ask users to re-remember",
   "Improvises",
-  "Holds the line",
+  "Stays consistent",
   "Diff and undo",
   "Delegation safe"
  ],
@@ -125,14 +125,14 @@
   "The Golden Rules in the Age of AI"
  ],
  ".ai-divider p": [
-  "Probabilistic interfaces bend every rule — consistency, reversal, and control mean something new when the system improvises."
+  "Probabilistic interfaces bend every rule. Consistency, reversal, and control mean something new when the system improvises."
  ],
  ".apply-list li": [
   "A release is about to ship and nobody has checked the new screens against a shared interface standard.",
-  "Support tickets keep clustering around a destructive action that users cannot undo once they confirm it.",
+  "Support tickets keep clustering around a destructive action that users cannot undo after they confirm it.",
   "Two teams shipped the same action with different labels, placements, and confirmation behavior inside one product.",
-  "Run the eight rules as a pre-flight checklist in design review, marking each screen pass or fail.",
-  "Pair every destructive action with prevention first, disabling invalid options, then a one-step undo for the rest.",
-  "Specify the response for each action in the spec: a subtle state change for clicks, a clear confirmation for purchases."
+  "Run the eight rules as a preflight checklist in design review, and mark each screen pass or fail.",
+  "For every destructive action, start with prevention by disabling invalid options. Then offer a one-step undo for the rest.",
+  "Write the response for each action into the spec: a subtle state change for clicks, a clear confirmation for purchases."
  ]
 }

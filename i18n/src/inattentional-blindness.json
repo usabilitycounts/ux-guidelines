@@ -9,11 +9,11 @@
   "People focused on a task often fail to notice something unexpected right in front of them. What gets seen depends on what people are looking for, not only on what is on the screen."
  ],
  ".law-origin .body-text": [
-  "<a href=\"people.html#p-arien-mack\">Arien Mack</a> and <a href=\"people.html#p-irvin-rock\">Irvin Rock</a> named the effect in their 1998 book, after years of experiments in which people concentrating on a task failed to see an unexpected shape shown in plain view. Ulric Neisser had found something similar in the 1970s, when viewers counting passes missed a woman with an umbrella walking through the game.",
-  "<a href=\"people.html#p-daniel-simons\">Daniel Simons</a> and <a href=\"people.html#p-christopher-chabris\">Christopher Chabris</a> made it famous in 1999: about half of the people counting basketball passes in a video failed to notice a person in a gorilla suit walk through the scene. In a 2013 study, 20 of 24 radiologists searching lung scans missed a gorilla 48 times the size of a typical nodule."
+  "<a href=\"people.html#p-arien-mack\">Arien Mack</a> and <a href=\"people.html#p-irvin-rock\">Irvin Rock</a> named the effect in their 1998 book, after years of experiments. In those experiments, people who concentrated on a task failed to see an unexpected shape shown in plain view. Ulric Neisser had found something similar in the 1970s. Viewers who counted passes missed a woman with an umbrella who walked through the game.",
+  "<a href=\"people.html#p-daniel-simons\">Daniel Simons</a> and <a href=\"people.html#p-christopher-chabris\">Christopher Chabris</a> made the effect famous in 1999. About half of the people who counted basketball passes in a video failed to notice a person in a gorilla suit walk through the scene. In a 2013 study, 20 of 24 radiologists searching lung scans missed a gorilla 48 times the size of a typical nodule."
  ],
  ".law-content .law-desc": [
-  "When attention is focused on a task, people often fail to notice an unexpected object or event in plain view, even when they look directly at it. Seeing depends on attention, and attention follows what people expect and what they are trying to do."
+  "When people focus on a task, they often fail to notice an unexpected object or event in plain view. They can miss it even when they look directly at it. Seeing depends on attention, and attention follows what people expect and what they are trying to do."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -28,7 +28,7 @@
  ".apply-list li": [
   "People must notice a warning, status change, or error while busy with something else.",
   "Designing monitoring screens, dashboards, or review tools where rare problems matter.",
-  "Testing shows people missed something that was clearly on screen.",
+  "Testing shows that people missed something that was clearly on screen.",
   "Put critical messages where people are already looking, such as beside the field or action in use.",
   "Interrupt deliberately for what truly matters, and keep everything else quiet.",
   "In testing, ask people what they noticed rather than assuming that visible means seen."
@@ -58,16 +58,16 @@
   "AI as a Second Pair of Eyes"
  ],
  ".card .desc": [
-  "About half of the people counting passes in a video failed to notice a person in a gorilla suit walk through the middle of the scene. The harder they concentrated on the task, the less they saw.",
-  "When radiologists searched lung scans for nodules, 20 of 24 missed a gorilla image far larger than any nodule, even though eye tracking showed most looked right at it. Expertise narrows what people look for.",
-  "Someone filling in a form or reading results is concentrating on that, so a message elsewhere on the screen may never register. The more demanding the task, the less people notice around it.",
+  "About half of the people who counted passes in a video failed to notice a person in a gorilla suit. The person walked through the middle of the scene. The harder the viewers concentrated on the task, the less they saw.",
+  "When radiologists searched lung scans for nodules, 20 of 24 missed a gorilla image far larger than any nodule. Yet eye tracking showed that most looked right at it. Expertise narrows what people look for.",
+  "Someone filling in a form or reading results is concentrating on that task, so a message elsewhere on the screen might never register. The more demanding the task, the less people notice around it.",
   "In a 2010 study, only about a quarter of people walking while talking on a phone noticed a clown riding a unicycle beside their path. Divided attention leaves even less for the unexpected.",
   "An error shown at the top of a page is easy to miss when people are looking at the field they just filled in. Place messages next to the thing they are about, and make the most important ones hard to overlook.",
-  "A small icon changing color in a corner rarely gets noticed by someone focused elsewhere. For changes that require action, combine position, motion, and text, or interrupt.",
-  "Attention is guided by expectation, so things that appear in unusual places or forms are easy to miss. Put important elements where people expect them, in a form they recognize.",
+  "People who are focused elsewhere rarely notice a small icon that changes color in a corner. For changes that require action, combine position, motion, and text, or interrupt.",
+  "Expectation guides attention, so things that appear in unusual places or forms are easy to miss. Put important elements where people expect them, in a form they recognize.",
   "Eye tracking shows where people looked, not what they saw. In testing, ask people afterward what they noticed, because looking straight at something doesn’t mean it registered.",
-  "People checking AI output for one kind of mistake, such as a wrong number, can miss an error of a different kind, such as an invented source. Vary what reviewers check for, and highlight what changed.",
-  "Software doesn’t share human attention limits, so it can flag anomalies people miss, as in screening images or logs. Show why something was flagged, so people check it rather than wave it through."
+  "People who check AI output for one kind of mistake, such as a wrong number, can miss an error of a different kind. An invented source is one example. Vary what reviewers check for, and highlight what changed.",
+  "Software doesn’t share human attention limits, so it can flag anomalies that people miss, as in screening images or logs. Show why the software flagged something, so that people check it rather than simply approve it."
  ],
  ".meta .label": [
   "Best for",
@@ -137,6 +137,6 @@
   "Inattentional Blindness in the Age of AI"
  ],
  ".ai-divider p": [
-  "People overseeing AI are told to watch for specific mistakes, which makes them good at spotting those and poor at spotting anything else."
+  "People who oversee AI are told to watch for specific mistakes. That instruction makes them good at spotting those mistakes and poor at spotting anything else."
  ]
 }

@@ -6,14 +6,14 @@
   "A size is judged by the <em>company it keeps</em>."
  ],
  "header .subtitle": [
-  "Two identical circles look different sizes when one is ringed by large circles and the other by small ones. Every size on a screen is read against its surroundings, so a button, an icon, or a bubble in a chart can look bigger or smaller than it is."
+  "Two identical circles look like different sizes when one is ringed by large circles and the other by small ones. People read every size on a screen against its surroundings. A button, an icon, or a bubble in a chart can therefore look bigger or smaller than it is."
  ],
  ".law-origin .body-text": [
   "The illusion is named for Hermann Ebbinghaus, the German psychologist better known for his experiments on memory and forgetting. Edward B. Titchener brought it to English-speaking readers in a 1901 textbook of experimental psychology, which is why it is also called Titchener circles.",
-  "Size is only part of the effect. A 2005 study showed that distance matters too: surrounding circles placed close to the centre make it look larger, and distant ones make it look smaller. Because large circles cannot sit as close as small ones, many earlier studies had mixed the two causes together."
+  "Size is only part of the effect. A 2005 study showed that distance matters too. Surrounding circles placed close to the center make it look larger, and distant ones make it look smaller. Because large circles cannot sit as close as small ones, many earlier studies had mixed the two causes together."
  ],
  ".law-content .law-desc": [
-  "The eye judges a shape’s size against its neighbours rather than measuring it on its own. Surround a circle with larger circles and it looks smaller; surround it with smaller ones and it looks larger. How close those neighbours sit changes the effect as well."
+  "The eye judges a shape’s size against its neighbors rather than measuring it on its own. Surround a circle with larger circles and it looks smaller. Surround it with smaller ones and it looks larger. The distance to those neighbors changes the effect as well."
  ],
  ".law-meta .label": [
   "Origin",
@@ -31,7 +31,7 @@
   "A review keeps disagreeing about whether two elements are the same size.",
   "Check an element’s size in its real surroundings, not alone on an empty artboard.",
   "When sizes must be compared accurately, line the items up on a shared baseline or print the values.",
-  "Keep the spacing consistent around items that should read as equal, since nearby elements change perceived size too."
+  "Keep the spacing consistent around items that should read as equal, because nearby elements change perceived size too."
  ],
  ".card .tag": [
   "The effect",
@@ -46,7 +46,7 @@
   "✦ AI Era"
  ],
  ".card h3": [
-  "Neighbours Set the Scale",
+  "Neighbors Set the Scale",
   "Distance Changes It Too",
   "A Button Among Big Things",
   "Icons in a Crowd",
@@ -58,15 +58,15 @@
   "Measuring Is Not Seeing"
  ],
  ".card .desc": [
-  "The same circle looks smaller among large circles and larger among small ones. Nothing about the circle changes; only the reference the eye measures it against.",
-  "Surrounding circles placed close to the centre make it look larger, and distant ones make it look smaller. Spacing is part of the illusion, not just the size of the neighbours.",
-  "A primary button beside a large image or headline reads as smaller than it is, while the same button in a sparse toolbar reads as large. Judge its size where it will live.",
+  "The same circle looks smaller among large circles and larger among small ones. Nothing about the circle changes. Only the reference that the eye measures it against changes.",
+  "Surrounding circles placed close to the center make it look larger, and distant ones make it look smaller. Spacing is part of the illusion, not just the size of the neighbors.",
+  "A primary button beside a large image or headline reads as smaller than it is. The same button in a sparse toolbar reads as large. Judge the size of a button in the place where people will see it.",
   "An icon beside larger icons looks undersized, and the same icon among smaller ones looks heavy. Consistent optical size has to be checked in context, not only in the icon grid.",
   "In bubble charts, maps, and treemaps, a mark ringed by larger marks reads as smaller than one ringed by smaller marks. Area is already hard to judge, and the illusion makes it worse.",
-  "When sizes must be compared accurately, take the surroundings out of the judgment: align the items, give them a common baseline, or print the number beside each one.",
-  "University students were deceived more often than children aged ten and under, who are less sensitive to context. Reading size through its surroundings appears to develop with age.",
-  "In a study by Melvyn Goodale, people grasping the centre disk opened their grip to its real size, not its apparent size; other work found the hand fooled as well. The debate fed the theory of separate visual pathways for perception and action.",
-  "A model can produce a bubble chart or treemap in seconds, with areas that are mathematically correct and perceptually misleading. Review area encodings the way a reader will see them.",
+  "When sizes must be compared accurately, take the surroundings out of the judgment. Align the items, give them a common baseline, or print the number beside each one.",
+  "In research, the illusion deceived university students more often than children aged 10 and under, who are less sensitive to context. Reading size through its surroundings appears to develop with age.",
+  "In a study by Melvyn Goodale, people who grasped the center disk opened their grip to its real size, not its apparent size. Other work found that the illusion fooled the hand as well. The debate fed the theory of separate visual pathways for perception and action.",
+  "A model can produce a bubble chart or treemap in seconds, with areas that are mathematically correct and perceptually misleading. Review area encodings the way that a reader will see them.",
   "Automated design checks measure pixels, not perceived size, so they pass elements that people will read as unequal. Pair them with a look at the layout in context."
  ],
  ".meta .label": [
@@ -137,6 +137,6 @@
   "The Illusion in the Age of AI"
  ],
  ".ai-divider p": [
-  "Layouts and charts can now be generated faster than anyone reviews them in context, so sizes that look right in isolation reach people unchecked."
+  "AI can now generate layouts and charts faster than anyone reviews them in context. As a result, sizes that look right in isolation reach people unchecked."
  ]
 }

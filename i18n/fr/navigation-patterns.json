@@ -6,7 +6,7 @@
   "Aider les gens à savoir <em>où ils sont</em>, où ils peuvent aller et comment revenir."
  ],
  "header .subtitle": [
-  "La navigation est le tissu conjonctif d'un produit. Chaque couche joue un rôle différent — donnez-leur le bon poids et la structure devient invisible."
+  "La navigation relie les parties d’un produit. Chaque couche joue un rôle différent. Donnez à chaque couche le bon poids, et la structure devient invisible."
  ],
  ".card .tag": [
   "Principale",
@@ -14,26 +14,26 @@
   "Support",
   "Repérage",
   "Fourre-tout",
-  "✦ Ère de l'IA",
-  "✦ Ère de l'IA"
+  "✦ Ère de l’IA",
+  "✦ Ère de l’IA"
  ],
  ".card h3": [
   "Navigation globale",
   "Navigation locale",
   "Navigation utilitaire",
-  "Fil d'Ariane",
+  "Fil d’Ariane",
   "Navigation de pied de page",
   "Demander plutôt que naviguer",
   "Destinations adaptatives et mises en avant"
  ],
  ".card .desc": [
-  "La navigation persistante de premier niveau, présente dans tout le produit. Elle expose les sections principales du site ou de l'app et reste en place pendant que les utilisateurs se déplacent — la carte stable à laquelle tout le reste s'accroche.",
-  "La navigation contextuelle au sein d'une section, montrant les éléments frères et enfants de la zone courante. Elle permet aux gens de circuler là où ils se trouvent déjà, sans devoir remonter jusqu'au premier niveau.",
-  "Compte, réglages, recherche, aide, panier — les outils de support qui se tiennent à l'écart de la hiérarchie de contenu, souvent en haut à droite. Ils sont disponibles partout mais ne font pas partie du chemin de navigation principal.",
-  "Montrer la position de l'utilisateur dans la hiérarchie et offrir un chemin pour remonter. Idéal pour les structures profondes et hiérarchiques où les gens doivent comprendre à quelle profondeur ils se trouvent et remonter d'un niveau à la fois.",
-  "Un fourre-tout pour les liens légaux, les liens secondaires et un accès de type plan du site. Priorité moindre que la navigation principale, mais utile pour l'exhaustivité et pour le SEO — c'est là que les gens regardent quand la navigation principale n'a pas ce qu'il leur faut.",
-  "Une zone de prompt devient une façon parallèle de naviguer : au lieu de cliquer de section en section, les utilisateurs décrivent la destination et l'assistant les y emmène. Les menus restent la carte visible du possible — et le filet de sécurité quand la demande échoue.",
-  "L'IA peut réordonner, mettre en avant ou masquer des destinations selon ce dont un utilisateur aura probablement besoin ensuite. Puissant pour la pertinence — mais gardez le cadre global stable, sous peine d'éroder la carte prévisible qui rend la navigation digne de confiance."
+  "La navigation persistante de premier niveau est présente dans tout le produit. Elle expose les sections principales du site ou de l’app et reste en place pendant que les utilisateurs se déplacent. C’est la carte stable dont tout le reste dépend.",
+  "La navigation contextuelle au sein d’une section montre les éléments frères et enfants de la zone courante. Les gens peuvent circuler là où ils se trouvent déjà, sans devoir remonter jusqu’au premier niveau.",
+  "Compte, réglages, recherche, aide et panier sont les outils de support. Ils se tiennent à l’écart de la hiérarchie de contenu, souvent en haut à droite. Ils sont disponibles partout mais ne font pas partie du chemin de navigation principal.",
+  "Montrez la position de l’utilisateur dans la hiérarchie, et offrez un chemin pour remonter. Les fils d’Ariane conviennent surtout aux structures profondes et hiérarchiques. Les gens doivent y comprendre à quelle profondeur ils se trouvent et remonter d’un niveau à la fois.",
+  "Un endroit pour les liens légaux, les liens secondaires et un accès de type plan du site. Le pied de page a une priorité moindre que la navigation principale, mais il est utile pour l’exhaustivité et pour le SEO. Les gens y regardent quand la navigation principale n’a pas ce qu’il leur faut.",
+  "Une zone de prompt devient une façon parallèle de naviguer. Au lieu de cliquer de section en section, les utilisateurs décrivent la destination, et l’assistant les y emmène. Les menus restent la carte visible du possible. Ils sont aussi la solution de repli quand la demande échoue.",
+  "L’IA peut réordonner, mettre en avant ou masquer des destinations selon ce dont un utilisateur aura probablement besoin ensuite. Ces changements peuvent améliorer la pertinence. Mais gardez le cadre global stable, sous peine d’éroder la carte prévisible qui rend la navigation digne de confiance."
  ],
  ".meta .label": [
   "Portée",
@@ -44,7 +44,7 @@
   "Souvent",
   "Exemples",
   "Emplacement",
-  "À l'écart",
+  "À l’écart",
   "Rôle",
   "Idéal pour",
   "Se lit",
@@ -62,7 +62,7 @@
   "Tout le produit",
   "Sections de premier niveau",
   "Persistante · toujours visible",
-  "Au sein d'une section",
+  "Au sein d’une section",
   "Éléments frères et enfants",
   "Barre latérale ou sous-onglets",
   "Compte · recherche · aide · panier",
@@ -82,17 +82,17 @@
   "Carte imprévisible"
  ],
  ".ai-divider h2": [
-  "La navigation à l'ère de l'IA"
+  "La navigation à l’ère de l’IA"
  ],
  ".ai-divider p": [
-  "Demander commence à remplacer naviguer. La navigation ne disparaît pas — elle devient un repli et une carte de ce que l'assistant sait faire."
+  "Demander commence à remplacer naviguer. La navigation ne disparaît pas. Elle devient un repli et une carte de ce que l’assistant sait faire."
  ],
  ".apply-list li": [
-  "Une nouvelle section arrive et personne ne sait si elle relève de la navigation globale, de la navigation locale ou du pied de page.",
+  "L’équipe ajoute une nouvelle section, et personne ne sait si elle relève de la navigation globale, de la navigation locale ou du pied de page.",
   "Les analyses montrent des arrivées depuis la recherche à trois niveaux de profondeur, sans repère sur la position dans l’arborescence.",
-  "Un champ de prompt est ajouté au produit et l’équipe se demande si les menus valent encore l’effort de maintenance.",
-  "Attribuez chaque destination à une seule couche — globale, locale, utilitaire ou pied de page — et inscrivez la règle dans la spécification.",
-  "Ajoutez un fil d’Ariane du type Accueil, Section, Page partout où la hiérarchie est assez profonde pour exiger un retour.",
-  "Traitez l’assistant comme une voie parallèle et gardez les menus comme carte visible du possible et filet de sécurité."
+  "L’équipe ajoute une zone de prompt au produit et se demande si les menus valent encore l’effort de maintenance.",
+  "Attribuez chaque destination à une seule couche (globale, locale, utilitaire ou pied de page), et inscrivez la règle dans la spécification de navigation.",
+  "Ajoutez un fil d’Ariane du type Accueil, Section, Page partout où la hiérarchie est si profonde que les utilisateurs ont besoin d’un chemin pour remonter.",
+  "Traitez l’assistant comme une voie parallèle, et gardez les menus comme carte visible du possible et comme solution de repli."
  ]
 }

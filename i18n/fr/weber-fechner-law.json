@@ -3,17 +3,17 @@
   "<em>Loi</em> de Weber-Fechner"
  ],
  "header .tagline": [
-  "Le plus petit changement perceptible est <em>proportionnel à l'original</em>."
+  "Le plus petit changement perceptible est <em>proportionnel à l’original</em>."
  ],
  "header .subtitle": [
-  "Ernst Weber (1834) et Gustav Fechner (1860) ont formalisé la relation entre stimulus physique et intensité perçue. Le plus petit changement détectable n'est pas une quantité fixe — c'est une proportion fixe de ce qui existe déjà. La loi apparaît dans le volume, la luminosité, les prix, le poids, le timing d'animation et le contraste."
+  "Ernst Weber (1834) et Gustav Fechner (1860) ont formalisé la relation entre stimulus physique et intensité perçue. Le plus petit changement détectable n’est pas une quantité fixe. C’est une proportion fixe de ce qui existe déjà. La loi apparaît dans le volume, la luminosité, les prix, le poids, le timing d’animation et le contraste."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, médecin allemand, a mesuré dans les années 1830 de combien un stimulus doit changer pour qu'on le remarque. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, son jeune collègue de Leipzig, a formalisé la relation en loi logarithmique en 1860 — fondant la psychophysique.",
-  "Weber a établi la différence juste perceptible par de méticuleuses expériences de levée de poids à Leipzig. Fechner — physicien, philosophe et satiriste occasionnel sous le pseudonyme de Dr. Mises — eut l'intuition au matin du 22 octobre 1850, une date que les psychophysiciens célèbrent encore comme le Fechner Day."
+  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, médecin allemand, a mesuré dans les années 1830 de combien un stimulus doit changer pour qu’on le remarque. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, son jeune collègue de Leipzig, a formalisé la relation en loi logarithmique en 1860. Ces travaux ont fondé la psychophysique.",
+  "Weber a établi la différence juste perceptible par de méticuleuses expériences de levée de poids à Leipzig. Fechner était physicien, philosophe et satiriste occasionnel sous le pseudonyme de Dr. Mises. Il eut l’intuition au matin du 22 octobre 1850, une date que les psychophysiciens célèbrent encore comme le Fechner Day."
  ],
  ".law-content .law-desc": [
-  "La différence juste perceptible (JND) d'un stimulus est une fraction constante du stimulus lui-même. Passer d'un latte à 10 $ à 11 $ se remarque ; passer d'un ordinateur portable à 1 000 $ à 1 001 $ ne se remarque pas. L'œil, l'oreille et le portefeuille fonctionnent tous en ratios, pas en absolus."
+  "La différence juste perceptible (JND) d’un stimulus est une fraction constante du stimulus lui-même. Passer d’un latte à 10 $ à 11 $ se remarque. Passer d’un ordinateur portable à 1 000 $ à 1 001 $ ne se remarque pas. On juge les images, les sons et les prix en ratios, pas en montants absolus."
  ],
  ".law-meta .label": [
   "Formulé par",
@@ -34,32 +34,32 @@
   "A/B",
   "Notifications",
   "Limites",
-  "✦ Ère de l'IA",
-  "✦ Ère de l'IA"
+  "✦ Ère de l’IA",
+  "✦ Ère de l’IA"
  ],
  ".card h3": [
   "La différence juste perceptible",
   "La tarification fonctionne en ratios",
   "Les échelles typographiques sont des courbes de Weber",
   "Le contraste est multiplicatif",
-  "Le timing d'animation est logarithmique",
+  "Le timing d’animation est logarithmique",
   "Les tests A/B exigent des deltas proportionnels",
   "La fatigue notificationnelle est aussi du Weber",
   "La loi tient dans le registre moyen",
-  "L'IA réinitialise la ligne de base",
+  "L’IA réinitialise la ligne de base",
   "La variation générée se heurte à Weber"
  ],
  ".card .desc": [
-  "Soulevez un poids de 200 g ; ajoutez 5 g et vous le sentirez. Soulevez un poids de 2 000 g ; ajoutez 5 g et vous ne sentirez rien. Le seuil de détection n’est pas 5 g — c’est une petite fraction fixe du point de départ, quelques pour cent pour le poids. Chaque canal sensoriel a sa propre fraction de Weber, et elles sont étonnamment stables.",
-  "Les marketeurs ont intériorisé cela depuis longtemps. Les remises sont présentées en pourcentages, pas en montants ; une montée en gamme, c'est « seulement 5 $ de plus » sur un petit achat et « à peine 5 % » sur un gros. Le changement de prix perçu par l'utilisateur est une fraction de Weber de l'ancre.",
-  "Les échelles typographiques modulaires — 1,125, 1,25, 1,333, 1,5, le nombre d'or — existent parce que les sauts absolus paraissent irréguliers. Une échelle où chaque palier est plus grand du même pourcentage que le précédent se lit comme une hiérarchie proportionnelle : chaque niveau est perceptiblement plus grand que celui d'en dessous.",
-  "Les ratios de contraste WCAG sont du Weber-Fechner sous le capot — le contraste perçu suit le ratio des luminances, pas leur différence. C'est pourquoi le mode sombre et le mode clair exigent des couleurs absolues différentes pour sembler également lisibles, mais le même ratio minimal (4,5:1 pour le texte courant).",
-  "La durée d'animation suit la perception, pas le chronomètre. Ajoutez 100 ms à une transition de 100 ms et tout le monde le remarque ; ajoutez les mêmes 100 ms à une transition de 1 000 ms et presque personne ne le voit. Ce qui compte, c'est le ratio, pas les millisecondes. Les directives de mouvement de Material l'intègrent — les durées suivent la taille et la distance des éléments, pas les pixels bruts.",
-  "Une amélioration de 5 % sur une base de conversion de 10 % est énorme ; les mêmes 5 % sur une base de 80 % sont à peine détectables. La plupart des calculs de puissance des tests A/B sont du Weber déguisé — il faut traduire le delta absolu en delta proportionnel avant de juger s'il vaut la peine d'être poursuivi.",
-  "La quinzième notification de la matinée reçoit moins d'attention que la première — non que cette notification ait changé, mais parce qu'elle représente désormais 7 % de quinze au lieu de 100 % d'une. Chaque nouvelle alerte est jugée par rapport au bruit de fond qu'elle vient grossir.",
-  "Weber-Fechner est le plus fiable au milieu d'un registre sensoriel. Aux stimuli très faibles (chuchotements, couleurs pâles) et très intenses (bruits forts, lumière aveuglante), le ratio dérive. En UX, vous êtes presque toujours dans le registre moyen, où la loi fonctionne proprement.",
-  "Il y a un an, un résumé automatique était une nouveauté. Aujourd’hui il est invisible, car chaque produit en a un. La ligne de base de l’utilisateur ne cesse de monter, et la même fonctionnalité doit continuer à s’améliorer pour donner l’impression du même écart. Weber-Fechner en mouvement : livrer cette année le troisième meilleur résumé paraîtra pire que livrer le meilleur il y a deux ans.",
-  "Un modèle qui fait légèrement varier une image d'un utilisateur à l'autre, ou ajuste une notification de quelques pour cent, opère peut-être sous la JND. Beaucoup de réglages qui semblent actifs dans le code sont invisibles pour les utilisateurs. Il vaut la peine de vérifier si la variation est significative — ou juste du bruit indétectable."
+  "Soulevez un poids de 200 g, ajoutez 5 g, et vous le sentirez. Soulevez un poids de 2 000 g, ajoutez 5 g, et vous ne sentirez rien. Le seuil de détection n’est pas 5 g. C’est une petite fraction fixe du poids de départ, environ 2 % pour le poids. Chaque canal sensoriel a sa propre fraction de Weber, et ces fractions sont étonnamment stables.",
+  "Les marketeurs ont appris ce principe depuis longtemps. Ils présentent les remises en pourcentages, pas en montants. Une montée en gamme, c’est « seulement 5 $ de plus » sur un petit achat et « à peine 5 % » sur un gros. Le changement de prix perçu par l’utilisateur est une fraction de Weber de l’ancre.",
+  "Les échelles typographiques modulaires (1,125, 1,25, 1,333, 1,5, le nombre d’or) existent parce que les sauts absolus paraissent irréguliers. Dans une échelle proportionnelle, chaque palier est plus grand que le précédent du même pourcentage. Elle se lit comme une hiérarchie claire parce que chaque niveau est perceptiblement plus grand que celui d’en dessous.",
+  "Les ratios de contraste WCAG suivent la même idée que Weber-Fechner : le contraste perçu suit le ratio des luminances, pas leur différence. C’est pourquoi le mode sombre et le mode clair exigent des couleurs absolues différentes pour sembler également lisibles, mais le même ratio minimal (4,5:1 pour le texte courant).",
+  "La durée d’animation suit la perception, pas le chronomètre. Ajoutez 100 ms à une transition de 100 ms et tout le monde le remarque. Ajoutez les mêmes 100 ms à une transition de 1 000 ms et presque personne ne le voit. On remarque le ratio, pas les millisecondes. Les directives de mouvement de Material intègrent ce principe : les durées suivent la taille et la distance des éléments, pas les pixels bruts.",
+  "Une amélioration de 5 points sur une base de conversion de 10 % est énorme. Les mêmes 5 points sur une base de 80 % sont à peine détectables. La plupart des calculs de puissance des tests A/B appliquent l’idée de Weber. Il faut traduire la différence absolue en différence proportionnelle avant de juger si elle vaut la peine d’être poursuivie.",
+  "La quinzième notification de la matinée reçoit moins d’attention que la première. Rien n’a changé dans cette notification, mais elle représente désormais 7 % de quinze au lieu de 100 % d’une. Chaque nouvelle alerte est jugée par rapport aux notifications qui l’ont précédée.",
+  "Weber-Fechner est le plus fiable au milieu d’un registre sensoriel. Le ratio dérive aux stimuli très faibles (chuchotements, couleurs pâles) et très intenses (bruits forts, lumière aveuglante). En UX, vous êtes presque toujours dans le registre moyen, où la loi fonctionne bien.",
+  "Il y a un an, un résumé automatique était une nouveauté. Aujourd’hui il est invisible, car chaque produit en a un. La ligne de base de l’utilisateur ne cesse de monter, et la même fonctionnalité doit continuer à s’améliorer pour donner l’impression de la même amélioration. Ce déplacement, c’est Weber-Fechner à l’œuvre. Livrer cette année le troisième meilleur résumé paraîtra pire que livrer le meilleur il y a deux ans.",
+  "Un modèle qui fait légèrement varier une image d’un utilisateur à l’autre, ou ajuste une notification de quelques pour cent, opère peut-être sous la JND. Beaucoup de réglages qui semblent actifs dans le code sont invisibles pour les utilisateurs. Vérifiez si la variation est significative ou si c’est juste du bruit que l’utilisateur ne peut pas détecter."
  ],
  ".meta .label": [
   "Règle",
@@ -86,7 +86,7 @@
  ".meta .value": [
   "La JND suit le stimulus",
   "Poids · son · lumière · prix",
-  "Le pourcentage bat l'absolu",
+  "Le pourcentage bat l’absolu",
   "Remise · montée en gamme · palier",
   "1,25 · 1,333 · 1,5",
   "La hiérarchie se lit par paliers",
@@ -95,31 +95,34 @@
   "Long ≠ proportionnellement long",
   "Timing selon la distance",
   "Proportionnel, pas absolu",
-  "Du Weber déguisé",
+  "Weber appliqué",
   "Chaque Δ rétrécit face à la base",
   "En envoyer moins · plus claires",
   "Stimuli du registre moyen",
   "Très faibles · très intenses",
-  "L'effet waouh rétrécit vite",
+  "L’effet waouh rétrécit vite",
   "Livrer vite · relever la barre",
-  "La variation est-elle perceptible ?",
-  "Mesurer d'abord la JND"
+  "La variation est-elle perceptible ?",
+  "Mesurer d’abord la JND"
  ],
  ".ai-divider h2": [
-  "Weber-Fechner à l'ère de l'IA"
+  "Weber-Fechner à l’ère de l’IA"
  ],
  ".ai-divider p": [
-  "L'IA est le nouveau flux de stimuli — et elle arrive à un volume qui réinitialise rapidement toutes les lignes de base."
+  "L’IA est le nouveau flux de stimuli, et elle arrive à un volume qui réinitialise rapidement toutes les lignes de base."
  ],
  ".law-formula-note": [
   "le changement perceptible est une fraction constante du stimulus, donc la sensation croît de façon logarithmique."
  ],
  ".apply-list li": [
-  "Vous fixez une remise et hésitez à l’afficher en montant économisé plutôt qu’en pourcentage du prix.",
-  "L’équipe technique propose de retirer 100ms à une transition, sans que personne sache si les utilisateurs le remarqueront.",
+  "Vous fixez une remise et hésitez entre afficher 10 $ de réduction ou 15 % de réduction.",
+  "L’équipe technique propose de retirer 100 ms à une transition, et personne ne sait si les utilisateurs remarqueront le changement.",
   "Une échelle typographique est refaite parce que titres et corps de texte paraissent inégaux à leurs tailles actuelles.",
   "Exprimez chaque changement proposé en pourcentage de sa valeur de départ avant de décider s’il mérite d’être construit.",
-  "Construisez l’échelle typographique sur un ratio fixe, 1.25 ou 1.333 par exemple, pour que chaque niveau se lise comme un palier.",
-  "Traduisez les écarts d’A/B tests en proportions : cinq points sur une base de 10 pour cent pèsent bien plus que sur 80."
+  "Construisez l’échelle typographique sur un ratio fixe, 1,25 ou 1,333 par exemple, pour que chaque niveau se lise comme un palier.",
+  "Traduisez les écarts d’A/B tests en proportions, car 5 points au-dessus d’une base de 10 % pèsent bien plus que 5 points au-dessus de 80 %."
+ ],
+ ".law-formula-eq": [
+  "ΔI / I = k (Weber) et S = k · log(I) (Fechner)"
  ]
 }

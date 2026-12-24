@@ -6,11 +6,11 @@
   "När <em>etiketten</em> och färgen säger emot varandra."
  ],
  "header .subtitle": [
-  "Att läsa sker automatiskt, att benämna en färg gör det inte. När en etikett och dess färg bär olika betydelser – en grön Radera-knapp, en röd märkning för lyckat – krockar de två tolkningarna, och personen saktar in, tvekar och klickar fel oftare."
+  "Att läsa sker automatiskt, att benämna en färg gör det inte. När en etikett och dess färg bär olika betydelser krockar de två tolkningarna. Exempel är en grön Radera-knapp och en röd märkning för lyckat. Personen saktar in, tvekar och klickar fel oftare."
  ],
  ".law-origin .body-text": [
   "John Ridley Stroop publicerade experimentet i Journal of Experimental Psychology 1935, som en del av sitt doktorsarbete vid George Peabody College. Deltagarna fick benämna bläckfärgen på ord, och när ordet betecknade en annan färg tog uppgiften betydligt längre tid än att benämna färgen på enkla rutor.",
-  "Den förklaring som fastnade är automatisering: att läsa ett välbekant ord sker vare sig du vill eller inte, så den tryckta betydelsen kommer fram före färgen och måste undertryckas. Fyndet är ett av de mest replikerade inom psykologin, och det gäller i alla gränssnitt där två betydelsekanaler pekar åt olika håll."
+  "Den förklaring som har bestått är automatisering: att läsa ett välbekant ord sker vare sig du vill eller inte. Den tryckta betydelsen kommer fram före färgen, så du måste undertrycka den. Fyndet är ett av de mest replikerade inom psykologin, och det gäller i alla gränssnitt där två betydelsekanaler pekar åt olika håll."
  ],
  ".law-content .law-desc": [
   "När två signaler om samma element bär motstridiga betydelser måste läsaren först lösa konflikten för att kunna agera, och det kostar tid och precision. På skärmen är de två signalerna oftast orden och färgen."
@@ -60,14 +60,14 @@
  ".card .desc": [
   "Grönt säger fortsätt och säkert, Radera säger stopp och tänk efter. Sätt dem på samma knapp så möter varje person en liten motsägelse som måste lösas innan klicket.",
   "En färg är ingen dekoration på en kontroll, den är ett andra påstående om vad kontrollen gör. Välj den lika medvetet som orden, för människor läser båda.",
-  "En röd märkning med texten Frisk eller en gul rad märkt Löst tvingar fram en dubbeltagning just på de skärmar som folk skannar snabbast. Statusfärg och statusord måste säga samma sak.",
+  "En röd märkning med texten Frisk eller en gul rad märkt Löst får folk att titta två gånger just på de skärmar som de skannar snabbast. Statusfärg och statusord måste säga samma sak.",
   "Rött för destruktivt, grönt för bekräfta, gult för försiktighet: det här är konventioner som människor bär med sig. Att bryta en för att passa varumärkets palett flyttar kostnaden till varje användare, varje gång.",
   "Samma störning uppstår mellan en ikon och dess etikett: en nedladdningspil bredvid ordet Ladda upp, en papperskorg märkt Arkivera. Två kanaler, en motsägelse, samma paus.",
   "Rött markerar en nedgång på västerländska marknader och en uppgång på kinesiska, vitt uppfattas som rent i vissa kulturer och som sorg i andra. En konfliktfri palett i en region kan skapa konflikter i nästa.",
   "Åtta procent av alla män har någon form av nedsatt färgseende, så en betydelse som bara bärs av färg saknas för dem. Para varje färgsignal med ett ord, en ikon eller en form.",
   "Gå igenom skärmarna och lista varje ställe där en färg och ett ord kan säga emot varandra: knappar, märkningar, toastmeddelanden, diagram, tomma lägen. Konflikterna är lätta att hitta när du väl letar efter dem.",
-  "En modell som ombeds skapa ett snyggt gränssnitt ger gärna en destruktiv handling accentfärgen. Skicka med semantiken i begäran och kontrollera sedan resultatet mot etiketterna.",
-  "System färgkodar allt oftare hur säkra de är. Om märkningen är grön medan meningen tar reservationer tror människor på färgen och hoppar över förbehållet."
+  "En modell som ombeds skapa ett snyggt gränssnitt kan lätt ge en destruktiv handling accentfärgen. Ange i begäran vad varje färg betyder och kontrollera sedan resultatet mot etiketterna.",
+  "System använder allt oftare färg för att visa hur säkert ett svar är. Om märkningen är grön men meningen är försiktig tror människor på färgen och hoppar över förbehållet."
  ],
  ".meta .label": [
   "Bäst för",
@@ -137,6 +137,6 @@
   "Stroopeffekten i AI-eran"
  ],
  ".ai-divider p": [
-  "Genererade gränssnitt väljer färger efter stil, inte efter betydelse, så överensstämmelsen mellan en etikett och dess färg är nu något att kontrollera snarare än något att ta för givet."
+  "Genererade gränssnitt väljer färger efter stil, inte efter betydelse. Överensstämmelsen mellan en etikett och dess färg är nu något att kontrollera snarare än något att ta för givet."
  ]
 }

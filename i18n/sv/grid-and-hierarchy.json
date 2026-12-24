@@ -6,7 +6,7 @@
   "Den osynliga <em>ställningen</em>"
  ],
  "header .subtitle": [
-  "Rutnät organiserar ytan och hierarki styr uppmärksamheten. Tillsammans bildar de det tysta lagret under varje genomarbetat gränssnitt – den del användarna aldrig märker när den är rätt."
+  "Rutnät organiserar ytan och hierarki styr uppmärksamheten. Tillsammans bildar de det tysta lagret under varje genomarbetat gränssnitt. Användarna märker aldrig det här lagret när det är rätt."
  ],
  ".card .tag": [
   "Grund",
@@ -37,18 +37,18 @@
   "Hierarki per användare"
  ],
  ".card .desc": [
-  "Arbetshästen i webblayout. Tolv går jämnt att dela med 2, 3, 4 och 6 – så att ett enda rutnät rymmer nästan vilken komposition som helst utan att bryta rytmen.",
-  "Lika stora celler längs båda axlarna bildar ett schackbräde av moduler. Innehållet ligger i en cell eller sträcker sig över flera – perfekt för kortbaserade gränssnitt, dashboards och bildtunga layouter.",
-  "Vågräta linjer som varje textrad vilar på – vertikal rytm lånad från tryck. När baslinjerna linjerar över spalterna känns hela sidan lugnt komponerad.",
-  "En proportion (≈1,618) som länge varit omtyckt inom design och som ofta, om än löst, sägs finnas i naturen. Dela din yta i det här förhållandet så känns delarna naturligt balanserade – användbart för heroblock, sidofält och bildbeskärningar.",
-  "Dela ytan i tre kolumner och tre rader. Placera fokuselement i de fyra skärningspunkterna – de läses som naturliga ankare för ögat, inte som död mitt.",
-  "Storlek signalerar betydelse före allt annat. En tydlig skala i tre steg – rubrik, underrubrik, brödtext – säger till läsaren vad hen ska titta på först, sedan och sist, utan någon annan formatering.",
-  "Samma storlek, olika vikt. Ett fetstilt ord i ett stycke drar till sig fokus direkt – och låter dig skapa hierarki utan att ta till en andra teckenstorlek eller färg.",
-  "Hög kontrast drar till sig uppmärksamhet, dämpade toner drar sig tillbaka. Använd det sparsamt – en accent mot många neutrala färger syns högt och tydligt. Två konkurrerande accenter blir brus.",
-  "Negativt utrymme är inte tomt – det är andrummet som får innehållet att kännas exklusivt och hjälper ögat att skilja en grupp från nästa. Den snabbaste designförbättringen är oftast mer luft.",
-  "Varje element ska linjera med något annat – inget element placeras godtyckligt. När kanter linjerar uppfattar ögat en dold lodrät (eller vågrät) linje, och hela layouten känns avsiktlig redan innan innehållet läses.",
-  "AI kan komponera ett rutnät i farten utifrån innehållet och användarens avsikt. Layouten blir ett resultat av systemet, inte en fast indata som designern placerar för hand.",
-  "Modeller rangordnar om vad som framhävs för varje person. Visuell hierarki slutar vara något som skapas en gång och blir något som beräknas vid varje session – kraftfullt, men svårare att kvalitetssäkra."
+  "Standardrutnätet för webblayout. Tolv går jämnt att dela med två, tre, fyra och sex, så ett enda rutnät rymmer nästan vilken komposition som helst utan att bryta rytmen.",
+  "Lika stora celler längs båda axlarna bildar ett schackbräde av moduler. Innehållet ligger i en cell eller sträcker sig över flera. Rutnätet passar bra för kortbaserade gränssnitt, dashboards och bildtunga layouter.",
+  "Vågräta linjer som varje textrad vilar på. De skapar en vertikal rytm lånad från tryck. När baslinjerna linjerar över spalterna känns hela sidan lugnt komponerad.",
+  "En proportion (≈1,618) som länge varit omtyckt inom design och som ofta, om än löst, sägs finnas i naturen. Dela din yta i det här förhållandet så kan delarna kännas naturligt balanserade. Förhållandet är användbart för heroblock, sidofält och bildbeskärningar.",
+  "Dela ytan i tre kolumner och tre rader. Placera fokuselement i de fyra skärningspunkterna. De punkterna är naturliga ankare för ögat, till skillnad från den exakta mitten.",
+  "Storlek signalerar betydelse före allt annat. En tydlig skala i tre steg (rubrik, underrubrik, brödtext) säger till läsaren vad hen ska titta på först, sedan och sist, utan någon annan formatering.",
+  "Storleken är densamma, men vikten är en annan. Ett fetstilt ord i ett stycke drar till sig uppmärksamhet direkt. Med vikt kan du skapa hierarki utan en andra teckenstorlek eller färg.",
+  "Hög kontrast drar till sig uppmärksamhet, och dämpade toner träder tillbaka. Använd kontrast sparsamt. En accent mot många neutrala färger är tydlig, men två konkurrerande accenter ser ut som brus.",
+  "Negativt utrymme är inte tomt. Det ger innehållet plats, får det att kännas exklusivt och hjälper ögat att skilja en grupp från nästa. Den snabbaste designförbättringen är oftast mer utrymme.",
+  "Varje element ska linjera med något annat, så att inget element placeras godtyckligt. När kanter linjerar uppfattar ögat en dold lodrät (eller vågrät) linje. Hela layouten känns då avsiktlig, redan innan någon läser innehållet.",
+  "AI kan komponera ett rutnät i realtid utifrån innehållet och användarens avsikt. Layouten blir ett resultat av systemet, inte en fast indata som designern placerar för hand.",
+  "Modeller rangordnar om vad som framhävs för varje person. Designer skapar inte längre den visuella hierarkin en gång, eftersom systemet beräknar den vid varje session. Det är kraftfullt, men svårare att kvalitetssäkra."
  ],
  ".meta .label": [
   "Bäst för",
@@ -130,7 +130,7 @@
   "Layout i AI-eran"
  ],
  ".ai-divider p": [
-  "Rutnät och hierarki börjar genereras per användare och per avsikt i stället för att skapas en gång som en fast mall."
+  "System börjar generera rutnät och hierarki för varje användare och varje avsikt. Hittills har designer skapat dem en gång som en fast mall."
  ],
  ".section-heading": [
   "Rutnätssystem",
@@ -142,6 +142,6 @@
   "Du specificerar en mall för långa artiklar där rubriker, underrubriker och brödtext måste gå att skilja åt med en snabb blick.",
   "Inför ett rutnät med 12 kolumner i specifikationen så att samma struktur rymmer kompositioner med två, tre, fyra och sex kolumner.",
   "Sätt en typografisk skala i tre steg för rubriker, underrubriker och brödtext, och låt en enda accentfärg bära betoningen så att inget konkurrerar.",
-  "Kontrollera varje kant mot ett annat element i designgranskningen, eftersom det enda objekt som inte linjerar med något är det som får en layout att kännas slumpmässig."
+  "Kontrollera varje kant mot ett annat element i designgranskningen, eftersom ett enda objekt som inte linjerar med något får en layout att kännas slumpmässig."
  ]
 }

@@ -9,11 +9,11 @@
   "Att hitta något på en skärm går snabbt när det skiljer sig från allt runt omkring genom en enda egenskap, som färg eller form. När det delar egenskaper med sina grannar går människor igenom objekten ett i taget, och varje extra objekt tar mer tid."
  ],
  ".law-origin .body-text": [
-  "Visuell sökning, att hitta ett mål bland distraktorer, är en av de mest studerade uppgifterna inom perceptionsforskningen, och människor gör det på varje skärm: en produkt på en hylla, en vän i en folkmassa, en knapp i ett verktygsfält. Forskare mäter hur tiden det tar att hitta målet växer när fler distraktorer läggs till.",
-  "1980 föreslog <a href=\"people.html#p-anne-treisman\">Anne Treisman</a> och Garry Gelade teorin om särdragsintegration (feature integration theory): enkla egenskaper som färg, orientering och rörelse registreras parallellt, så en unik egenskap sticker ut, medan kombinationer av egenskaper kräver uppmärksamhet, ett objekt i taget. <a href=\"people.html#p-jeremy-wolfe\">Jeremy Wolfe</a>s modell för guidad sökning (1989) visade hur kunskap om målets egenskaper styr uppmärksamheten, och hans senare forskning visade att sällsynta mål ofta missas."
+  "Visuell sökning är att hitta ett mål bland distraktorer, och det är en av de mest studerade uppgifterna inom perceptionsforskningen. Människor söker så efter en produkt på en hylla, en vän i en folkmassa eller en knapp i ett verktygsfält. De gör det på varje skärm. Forskare mäter hur tiden det tar att hitta målet växer när fler distraktorer läggs till.",
+  "1980 föreslog <a href=\"people.html#p-anne-treisman\">Anne Treisman</a> och Garry Gelade teorin om särdragsintegration (feature integration theory). Enligt teorin registreras enkla egenskaper som färg, orientering och rörelse parallellt, så en unik egenskap sticker ut. Kombinationer av egenskaper kräver uppmärksamhet, ett objekt i taget. <a href=\"people.html#p-jeremy-wolfe\">Jeremy Wolfe</a>s modell för guidad sökning (1989) visade hur kunskap om målets egenskaper styr uppmärksamheten. Hans senare forskning visade att människor ofta missar sällsynta mål."
  ],
  ".law-content .law-desc": [
-  "Ett mål som skiljer sig från allt runt omkring genom en enda egenskap, som färg eller form, sticker ut oavsett hur många objekt det finns. När målet delar egenskaper med distraktorerna går människor igenom objekten ett i taget, och söktiden växer för varje objekt som läggs till."
+  "Vissa mål skiljer sig från allt runt omkring genom en enda egenskap, som färg eller form. Ett sådant mål sticker ut oavsett hur många objekt det finns. När målet delar egenskaper med distraktorerna går människor igenom objekten ett i taget, och söktiden växer för varje objekt som läggs till."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -58,16 +58,16 @@
   "En andra sökare"
  ],
  ".card .desc": [
-  "Ett enda rött X bland svarta hittas direkt, oavsett om det finns tio distraktorer eller hundra. När en egenskap är unik hittar synsystemet den parallellt, innan uppmärksamheten behöver göra något arbete.",
-  "Att hitta ett grönt X bland lila X och gröna O innebär att gå igenom objekten ett i taget, eftersom målet delar en egenskap med varje distraktor. Långa listor med liknande objekt fungerar på samma sätt.",
+  "Människor hittar ett enda rött X bland svarta direkt, oavsett om det finns 10 distraktorer eller 100. När en egenskap är unik hittar synsystemet den parallellt, innan uppmärksamheten behöver göra något arbete.",
+  "För att hitta ett grönt X bland lila X och gröna O måste människor gå igenom objekten ett i taget. Skälet är att målet delar en egenskap med varje distraktor. Långa listor med liknande objekt fungerar på samma sätt.",
   "Koda de tillstånd som människor måste upptäcka, som fel eller försenade ärenden, med en egenskap som inget annat använder. Kombinera färg med en ikon eller form, så att objektet sticker ut även för den som inte ser färgskillnader.",
   "I en seriell sökning tar varje extra objekt mer tid. Ta bort det som inte behövs, gruppera det som är kvar och erbjud filter, så att människor söker i en mindre mängd.",
-  "Att känna till målets egenskaper gör att man kan ignorera allt annat: den som letar efter ett rött K bland röda C och svarta K hoppar över de svarta bokstäverna. Konsekventa färger eller ikoner för varje typ av objekt låter människor begränsa sökningen med blicken.",
+  "Att känna till målets egenskaper gör att människor kan ignorera allt annat. När de letar efter ett rött K bland röda C och svarta K hoppar de över de svarta bokstäverna. Konsekventa färger eller ikoner för varje typ av objekt låter människor begränsa sökningen med blicken.",
   "Wolfe och kollegor fann att den som söker missar betydligt fler mål när målen är sällsynta, som vid bagagekontroll på flygplatser. Problem som sällan dyker upp i en kö eller rapport kräver mer än en visuell genomsökning för att upptäckas.",
   "I verkligheten tittar människor där saker brukar finnas. Kunskap om var en sökruta eller en varukorgsikon hör hemma styr blicken innan någon genomsökning börjar, så håll objekt på konsekventa, förväntade platser.",
   "Att plotta tiden det tar att hitta ett mål mot antalet objekt visar om en sökning är parallell eller seriell. Mät i användbarhetstester hur lång tid det tar för människor att hitta objekt när listorna växer.",
-  "När AI hittar den relevanta raden, passagen eller inställningen, markera den på plats i stället för att bara beskriva den. En markering förvandlar en seriell sökning till pop-out, och att visa varför den valdes låter människor kontrollera den.",
-  "AI-granskning kan flagga sällsynta defekter eller risker som mänskliga sökare tenderar att missa. Kalibrera dess tröskelvärden och håll människor delaktiga, eftersom den också kan missa sällsynta saker."
+  "När AI hittar den relevanta raden, passagen eller inställningen, markera den på plats i stället för att bara beskriva den. En markering förvandlar en seriell sökning till pop-out. Visa varför AI:n valde objektet, så att människor kan kontrollera det.",
+  "AI-granskning kan flagga sällsynta defekter eller risker som mänskliga sökare tenderar att missa. Kalibrera dess tröskelvärden och håll människor delaktiga, eftersom AI också kan missa sällsynta saker."
  ],
  ".meta .label": [
   "Bäst för",
@@ -137,6 +137,6 @@
   "Visuell sökning i AI-eran"
  ],
  ".ai-divider p": [
-  "AI kan hitta nålen och peka på den, och förvandla en långsam seriell sökning till pop-out. Den kan också vara ett extra par ögon för de sällsynta saker som människor missar."
+  "AI kan hitta ett objekt bland många och peka på det, vilket förvandlar en långsam seriell sökning till pop-out. Den kan också vara en andra sökare för de sällsynta saker som människor missar."
  ]
 }

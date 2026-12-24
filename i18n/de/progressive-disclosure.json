@@ -6,14 +6,14 @@
   "Zeigen Sie, was jetzt zählt. Enthüllen Sie den Rest auf Abruf."
  ],
  "header .subtitle": [
-  "Progressive Offenlegung verlagert fortgeschrittene oder selten genutzte Optionen auf eine zweite Ebene und hält den ersten Bildschirm auf das fokussiert, was die meisten Nutzer die meiste Zeit brauchen. Sie ist der praktikable Kompromiss zwischen Leistungsfähigkeit und Einfachheit."
+  "Progressive Offenlegung verlagert fortgeschrittene oder selten genutzte Optionen auf eine zweite Ebene. Der erste Bildschirm bleibt auf das fokussiert, was die meisten Nutzer die meiste Zeit brauchen. Sie ist der praktikable Kompromiss zwischen Leistungsfähigkeit und Einfachheit."
  ],
  ".law-origin .body-text": [
-  "Die Technik wurde Anfang der 1980er bei IBM untersucht, wo <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a>s Training-Wheels-Interface die Fehler von Neulingen senkte, indem es fortgeschrittene Funktionen verbarg, bis die Nutzer bereit dafür waren.",
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> popularisierte das Muster für das Interface-Design und nannte progressive Offenlegung einen der besten Wege, mit einem einzigen Interface sowohl Neulinge als auch Experten zufriedenzustellen."
+  "Die Technik wurde Anfang der 1980er bei IBM untersucht. Dort senkte <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a>s Training-Wheels-Interface die Fehler von Neulingen, indem es fortgeschrittene Funktionen verbarg, bis die Nutzer bereit dafür waren.",
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> popularisierte das Muster für das Interface-Design. Er nannte progressive Offenlegung einen der besten Wege, mit einem einzigen Interface sowohl Neulinge als auch Experten zufriedenzustellen."
  ],
  ".law-content .law-desc": [
-  "Zeigen Sie Nutzern nur, was sie für die aktuelle Aufgabe brauchen, und bieten Sie einen klar beschrifteten Weg zum Rest. Primäre Optionen bleiben unmittelbar erreichbar; fortgeschrittene, seltene oder gefährliche Optionen liegen einen bewussten Schritt entfernt — vorhanden, aber nicht im Weg."
+  "Zeigen Sie Nutzern nur, was sie für die aktuelle Aufgabe brauchen, und bieten Sie einen klar beschrifteten Weg zum Rest. Primäre Optionen bleiben unmittelbar erreichbar. Fortgeschrittene, seltene oder gefährliche Optionen liegen einen bewussten Schritt entfernt: vorhanden, aber nicht im Weg."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -46,14 +46,14 @@
   "Begründung auf Abruf"
  ],
  ".card .desc": [
-  "Der Kernzug: eine kleine primäre Auswahl sofort sichtbar, und eine beschriftete Tür zu allem anderen. Neulinge begegnen der Komplexität nie; Experten erreichen sie mit einem Klick. Beide Gruppen nutzen dasselbe Produkt.",
-  "Das Muster steht und fällt mit dem, was in Ebene eins kommt. Nutzungsdaten entscheiden: Die Handvoll Optionen, die die große Mehrheit der Aufgaben abdeckt, bleibt sichtbar. Raten Sie falsch, haben Sie den Kern des Produkts vergraben.",
-  "Die Offenlegungs-Bedienelemente sind eine kleine Familie: das Akkordeon, der „Erweiterte Optionen“-Link, das Überlaufmenü, der Detail-Drawer. Jedes braucht eine ehrliche Beschriftung — Nutzer müssen vorhersagen können, was hinter der Tür liegt, bevor sie sie öffnen.",
-  "Ein mehrstufiger Wizard legt progressiv über die Zeit statt über den Raum offen: Jeder Schritt zeigt das Interface für genau eine Entscheidung. Das vollständige Formular würde abschrecken; die Abfolge fühlt sich machbar an.",
-  "Der Fehlermodus des Musters ist das Über-Verstecken: Landet eine häufig gebrauchte Option in Ebene zwei, zahlt jeder Nutzer für immer einen Klick, und die Support-Tickets lauten „Wo ist X hin?“. Die Häufigkeit entscheidet über die Platzierung, nicht die Komplexität.",
-  "Tooltips, Popover und ausklappbare Zeilen legen Tiefe an Ort und Stelle offen — die Zusammenfassung bleibt überfliegbar, während das Detail darunter wartet. Shneidermans Mantra gilt: erst der Überblick, Details auf Abruf.",
-  "Eine gute Modellantwort ist progressive Offenlegung in Prosa: die direkte Antwort oben, die Herleitung darunter ausklappbar. Allen die vollständige Begründung vorzusetzen ist der Formularwand-Fehler, in Text umgeschrieben.",
-  "Agenten-Traces, Tool-Aufrufe und Gedankenketten gehören hinter eine Offenlegung: sichtbar genug zum Prüfen, eingeklappt genug, um nicht im Weg zu sein. Vertrauen braucht die Existenz der Tür; der Arbeitsfluss braucht sie standardmäßig geschlossen."
+  "Das Interface zeigt sofort eine kleine primäre Auswahl und bietet einen beschrifteten Weg zu allem anderen. Neulinge begegnen der Komplexität nie, und Experten erreichen sie mit einem Klick. Beide Gruppen nutzen dasselbe Produkt.",
+  "Der Erfolg des Musters hängt davon ab, was in die erste Ebene kommt. Lassen Sie Nutzungsdaten entscheiden: Die wenigen Optionen, die die große Mehrheit der Aufgaben abdecken, bleiben sichtbar. Raten Sie falsch, verstecken Sie den Kern des Produkts.",
+  "Es gibt nur wenige Bedienelemente für die Offenlegung: das Akkordeon, den „Erweiterte Optionen“-Link, das Überlaufmenü und den Detail-Drawer. Jedes braucht eine ehrliche Beschriftung, denn Nutzer müssen den Inhalt vorhersagen können, bevor sie es öffnen.",
+  "Ein mehrstufiger Wizard legt progressiv über die Zeit statt über den Raum offen: Jeder Schritt zeigt nur das Interface für eine Entscheidung. Das vollständige Formular würde Menschen überfordern, aber die Abfolge fühlt sich machbar an.",
+  "Das Muster scheitert, wenn es zu viel versteckt. Liegt eine häufig gebrauchte Option in der zweiten Ebene, zahlt jeder Nutzer jedes Mal einen zusätzlichen Klick. In den Support-Tickets steht dann: „Wo ist X hin?“ Die Häufigkeit entscheidet über die Platzierung, nicht die Komplexität.",
+  "Tooltips, Popover und ausklappbare Zeilen legen Tiefe an Ort und Stelle offen. Die Zusammenfassung bleibt leicht überfliegbar, und das Detail wartet darunter. Es gilt Ben Shneidermans Mantra: erst der Überblick, Details auf Abruf.",
+  "Eine gute Modellantwort ist progressive Offenlegung in Prosa: die direkte Antwort zuerst, die Herleitung darunter ausklappbar. Allen die vollständige Begründung zu zeigen wiederholt den Fehler, ein ganzes Formular auf einen Bildschirm zu setzen.",
+  "Agenten-Traces, Tool-Aufrufe und Gedankenketten gehören hinter ein Bedienelement zum Aufklappen. Sie sollten sichtbar genug zum Prüfen sein, aber eingeklappt genug, um nicht im Weg zu sein. Für das Vertrauen muss es das Bedienelement geben. Für den Arbeitsfluss muss es standardmäßig geschlossen sein."
  ],
  ".meta .label": [
   "Ebene eins",
@@ -85,14 +85,14 @@
   "Neuling und Experte",
   "Nutzung, nicht Meinung",
   "Deckt die meisten Aufgaben ab",
-  "Vergräbt den Kern",
+  "Versteckt den Kern",
   "Akkordeon · Drawer · Mehr",
   "Inhalt vorhersagbar machen",
   "Werden nie geöffnet",
   "Über die Zeit",
   "Eine Entscheidung",
-  "Die Formularwand",
-  "Über-Verstecken",
+  "Ganzes Formular auf einem Bildschirm",
+  "Zu viel verstecken",
   "Nutzungshäufigkeit",
   "„Wo ist X hin?“",
   "Tooltip · Popover · Zeile",
@@ -100,21 +100,21 @@
   "Erst der Überblick",
   "Die direkte Antwort",
   "Der Rechenweg",
-  "Die Tür existiert",
+  "Das Bedienelement existiert",
   "Standardmäßig geschlossen"
  ],
  ".ai-divider h2": [
   "Progressive Offenlegung im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Chat-Antworten und Agenten-Begründungen sind Offenlegungsprobleme: die kurze Antwort zuerst, der Rechenweg für die, die danach fragen."
+  "Chat-Antworten und Agenten-Begründungen sind Offenlegungsprobleme: Geben Sie die kurze Antwort zuerst und zeigen Sie den Rechenweg denen, die danach fragen."
  ],
  ".apply-list li": [
-  "Ein Einstellungsbildschirm ist auf sechzig Bedienelemente angewachsen, und Neulinge erkennen nicht, welche drei sie tatsächlich brauchen.",
-  "Alle Felder stehen auf einem Screen, und an dieser Wand aus Eingaben bricht der Großteil der Leute den Flow ab.",
+  "Ein Einstellungsbildschirm ist auf 60 Bedienelemente angewachsen, und neue Nutzer erkennen nicht, welche drei sie tatsächlich brauchen.",
+  "Alle Felder stehen auf einem Bildschirm, und bei dieser langen Liste von Eingaben brechen die meisten Menschen den Ablauf ganz ab.",
   "Support-Tickets fragen immer wieder, wohin eine vertraute Option verschwunden ist, nachdem sie hinter ein Mehr-Menü wanderte.",
-  "Bestimmen Sie die erste Ebene aus Nutzungsdaten statt aus Meinungen und lassen Sie nur sichtbar, was die meisten Aufgaben abdeckt.",
-  "Beschriften Sie jedes Aufklapp-Element so, dass der Inhalt vorhersehbar ist; ein Akkordeon namens Mehr wird nie geöffnet.",
+  "Bestimmen Sie die erste Ebene aus Nutzungsdaten statt aus Meinungen. Lassen Sie nur die Optionen sichtbar, die die große Mehrheit der Aufgaben abdecken.",
+  "Beschriften Sie jedes Aufklapp-Element so, dass Menschen den Inhalt vorhersagen können, denn ein Akkordeon namens Mehr öffnet niemand.",
   "Zerlegen Sie lange Formulare in einen Assistenten mit einer Entscheidung pro Schritt und behalten Sie Tooltips für Detail im Kontext."
  ]
 }

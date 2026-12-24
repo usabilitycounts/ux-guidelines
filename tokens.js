@@ -766,7 +766,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const lang = localStorage.getItem('ux-lang');
   if (!lang || lang === 'en' || window.uxAdmin) return;
   const s = document.createElement('script');
-  s.src = '/i18n.js?v=101';
+  s.src = '/i18n.js?v=102';
   document.head.appendChild(s);
 })();
 

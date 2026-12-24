@@ -6,14 +6,14 @@
   "Hur användare <em>faktiskt</em> läser ditt gränssnitt"
  ],
  "header .subtitle": [
-  "Årtionden av eyetracking-forskning visar att människor inte läser gränssnitt – de skummar dem i förutsägbara former. Här är de sex mönstren och var vart och ett dyker upp."
+  "Årtionden av eyetracking-forskning visar att människor inte läser gränssnitt. De skummar dem i förutsägbara former. Här är de sex mönstren och var vart och ett dyker upp."
  ],
  ".law-origin .body-text": [
-  "Blickmönstren kommer främst från två decennier av eyetracking-forskning vid Nielsen Norman Group (Z-mönstret är en tumregel bland designer snarare än ett eyetracking-resultat), konsultfirman som <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> och <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> grundade 1998. Deras studie av F-mönstret från 2006, byggd på inspelningar av hundratals användare som läste tusentals sidor, blev ett av de mest citerade resultaten inom webbanvändbarhet.",
-  "Senare studier vidgade bilden: F-formen är vad människor faller tillbaka på när en sida inte ger dem någon bättre struktur. Tydliga rubriker, text där det viktigaste kommer först och en klar visuell hierarki ersätter slentrianmässigt skummande med målinriktad läsning."
+  "Blickmönstren kommer främst från två decennier av eyetracking-forskning vid Nielsen Norman Group. (Z-mönstret är en tumregel bland designer snarare än ett eyetracking-resultat.) <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> och <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> grundade konsultfirman 1998. Firmans studie av F-mönstret från 2006 använde inspelningar av hundratals användare som läste tusentals sidor. Den blev ett av de mest citerade resultaten inom webbanvändbarhet.",
+  "Senare studier vidgade bilden: F-mönstret är vad människor använder när en sida inte ger dem någon bättre struktur. Tydliga rubriker, text där det viktigaste kommer först och en klar visuell hierarki ersätter slentrianmässigt skummande med målinriktad läsning."
  ],
  ".law-content .law-desc": [
-  "Människor läser sällan gränssnitt ord för ord. De skummar i förutsägbara former – F, Z, lagertårta, fläckvis – som avgörs av sidans struktur och deras mål. Designa för skummandet, inte för läsningen."
+  "Människor läser sällan gränssnitt ord för ord. De skummar i förutsägbara former (F, Z, lagertårta, fläckvis) som beror på sidans struktur och deras mål. Designa för skummandet, inte för läsningen."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -41,19 +41,19 @@
   "Markeringsmönstret",
   "Fläckmönstret",
   "Lagertårtsmönstret",
-  "Förbiseendemönstret",
+  "Överhoppningsmönstret",
   "AI-sammanfattningar kortsluter skummandet",
   "Skummande efter källhänvisningar"
  ],
  ".card .desc": [
-  "Användare läser överst på sidan tvärs över, går ner en bit och skummar en del av nästa rad, och låter sedan blicken glida nedför vänsterkanten – det blir formen av ett F. Dominerar på textrika sidor med svag visuell hierarki.",
-  "Blicken går tvärs över toppen, diagonalt ner till nedre vänstra hörnet och sedan tvärs över botten – och ritar ett Z. Vanligt på glesa sidor med några få fokuspunkter och en tydlig uppmaning till handling.",
-  "Läsarens blick fastnar i ett vertikalt band medan hen scrollar – oftast mittkolumnen. Vanligt i mobilen och vid kontinuerlig scrollning, där markören eller tummen leder blicken.",
-  "Användare hoppar över stora delar av innehållet och landar på visuellt distinkta punkter – knappar, priser, siffror eller fetstil – som att hitta öar av mening i ett hav av text.",
-  "Blicken glider från rubrik till rubrik nedför sidan och hoppar helt över brödtexten – och dyker bara ner när en rubrik lovar något relevant. Hierarkin bär hela upplevelsen.",
-  "När rader börjar likadant – ”Steg 1:”, ”Obs:” eller samma inledande ord på varje rad i en tabell – hoppar läsaren helt över prefixet och går direkt till det unika innehållet. Det är det dominerande mönstret när man skummar tabeller och listor med strukturerad information, där blicken passerar förbi den upprepade texten nedför varje kolumn.",
-  "När ett genererat svar ligger överst på sidan läser användarna det i stället för att skumma det som finns under. F- och Z-mönstren krymper till ”läs svaret, kanske en blick längre ner”.",
-  "I ett AI-svar är källhänvisningen den nya fixeringspunkten. Användare skummar förbi texten för att hitta – och klicka på – källan som styrker påståendet innan de litar på det."
+  "Användare läser tvärs över sidans överkant, går sedan ner en bit och skummar en del av nästa rad. Därefter rör sig blicken nedför vänsterkanten och fullbordar formen av ett F. Mönstret dominerar på textrika sidor med svag visuell hierarki.",
+  "Blicken går tvärs över toppen, diagonalt ner till nedre vänstra hörnet och sedan tvärs över botten, och ritar ett Z. Mönstret är vanligt på glesa sidor med några få fokuspunkter och en tydlig uppmaning till handling.",
+  "Under scrollning stannar läsarens blick i ett vertikalt band, oftast mittkolumnen. Mönstret är vanligt i mobilen och vid kontinuerlig scrollning, där markören eller tummen leder blicken.",
+  "Användare hoppar över stora delar av innehållet och landar på visuellt distinkta punkter, som knappar, priser, siffror eller fetstil. Punkterna är som öar av mening i ett hav av text.",
+  "Blicken går från rubrik till rubrik nedför sidan och hoppar helt över brödtexten. Människor stannar och läser bara när en rubrik lovar något relevant. Hierarkin bär hela upplevelsen.",
+  "Rader börjar ibland likadant, som ”Steg 1:”, ”Obs:” eller samma första ord på varje rad i en tabell. Då hoppar läsaren helt över prefixet och går direkt till det unika innehållet. Det är det dominerande mönstret när man skummar tabeller och listor med strukturerad information. Blicken passerar förbi den upprepade texten nedför varje kolumn.",
+  "När ett genererat svar ligger överst på sidan läser användarna det i stället för att skumma det som finns under. F- och Z-mönstren blir ”läs svaret, kanske en blick längre ner”.",
+  "I ett AI-svar är källhänvisningen den nya fixeringspunkten. Användare skummar förbi texten för att hitta och klicka på källan som styrker påståendet innan de litar på det."
  ],
  ".meta .label": [
   "Målgrupp",
@@ -151,7 +151,7 @@
   "Blickmönster i AI-eran"
  ],
  ".ai-divider p": [
-  "När ett AI-svar ligger överst på sidan viker de klassiska blickmönstren för läsning av svaret – och kontroll av dess källor."
+  "När ett AI-svar ligger överst på sidan ersätts de klassiska blickmönstren av att läsa svaret och kontrollera dess källor."
  ],
  ".apply-list li": [
   "En lång artikelsida tappar läsare halvvägs, och mellanrubrikerna säger saker som Översikt och Mer information.",

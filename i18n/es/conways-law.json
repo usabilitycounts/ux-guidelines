@@ -6,14 +6,14 @@
   "Toda organización que diseña un sistema produce un diseño que <em>copia su organigrama</em>."
  ],
  "header .subtitle": [
-  "La observación de Melvin Conway (1968) sobre la programación — y la regla más fiable para predecir dónde tendrá costuras un producto. Donde el equipo tiene que pasar el trabajo, el producto también."
+  "Melvin Conway hizo esta observación sobre la programación en 1968. También es una regla fiable para predecir dónde tendrá costuras un producto. Donde el equipo tiene que pasar el trabajo, el producto también."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Melvin_Conway\" target=\"_blank\" rel=\"noopener\">Melvin Conway</a> es un científico de la computación estadounidense. En su artículo de 1968 How Do Committees Invent? observó que las organizaciones producen diseños que copian sus propias estructuras de comunicación — una observación que <a href=\"https://en.wikipedia.org/wiki/Fred_Brooks\" target=\"_blank\" rel=\"noopener\">Fred Brooks</a> bautizó después como la ley de Conway.",
-  "Conway se tituló en física y matemáticas antes de construir compiladores y sistemas operativos en los años 60. Harvard Business Review rechazó el artículo por falta de evidencia; décadas de investigación en software desde entonces — incluidos estudios en Microsoft y el Harvard Business School — han confirmado empíricamente el efecto espejo."
+  "<a href=\"https://en.wikipedia.org/wiki/Melvin_Conway\" target=\"_blank\" rel=\"noopener\">Melvin Conway</a> es un científico de la computación estadounidense. En su artículo de 1968 How Do Committees Invent? observó que las organizaciones producen diseños que copian sus propias estructuras de comunicación. <a href=\"https://en.wikipedia.org/wiki/Fred_Brooks\" target=\"_blank\" rel=\"noopener\">Fred Brooks</a> llamó después a esta observación la ley de Conway.",
+  "Conway se tituló en física y matemáticas antes de construir compiladores y sistemas operativos en los años 60. Harvard Business Review rechazó el artículo por falta de evidencia. Décadas de investigación posterior en software, incluidos estudios en Microsoft y el Harvard Business School, han hallado evidencia del efecto espejo."
  ],
  ".law-content .law-desc": [
-  "La forma de un producto sigue la forma del equipo que lo construyó. Las divisiones del equipo se convierten en divisiones de la arquitectura. La coordinación fluida en la organización se convierte en transiciones limpias en la UX. El organigrama es una especificación más larga y silenciosa que cualquier cosa en el PRD."
+  "La forma de un producto sigue la forma del equipo que lo construyó. Las divisiones del equipo se convierten en divisiones de la arquitectura. La coordinación fluida en la organización se convierte en transiciones limpias en la UX. El organigrama funciona como una especificación silenciosa, más larga que cualquier documento de requisitos del producto."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -50,16 +50,16 @@
   "El asistente se vuelve miembro del equipo"
  ],
  ".card .desc": [
-  "Las costuras de tu producto son las costuras de tu equipo. Los traspasos de tu equipo son los traspasos de tu código. El modelo sigue vigente medio siglo después de que Conway lo escribiera porque el mecanismo de fondo — los humanos se coordinan por los canales que su organización les da — no ha cambiado.",
-  "¿Por qué es difícil partir tu monolito? Porque el equipo es un solo equipo. ¿Por qué es difícil fusionar los microservicios? Porque los equipos son cuatro equipos. La ley de Conway se ve con máxima claridad en la arquitectura de servicios: los límites que tallaste en el código reflejan los que el organigrama dibujó años atrás.",
-  "¿Quieres una arquitectura concreta? Construye la organización que la produciría. ¿Quieres un monolito limpio con un modelo de dominio compartido fuerte? Un equipo. ¿Quieres servicios de plataforma independientes? Equipos independientes con guardias independientes. Diseñar primero el equipo es más barato que pelear con Conway después.",
-  "El libro de Skelton y Pais de 2019 vuelve operativa la regla. Cuatro tipos de equipo — alineado al flujo, habilitador, de subsistema complicado, de plataforma — y tres modos de interacción. Es Conway convertido en un manual que de verdad puedes ejecutar.",
-  "También aparece en el diseño. Una página de ajustes propiedad de cuatro equipos se lee como cuatro páginas. Un checkout copropiedad de móvil y web tiene derivas sutiles de comportamiento que ninguna especificación arreglará. Cuando una revisión saca a la luz esas costuras, pregunta quién es dueño de la costura. Si nadie lo es, ese es el bug.",
-  "La ley de Brooks se deriva de Conway: añadir gente a un proyecto retrasado lo retrasa más, porque las nuevas aristas del grafo de comunicación cuestan más que el nuevo rendimiento. Conway te dice la forma de organización que entrega; Brooks te dice el coste de cambiarla a mitad de camino.",
-  "La regla de los equipos de dos pizzas de Amazon es Conway convertido en métrica: si un equipo no se alimenta con dos pizzas, es demasiado grande para entregar con limpieza. Los equipos pequeños poseen servicios acotados, se comunican rápido por dentro y despacio hacia fuera — y el producto adquiere exactamente ese grano.",
-  "Conway corre en ambas direcciones. Si reorganizas la empresa, espera que el producto derive hacia la nueva forma — despacio, a veces en silencio, pero de forma fiable. Una reorganización es una decisión de diseño disfrazada. El organigrama es la especificación más larga de la empresa.",
-  "Los modelos pueden cargar con contexto entre equipos que los humanos no podían. La revisión de código entre servicios, la revisión de diseño entre superficies, el soporte entre equipos — todo se vuelve viable para organizaciones más pequeñas. La ley de Conway no queda derogada, pero el coste de un grafo de equipo más ancho baja, y formas de producto que antes exigían muchos equipos quedan al alcance de menos.",
-  "La ley de Conway asume que los nodos son humanos. Los modelos ahora también son nodos — generan código, escriben especificaciones, ejecutan pruebas. Cualquier ruta de comunicación donde se sitúe el asistente pasa a formar parte del grafo de la organización, y las costuras del producto se forman a su alrededor. Un equipo de tres más un modelo no es el mismo equipo que un equipo de tres."
+  "Las costuras de tu producto son las costuras de tu equipo. Los traspasos de tu equipo son los traspasos de tu código. El modelo sigue vigente medio siglo después de que Conway lo escribiera, porque el mecanismo de fondo no ha cambiado. Los humanos se coordinan por los canales que su organización les da.",
+  "¿Por qué es difícil partir tu monolito? Porque el equipo es un solo equipo. ¿Por qué es difícil fusionar los microservicios? Porque los equipos son cuatro equipos. La ley de Conway se ve con máxima claridad en la arquitectura de servicios: los límites del código reflejan los que el organigrama dibujó años atrás.",
+  "¿Quieres una arquitectura concreta? Construye la organización que la produciría. ¿Quieres un monolito limpio con un modelo de dominio compartido fuerte? Usa un solo equipo. ¿Quieres servicios de plataforma independientes? Usa equipos independientes con guardias independientes. Diseñar primero el equipo es más barato que luchar después contra la ley de Conway.",
+  "El libro de Skelton y Pais de 2019 vuelve operativa la regla. Define cuatro tipos de equipo (alineado al flujo, habilitador, de subsistema complicado y de plataforma) y tres modos de interacción. El libro convierte la ley de Conway en una guía práctica que puedes seguir.",
+  "La ley de Conway también aparece en el diseño. Una página de ajustes propiedad de cuatro equipos se lee como cuatro páginas. Un checkout copropiedad de móvil y web acumula pequeñas diferencias de comportamiento que ninguna especificación arreglará. Cuando una revisión muestre esas costuras, pregunta quién es responsable de cada una. Si nadie lo es, ese hueco es el bug.",
+  "La ley de Brooks se deriva de la ley de Conway: añadir gente a un proyecto retrasado lo retrasa más. Los nuevos enlaces del grafo de comunicación cuestan más que el nuevo rendimiento. Conway te dice qué forma de organización entrega; Brooks te dice el coste de cambiarla a mitad de camino.",
+  "La regla de las dos pizzas de Amazon convierte la ley de Conway en una métrica: si dos pizzas no alcanzan para un equipo, es demasiado grande para entregar bien. Los equipos pequeños poseen servicios acotados. Se comunican rápido dentro del equipo y despacio entre equipos, y el producto adquiere exactamente ese patrón.",
+  "La ley de Conway funciona en ambas direcciones. Si reorganizas la empresa, espera que el producto derive hacia la nueva forma: despacio, a veces en silencio, pero de forma fiable. Una reorganización es una decisión de diseño disfrazada. El organigrama es la especificación más larga de la empresa.",
+  "Los modelos pueden llevar entre equipos un contexto que los humanos no podían. La revisión de código entre servicios, la revisión de diseño entre superficies y el soporte entre equipos se vuelven viables para organizaciones más pequeñas. La ley de Conway no queda derogada, pero un grafo de equipo más ancho cuesta menos. Menos equipos pueden construir ahora formas de producto que antes exigían muchos.",
+  "La ley de Conway asume que los nodos son humanos. Los modelos ahora también son nodos: generan código, escriben especificaciones y ejecutan pruebas. Cualquier ruta de comunicación donde se sitúe el asistente pasa a formar parte del grafo de la organización, y las costuras del producto se forman a su alrededor. Un equipo de tres más un modelo no es lo mismo que un equipo de tres."
  ],
  ".meta .label": [
   "Acuñado por",
@@ -109,13 +109,13 @@
   "La ley de Conway en la era de la IA"
  ],
  ".ai-divider p": [
-  "La IA desplaza dónde ocurre la comunicación — y eso desplaza en silencio el organigrama, y después el producto."
+  "La IA desplaza dónde ocurre la comunicación, y ese desplazamiento cambia en silencio el organigrama, y después el producto."
  ],
  ".apply-list li": [
   "Una página de ajustes que pertenece a cuatro equipos se lee como cuatro páginas distintas, cada una con sus patrones y su tono.",
   "Una reorganización parte un equipo en móvil y web, y el comportamiento del pago empieza a divergir en dos lanzamientos.",
   "Planeas dividir un monolito en servicios y las fronteras propuestas siguen las líneas de reporte del año pasado.",
-  "Asigna responsable a cada costura que aparezca en la revisión de diseño; si nadie posee el traspaso, ese es el bug.",
+  "Asigna un responsable a cada costura que aparezca en la revisión de diseño y, cuando nadie sea dueño del traspaso, registra ese hueco como el bug.",
   "Diseña el equipo antes que la arquitectura, aplicando la maniobra inversa de Conway y los cuatro tipos de equipo de Team Topologies.",
   "Trata cada reorganización como una decisión de diseño: anota qué fronteras de producto se moverán y revisa esa predicción un trimestre después."
  ]

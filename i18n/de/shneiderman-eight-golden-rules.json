@@ -6,14 +6,14 @@
   "Acht Regeln, die das Interface-Design seit 1987 bestimmen."
  ],
  "header .subtitle": [
-  "Ben Shneidermans acht goldene Regeln des Interface-Designs aus Designing the User Interface verdichten Jahrzehnte der HCI-Forschung zu Regeln, die noch immer jeden Bildschirm bestimmen: Konsistenz, Shortcuts, Feedback, Abschluss, Fehlerbehandlung, Umkehrbarkeit, Kontrolle und Gedächtnislast."
+  "Ben Shneidermans acht goldene Regeln des Interface-Designs stammen aus Designing the User Interface. Sie verdichten Jahrzehnte der HCI-Forschung zu Regeln, die noch immer jeden Bildschirm bestimmen. Es geht um Konsistenz, Shortcuts, Feedback, Abschluss, Fehlerbehandlung, Umkehrbarkeit, Kontrolle und Gedächtnislast."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Ben_Shneiderman\" target=\"_blank\" rel=\"noopener\">Ben Shneiderman</a> ist Informatiker an der University of Maryland und eine Gründerfigur der Mensch-Computer-Interaktion — er gründete 1983 deren HCI-Labor, und seine Studierenden und Mitarbeiter prägten die Methoden des Fachs.",
+  "<a href=\"https://en.wikipedia.org/wiki/Ben_Shneiderman\" target=\"_blank\" rel=\"noopener\">Ben Shneiderman</a> ist Informatiker an der University of Maryland und eine Gründerfigur der Mensch-Computer-Interaktion (HCI). Er gründete 1983 das HCI-Labor der Universität, und seine Studierenden und Mitarbeiter prägten die Methoden des Fachs.",
   "Die acht goldenen Regeln erschienen in Designing the User Interface (1987), inzwischen in der sechsten Auflage. Daneben durchziehen Shneidermans Konzept der direkten Manipulation und seine Arbeit zur Informationsvisualisierung („overview first, zoom and filter, details on demand“) moderne Interfaces."
  ],
  ".law-content .law-desc": [
-  "Acht Arbeitsregeln für interaktive Systeme: nach Konsistenz streben, universelle Nutzbarkeit anstreben, informatives Feedback bieten, Dialoge mit Abschluss gestalten, Fehler verhindern, einfaches Rückgängigmachen erlauben, Nutzer in Kontrolle halten und die Kurzzeitgedächtnislast senken."
+  "Das sind acht Arbeitsregeln für interaktive Systeme. Die ersten vier lauten: nach Konsistenz streben, universelle Nutzbarkeit anstreben, informatives Feedback bieten und Dialoge mit Abschluss gestalten. Die letzten vier lauten: Fehler verhindern, einfaches Rückgängigmachen erlauben, Nutzer in Kontrolle halten und die Kurzzeitgedächtnislast senken."
  ],
  ".law-meta .label": [
   "Geprägt von",
@@ -50,16 +50,16 @@
   "Rückgängigmachen für generierte Arbeit"
  ],
  ".card .desc": [
-  "Ähnliche Situationen sollten ähnliche Aktionen erfordern: identische Terminologie, Layouts und Befehlsfolgen im ganzen Produkt. Jede Inkonsistenz ist eine kleine Steuer, die der Nutzer bei jedem Besuch zahlt.",
-  "Gestalten Sie für die ganze Bandbreite der Nutzer: Neulinge brauchen Anleitung und Erklärungen, Experten brauchen Shortcuts und Beschleuniger, und alle brauchen ein Interface, das Unterschiede in Fähigkeiten, Alter, Sprache und Technik respektiert.",
+  "Ähnliche Situationen sollten ähnliche Aktionen erfordern: identische Terminologie, Layouts und Befehlsfolgen im ganzen Produkt. Jede Inkonsistenz verursacht kleine Kosten, die der Nutzer bei jedem Besuch zahlt.",
+  "Gestalten Sie für die ganze Bandbreite der Nutzer. Neulinge brauchen Anleitung und Erklärungen, Experten brauchen Shortcuts und Beschleuniger. Alle brauchen ein Interface, das Unterschiede in Fähigkeiten, Alter, Sprache und Technik respektiert.",
   "Jede Aktion bekommt eine Antwort, die ihrer Bedeutung entspricht: eine dezente Zustandsänderung für einen Klick, eine klare Bestätigung für einen Kauf. Stille nach einer Aktion ist das Interface-Äquivalent des Ignoriertwerdens.",
-  "Aktionsfolgen brauchen Anfang, Mitte und Ende. Die Bestätigungsseite, der „Gesendet“-Zustand, die abgehakte Checkliste — der Abschluss sagt Nutzern, dass sie loslassen und weitergehen können.",
-  "Die beste Fehlermeldung ist die, die nie erscheint: ungültige Optionen deaktivieren, Formate direkt bei der Eingabe begrenzen, Destruktives bestätigen lassen. Passieren Fehler dennoch, bieten Sie eine einfache, konstruktive Rettung.",
-  "Rückgängig ist die Lizenz zum Ausprobieren. Wenn Aktionen umkehrbar sind, sinkt die Angst und Nutzer probieren Dinge aus — das Produkt wird entdeckt statt studiert. Das Rückgängigmachen sollte Gruppen von Aktionen umfassen, nicht nur die letzte.",
-  "Erfahrene Nutzer wollen spüren, dass das Interface auf ihre Initiative reagiert — nicht, dass sie auf seine reagieren. Überraschungen, Unterbrechungen, erzwungene Touren und unerbetene Änderungen untergraben allesamt das Gefühl von Eigenverantwortung.",
-  "Menschen halten nur eine Handvoll Einheiten gleichzeitig. Halten Sie Informationen über Schritte hinweg sichtbar, bevorzugen Sie Wiedererkennen vor Erinnern, und verlangen Sie nie, dass Nutzer sich merken, was das Interface ihnen gerade gesagt hat.",
-  "Ein Modell kann dieselbe Antwort auf zehn Arten formulieren — charmant im Chat, zersetzend in einem Interface. Beschränken Sie generierte Oberflächen und Texte auf Ihre Muster und Ihr Vokabular: Das Modell improvisiert, das Designsystem hält die Linie.",
-  "Wenn KI Ihr Dokument oder Ihren Code bearbeitet, wird Regel sechs existenziell: Jede generierte Änderung braucht einen prüfbaren Diff und ein einstufiges Rückgängig. Kontrolle und Umkehrbarkeit machen das Delegieren sicher."
+  "Aktionsfolgen brauchen Anfang, Mitte und Ende. Die Bestätigungsseite, der „Gesendet“-Zustand und die abgehakte Checkliste schaffen alle einen Abschluss. Der Abschluss sagt Nutzern, dass sie nicht mehr daran denken müssen und weitergehen können.",
+  "Die beste Fehlermeldung ist die, die nie erscheint: Deaktivieren Sie ungültige Optionen, begrenzen Sie Formate direkt bei der Eingabe und lassen Sie destruktive Aktionen bestätigen. Passieren Fehler dennoch, bieten Sie eine einfache, konstruktive Lösung.",
+  "Rückgängig ist die Lizenz zum Ausprobieren. Wenn Aktionen umkehrbar sind, sinkt die Angst, und Nutzer probieren Dinge aus. Sie entdecken das Produkt, statt es zu studieren. Das Rückgängigmachen sollte Gruppen von Aktionen umfassen, nicht nur die letzte.",
+  "Erfahrene Nutzer wollen spüren, dass das Interface auf ihre Initiative reagiert, nicht, dass sie auf seine reagieren. Überraschungen, Unterbrechungen, erzwungene Touren und unerbetene Änderungen untergraben allesamt das Gefühl, selbst zu bestimmen.",
+  "Menschen behalten nur wenige Informationseinheiten gleichzeitig im Gedächtnis. Halten Sie Informationen über Schritte hinweg sichtbar, bevorzugen Sie Wiedererkennen vor Erinnern und verlangen Sie nie, dass Nutzer sich merken, was das Interface ihnen gerade gesagt hat.",
+  "Ein Modell kann dieselbe Antwort auf zehn Arten formulieren. Diese Vielfalt ist im Chat charmant, in einem Interface aber schädlich. Beschränken Sie generierte Oberflächen und Texte auf Ihre Muster und Ihr Vokabular. Das Modell improvisiert, aber das Designsystem bleibt konsistent.",
+  "Wenn KI Ihr Dokument oder Ihren Code bearbeitet, wird Regel sechs unverzichtbar: Jede generierte Änderung braucht einen prüfbaren Diff und ein einstufiges Rückgängig. Kontrolle und Umkehrbarkeit machen das Delegieren sicher."
  ],
  ".meta .label": [
   "Gleiche Aktion",
@@ -94,7 +94,7 @@
  ".meta .value": [
   "Gleiches Aussehen, gleicher Ort",
   "Wörter · Layout · Reihenfolge",
-  "Eine wiederkehrende Steuer",
+  "Wiederkehrende Kosten",
   "Anleitung",
   "Beschleuniger",
   "Zugang",
@@ -117,7 +117,7 @@
   "Wiedererkennen vor Erinnern",
   "Nutzer erneut erinnern lassen",
   "Improvisiert",
-  "Hält die Linie",
+  "Bleibt konsistent",
   "Diff und Rückgängig",
   "Delegieren sicher"
  ],
@@ -125,14 +125,14 @@
   "Die goldenen Regeln im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Probabilistische Interfaces biegen jede Regel — Konsistenz, Umkehrbarkeit und Kontrolle bedeuten etwas Neues, wenn das System improvisiert."
+  "Probabilistische Interfaces verändern jede Regel. Konsistenz, Umkehrbarkeit und Kontrolle bedeuten etwas Neues, wenn das System improvisiert."
  ],
  ".apply-list li": [
   "Ein Release steht an und niemand hat die neuen Screens gegen einen gemeinsamen Interface-Standard geprüft.",
-  "Support-Tickets häufen sich um eine destruktive Aktion, die sich nach der Bestätigung nicht rückgängig machen lässt.",
+  "Support-Tickets häufen sich um eine destruktive Aktion, die Nutzer nach der Bestätigung nicht rückgängig machen können.",
   "Zwei Teams haben dieselbe Aktion mit unterschiedlichen Labels, Platzierungen und Bestätigungen in einem Produkt ausgeliefert.",
-  "Gehen Sie die acht Regeln im Design-Review als Pre-Flight-Checkliste durch und bewerten Sie jeden Screen.",
-  "Verbinden Sie jede destruktive Aktion zuerst mit Fehlervermeidung, etwa deaktivierten Optionen, danach mit einem sofortigen Undo.",
-  "Halten Sie im Spec die Rückmeldung je Aktion fest: dezenter Zustandswechsel beim Klick, klare Bestätigung beim Kauf."
+  "Gehen Sie die acht Regeln im Design-Review als Checkliste vor dem Start durch und bewerten Sie jeden Screen mit bestanden oder nicht bestanden.",
+  "Beginnen Sie bei jeder destruktiven Aktion mit der Vermeidung, indem Sie ungültige Optionen deaktivieren. Bieten Sie für den Rest ein einstufiges Rückgängig.",
+  "Halten Sie im Spec die Rückmeldung für jede Aktion fest: ein dezenter Zustandswechsel beim Klick, eine klare Bestätigung beim Kauf."
  ]
 }

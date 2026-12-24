@@ -6,14 +6,14 @@
   "Unter 400 Millisekunden wird Arbeit zum Gespräch."
  ],
  "header .subtitle": [
-  "Walter Doherty und A. J. Thadanis IBM-Forschung von 1982: Antwortet ein System in unter 400 Millisekunden, schnellt die Produktivität in die Höhe — Nutzer und Computer bleiben im selben Gedankengang. Hier gepaart mit den klassischen Antwortzeit-Grenzen, nach denen jedes Interface noch immer lebt."
+  "Walter Doherty und A. J. Thadanis IBM-Forschung von 1982 fand, dass die Produktivität stark steigt, wenn ein System in unter 400 Millisekunden antwortet. Der Computer hält mit dem Gedankengang des Nutzers Schritt. Diese Seite verbindet den Befund mit den klassischen Antwortzeit-Grenzen, die weiterhin für jedes Interface gelten."
  ],
  ".law-origin .body-text": [
-  "Walter J. Doherty und A. J. Thadani waren IBM-Forscher, die die Ökonomie des interaktiven Rechnens untersuchten. Ihr Paper The Economic Value of Rapid Response Time von 1982 kippte die damalige Annahme, zwei Sekunden Antwortzeit seien gut genug — die Produktivität stieg steil, sobald Antworten unter 400 Millisekunden fielen.",
+  "Walter J. Doherty und A. J. Thadani waren IBM-Forscher, die die Ökonomie des interaktiven Rechnens untersuchten. Ihr Paper The Economic Value of Rapid Response Time von 1982 widerlegte die damalige Annahme, zwei Sekunden Antwortzeit seien gut genug. Die Produktivität stieg stark, sobald Antworten unter 400 Millisekunden fielen.",
   "Der Befund machte Systemgeschwindigkeit zum ökonomischen Argument: Schnellere Maschinen bezahlten sich selbst durch zurückgewonnene menschliche Aufmerksamkeit. Jahrzehnte später taucht dieselbe Schwelle in Web-Performance-Budgets auf, und die Antwortzeit-Grenzen von <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> führen das Framework fort."
  ],
  ".law-content .law-desc": [
-  "Die Produktivität schnellt in die Höhe, wenn Computer und Nutzer in einem Tempo interagieren — unter 400 Millisekunden —, bei dem keiner auf den anderen warten muss. Unter der Schwelle fühlt sich Arbeit wie ein Gespräch an; darüber bricht jede Pause den Gedankengang des Nutzers, und die Fehler steigen."
+  "Die Produktivität steigt stark, wenn Computer und Nutzer in einem Tempo von unter 400 Millisekunden interagieren, sodass keiner auf den anderen wartet. Unter der Schwelle fühlt sich Arbeit wie ein Gespräch an. Darüber unterbricht jede Pause den Gedankengang des Nutzers, und die Fehler nehmen zu."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -46,14 +46,14 @@
   "Bestätigen, dann denken"
  ],
  ".card .desc": [
-  "Doherty und Thadani maßen Transaktionen pro Stunde bei sinkender Antwortzeit. Die Kurve ist nicht linear — unter 400 ms hören Nutzer auf, ihr Denken um die Pausen der Maschine herum zu bündeln, und die Produktivität springt.",
-  "Jakob Nielsens drei Grenzen stehen neben Dohertys Schwelle: 0,1 Sekunden fühlen sich sofort an, 1 Sekunde hält den Gedankenfluss, und 10 Sekunden sind der äußerste Rand der Aufmerksamkeit — danach wechseln Nutzer die Aufgabe.",
-  "Wenn das System nicht in 400 ms antworten kann, kann es trotzdem in 400 ms bestätigen. Skeleton Screens, Pressed States und sofortiges lokales Echo lassen eine langsame Operation reaktionsschnell wirken — gefühlte Geschwindigkeit ist ein Gestaltungsmaterial.",
-  "Die Änderung auf dem Bildschirm festschreiben, bevor das Netzwerk sie bestätigt. Die Nachricht erscheint im Thread, der Schalter kippt, der Eintrag sortiert sich ein — und das System gleicht im Hintergrund ab. Der Nutzer wartet nie auf einen Roundtrip.",
-  "Keine einzelne Verzögerung tötet einen Workflow — die Anhäufung tut es. Eine Suche mit 700 ms, ein Filter mit 900 ms, ein Speichern mit 1,2 s: Über einen Arbeitstag summieren sich die Pausen zu gebrochener Konzentration und gebündelter, fehleranfälliger Arbeit.",
-  "400 ms so behandeln wie eine visuelle Spezifikation. Jeder Interaktion ein Budget geben, den langsamsten realen Pfad messen — nicht die Demo-Maschine — und Engineering-Zeit dort investieren, wo Nutzer wirklich warten.",
-  "Ein Modell, das acht Sekunden braucht, verletzt jede Grenze auf dieser Seite — außer es streamt. Tokens, die in Lesegeschwindigkeit erscheinen, halten den Nutzer im 400-ms-Gespräch, selbst wenn die vollständige Antwort noch Sekunden entfernt ist.",
-  "Der Prompt sollte sofort landen — innerhalb von 100 ms im Thread geechot —, während das Modell arbeitet. Die Schwelle regiert die Bestätigung, nicht die Antwort. Funkstille nach dem Absenden ist die eine unverzeihliche KI-Latenz."
+  "Doherty und Thadani maßen Transaktionen pro Stunde bei sinkender Antwortzeit. Die Kurve ist nicht linear. Unter 400 Millisekunden hören Nutzer auf, ihr Denken um die Pausen der Maschine herum zu bündeln, und die Produktivität springt.",
+  "Jakob Nielsens drei Grenzen stehen neben Dohertys Schwelle. Eine Antwort in 0,1 Sekunden fühlt sich sofort an, und eine Antwort in einer Sekunde hält den Gedankenfluss. Die äußerste Grenze der Aufmerksamkeit liegt bei 10 Sekunden. Danach wechseln Nutzer die Aufgabe.",
+  "Wenn das System nicht in 400 Millisekunden antworten kann, kann es die Aktion trotzdem in 400 Millisekunden bestätigen. Skeleton Screens, Pressed States und sofortiges lokales Echo lassen eine langsame Operation reaktionsschnell wirken. Gefühlte Geschwindigkeit lässt sich gestalten.",
+  "Schreiben Sie die Änderung auf dem Bildschirm fest, bevor das Netzwerk sie bestätigt. Die Nachricht erscheint im Thread, der Schalter kippt, und der Eintrag sortiert sich ein. Das System gleicht die Änderung im Hintergrund ab. Der Nutzer wartet nie auf das Netzwerk.",
+  "Keine einzelne Verzögerung ruiniert einen Workflow, aber viele zusammen tun es. Denken Sie an eine Suche mit 700 Millisekunden, einen Filter mit 900 Millisekunden und ein Speichern mit 1,2 Sekunden. Über einen Arbeitstag summieren sich die Pausen zu gebrochener Konzentration und gebündelter, fehleranfälliger Arbeit.",
+  "Behandeln Sie 400 Millisekunden wie eine visuelle Spezifikation. Geben Sie jeder Interaktion ein Budget, und messen Sie den langsamsten realen Pfad, nicht die Demo-Maschine. Investieren Sie Entwicklungszeit dort, wo Nutzer wirklich warten.",
+  "Ein Modell, das acht Sekunden braucht, verletzt jede Grenze auf dieser Seite, außer es streamt. Tokens, die in Lesegeschwindigkeit erscheinen, halten den Nutzer im 400-Millisekunden-Gespräch, selbst wenn die vollständige Antwort noch Sekunden entfernt ist.",
+  "Der Prompt sollte sofort im Thread erscheinen, innerhalb von 100 Millisekunden, während das Modell arbeitet. Die Schwelle gilt für die Bestätigung, nicht für die Antwort. Stille nach dem Absenden ist die eine KI-Verzögerung, die Nutzer nicht verzeihen."
  ],
  ".meta .label": [
   "Schwelle",
@@ -107,17 +107,20 @@
   "Die Doherty-Schwelle im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Modelle brauchen Sekunden, nicht Millisekunden. Die Schwelle gibt nicht nach — also muss das Interface die Wartezeit ehrlich verbringen."
+  "Modelle brauchen Sekunden, nicht Millisekunden. Die Schwelle ändert sich nicht, also muss das Interface die Wartezeit ehrlich nutzen."
  ],
  ".law-formula-note": [
   "die Antwortzeit, unter der Aufmerksamkeit, Flow und Produktivität erhalten bleiben."
  ],
  ".apply-list li": [
   "Die Entwicklung fragt, ob ein Filter mit 900 Millisekunden gut genug zum Ausliefern ist, und niemand hat eine Zahl parat.",
-  "Sie prüfen einen Speichern-Flow, in dem der Button eine Sekunde lang tot wirkt, bevor sichtbar etwas passiert.",
+  "Sie prüfen einen Speichern-Flow, in dem der Button eine Sekunde lang keine Reaktion zeigt, bevor sichtbar etwas passiert.",
   "Der Support meldet, dass Nutzer ihre Änderungen in einer großen Sitzung bündeln, statt über den Tag verteilt zu arbeiten.",
   "Geben Sie jeder Interaktion ein Budget von unter 400 ms und halten Sie diesen Zielwert im Spec neben den visuellen Anforderungen fest.",
   "Messen Sie den langsamsten realen Pfad auf echten Geräten und Netzen, nicht auf dem Demo-Laptop im Büro-WLAN.",
-  "Quittieren Sie innerhalb von 100 ms mit Skeleton, Pressed-State oder optimistischem Update, wenn die echte Antwort länger braucht."
+  "Bestätigen Sie innerhalb von 100 ms mit Skeleton, Pressed-State oder optimistischem Update, wenn die echte Antwort länger braucht."
+ ],
+ ".law-formula-eq": [
+  "Schwelle ≈ 400 ms"
  ]
 }

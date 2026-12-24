@@ -6,14 +6,14 @@
   "First and last stick. The middle fades."
  ],
  "header .subtitle": [
-  "Hermann Ebbinghaus found that people best recall the first and last items in a series — primacy and recency — while the middle blurs. The effect decides what goes at the ends of your menus, lists, and flows."
+  "Hermann Ebbinghaus found that people best recall the first and last items in a series, and the middle blurs. These effects are called primacy and recency. They decide what goes at the ends of your menus, lists, and flows."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Hermann_Ebbinghaus\" target=\"_blank\" rel=\"noopener\">Hermann Ebbinghaus</a>, the German psychologist who founded the experimental study of memory, documented the serial position effect in the 1880s — memorizing thousands of nonsense syllables on himself and plotting where recall failed.",
-  "His curves showed recall highest at the start of a list (primacy) and at the end (recency), with a sag in the middle; the explanations — early items rehearsed into long-term memory, late items still in working memory — came from 1960s research. The same experiments produced the forgetting curve and the spacing effect."
+  "<a href=\"https://en.wikipedia.org/wiki/Hermann_Ebbinghaus\" target=\"_blank\" rel=\"noopener\">Hermann Ebbinghaus</a>, the German psychologist who founded the experimental study of memory, documented the serial position effect in the 1880s. He was his own subject: he memorized thousands of nonsense syllables and plotted where recall failed.",
+  "His curves showed that recall was highest at the start of a list (primacy) and at the end (recency), with a dip in the middle. The explanations came from 1960s research: people rehearse early items into long-term memory, and late items are still in working memory. The same experiments produced the forgetting curve and the spacing effect."
  ],
  ".law-content .law-desc": [
-  "When people recall a series, performance forms a U: the first items benefit from rehearsal into long-term memory, the last from still being in working memory, and the middle items lose both advantages. In interfaces, position is a memory decision."
+  "When people recall a series, performance forms a U. The first items benefit from rehearsal into long-term memory. The last items benefit because they are still in working memory. The middle items lose both advantages. In interfaces, position is a memory decision."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -46,14 +46,14 @@
   "Lost in the Middle"
  ],
  ".card .desc": [
-  "The first items in any sequence get the most attention and the most rehearsal — users return to them mentally while processing the rest. The first menu item, first onboarding screen, and first bullet do disproportionate work.",
-  "The final items sit fresh in working memory when the sequence ends. The last screen of a flow, the closing line of a dialog, and the bottom action in a sheet are recalled almost as well as the first.",
-  "Plot recall against position and the shape is a U — high at both ends, sagging in the middle. Anything that must be remembered from the middle of a sequence needs extra help: emphasis, repetition, or relocation.",
-  "Put the most important destinations first and last in menus and tab bars — Home at one end, the profile or cart at the other. The middle is where secondary destinations live comfortably.",
-  "The sag isn’t wasted space — it’s where low-stakes items belong. Settings sub-pages, edge-case options, and legal links can live mid-list without cost, freeing the ends for what must be found and remembered.",
-  "In onboarding and checkout, users remember how it started and how it ended. Lead with the value, end with the win — and keep the tedious parts (forms, permissions) in the middle where they blur.",
-  "Instructions at the start and end of a long prompt are followed more reliably than ones buried in the middle. The same primacy-recency shape that governs human lists governs what a model attends to.",
-  "Long-context models recall the start and end of their context best — retrieval quality sags for material in between. Feed a model a hundred documents and the middle ones need the most deliberate surfacing."
+  "The first items in any sequence get the most attention and the most rehearsal, because users return to them mentally while they process the rest. The first menu item, first onboarding screen, and first bullet do more than their share of the work.",
+  "The final items are still fresh in working memory when the sequence ends. The last screen of a flow, the closing line of a dialog, and the bottom action in a sheet benefit. People recall them almost as well as the first items.",
+  "Plot recall against position and the shape is a U, high at both ends and low in the middle. Anything that people must remember from the middle of a sequence needs extra help: emphasis, repetition, or relocation.",
+  "Put the most important destinations first and last in menus and tab bars. For example, put Home at one end and the profile or cart at the other. The middle is a good place for secondary destinations.",
+  "The dip isn’t wasted space. It’s where low-stakes items belong. Settings subpages, edge-case options, and legal links can sit mid-list without cost. That leaves the ends free for what people must find and remember.",
+  "In onboarding and checkout, users remember how the flow started and how it ended. Start with the value and end with the win. Keep the tedious parts (forms, permissions) in the middle, where they blur.",
+  "Models follow instructions at the start and end of a long prompt more reliably than ones buried in the middle. The same primacy-recency shape that governs human lists governs what a model attends to.",
+  "Long-context models recall the start and end of their context best, and retrieval quality drops for material in between. If you give a model 100 documents, the middle ones need the most deliberate surfacing."
  ],
  ".meta .label": [
   "Position",
@@ -107,14 +107,14 @@
   "Serial Position in the Age of AI"
  ],
  ".ai-divider p": [
-  "Models have their own middle problem — long contexts recall their start and end best. The old memory curve found a new machine."
+  "Models have their own middle problem: long contexts recall their start and end best. The old memory curve now appears in machines."
  ],
  ".apply-list li": [
-  "A tab bar is being reordered and the team must decide which destination earns the first slot.",
+  "A tab bar is being reordered, and the team must decide which destination earns the first slot.",
   "You are sequencing an onboarding flow that mixes a value story with permission prompts and account forms.",
-  "A long system prompt keeps having its middle instructions ignored during evaluation runs of an AI feature.",
+  "An AI feature keeps ignoring the middle instructions of a long system prompt during evaluation runs.",
   "Rank menu items by importance, then anchor the top two at the first and last positions of the list.",
-  "Park low-stakes content such as settings sub-pages, legal links, and edge cases in the middle of a list.",
-  "Open a flow with the value and close it with the win, keeping forms and permissions between them."
+  "Put low-stakes content such as settings subpages, legal links, and edge cases in the middle of a list.",
+  "Open a flow with the value and close it with the win. Keep forms and permissions between them."
  ]
 }

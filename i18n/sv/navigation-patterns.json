@@ -6,7 +6,7 @@
   "Hjälp människor att veta <em>var de är</em>, vart de kan gå och hur de kommer tillbaka."
  ],
  "header .subtitle": [
-  "Navigeringen är produktens bindväv. Varje lager gör ett eget jobb – ge dem rätt tyngd så blir strukturen osynlig."
+  "Navigeringen binder ihop produktens delar. Varje lager gör ett eget jobb. Ge varje lager rätt tyngd så blir strukturen osynlig."
  ],
  ".card .tag": [
   "Primär",
@@ -27,13 +27,13 @@
   "Anpassade och framlyfta destinationer"
  ],
  ".card .desc": [
-  "Den beständiga navigeringen på toppnivå som finns i hela produkten. Den visar webbplatsens eller appens huvudavsnitt och ligger kvar när användarna rör sig runt – den stabila kartan som allt annat hänger på.",
-  "Kontextuell navigering inom ett avsnitt, som visar syskon och underavdelningar till det aktuella området. Den låter människor bläddra runt där de redan är utan att behöva zooma ut hela vägen till toppnivån.",
-  "Konto, inställningar, sökning, hjälp, varukorg – de stödjande verktygen som står utanför innehållshierarkin, ofta uppe till höger. De finns tillgängliga överallt men är inte en del av den huvudsakliga bläddringsvägen.",
-  "Visa användarens position i hierarkin och erbjud en väg tillbaka uppåt. Bäst för djupa, hierarkiska strukturer där människor behöver förstå hur långt ner de är och kunna gå tillbaka en nivå i taget.",
-  "En samlingsplats för juridiska länkar, sekundära länkar och åtkomst i webbplatskartans stil. Lägre prioritet än den primära navigeringen, men användbar för fullständighetens skull och för SEO – det är där människor letar när huvudnavigeringen inte har det de behöver.",
-  "En promptruta håller på att bli ett parallellt sätt att navigera: i stället för att klicka sig igenom avsnitt beskriver användarna målet och assistenten tar dem dit. Menyerna finns kvar som den synliga kartan över vad som är möjligt – och som skyddsnät när frågan inte räcker.",
-  "AI kan ordna om, lyfta fram eller dölja destinationer utifrån vad en användare troligen behöver härnäst. Kraftfullt för relevansen – men håll den globala ramen stabil, annars urholkar du den förutsägbara kartan som gör navigeringen pålitlig."
+  "Den beständiga navigeringen på toppnivå finns i hela produkten. Den visar webbplatsens eller appens huvudavsnitt och ligger kvar när användarna rör sig runt. Den är den stabila kartan som allt annat beror på.",
+  "Kontextuell navigering inom ett avsnitt visar syskon och underavdelningar till det aktuella området. Människor kan bläddra runt där de redan är utan att behöva gå hela vägen tillbaka till toppnivån.",
+  "Konto, inställningar, sökning, hjälp och varukorg är de stödjande verktygen. De står utanför innehållshierarkin, ofta uppe till höger. De finns tillgängliga överallt men är inte en del av den huvudsakliga bläddringsvägen.",
+  "Visa användarens position i hierarkin och erbjud en väg tillbaka uppåt. Brödsmulor passar bäst för djupa, hierarkiska strukturer. Där behöver människor förstå hur långt ner de är och kunna gå tillbaka en nivå i taget.",
+  "En plats för juridiska länkar, sekundära länkar och åtkomst i webbplatskartans stil. Sidfoten har lägre prioritet än den primära navigeringen, men är användbar för fullständighetens skull och för SEO. Människor letar där när huvudnavigeringen inte har det de behöver.",
+  "En promptruta håller på att bli ett parallellt sätt att navigera. I stället för att klicka sig igenom avsnitt beskriver användarna målet, och assistenten tar dem dit. Menyerna finns kvar som den synliga kartan över vad som är möjligt. De är också reservvägen när frågan inte fungerar.",
+  "AI kan ordna om, lyfta fram eller dölja destinationer utifrån vad en användare troligen behöver härnäst. De ändringarna kan förbättra relevansen. Men håll den globala ramen stabil, annars urholkar du den förutsägbara kartan som gör navigeringen pålitlig."
  ],
  ".meta .label": [
   "Omfattning",
@@ -85,13 +85,13 @@
   "Navigering i AI-eran"
  ],
  ".ai-divider p": [
-  "Att fråga börjar ersätta att bläddra. Navigeringen försvinner inte – den blir en reservväg och en karta över vad assistenten kan göra."
+  "Att fråga börjar ersätta att bläddra. Navigeringen försvinner inte. Den blir en reservväg och en karta över vad assistenten kan göra."
  ],
  ".apply-list li": [
-  "Ett nytt avsnitt ska läggas till och ingen kan säga om det hör hemma i den globala navigeringen, den lokala navigeringen eller sidfoten.",
+  "Teamet lägger till ett nytt avsnitt, och ingen kan säga om det hör hemma i den globala navigeringen, den lokala navigeringen eller sidfoten.",
   "Analysdata visar att användare landar tre nivåer ner från sökningen utan att förstå var de befinner sig i hierarkin.",
-  "En promptruta ska läggas till i produkten och teamet undrar om menyerna fortfarande är värda att underhålla.",
-  "Placera varje destination i ett lager – global, lokal, verktyg eller sidfot – och skriv in regeln i navigeringsspecifikationen.",
+  "Teamet lägger till en promptruta i produkten och undrar om menyerna fortfarande är värda att underhålla.",
+  "Placera varje destination i ett lager (global, lokal, verktyg eller sidfot), och skriv in regeln i navigeringsspecifikationen.",
   "Lägg till brödsmulor med Hem, Avsnitt, Sida överallt där hierarkin är så djup att användarna behöver en väg tillbaka uppåt.",
   "Behandla assistenten som en parallell väg och behåll menyerna som den synliga kartan över vad som är möjligt och som reservväg."
  ]

@@ -6,17 +6,17 @@
   "Balance durch <em>Proportion</em>, nicht nach Augenmaß."
  ],
  "header .subtitle": [
-  "Ein Verhältnis von etwa 1,618, das eine Strecke so teilt, dass sich der kleine Teil zum großen verhält wie der große zum Ganzen. Designer nutzen es für Spalten, Schriftgrößen und Bildausschnitte, die ruhig wirken — solange es ein Werkzeug bleibt und keine Regel."
+  "Ein Verhältnis von etwa 1,618, das eine Strecke in zwei Teile teilt. Der kleine Teil verhält sich zum großen wie der große zum Ganzen. Designer nutzen es für Spalten, Schriftgrößen und Bildausschnitte, die ruhig wirken. Das funktioniert, solange es ein Werkzeug bleibt und keine Regel wird."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Euclid\" target=\"_blank\" rel=\"noopener\">Euklid</a> definierte die „Teilung im äußeren und mittleren Verhältnis“ um 300 v. Chr. in den Elementen. <a href=\"https://en.wikipedia.org/wiki/Luca_Pacioli\" target=\"_blank\" rel=\"noopener\">Luca Paciolis</a> De divina proportione (1509), illustriert von Leonardo da Vinci, verlieh ihr eine Aura des Heiligen, und Martin Ohm nannte sie 1835 den Goldenen Schnitt. Die Verhältnisse aufeinanderfolgender Fibonacci-Zahlen nähern sich demselben Wert, φ ≈ 1,618.",
-  "Behauptungen, der Parthenon, das Nautilusgehäuse und berühmte Logos seien darauf gebaut, sind größtenteils Folklore; George Markowskys Überblick von 1992 vermaß die bekanntesten Beispiele und fand wenige, die standhalten. Was bleibt, ist praktisch: eine Proportion, die den Raum in ungleiche Teile teilt, die dennoch verwandt wirken."
+  "<a href=\"https://en.wikipedia.org/wiki/Euclid\" target=\"_blank\" rel=\"noopener\">Euklid</a> definierte die „Teilung im äußeren und mittleren Verhältnis“ um 300 v. Chr. in den Elementen. <a href=\"https://en.wikipedia.org/wiki/Luca_Pacioli\" target=\"_blank\" rel=\"noopener\">Luca Paciolis</a> De divina proportione (1509), illustriert von Leonardo da Vinci, ließ sie heilig erscheinen. Martin Ohm nannte sie 1835 den Goldenen Schnitt. Die Verhältnisse aufeinanderfolgender Fibonacci-Zahlen nähern sich demselben Wert, φ ≈ 1,618.",
+  "Behauptungen, der Parthenon, das Nautilusgehäuse und berühmte Logos seien darauf gebaut, sind größtenteils Folklore. George Markowskys Überblick von 1992 vermaß die bekanntesten Beispiele und fand, dass nur wenige dem Verhältnis entsprechen. Was bleibt, ist praktisch: eine Proportion, die den Raum in ungleiche Teile teilt, die dennoch verwandt wirken."
  ],
  ".law-content .law-desc": [
-  "Teilen Sie eine Strecke so, dass sich der größere Teil zum kleineren verhält wie das Ganze zum größeren. Das Ergebnis, φ ≈ 1,618, ergibt Teilungen, die bewusst statt willkürlich wirken — 62/38 statt 50/50 oder 70/30."
+  "Teilen Sie eine Strecke so, dass sich der größere Teil zum kleineren verhält wie das Ganze zum größeren. Das Ergebnis, φ ≈ 1,618, ergibt Teilungen, die bewusst statt willkürlich wirken: 62/38 statt 50/50 oder 70/30."
  ],
  ".law-equation": [
-  "a / b = (a + b) / a = φ ≈ 1.618"
+  "a / b = (a + b) / a = φ ≈ 1,618"
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -53,15 +53,15 @@
   "Angepasste Spiralen erkennen"
  ],
  ".card .desc": [
-  "Teilen Sie ein zweispaltiges Layout nach φ statt in der Mitte: Inhalt bei 62 Prozent, Seitenleiste bei 38. Die Asymmetrie zeigt, welche Spalte führt — ohne schwereren Rahmen oder zweite Farbe.",
-  "Multiplizieren Sie eine Grundgröße pro Stufe mit φ — 16, 26, 42, 68 — und jede Überschrift steht im selben Verhältnis zum Fließtext. Viele Teams mildern es für engere Bildschirme auf 1,25 oder 1,333 ab.",
+  "Teilen Sie ein zweispaltiges Layout nach φ statt in der Mitte: Inhalt bei 62 %, Seitenleiste bei 38 %. Die Asymmetrie zeigt ohne schwereren Rahmen oder zweite Farbe, welche Spalte führt.",
+  "Multiplizieren Sie eine Grundgröße pro Stufe mit φ: 16, 26, 42, 68. Jede Überschrift steht dann im selben Verhältnis zum Fließtext. Viele Teams verringern das Verhältnis für engere Bildschirme auf 1,25 oder 1,333.",
   "Ein Rechteck mit Seiten im Verhältnis φ lässt sich in ein Quadrat und ein kleineres goldenes Rechteck zerlegen, immer wieder. Die verschachtelten Quadrate ergeben ein fertiges Raster für Hero-Blöcke und Kartenlayouts.",
-  "Beschneiden Sie Bilder auf ein φ-Rechteck, etwa 8:5, und setzen Sie das Motiv auf die Linie, die den Rahmen nach φ teilt, statt in die Mitte. Das liegt nah an der Drittelregel, etwas näher zur Mitte.",
+  "Beschneiden Sie Bilder auf ein φ-Rechteck, etwa 8:5, und rücken Sie das Motiv aus der Mitte. Setzen Sie es auf die Linie, die den Rahmen nach φ teilt. Diese Linie liegt nah an der Drittelregel, aber etwas näher zur Mitte.",
   "Eine auf φ gebaute Abstandsskala wächst schnell: 8, 13, 21, 34. Fibonacci-Zahlen liefern denselben Rhythmus in ganzen Pixeln. Nutzen Sie sie für Abstände zwischen Abschnitten, nicht für jeden Rand in einer Komponente.",
-  "Parthenon, Nautilus und das Apple-Logo werden routinemäßig mit Spiralen überzeichnet, die nur passen, wenn man die Augen zusammenkneift. Markowsky vermaß die berühmten Beispiele 1992 und fand wenige, die standhalten. Nutzen Sie φ, weil es auf der Seite funktioniert, nicht weil die Natur es verlangt.",
-  "Interfaces sind Systeme aus vielen kleinen Teilen, und φ überlebt selten den Kontakt mit einem 12-Spalten-Raster, einer 8-Punkt-Abstandsskala oder einem festen Viewport. Bricht das erzwungene Verhältnis die Ausrichtung, gewinnt die Ausrichtung.",
-  "Studien seit Fechner 1876 fanden nur eine schwache Vorliebe für goldene Rechtecke, spätere Replikationen noch weniger. Was Menschen verlässlich bevorzugen, ist eine Proportion, die klar ungleich und doch verwandt ist — das liefert φ, und 3:2 oder 5:3 liefern es fast genauso gut.",
-  "Einem Modell, das Layouts komponiert, kann man φ-basierte Teilungen und eine modulare Schriftskala vorgeben, konsistent über Hunderte Screens. Lassen Sie es jede Proportion begründen, und lehnen Sie sie ab, wo das Raster bricht.",
+  "Über den Parthenon, den Nautilus und das Apple-Logo werden oft Spiralen gezeichnet, doch diese Spiralen passen nur ungefähr. Markowsky vermaß die berühmten Beispiele 1992 und fand, dass nur wenige dem Verhältnis entsprechen. Nutzen Sie φ, weil es auf der Seite funktioniert, nicht weil die Natur es verlangt.",
+  "Interfaces sind Systeme aus vielen kleinen Teilen, und φ passt selten zu einem 12-Spalten-Raster, einer 8-Punkt-Abstandsskala oder einem festen Viewport. Wenn das erzwungene Verhältnis die Ausrichtung bricht, entscheiden Sie sich für die Ausrichtung.",
+  "Studien seit Gustav Fechner 1876 fanden nur eine schwache Vorliebe für goldene Rechtecke, spätere Replikationen noch weniger. Was Menschen verlässlich bevorzugen, ist eine Proportion, die klar ungleich und doch verwandt ist. Der Goldene Schnitt liefert das, und 3:2 oder 5:3 liefern es fast genauso gut.",
+  "Einem Modell, das Layouts komponiert, können Sie φ-basierte Teilungen und eine modulare Schriftskala vorgeben. Das Modell kann sie dann konsistent auf Hunderte Screens anwenden. Lassen Sie es jede Proportion begründen, und lehnen Sie die Proportion ab, wo das Raster bricht.",
   "Bildwerkzeuge legen goldene Spiralen über alles, und die Überlagerung passt immer, weil sie passend skaliert wird. Betrachten Sie eine Spirale als Dekoration, nicht als Beweis, und messen Sie stattdessen die zugrunde liegende Proportion."
  ],
  ".meta .label": [
@@ -132,14 +132,14 @@
   "Proportion im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Generierte Layouts können ein Verhältnissystem überall zugleich anwenden; das Risiko ist, es dort anzuwenden, wo Ausrichtung wichtiger ist."
+  "Generierte Layouts können ein Verhältnissystem überall zugleich anwenden. Das Risiko ist, dass sie es dort anwenden, wo Ausrichtung wichtiger ist."
  ],
  ".apply-list li": [
   "Sie legen die Spaltenbreiten einer zweispaltigen Artikelvorlage fest und müssen entscheiden, wie breit die Seitenleiste neben dem Hauptinhalt ausfällt.",
   "Eine Typo-Skala für ein redaktionelles Redesign braucht klar unterscheidbare Stufen, ohne für jede Überschriftenebene eine neue Größe zu erfinden.",
   "Jemand präsentiert eine Logo-Kritik mit einer über das Zeichen gelegten goldenen Spirale als Beweis für stimmige Proportionen.",
   "Teilen Sie das Layout 62/38 statt hälftig, wenn eine Spalte führt, und lassen Sie gleichrangige Spalten gleich breit, statt das Verhältnis zu erzwingen.",
-  "Bauen Sie die Typo-Skala im redaktionellen Kontext auf dem Faktor 1.618 auf und mildern Sie sie bei dichten Oberflächen auf 1.25 oder 1.333 ab.",
+  "Bauen Sie die Typo-Skala im redaktionellen Kontext auf dem Faktor 1,618 auf und mildern Sie sie bei dichten Oberflächen auf 1,25 oder 1,333 ab.",
   "Messen Sie die tatsächliche Proportion unter jeder aufgelegten Spirale nach und verwerfen Sie das Verhältnis überall dort, wo es das 8-Punkt-Raster bricht."
  ]
 }

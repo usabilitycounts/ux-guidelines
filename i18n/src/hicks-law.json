@@ -6,14 +6,14 @@
   "More choices, <em>longer decisions</em>."
  ],
  "header .subtitle": [
-  "The more choices you present, the longer every decision takes. Hick’s Law shapes menus, settings, and onboarding — along with the techniques that work around it."
+  "The more choices you present, the longer every decision takes. Hick’s Law shapes menus, settings, and onboarding, along with the techniques that work around it."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/William_Edmund_Hick\" target=\"_blank\" rel=\"noopener\">William Edmund Hick</a>, a British psychologist, and <a href=\"https://en.wikipedia.org/wiki/Ray_Hyman\" target=\"_blank\" rel=\"noopener\">Ray Hyman</a>, an American psychologist, showed in the early 1950s — Hick in 1952, Hyman extending it in 1953 — that reaction time grows logarithmically with the number of choices — work that became the Hick-Hyman Law.",
-  "Hick conducted his experiments at Cambridge’s Applied Psychology Unit using telegraph keys and lamps; Hyman, at Johns Hopkins, confirmed the logarithmic relationship with different stimuli a year later. Hyman later became a noted skeptic of parapsychology and a founding fellow of CSICOP."
+  "<a href=\"https://en.wikipedia.org/wiki/William_Edmund_Hick\" target=\"_blank\" rel=\"noopener\">William Edmund Hick</a> was a British psychologist, and <a href=\"https://en.wikipedia.org/wiki/Ray_Hyman\" target=\"_blank\" rel=\"noopener\">Ray Hyman</a> was an American psychologist. In the early 1950s, they showed that reaction time grows logarithmically with the number of choices. Hick did so in 1952, and Hyman extended the work in 1953. That work became the Hick-Hyman Law.",
+  "Hick conducted his experiments at Cambridge’s Applied Psychology Unit using telegraph keys and lamps. Hyman, at Johns Hopkins, confirmed the logarithmic relationship with different stimuli a year later. Hyman later became a noted skeptic of parapsychology and a founding fellow of CSICOP."
  ],
  ".law-content .law-desc": [
-  "Reaction time grows with the logarithm of the number of equally probable choices. Double the number of options, and decision time goes up by a fixed amount — not double, because the brain searches the set, it doesn’t read it linearly."
+  "Reaction time grows with the logarithm of the number of equally probable choices. If you double the number of options, decision time goes up by a fixed amount. It does not double, because the brain searches the set instead of reading it linearly."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -52,17 +52,17 @@
   "AI Narrows to One"
  ],
  ".card .desc": [
-  "The clearest single application of the law: a menu of 4 is faster to navigate than a menu of 12 — even though the 12 might cover more ground. Reduce what’s not essential and the rest gets faster.",
-  "A flat list of 16 is a Hick’s Law nightmare. The same 16 split into 4 groups of 4 is two faster decisions in a row — a 4-way pick, then another 4-way pick. The logarithms add up to the same total; the gain is that each pick is a quick scan of four items instead of a search through sixteen.",
-  "Hide advanced or rarely-used options behind an expander. Most users see only the common 5; power users open the full set when they need it. Same UI, two different decision trees.",
-  "A well-chosen default removes the decision entirely. If 90% of users pick the same value, make it the default — they get to skip the choice altogether, and the law no longer applies.",
-  "At small n, a flat list is fastest. Past ~7 items, breaking into a 2-level hierarchy beats scrolling. Past ~50, hierarchy alone isn’t enough — you need search.",
-  "Browsing forces every user through the full Hick’s curve. Search collapses it to one decision: type the thing you want. For catalogs of hundreds, a search input is the biggest accessibility win you can ship.",
-  "Hick’s Law assumes equally probable choices. In practice, making options visually distinct (icon, color, size) cuts the search space — users discard wrong options before reading them.",
-  "Hick’s Law applies once. Decision fatigue is the cumulative cost — every choice adds to the effort of the session. A wizard of 12 short steps is harder than the math predicts.",
-  "Hick’s Law doesn’t say “show one option.” Too few choices feels arbitrary or constraining. The right number is the smallest set that still covers the user’s real intent — often 3 to 7 for primary actions.",
-  "Instead of choosing from N options, the user describes what they want. Hick’s Law is sidestepped — there’s a single input box, not a branching list to scan.",
-  "Recommenders and agents collapse the option set to a single suggested action — removing the decision entirely. Powerful when right, frustrating when wrong."
+  "The clearest single application of the law is a short menu. A menu of four is faster to navigate than a menu of 12, even though the 12 might cover more. Remove what is not essential, and the rest gets faster.",
+  "A flat list of 16 is a clear problem under Hick’s Law. The same 16 split into four groups of four is two faster decisions in a row: one four-way pick, then another. The logarithms add up to the same total. The gain is that each pick is a quick scan of four items instead of a search through 16.",
+  "Hide advanced or rarely used options behind an expander. Most users see only the five common ones. Power users open the full set when they need it. The interface is the same, but it holds two different decision trees.",
+  "A well-chosen default removes the decision entirely. If 90% of users pick the same value, make it the default. Those users skip the choice altogether, and the law no longer applies.",
+  "With few items, a flat list is fastest. Beyond about seven items, a two-level hierarchy beats scrolling. Beyond about 50, hierarchy alone isn’t enough, and you need search.",
+  "Browsing puts every user through the full cost of Hick’s Law. Search reduces that cost to one decision: what to type. For a catalog of hundreds of items, a search input is one of the biggest accessibility improvements that you can ship.",
+  "Hick’s Law assumes equally probable choices. In practice, visually distinct options (icon, color, size) cut the search space, because users discard wrong options before reading them.",
+  "Hick’s Law applies once. Decision fatigue is the cumulative cost: Every choice adds to the effort of the session. A wizard of 12 short steps is harder than the math predicts.",
+  "Hick’s Law doesn’t say “show one option.” Too few choices can feel arbitrary or constraining. The right number is the smallest set that still covers the user’s real intent, often three to seven for primary actions.",
+  "Instead of choosing from many options, the user describes what they want. This approach avoids Hick’s Law, because there is a single input box, not a branching list to scan.",
+  "Recommenders and agents reduce the option set to a single suggested action, which removes the decision entirely. The suggestion is powerful when it is right and frustrating when it is wrong."
  ],
  ".meta .label": [
   "Best for",
@@ -105,14 +105,14 @@
   "Combining beloved features",
   "Settings · Long forms · Catalogs",
   "Can items share a parent label?",
-  "Groups too deep — 2 levels max",
+  "Groups too deep (two levels at most)",
   "Settings · Filters · Power tools",
   "More ⇩ · Show advanced · Expander",
   "Hiding the option users need most",
   "Forms · Settings · Wizards",
-  "90/10 rule — what do most pick?",
+  "90/10 rule: What do most people pick?",
   "Opt-in vs opt-out ethics",
-  "Flat list — no hierarchy needed",
+  "Flat list, no hierarchy needed",
   "Categories or filters",
   "Add search",
   "Catalogs · Docs · Settings &gt; 50",
@@ -138,14 +138,20 @@
   "Hick’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "The prompt and the agent both attack decision cost from a new angle — replacing the menu with language, or removing the choice entirely."
+  "The prompt and the agent both reduce the cost of a decision in a new way. The prompt replaces the menu with language, and the agent removes the choice entirely."
  ],
  ".apply-list li": [
   "A settings page has grown to 16 flat toggles and new requests keep arriving with nowhere sensible to put them.",
   "Onboarding asks the user to pick a plan, a workspace, and a template before anything useful appears on screen.",
   "A catalog has passed a few hundred items and browsing by category no longer gets anyone to the thing they wanted.",
-  "Split a flat list of 16 into four groups of four, keeping the hierarchy at 2 levels so nothing gets buried.",
-  "Set a default wherever 90 percent of users choose the same value, which removes the decision instead of merely speeding it up.",
-  "Trim primary actions to 3 to 5 and nav menus to 5 to 7, pushing the remainder behind progressive disclosure."
+  "Split a flat list of 16 into four groups of four, and keep the hierarchy at two levels so that nothing gets hidden.",
+  "Set a default wherever 90% of users choose the same value, which removes the decision instead of merely speeding it up.",
+  "Trim primary actions to three to five and nav menus to five to seven. Move the rest behind progressive disclosure."
+ ],
+ ".law-formula-eq": [
+  "RT = a + b · log₂(n + 1)"
+ ],
+ ".law-formula-note": [
+  "reaction time grows with the log of the number of choices (n)."
  ]
 }

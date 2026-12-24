@@ -6,14 +6,14 @@
   "Cómo leen <em>realmente</em> tu interfaz los usuarios"
  ],
  "header .subtitle": [
-  "Décadas de investigación con eye-tracking muestran que la gente no lee las interfaces — las escanea en formas predecibles. Aquí están los seis patrones y dónde aparece cada uno."
+  "Décadas de investigación con eye-tracking muestran que la gente no lee las interfaces. Las escanea en formas predecibles. Aquí están los seis patrones y dónde aparece cada uno."
  ],
  ".law-origin .body-text": [
-  "Los patrones de escaneo visual provienen en su mayoría de dos décadas de investigación con eye-tracking de Nielsen Norman Group (el patrón Z es una heurística de diseño más que un hallazgo de eye-tracking), la consultora fundada por <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> y <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> en 1998. Su estudio del patrón F de 2006, basado en grabaciones de cientos de usuarios leyendo miles de páginas, se convirtió en uno de los hallazgos más citados de la usabilidad web.",
-  "Los estudios posteriores ampliaron el cuadro: la forma de F es el recurso al que la gente recurre cuando una página no le ofrece una estructura mejor. Los encabezados fuertes, el texto con lo importante al principio y una jerarquía visual clara reemplazan el escaneo perezoso por una lectura con propósito."
+  "Los patrones de escaneo visual provienen en su mayoría de dos décadas de investigación con eye-tracking de Nielsen Norman Group. (El patrón Z es una heurística de diseño más que un hallazgo de eye-tracking). <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> y <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> fundaron la consultora en 1998. Su estudio del patrón F de 2006 usó grabaciones de cientos de usuarios leyendo miles de páginas. Se convirtió en uno de los hallazgos más citados de la usabilidad web.",
+  "Los estudios posteriores ampliaron el cuadro: la gente usa el patrón F cuando una página no le ofrece una estructura mejor. Los encabezados fuertes, el texto con lo importante al principio y una jerarquía visual clara reemplazan el escaneo perezoso por una lectura con propósito."
  ],
  ".law-content .law-desc": [
-  "La gente rara vez lee las interfaces palabra por palabra. Las escanea en formas predecibles — F, Z, pastel de capas, salteado — determinadas por la estructura de la página y su objetivo. Diseña para el escaneo, no para la lectura."
+  "La gente rara vez lee las interfaces palabra por palabra. Las escanea en formas predecibles (F, Z, pastel de capas, salteado), que dependen de la estructura de la página y de su objetivo. Diseña para el escaneo, no para la lectura."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -46,14 +46,14 @@
   "Escanear en busca de citas"
  ],
  ".card .desc": [
-  "Los usuarios leen la parte superior de la página de lado a lado, bajan un poco y escanean parte de la siguiente línea, y luego arrastran la mirada por el borde izquierdo — describiendo la forma de una F. Domina en páginas con mucho texto y jerarquía visual débil.",
-  "Los ojos recorren la parte superior, bajan en diagonal hacia la esquina inferior izquierda y cruzan por abajo — trazando una Z. Común en páginas dispersas con pocos elementos focales y un llamado a la acción claro.",
-  "La mirada del lector se queda pegada a una banda vertical mientras hace scroll — típicamente la columna central. Común en móvil y durante la lectura con scroll continuo, donde el cursor o el pulgar guían al ojo.",
-  "Los usuarios se saltan grandes secciones de contenido y aterrizan en puntos visualmente distintos — botones, precios, números o negritas — como quien encuentra islas de significado en un mar de texto.",
-  "Los ojos se deslizan de encabezado en encabezado página abajo, saltándose el cuerpo de texto por completo — y solo se sumergen cuando un encabezado promete algo relevante. La jerarquía carga con toda la experiencia.",
-  "Cuando las líneas comparten aperturas repetidas — «Paso 1:», «Nota:» o la misma palabra inicial en cada fila de una tabla — los lectores se saltan el prefijo por completo y van directo al contenido único. Es el patrón dominante al escanear tablas y listas de información estructurada, donde el ojo omite el texto redundante columna abajo.",
-  "Cuando una respuesta generada se sitúa encima de la página, los usuarios la leen en lugar de escanear lo que hay debajo. Los patrones F y Z colapsan en «leer la respuesta, quizá echar un vistazo abajo».",
-  "En una respuesta de IA el nuevo objetivo de fijación es la cita. Los usuarios pasan de largo la prosa para encontrar — y hacer clic en — la fuente que respalda la afirmación antes de confiar en ella."
+  "Los usuarios leen la parte superior de la página de lado a lado, luego bajan un poco y escanean parte de la siguiente línea. Después, su mirada baja por el borde izquierdo y completa la forma de una F. Este patrón domina en páginas con mucho texto y jerarquía visual débil.",
+  "Los ojos recorren la parte superior, bajan en diagonal hacia la esquina inferior izquierda y cruzan por abajo, trazando una Z. Este patrón es común en páginas con poco contenido, unos pocos elementos focales y un llamado a la acción claro.",
+  "Durante el scroll, la mirada del lector se mantiene en una banda vertical, típicamente la columna central. Este patrón es común en móvil y en la lectura con scroll continuo, donde el cursor o el pulgar guían al ojo.",
+  "Los usuarios se saltan grandes secciones de contenido y se detienen en puntos visualmente distintos, como botones, precios, números o negritas. Esos puntos son como islas de significado en un mar de texto.",
+  "Los ojos pasan de encabezado en encabezado página abajo y se saltan el cuerpo de texto por completo. La gente solo se detiene a leer cuando un encabezado promete algo relevante. La jerarquía sostiene toda la experiencia.",
+  "A veces las líneas comparten aperturas repetidas, como «Paso 1:», «Nota:» o la misma palabra inicial en cada fila de una tabla. Entonces los lectores se saltan el prefijo por completo y van directo al contenido único. Este patrón es el dominante al escanear tablas y listas de información estructurada. El ojo omite el texto redundante columna abajo.",
+  "Cuando una respuesta generada se sitúa encima de la página, los usuarios la leen en lugar de escanear lo que hay debajo. Los patrones F y Z se convierten en «leer la respuesta, quizá echar un vistazo abajo».",
+  "En una respuesta de IA el nuevo objetivo de fijación es la cita. Los usuarios pasan por alto la prosa para encontrar la fuente que respalda la afirmación, y hacen clic en ella antes de confiar."
  ],
  ".meta .label": [
   "Audiencia",
@@ -151,7 +151,7 @@
   "El escaneo visual en la era de la IA"
  ],
  ".ai-divider p": [
-  "Cuando una respuesta de IA se sitúa en lo alto de la página, los patrones clásicos de escaneo ceden paso a leer la respuesta — y verificar sus fuentes."
+  "Cuando una respuesta de IA se sitúa en lo alto de la página, los patrones clásicos de escaneo ceden paso a leer la respuesta y verificar sus fuentes."
  ],
  ".apply-list li": [
   "Una página de artículo larga pierde lectores a mitad de camino y sus subtítulos solo dicen Resumen o Más información.",

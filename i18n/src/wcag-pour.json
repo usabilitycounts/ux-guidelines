@@ -6,14 +6,14 @@
   "Perceivable · Operable · Understandable · <em>Robust</em>"
  ],
  "header .subtitle": [
-  "Accessibility rests on four principles — Perceivable, Operable, Understandable, Robust. Here’s what each means and the success criteria every team should know."
+  "Accessibility rests on four principles: Perceivable, Operable, Understandable, and Robust. Here is what each one means, and the success criteria that every team should know."
  ],
  ".law-origin .body-text": [
-  "The Web Content Accessibility Guidelines are produced by the World Wide Web Consortium’s Web Accessibility Initiative, launched in 1997 with <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" target=\"_blank\" rel=\"noopener\">Tim Berners-Lee</a>’s declaration that the power of the web is in its universality.",
-  "WCAG 1.0 arrived in 1999; 2.0 (2008) reorganized everything under the four POUR principles and became an ISO standard and the legal benchmark in much of the world. Successive versions — 2.1, 2.2 — extended coverage to mobile, low vision, and cognitive needs."
+  "The World Wide Web Consortium’s Web Accessibility Initiative produces the Web Content Accessibility Guidelines (WCAG). The initiative launched in 1997 with <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" target=\"_blank\" rel=\"noopener\">Tim Berners-Lee</a>’s declaration that the power of the web is in its universality.",
+  "WCAG 1.0 arrived in 1999. WCAG 2.0 (2008) reorganized everything under the four POUR principles. It became an ISO standard and the legal benchmark in much of the world. Versions 2.1 and 2.2 extended coverage to mobile, low vision, and cognitive needs."
  ],
  ".law-content .law-desc": [
-  "Content must be Perceivable, Operable, Understandable, and Robust. POUR is the durable core: every specific success criterion is one of these four promises made concrete."
+  "Content must be Perceivable, Operable, Understandable, and Robust. POUR is the lasting core: Every success criterion turns one of these four principles into a specific test."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,22 +50,22 @@
   "Focus Visible (2.4.7)",
   "Touch Target Size (2.5.8)",
   "Name, Role, Value (4.1.2)",
-  "AI-Generated Alt Text & Captions",
+  "AI-Generated Alt Text and Captions",
   "AI as the New Assistive Layer"
  ],
  ".card .desc": [
-  "Information and UI components must be presented in ways users can perceive — through sight, sound, or touch. If users can’t sense it, they can’t use it.",
-  "UI components and navigation must be operable. If something requires a mouse with pixel-perfect aim or a steady hand, large portions of users are locked out.",
+  "Information and UI components must be presented in ways that users can perceive through sight, sound, or touch. If users can’t sense it, they can’t use it.",
+  "UI components and navigation must be operable. If something requires a mouse with pixel-perfect aim or a steady hand, many people cannot use it.",
   "Information and the operation of the UI must be understandable. Predictable behavior and plain language matter as much as visual design.",
-  "Content must be robust enough to be reliably interpreted by user agents — including assistive technologies. Today’s accessible page must still be accessible to tomorrow’s screen readers and devices.",
-  "Text against its background must reach 4.5:1 for normal text or 3:1 for large text (18pt+, or 14pt+ bold). Anything below makes copy unreadable for low-vision users.",
-  "Every non-text element needs a text alternative that conveys the same meaning. Decorative images use empty alt; informative images describe the content.",
-  "Every interactive element must be reachable and operable using a keyboard. No mouse-only menus, no drag-and-drop without a fallback, no hover-only reveal of critical info.",
-  "Keyboard focus must always be visible. Removing the default outline without providing a clearer replacement strands keyboard users — they literally cannot see where they are.",
-  "Pointer targets must be at least 24×24 CSS pixels (AA, WCAG 2.2) — 44×44 for AAA (2.5.5). Tiny tap targets make mobile sites useless for anyone with low precision or large fingers.",
-  "Every UI component must expose its name, role, and current state to assistive technology. Use the right element for the right job — <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;button&gt;</code> for actions, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;a href&gt;</code> for navigation, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;label&gt;</code> for inputs. ARIA only when native HTML can’t express it.",
-  "Vision and speech models can describe images and transcribe audio at scale. But the output needs review — a confident, wrong caption is worse than none at all.",
-  "Screen readers, live captions, and “explain this page” are becoming AI features. Ship clean semantics so the model has accurate structure to work from."
+  "Content must be robust enough that user agents, including assistive technologies, can interpret it reliably. Today’s accessible page must still be accessible to tomorrow’s screen readers and devices.",
+  "Text against its background must reach 4.5:1 for normal text or 3:1 for large text (18pt+, or 14pt+ bold). Lower contrast makes text unreadable for many people with low vision.",
+  "Every non-text element needs a text alternative that conveys the same meaning. Decorative images use empty alt text. Informative images need alt text that describes the content.",
+  "People must be able to reach and operate every interactive element with a keyboard. Avoid mouse-only menus, drag-and-drop without a fallback, and critical information that appears only on hover.",
+  "Keyboard focus must always be visible. If you remove the default outline without providing a clearer replacement, keyboard users cannot see where they are.",
+  "Pointer targets must be at least 24×24 CSS pixels for AA (WCAG 2.2), or 44×44 for AAA (2.5.5). Tiny tap targets make mobile sites unusable for anyone with low precision or large fingers.",
+  "Every UI component must expose its name, role, and current state to assistive technology. Use the right element for each job: <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;button&gt;</code> for actions, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;a href&gt;</code> for navigation, and <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;label&gt;</code> for inputs. Use ARIA only when native HTML can’t express it.",
+  "Vision and speech models can describe images and transcribe audio at scale. But people need to review the output, because a confident, wrong caption is worse than no caption.",
+  "Screen readers, live captions, and “explain this page” are becoming AI features. Ship clean semantics so that the model has accurate structure to work from."
  ],
  ".meta .label": [
   "Guidelines",
@@ -124,10 +124,10 @@
   "&lt;img&gt; · SVG · icon fonts",
   "alt=“” hides from screen reader",
   "“image of …” prefix",
-  "Unplug your mouse",
+  "Disconnect your mouse",
   "div onclick · custom widgets",
   "Visual ≡ DOM ≡ tab order",
-  "Browser-blue outline · do not strip",
+  "Browser-blue outline · do not remove",
   "3 px · 2 px offset · ≥3:1 contrast",
   ":focus-visible (not :focus)",
   "24 × 24 CSS px",
@@ -140,25 +140,25 @@
   "Volume is too high for manual",
   "Plausible but wrong output",
   "AI-powered AT",
-  "Clean roles & semantics",
-  "Garbage-in → garbage-out"
+  "Clean roles and semantics",
+  "Bad input → bad output"
  ],
  ".ai-divider h2": [
   "Accessibility in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI is becoming both a way to generate accessibility metadata at scale and the assistive layer itself — neither replaces human review."
+  "AI is becoming both a way to generate accessibility metadata at scale and the assistive layer itself. Neither role replaces human review."
  ],
  ".section-heading": [
   "The Four Principles",
   "Key Success Criteria"
  ],
  ".apply-list li": [
-  "You are writing acceptance criteria for a new component and need the accessibility bar stated before engineering estimates it.",
-  "A redesign strips the browser focus outline, and keyboard users can no longer tell where they are.",
+  "You are writing acceptance criteria for a new component and need to state the accessibility requirements before engineering estimates it.",
+  "A redesign removes the browser focus outline, and keyboard users can no longer tell where they are.",
   "Legal asks whether the mobile app meets AA, and nobody on the team knows which criteria were tested.",
   "Check body text against 4.5:1 and large text against 3:1 before handing color tokens to engineering.",
-  "Unplug the mouse and complete the whole flow by keyboard, confirming visual order matches DOM and tab order.",
+  "Disconnect the mouse and complete the whole flow by keyboard. Confirm that the visual order matches the DOM and tab order.",
   "Size every pointer target to at least 24 × 24 CSS pixels for AA, or 44 × 44 when you target AAA."
  ]
 }

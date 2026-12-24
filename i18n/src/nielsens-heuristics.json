@@ -6,14 +6,14 @@
   "Ten <em>Rules of Thumb</em> for Spotting What’s Wrong"
  ],
  "header .subtitle": [
-  "Jakob Nielsen’s ten usability heuristics are still the most widely used checklist for finding interface problems — each one explained with a modern, practical example."
+  "Jakob Nielsen’s 10 usability heuristics are still the most widely used checklist for finding interface problems. This page explains each one with a modern, practical example."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> is a Danish usability engineer who popularized fast, cheap ‘discount usability’ methods from 1989, later at Sun Microsystems, before co-founding Nielsen Norman Group with <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> in 1998. His ‘discount usability’ movement made testing with five users an industry standard.",
-  "The ten heuristics were developed with <a href=\"https://uxmatters.com/authors/archives/2021/05/rolf_molich.php\" target=\"_blank\" rel=\"noopener\">Rolf Molich</a> in 1990 and refined in 1994 from a factor analysis of 249 usability problems. They remain the most widely used checklist in expert review — durable because they describe human constraints, not technologies."
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> is a Danish usability engineer who popularized fast, cheap “discount usability” methods. He began in 1989, later worked at Sun Microsystems, and co-founded Nielsen Norman Group with <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> in 1998. His “discount usability” movement made testing with five users an industry standard.",
+  "Nielsen developed the 10 heuristics with <a href=\"https://uxmatters.com/authors/archives/2021/05/rolf_molich.php\" target=\"_blank\" rel=\"noopener\">Rolf Molich</a> in 1990 and refined them in 1994 from a factor analysis of 249 usability problems. They remain the most widely used checklist in expert review. They have lasted because they describe human constraints, not technologies."
  ],
  ".law-content .law-desc": [
-  "Ten broad rules of thumb for interface design — visibility of status, match to the real world, user control, consistency, error prevention, recognition over recall, flexibility, minimalism, good error messages, and help. Not laws: heuristics for finding problems fast."
+  "These are 10 broad rules of thumb for interface design. They cover visibility of status, match to the real world, user control, consistency, and error prevention. They also cover recognition over recall, flexibility, minimalism, good error messages, and help. They are not laws, but heuristics for finding problems fast."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -30,7 +30,7 @@
   "Familiarity",
   "Reversibility",
   "Predictability",
-  "Guard rails",
+  "Guardrails",
   "Memory load",
   "Accelerators",
   "Signal-to-noise",
@@ -51,21 +51,21 @@
   "Help Recognize, Diagnose and Recover",
   "Help and Documentation",
   "Show the Model Thinking",
-  "Stop & Regenerate"
+  "Stop and Regenerate"
  ],
  ".card .desc": [
   "The system should always keep users informed about what is going on, through appropriate feedback within reasonable time.",
   "Speak the user’s language. Use words, phrases, and concepts familiar to them, not system-oriented terms. Follow real-world conventions.",
-  "Users often choose system functions by mistake and need a clearly marked “emergency exit” to leave the unwanted state — support undo and redo.",
+  "Users often choose system functions by mistake and need a clearly marked “emergency exit” to leave the unwanted state. Support undo and redo.",
   "Users should not have to wonder whether different words, situations, or actions mean the same thing. Follow platform and industry conventions.",
-  "Better than good error messages is a careful design that prevents the problem from occurring in the first place — guard rails over guides.",
+  "A careful design that prevents the problem from occurring in the first place is better than good error messages. Choose guardrails over guides.",
   "Minimize memory load by making objects, actions, and options visible. Users should not have to remember information from one part of the interface to another.",
-  "Accelerators — unseen by novices — may speed up interaction for experts so the system serves both. Let users tailor frequent actions.",
+  "Accelerators, which novices do not see, can speed up interaction for experts, so that the system serves both. Let users tailor frequent actions.",
   "Interfaces should not contain information that is irrelevant or rarely needed. Every extra unit of information competes with the relevant units and diminishes their visibility.",
-  "Error messages should be expressed in plain language, precisely indicate the problem, and constructively suggest a solution. Tell the user what’s wrong and how to fix it.",
-  "Even though it’s better if the system can be used without documentation, it may be necessary to provide help. Any such information should be easy to search and focused on the user’s task.",
-  "Visibility of system status now means streaming tokens, a thinking shimmer, and tool-call progress. Ten silent seconds during generation reads as a frozen, broken app.",
-  "User control and freedom, AI edition: a stop button mid-stream and a regenerate after. The model’s first answer is a draft, never a dead end."
+  "Express error messages in plain language, indicate the problem precisely, and suggest a solution constructively. Tell the user what’s wrong and how to fix it.",
+  "It’s better if people can use the system without documentation, but help might still be necessary. Any such information should be easy to search and focused on the user’s task.",
+  "Visibility of system status now means streaming tokens, a shimmer while the model works, and tool-call progress. Ten silent seconds during generation look like a frozen, broken app.",
+  "In an AI product, user control and freedom means a stop button during generation and a regenerate button after it. The model’s first answer is a draft, never a dead end."
  ],
  ".meta .label": [
   "Watch for",
@@ -139,7 +139,7 @@
   "#1 Visibility of status",
   "Streaming · progress · tools",
   "Silent waits",
-  "#3 Control & freedom",
+  "#3 Control and freedom",
   "Stop · regenerate · edit",
   "Unstoppable generation"
  ],
@@ -147,14 +147,14 @@
   "Heuristics in the Age of AI"
  ],
  ".ai-divider p": [
-  "The ten heuristics still hold — but “system status,” “user control,” and “error prevention” take on new meaning when the system is a probabilistic model."
+  "The 10 heuristics still hold. But “system status,” “user control,” and “error prevention” take on new meaning when the system is a probabilistic model."
  ],
  ".apply-list li": [
-  "A release is two weeks out and there is no budget for a usability study before it ships.",
+  "A release is two weeks away, and there is no budget for a usability study before it ships.",
   "Two teams shipped the same action under different names, and the design review needs a shared vocabulary for the problem.",
-  "Your generation endpoint takes ten seconds and users are reloading the page because nothing on screen says anything is happening.",
-  "Run a heuristic review against all ten before booking user tests, logging each finding under the heuristic it violates.",
+  "Your generation endpoint takes 10 seconds, and users are reloading the page because nothing on screen says that anything is happening.",
+  "Run a heuristic review against all 10 heuristics before booking user tests, and log each finding under the heuristic that it violates.",
   "Rewrite every error message to name the problem in plain language and state the one step that fixes it.",
-  "Ship a stop button mid-stream and a regenerate after it, so the model’s first answer is a draft rather than a dead end."
+  "Ship a stop button during generation and a regenerate button after it. The model’s first answer is then a draft rather than a dead end."
  ]
 }

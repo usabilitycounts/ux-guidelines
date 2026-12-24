@@ -6,14 +6,14 @@
   "Ju smalare väg, desto långsammare styrning."
  ],
  "header .subtitle": [
-  "Johnny Accot och Shumin Zhai utvidgade Fitts lag till rörelse längs en begränsad bana: tiden ökar med tunnelns längd och minskar med dess bredd. Lagen styr nästlade menyer, skjutreglage och varje dragning."
+  "Johnny Accot och Shumin Zhai utvidgade Fitts lag till rörelse längs en begränsad bana. Tiden ökar med tunnelns längd och minskar när tunneln blir bredare. Lagen styr nästlade menyer, skjutreglage och varje dragning."
  ],
  ".law-origin .body-text": [
-  "Johnny Accot och <a href=\"https://en.wikipedia.org/wiki/Shumin_Zhai\" target=\"_blank\" rel=\"noopener\">Shumin Zhai</a> härledde styrningslagen 1997 – Accot var då doktorand vid CENA i Toulouse, Zhai arbetade på IBM Almaden. Där Fitts modellerade att träffa ett mål modellerade de att färdas längs en bana – och fann en elegant integralform av samma avvägning.",
-  "Zhai fortsatte sedan att forma modern textinmatning på Google, där hans arbete ligger bakom gestskrivning på miljarder tangentbord. Styrningslagen är fortfarande en av få HCI-modeller som är så exakta att de kan förutsäga interaktionstider innan en prototyp ens finns."
+  "Johnny Accot och <a href=\"https://en.wikipedia.org/wiki/Shumin_Zhai\" target=\"_blank\" rel=\"noopener\">Shumin Zhai</a> härledde styrningslagen 1997. Accot var då doktorand vid CENA i Toulouse, och Zhai arbetade på IBM Almaden. Fitts modellerade hur människor träffar ett mål. Accot och Zhai modellerade hur människor färdas längs en bana och fann en elegant integralform av samma avvägning.",
+  "Zhai formade senare modern textinmatning på Google, där hans arbete ligger bakom gestskrivning på miljarder tangentbord. Styrningslagen är fortfarande en av få HCI-modeller som är så exakta att de kan förutsäga interaktionstider innan en prototyp finns."
  ],
  ".law-content .law-desc": [
-  "Tiden det tar att styra en pekare genom en begränsad bana ökar med banans längd och minskar i omvänd proportion till dess bredd. Halvera tunnelns bredd så tar styrningen ungefär dubbelt så lång tid – varje smal korridor i ett gränssnitt är en skatt på handen."
+  "Tiden det tar att styra en pekare genom en begränsad bana ökar med banans längd och minskar när banan blir bredare. Om du halverar banans bredd tar styrningen ungefär dubbelt så lång tid. Varje smal bana i ett gränssnitt gör handen långsammare."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -22,7 +22,7 @@
  ],
  ".law-meta .value": [
   "<a href=\"people.html#p-johnny-accot\">Accot</a> och <a href=\"people.html#p-shumin-zhai\">Zhai</a> (1997)",
-  "Beyond Fitts’ Law – CHI ’97",
+  "Beyond Fitts’ Law, CHI ’97",
   "Gör banan bredare eller kortare"
  ],
  ".card .tag": [
@@ -46,13 +46,13 @@
   "Gester återupptäcker lagen"
  ],
  ".card .desc": [
-  "Att styra en pekare genom en korridor är ett kontinuerligt siktande: varje pixel av förflyttning prövar bredden på nytt. Långt och smalt är långsamt och felbenäget, kort och brett är enkelt. Integralen är hela designuppdraget.",
-  "Kaskadundermenyer är den klassiska styrfällan: rör du dig diagonalt mot undermenyn lämnar du hovringskorridoren och menyn fälls ihop. Bra menyer lägger till en toleranstriangel eller en fördröjning så att den diagonala vägen överlever.",
+  "Att styra en pekare genom en korridor är ett kontinuerligt siktande: varje pixel av förflyttning prövar bredden på nytt. En lång, smal korridor är långsam och felbenägen. En kort, bred korridor är enkel. Det sambandet är hela designuppdraget.",
+  "Kaskadundermenyer är den klassiska styrfällan. Om du rör dig diagonalt mot undermenyn lämnar du hovringskorridoren, och undermenyn fälls ihop. Bra menyer lägger till en toleranstriangel eller en fördröjning så att den diagonala vägen fungerar.",
   "Den billigaste lösningen för styrning är bredd: högre menyrader, tjockare spår för skjutreglage, större draghandtag. Att dubbla korridorens bredd halverar styrkostnaden för varje användare, vid varje besök, för alltid.",
-  "Ett skjutreglage är en endimensionell tunnel, och krav på precision gör den smal. För exakta värden, kombinera dragningen med stegknappar eller direkt sifferinmatning – styrning är för grova rörelser, att skriva är för precisa.",
-  "Skärmkanter är oändligt djupa väggar – en pekare som kastas mot en stannar i korridoren hur snabb rörelsen än är. Rullningslister, dockor och panelhandtag som ligger mot en kant styr sig själva.",
-  "Styrning med pekskärm är sämre än med mus: ingen hovring, en bred och oprecis kontaktyta och en arm som skymmer banan. På pekskärm, ersätt styrning med tryck – stegvisa kontroller, tryck för att placera och generös fästning.",
-  "Att säga ”ställ in ljusstyrkan på 70” ersätter en styruppgift med en mening. Där precision spelar roll och banorna är smala är prompt och röstinmatning inga nymodigheter – de är den breda bana som lagen har efterfrågat.",
+  "Ett skjutreglage är en endimensionell tunnel, och kravet på precision gör den smal. För exakta värden, kombinera dragningen med stegknappar eller direkt sifferinmatning. Styrning är för grova rörelser, och att skriva är för precisa.",
+  "Skärmkanter fungerar som oändligt djupa väggar. En pekare som kastas mot en kant stannar i korridoren hur snabb rörelsen än är. Rullningslister, dockor och panelhandtag som ligger mot en kant styr sig själva.",
+  "Styrning med pekskärm är sämre än med mus. Det finns ingen hovring, kontaktytan är bred och oprecis och armen skymmer banan. På pekskärm, ersätt styrning med tryck: stegvisa kontroller, tryck för att placera och generös fästning.",
+  "Att säga ”ställ in ljusstyrkan på 70” ersätter en styruppgift med en mening. Där precision spelar roll och banorna är smala är prompt och röstinmatning inga nymodigheter. De är den breda bana som lagen gynnar.",
   "Luftgester, AR-pekare och pennbaserade gränssnitt återinför styrning med skakigare händer och inget armstöd. Den gamla matematiken gäller fortfarande: varje gestkorridor måste vara bredare än den darrning den ska klara."
  ],
  ".meta .label": [
@@ -107,17 +107,20 @@
   "Styrningslagen i AI-eran"
  ],
  ".ai-divider p": [
-  "Språkinmatning hoppar helt över tunneln – och gestgränssnitt återupptäcker den. Lagen avgör vilka interaktioner som förtjänar att överleva."
+  "Språkinmatning hoppar helt över tunneln, men gestgränssnitt för den tillbaka. Lagen hjälper dig att avgöra vilka interaktioner som förtjänar att överleva."
  ],
  ".apply-list li": [
   "Användbarhetstester visar att folk tappar en kaskadundermeny när pekaren skär diagonalt mot den.",
   "En inställningspanel ber om ett exakt värde via ett skjutreglage, och testarna hamnar hela tiden förbi siffran.",
   "En dra-interaktion på desktop flyttas till pekskärm, där det inte finns någon hovring och fingret skymmer banan.",
-  "Gör menyrader, spår för skjutreglage och draghandtag bredare – att dubbla en korridors bredd halverar ungefär styrtiden.",
+  "Gör menyrader, spår för skjutreglage och draghandtag bredare. Att dubbla en korridors bredd halverar ungefär styrtiden.",
   "Lägg till en toleranstriangel eller en kort hovringsfördröjning så att en diagonal väg till en undermeny överlever.",
   "Ersätt dragningar på pekskärm med tryck, stegknappar eller sifferinmatning, och lägg till fästning för grova rörelser."
  ],
  ".law-formula-note": [
   "styrtiden integrerar banans längd över banans bredd."
+ ],
+ ".law-formula-eq": [
+  "T = a + b · ∫ ds ⁄ W(s)"
  ]
 }

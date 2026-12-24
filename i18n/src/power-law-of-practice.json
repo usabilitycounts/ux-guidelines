@@ -6,14 +6,14 @@
   "Time to perform a task drops as a <em>power</em> of repetitions."
  ],
  "header .subtitle": [
-  "Snoddy (1926) observed and Newell and Rosenbloom (1981) formalized: as people repeat a task, the time it takes follows a power-law curve. Sharp early gains, gentler later ones, and a long tail where additional practice still pays — just less."
+  "Snoddy observed the pattern in 1926, and Newell and Rosenbloom formalized it in 1981. As people repeat a task, the time it takes follows a power-law curve. Early gains are large, and later ones are smaller. In the long tail, more practice still pays, just less."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Allen_Newell\" target=\"_blank\" rel=\"noopener\">Allen Newell</a>, a founding figure of artificial intelligence, and <a href=\"https://sites.usc.edu/rosenbloom/\" target=\"_blank\" rel=\"noopener\">Paul Rosenbloom</a>, his collaborator at Carnegie Mellon, showed in 1981 that improvement with practice follows a power law — fast gains at first, then ever-diminishing returns.",
-  "Newell was a founding father of artificial intelligence — co-creator of the Logic Theorist, the first AI program — and won the Turing Award in 1975. Rosenbloom went on to co-lead the Soar cognitive architecture. Later research suggests individual learning curves are closer to exponential; the power law emerges when averaging across learners."
+  "<a href=\"https://en.wikipedia.org/wiki/Allen_Newell\" target=\"_blank\" rel=\"noopener\">Allen Newell</a> was a founding figure of artificial intelligence, and <a href=\"https://sites.usc.edu/rosenbloom/\" target=\"_blank\" rel=\"noopener\">Paul Rosenbloom</a> was his collaborator at Carnegie Mellon. In 1981, they showed that improvement with practice follows a power law: fast gains at first, then ever-diminishing returns.",
+  "Newell was a co-creator of the Logic Theorist, the first AI program, and won the Turing Award in 1975. Rosenbloom went on to co-lead the Soar cognitive architecture. Later research suggests that individual learning curves are closer to exponential. The power law emerges when researchers average across learners."
  ],
  ".law-content .law-desc": [
-  "Plot time-per-task against repetitions on a log-log axis and you get a straight line. The biggest gains come early — minute one to minute ten changes everything. Beyond that, each doubling of practice produces the same proportional gain, so the absolute gain shrinks but never reaches zero."
+  "Plot time per task against repetitions on log-log axes, and you get a straight line. The biggest gains come early, between minute one and minute 10. After that, each doubling of practice produces the same proportional gain. The absolute gain shrinks, but it never reaches zero."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "Practice Still Matters · for Judgment"
  ],
  ".card .desc": [
-  "Time-per-task and reps form a sharp decay. The first ten tries shave off most of the cost. Reps a hundred through a thousand still bring the time down — but slowly, on a curve that flattens toward an asymptote rather than zero.",
-  "Most onboarding decisions hinge on this. The first hour of practice is worth more than the next ten. The next ten are worth more than the next hundred. But the curve keeps going — experts in any complex tool keep getting faster years in, just at a rate beginners would not notice.",
-  "Because most of the learning happens early, onboarding decisions have outsized leverage. A first-run experience that drops setup from 8 minutes to 2 moves the entire curve down — fewer drop-offs, faster time-to-value, more users who stay long enough to get to the flat part of the curve.",
-  "Practice curves are rarely smooth. Users hit plateaus — stretches where time stops dropping despite reps. Often the way out is a new technique (a shortcut, a different mental model), not more practice on the same one. Design for the plateau: surface the next move, do not just count reps.",
-  "The slope of the curve depends on the technique available. A user who only ever clicks the menu stays on a gentler curve than one who learns the keyboard shortcuts. Surface the faster path early and often — power-users save not from talent but from a steeper learning curve.",
-  "Ericsson’s research: deliberate practice — focused, with feedback, at the edge of ability — produces a steeper curve than mindless reps. Speed of typing, speed of code, speed of design review all improve faster when feedback is immediate and the next-hardest target is in view.",
-  "Gladwell turned Ericsson’s research into “10,000 hours” — but the original work was about specific kinds of deliberate practice in specific domains. Ten thousand mindless hours produce a flat experienced user, not a top performer. The curve still applies; the multiplier depends on practice quality.",
-  "Your product is used by users at every point on the curve. The first-day user needs visible defaults and a successful first task. The week-100 user needs shortcuts, bulk actions, and customization. Each cohort sits on a different part of the curve — and they all see the same UI.",
-  "A first-day user with an assistant can produce expert-level output. The steep early part of the practice curve — the part where most users used to drop off — becomes almost vertical. The expert and the novice are now closer than they have ever been, at least on the output. Whether they are closer on judgment is a different question.",
-  "The model handles the mechanics; the human still has to know what good looks like. The curve for judgment — knowing which output is right, which is plausible nonsense, which is subtly off — has not been flattened by anything. Reps still build it, and beginners still need them."
+  "Time per task falls sharply as repetitions add up. The first 10 tries remove most of the cost. Repetitions 100 through 1,000 still bring the time down, but slowly. The curve flattens toward an asymptote rather than zero.",
+  "Most onboarding decisions depend on this pattern. The first hour of practice is worth more than the next 10. The next 10 are worth more than the next 100. But the curve keeps going. Experts in any complex tool keep getting faster years later, just at a rate that beginners would not notice.",
+  "Because most of the learning happens early, onboarding decisions have an outsized effect. A first-run experience that cuts setup from eight minutes to two moves the entire curve down. Fewer users drop off, and users reach value faster. More of them stay long enough to get to the flat part of the curve.",
+  "Practice curves are rarely smooth. Users reach plateaus, where time stops dropping even though they keep practicing. Often the way out is a new technique (a shortcut, a different mental model), not more practice on the same one. Design for the plateau: Surface the next move, and do not just count repetitions.",
+  "The slope of the curve depends on the technique available. A user who only ever clicks the menu stays on a gentler curve than one who learns the keyboard shortcuts. Surface the faster path early and often. Power users save time because of a steeper learning curve, not because of talent.",
+  "Ericsson’s research suggests that deliberate practice produces a steeper curve than mindless repetition. Deliberate practice is focused, has feedback, and stays at the edge of ability. Speed in typing, coding, and design review improves faster when feedback is immediate and the next-hardest target is in view.",
+  "Gladwell turned Ericsson’s research into “10,000 hours.” But the original work was about specific kinds of deliberate practice in specific domains. Ten thousand mindless hours produce an experienced user whose skill stays flat, not a top performer. The curve still applies, but the multiplier depends on practice quality.",
+  "People at every point on the curve use your product. The first-day user needs visible defaults and a successful first task. The week-100 user needs shortcuts, bulk actions, and customization. Each cohort sits on a different part of the curve, but they all see the same UI.",
+  "A first-day user with an assistant can produce expert-level output. The steep early part of the practice curve, where most users used to drop off, becomes almost vertical. The expert and the novice are now closer than they have ever been, at least on output. Whether they are closer on judgment is a different question.",
+  "The model handles the mechanics, but the human still has to know what good looks like. Judgment means knowing which output is right, which is plausible nonsense, and which is slightly wrong. Nothing has flattened the curve for judgment. Repetitions still build it, and beginners still need them."
  ],
  ".meta .label": [
   "Shape",
@@ -88,7 +88,7 @@
   "Hits zero",
   "Diminishing returns",
   "Real but invisible",
-  "Defaults · pre-fill · skip",
+  "Defaults · prefill · skip",
   "Whole curve shifts down",
   "Step function, not smooth",
   "New technique · shortcut",
@@ -109,14 +109,20 @@
   "The Power Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "Models can drop the early part of the curve to almost flat — and that changes who counts as an expert."
+  "Models can remove most of the slow early part of the curve. That change affects who counts as an expert."
  ],
  ".apply-list li": [
   "New accounts drop off during setup, and the first-run experience still takes eight minutes before anyone reaches a first success.",
-  "Daily users have stopped getting faster at a repeated task, stuck on a plateau the current interface gives them no way past.",
-  "A redesign is being judged entirely on first-time impressions while the week-100 cohort quietly loses the shortcuts it works through.",
-  "Instrument time-to-first-success and drive setup down with defaults, pre-fill, and skippable steps, since the earliest repetitions carry most of the curve.",
-  "Surface the faster technique in the interface itself, showing keyboard shortcuts and the command palette beside the menu path people already use.",
-  "Review each screen against two cohorts in design review: the first-day user needing defaults and the veteran needing bulk actions."
+  "Daily users have stopped getting faster at a repeated task. They are stuck on a plateau, and the current interface gives them no way past it.",
+  "A redesign is being judged entirely on first-time impressions. Meanwhile, the week-100 cohort is losing the shortcuts that it relies on.",
+  "Measure time to first success. Cut setup time with defaults, prefilled fields, and skippable steps, because the earliest repetitions carry most of the curve.",
+  "Surface the faster technique in the interface itself. Show keyboard shortcuts and the command palette beside the menu path that people already use.",
+  "In design review, check each screen against two cohorts: the first-day user, who needs defaults, and the week-100 user, who needs bulk actions."
+ ],
+ ".law-formula-eq": [
+  "T = a · P⁻ᵇ"
+ ],
+ ".law-formula-note": [
+  "time per task (T) falls as a power of the number of practice trials (P)."
  ]
 }

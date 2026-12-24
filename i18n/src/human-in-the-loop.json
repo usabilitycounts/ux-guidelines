@@ -6,14 +6,14 @@
   "The system proposes; a <em>person</em> commits."
  ],
  "header .subtitle": [
-  "Keeping a person inside an automated decision by design rather than by accident. The pattern names where human judgment sits — approving every action, supervising a stream of them, or absent altogether — and what each choice costs."
+  "Keeping a person inside an automated decision by design rather than by accident. The pattern names where human judgment sits and what each choice costs. A person can approve every action, supervise a stream of actions, or be absent altogether."
  ],
  ".law-origin .body-text": [
-  "The phrase grew out of control engineering and military simulation, where man-in-the-loop named a system whose operation depends on a human operator: a missile steered by a person at the controls, or a flight simulator whose realism comes from a real pilot flying it. There is no founding paper. The term spread as the name for a design decision rather than a discovery.",
-  "Thomas Sheridan and William Verplank gave the idea a spine in a 1978 MIT report, grading automation on ten levels that run from a computer offering no help at all to one that acts alone and tells no one. Machine learning borrowed the phrase in the 2010s for labeling and correction workflows, and generative systems turned it into a product question: which actions may a model take by itself."
+  "The phrase grew out of control engineering and military simulation. There, “man-in-the-loop” named a system whose operation depends on a human operator. One example is a missile steered by a person at the controls. Another is a flight simulator whose realism comes from a real pilot flying it. There is no founding paper. The term spread as the name for a design decision rather than a discovery.",
+  "Thomas Sheridan and William Verplank gave the idea a structure in a 1978 MIT report. They graded automation on 10 levels, from a computer that offers no help at all to one that acts alone and tells no one. In the 2010s, machine learning borrowed the phrase for labeling and correction workflows. Generative systems then turned it into a product question: which actions may a model take by itself?"
  ],
  ".law-content .law-desc": [
-  "Keep a person inside the loop wherever an action is costly to reverse, hard to verify, or answerable to someone. The system proposes and the person commits, and the handoff between them is designed rather than assumed."
+  "Keep a person inside the loop wherever an action is costly to reverse, is hard to verify, or needs someone to answer for it. The system proposes and the person commits. The handoff between them is designed rather than assumed."
  ],
  ".law-meta .label": [
   "Origin",
@@ -27,11 +27,11 @@
  ],
  ".apply-list li": [
   "An automated feature is about to take an action that spends money, sends a message, or cannot be undone.",
-  "Model output is going straight to a customer and nobody has decided who checks it before it lands.",
+  "Model output is going straight to a customer, and nobody has decided who checks it first.",
   "Reviewers approve nearly everything the system suggests, and the check has quietly become a formality.",
   "Write the posture into the spec: in the loop, on the loop, or out, with the consequence that justifies the choice.",
-  "Gate on consequence rather than confidence, so irreversible steps pause for a person even when the model is certain.",
-  "Track approval rate and seconds per review, and when approvals approach 100 percent, switch to sampling and measure errors directly."
+  "Gate on consequence rather than confidence, so that irreversible steps pause for a person even when the model reports high confidence.",
+  "Track the approval rate and the seconds per review. When approvals approach 100%, switch to sampling and measure errors directly."
  ],
  ".card .tag": [
   "Postures",
@@ -61,13 +61,13 @@
   "Three postures: a person approves every action, supervises a stream of them, or is absent entirely. Which one a feature uses is a decision to write down, not a property of the model.",
   "The model drafts and a person commits. The draft saves the work; the commit keeps the accountability with someone who can be asked why the action was taken.",
   "Send the confident cases straight through and route the rest to a person. The threshold is a product decision tuned to the cost of a wrong answer, not a model setting left at its default.",
-  "When the system hands a case to a person it must hand over the context too: what it tried, what it is unsure about, and what happens if nobody acts on it.",
-  "Every correction a reviewer makes is a labeled example. Capture it deliberately, with the reason attached, or the loop teaches the system nothing and the same case returns next week.",
-  "A reviewer who approves nine hundred correct suggestions will approve the next one without reading it. Review that is never wrong has stopped being review.",
-  "A person in every loop sets the ceiling on throughput. Measure seconds per review and queue depth before promising a human check on everything.",
-  "Log what the system proposed, who approved it, and what they could see at the time. Without that trail the loop cannot be audited and nobody can answer for the result.",
+  "When the system hands a case to a person, it must hand over the context too. The person needs to know what the system tried, where its confidence is low, and what happens if nobody acts.",
+  "Every correction that a reviewer makes is a labeled example. Capture it deliberately, with the reason attached. Otherwise, the loop teaches the system nothing, and the same case returns next week.",
+  "A reviewer who approves 900 correct suggestions will approve the next one without reading it. A review that never finds an error has stopped being a review.",
+  "A person in every loop limits throughput. Measure seconds per review and queue depth before you promise a human check on everything.",
+  "Log what the system proposed, who approved it, and what they could see at the time. Without that record, nobody can audit the loop or answer for the result.",
   "An agent that can send, buy, delete, or deploy should stop at those steps and ask. Gate on the consequence rather than the model’s confidence, and make each pause cheap to clear.",
-  "When volume outgrows review, move from in the loop to on the loop: sample the stream, watch the error rate, and pull the thread the moment it moves."
+  "When volume outgrows review, move from in the loop to on the loop. Sample the stream, watch the error rate, and investigate as soon as the rate moves."
  ],
  ".meta .label": [
   "Best for",
@@ -118,7 +118,7 @@
   "Reviewers already fix output",
   "Corrections cannot be attributed",
   "Auditing a loop that looks healthy",
-  "Approval rates approach 100 percent",
+  "Approval rates approach 100%",
   "Sampling already catches the errors",
   "Capacity planning",
   "Volume grows faster than the team",
@@ -137,6 +137,6 @@
   "Human-in-the-Loop in the Age of AI"
  ],
  ".ai-divider p": [
-  "Agents act in sequences, so the question moves from approving an output to approving a step, and from reviewing everything to choosing what may run unattended."
+  "Agents act in sequences, so the question changes. It moves from approving an output to approving a step, and from reviewing everything to choosing what may run unattended."
  ]
 }

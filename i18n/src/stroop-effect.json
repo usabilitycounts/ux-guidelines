@@ -6,14 +6,14 @@
   "When the <em>label</em> and the color disagree."
  ],
  "header .subtitle": [
-  "Reading is automatic; naming a color is not. When a label and its color carry different meanings — a green Delete button, a red success badge — the two readings collide and the person slows down, hesitates, and misclicks more often."
+  "Reading is automatic; naming a color is not. When a label and its color carry different meanings, the two readings collide. Examples are a green Delete button and a red success badge. The person slows down, hesitates, and misclicks more often."
  ],
  ".law-origin .body-text": [
-  "John Ridley Stroop published the experiment in the Journal of Experimental Psychology in 1935, as part of his doctoral work at George Peabody College. Participants named the ink colors of words, and when the word named a different color the task took them far longer than naming the colors of plain squares.",
-  "The explanation that stuck is automaticity: reading a familiar word happens whether you intend it or not, so the printed meaning arrives before the color does and has to be suppressed. The finding is among the most replicated in psychology, and it transfers to any interface where two channels of meaning point in different directions."
+  "John Ridley Stroop published the experiment in the Journal of Experimental Psychology in 1935, as part of his doctoral work at George Peabody College. Participants named the ink colors of words. When the word named a different color, the task took them far longer than naming the colors of plain squares.",
+  "The explanation that lasted is automaticity: Reading a familiar word happens whether you intend it or not. The printed meaning arrives before the color does, so you have to suppress it. The finding is among the most replicated in psychology, and it transfers to any interface where two channels of meaning point in different directions."
  ],
  ".law-content .law-desc": [
-  "When two signals about the same element carry conflicting meanings, the reader has to resolve the conflict before acting, and that resolution costs time and accuracy. On screen the two signals are usually the words and the color."
+  "When two signals about the same element carry conflicting meanings, the reader has to resolve the conflict before acting. That resolution costs time and accuracy. On screen the two signals are usually the words and the color."
  ],
  ".law-meta .label": [
   "Origin",
@@ -60,14 +60,14 @@
  ".card .desc": [
   "Green says proceed and safe; Delete says stop and think. Put them on the same button and every person meets a small contradiction they must resolve before clicking.",
   "A color is not decoration on a control; it is a second statement about what the control does. Choose it as deliberately as the words, because people read both.",
-  "A red badge reading Healthy, or an amber row labelled Resolved, forces a double take on exactly the screens people scan fastest. Status color and status word must say the same thing.",
-  "Red for destructive, green for confirm, amber for caution: these are conventions people bring with them. Breaking one to fit a brand palette moves the cost onto every user, every time.",
-  "The same interference appears between an icon and its label: a download arrow beside the word Upload, a trash can labelled Archive. Two channels, one contradiction, the same pause.",
-  "Red marks a fall in Western markets and a rise in Chinese ones; white reads as clean in some cultures and funereal in others. A conflict-free palette in one locale can conflict in the next.",
+  "A red badge reading Healthy, or an amber row labeled Resolved, makes people look twice on exactly the screens they scan fastest. Status color and status word must say the same thing.",
+  "Red for destructive, green for confirm, amber for caution: These are conventions people bring with them. Breaking one to fit a brand palette moves the cost onto every user, every time.",
+  "The same interference appears between an icon and its label: a download arrow beside the word Upload, a trash can labeled Archive. Two channels, one contradiction, the same pause.",
+  "Red marks a fall in Western markets and a rise in Chinese ones; white reads as clean in some cultures and as mourning in others. A conflict-free palette in one locale can conflict in the next.",
   "Eight percent of men have some form of color vision deficiency, so a meaning carried only by color is missing for them. Pair every color signal with a word, an icon, or a shape.",
-  "Walk the screens and list every place where a color and a word could disagree: buttons, badges, toasts, charts, empty states. The conflicts are easy to find once you look for them.",
-  "A model asked for a pretty interface will happily give a destructive action the accent color. Pass the semantics in with the request, then check the output against the labels.",
-  "Systems increasingly color-code how sure they are. If the badge is green while the sentence hedges, people believe the color and skip the caveat."
+  "Walk the screens and list every place where a color and a word could disagree: buttons, badges, toasts, charts, empty states. The conflicts are easy to find when you look for them.",
+  "A model asked for a pretty interface can easily give a destructive action the accent color. State what each color means in the request, then check the output against the labels.",
+  "Systems increasingly use color to show how certain an answer is. If the badge is green but the sentence is cautious, people believe the color and skip the caveat."
  ],
  ".meta .label": [
   "Best for",
@@ -137,6 +137,6 @@
   "Stroop in the Age of AI"
  ],
  ".ai-divider p": [
-  "Generated interfaces choose colors from style, not from meaning, so the agreement between a label and its color is now something to check rather than something to assume."
+  "Generated interfaces choose colors from style, not from meaning. The agreement between a label and its color is now something to check rather than something to assume."
  ]
 }

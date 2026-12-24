@@ -6,14 +6,14 @@
   "Show what matters now. Reveal the rest on demand."
  ],
  "header .subtitle": [
-  "Progressive disclosure defers advanced or rarely used options to a secondary layer, keeping the first screen focused on what most users need most of the time. It is the working compromise between power and simplicity."
+  "Progressive disclosure moves advanced or rarely used options to a secondary layer. The first screen stays focused on what most users need most of the time. It is the working compromise between power and simplicity."
  ],
  ".law-origin .body-text": [
-  "The technique was studied at IBM in the early 1980s, where <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a>’s training-wheels interface cut novice errors by hiding advanced functions until users were ready for them.",
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> popularized the pattern for interface design, calling progressive disclosure one of the best ways to satisfy both novice and expert users with a single interface."
+  "The technique was studied at IBM in the early 1980s. There, <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a>’s training-wheels interface cut novice errors by hiding advanced functions until users were ready for them.",
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> popularized the pattern for interface design. He called progressive disclosure one of the best ways to satisfy both novice and expert users with a single interface."
  ],
  ".law-content .law-desc": [
-  "Show users only what they need for the current task, and provide a clearly labeled path to the rest. Primary options stay immediate; advanced, rare, or dangerous options sit one deliberate step away — present, but not in the way."
+  "Show users only what they need for the current task, and provide a clearly labeled path to the rest. Primary options stay immediate. Advanced, rare, or dangerous options sit one deliberate step away: present, but not in the way."
  ],
  ".law-meta .label": [
   "Origin",
@@ -46,14 +46,14 @@
   "Reasoning on Demand"
  ],
  ".card .desc": [
-  "The core move: a small primary set shown immediately, and a labeled door to everything else. Novices never meet the complexity; experts reach it in one click. Both groups use the same product.",
-  "The pattern lives or dies on what goes in layer one. Usage data decides: the handful of options that cover the great majority of tasks stay visible. Guess wrong and you’ve buried the product’s core.",
-  "The disclosure controls are a small family: the accordion, the “Show advanced” link, the overflow menu, the details drawer. Each needs an honest label — users must predict what’s behind the door before opening it.",
-  "A multi-step wizard discloses progressively across time instead of space: each step shows one decision’s worth of interface. The full form would terrify; the sequence feels manageable.",
-  "The pattern’s failure mode is over-hiding: when a frequently needed option lands in layer two, every user pays a click forever, and support tickets read “where did X go?” Frequency, not complexity, decides placement.",
-  "Tooltips, popovers, and expandable rows disclose depth in place — the summary stays scannable while the detail waits underneath. Shneiderman’s mantra applies: overview first, details on demand.",
-  "A good model response is progressive disclosure in prose: the direct answer up top, the derivation expandable below. Dumping the full reasoning on everyone is the wall-of-form mistake, rewritten in text.",
-  "Agent traces, tool calls, and chain-of-thought belong behind a disclosure: visible enough to audit, folded enough to stay out of the way. Trust needs the door to exist; flow needs it closed by default."
+  "The interface shows a small primary set immediately and gives a labeled path to everything else. Novices never meet the complexity, and experts reach it in one click. Both groups use the same product.",
+  "The pattern succeeds or fails on what goes in the first layer. Let usage data decide: The few options that cover the great majority of tasks stay visible. If you guess wrong, you hide the product’s core.",
+  "There are only a few disclosure controls: the accordion, the “Show advanced” link, the overflow menu, and the details drawer. Each one needs an honest label, because users must predict what it contains before they open it.",
+  "A multistep wizard discloses progressively across time instead of space: Each step shows only the interface for one decision. The full form would overwhelm people, but the sequence feels manageable.",
+  "The pattern fails when it hides too much. When a frequently needed option is in the second layer, every user pays an extra click every time. Support tickets then ask “where did X go?” Frequency, not complexity, decides placement.",
+  "Tooltips, popovers, and expandable rows disclose depth in place. The summary stays easy to scan, and the detail waits underneath. Ben Shneiderman’s mantra applies: overview first, details on demand.",
+  "A good model response is progressive disclosure in prose: the direct answer first, with the derivation expandable below. Showing the full reasoning to everyone repeats the mistake of putting a whole form on one screen.",
+  "Agent traces, tool calls, and chain-of-thought belong behind a disclosure control. They should be visible enough to audit but collapsed enough to stay out of the way. Trust needs the control to exist; flow needs it closed by default."
  ],
  ".meta .label": [
   "Layer one",
@@ -85,14 +85,14 @@
   "Novice and expert",
   "Usage, not opinion",
   "Covers most tasks",
-  "Buries the core",
+  "Hides the core",
   "Accordion · drawer · more",
   "Predict the contents",
   "Never get opened",
   "Across time",
   "One decision",
-  "The wall-of-form",
-  "Over-hiding",
+  "Whole form on one screen",
+  "Hiding too much",
   "Frequency of use",
   "“Where did X go?”",
   "Tooltip · popover · row",
@@ -100,21 +100,21 @@
   "Overview first",
   "The direct answer",
   "The working",
-  "The door exists",
+  "The control exists",
   "Closed by default"
  ],
  ".ai-divider h2": [
   "Progressive Disclosure in the Age of AI"
  ],
  ".ai-divider p": [
-  "Chat answers and agent reasoning are disclosure problems: the short answer first, the working shown to those who ask."
+  "Chat answers and agent reasoning are disclosure problems: Give the short answer first, and show the working to those who ask."
  ],
  ".apply-list li": [
-  "A settings screen has grown to sixty controls and new users cannot tell which three they actually need to touch.",
-  "Every field is on one screen, and that wall of inputs is where most people abandon the flow entirely.",
+  "A settings screen has grown to 60 controls, and new users cannot tell which three they actually need to touch.",
+  "Every field is on one screen, and that long list of inputs is where most people abandon the flow entirely.",
   "Support tickets keep asking where a familiar option went after it was moved behind an overflow menu labeled More.",
-  "Pick layer one from usage data rather than opinion, keeping visible only the options that cover the great majority of tasks.",
-  "Label every disclosure control so people can predict what is behind it, because an accordion named More never gets opened.",
+  "Pick the first layer from usage data rather than opinion. Keep visible only the options that cover the great majority of tasks.",
+  "Label every disclosure control so that people can predict what is behind it, because people never open an accordion named More.",
   "Split a long form into a wizard that puts one decision on each step, and reserve tooltips for detail that stays in place."
  ]
 }

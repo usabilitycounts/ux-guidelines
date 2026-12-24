@@ -6,14 +6,14 @@
   "Lo primero y lo último se quedan. El medio se difumina."
  ],
  "header .subtitle": [
-  "Hermann Ebbinghaus descubrió que las personas recuerdan mejor los primeros y los últimos elementos de una serie — primacía y recencia — mientras el medio se desdibuja. El efecto decide qué va en los extremos de tus menús, listas y flujos."
+  "Hermann Ebbinghaus descubrió que las personas recuerdan mejor los primeros y los últimos elementos de una serie, mientras el medio se desdibuja. Estos efectos se llaman primacía y recencia. Deciden qué va en los extremos de tus menús, listas y flujos."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Hermann_Ebbinghaus\" target=\"_blank\" rel=\"noopener\">Hermann Ebbinghaus</a>, el psicólogo alemán que fundó el estudio experimental de la memoria, documentó el efecto de posición serial en la década de 1880 — memorizando miles de sílabas sin sentido sobre sí mismo y trazando dónde fallaba el recuerdo.",
-  "Sus curvas mostraban el recuerdo más alto al inicio de una lista (primacía) y al final (recencia), con una caída en el medio; la explicación — los primeros elementos ensayados hasta la memoria a largo plazo, los últimos aún en la memoria de trabajo — llegó con la investigación de los años 60. Los mismos experimentos produjeron la curva del olvido y el efecto de espaciado."
+  "<a href=\"https://en.wikipedia.org/wiki/Hermann_Ebbinghaus\" target=\"_blank\" rel=\"noopener\">Hermann Ebbinghaus</a>, el psicólogo alemán que fundó el estudio experimental de la memoria, documentó el efecto de posición serial en la década de 1880. Él mismo fue su sujeto: memorizó miles de sílabas sin sentido y trazó dónde fallaba el recuerdo.",
+  "Sus curvas mostraban el recuerdo más alto al inicio de una lista (primacía) y al final (recencia), con una caída en el medio. Las explicaciones llegaron con la investigación de los años 60: la gente ensaya los primeros elementos hasta la memoria a largo plazo, y los últimos siguen en la memoria de trabajo. Los mismos experimentos produjeron la curva del olvido y el efecto de espaciado."
  ],
  ".law-content .law-desc": [
-  "Cuando las personas recuerdan una serie, el rendimiento forma una U: los primeros elementos se benefician del ensayo hacia la memoria a largo plazo, los últimos de seguir en la memoria de trabajo, y los del medio pierden ambas ventajas. En las interfaces, la posición es una decisión de memoria."
+  "Cuando las personas recuerdan una serie, el rendimiento forma una U. Los primeros elementos se benefician del ensayo hacia la memoria a largo plazo. Los últimos se benefician porque siguen en la memoria de trabajo. Los del medio pierden ambas ventajas. En las interfaces, la posición es una decisión de memoria."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -46,14 +46,14 @@
   "Perdido en el medio"
  ],
  ".card .desc": [
-  "Los primeros elementos de cualquier secuencia reciben la mayor atención y el mayor ensayo — los usuarios vuelven a ellos mentalmente mientras procesan el resto. El primer elemento del menú, la primera pantalla de onboarding y el primer punto de una lista hacen un trabajo desproporcionado.",
-  "Los elementos finales están frescos en la memoria de trabajo cuando la secuencia termina. La última pantalla de un flujo, la línea de cierre de un diálogo y la acción inferior de una hoja se recuerdan casi tan bien como los primeros.",
-  "Representa el recuerdo frente a la posición y la forma es una U — alta en ambos extremos, hundida en el medio. Cualquier cosa que deba recordarse desde el medio de una secuencia necesita ayuda extra: énfasis, repetición o reubicación.",
-  "Coloca los destinos más importantes al principio y al final de menús y barras de pestañas — Inicio en un extremo, el perfil o el carrito en el otro. El medio es donde los destinos secundarios viven cómodamente.",
-  "La caída no es espacio desperdiciado — es donde pertenecen los elementos de bajo riesgo. Las subpáginas de ajustes, las opciones de casos límite y los enlaces legales pueden vivir a mitad de lista sin coste, liberando los extremos para lo que debe encontrarse y recordarse.",
-  "En el onboarding y el checkout, los usuarios recuerdan cómo empezó y cómo terminó. Abre con el valor, cierra con la victoria — y deja las partes tediosas (formularios, permisos) en el medio, donde se difuminan.",
-  "Las instrucciones al principio y al final de un prompt largo se siguen con más fiabilidad que las enterradas en el medio. La misma forma de primacía y recencia que gobierna las listas humanas gobierna a qué atiende un modelo.",
-  "Los modelos de contexto largo recuerdan mejor el inicio y el final de su contexto — la calidad de recuperación se hunde para el material intermedio. Dale a un modelo cien documentos y los del medio necesitarán el realce más deliberado."
+  "Los primeros elementos de cualquier secuencia reciben la mayor atención y el mayor ensayo, porque los usuarios vuelven a ellos mentalmente mientras procesan el resto. El primer elemento del menú, la primera pantalla de onboarding y el primer punto de una lista hacen un trabajo desproporcionado.",
+  "Los elementos finales siguen frescos en la memoria de trabajo cuando la secuencia termina. Eso beneficia a la última pantalla de un flujo, la línea de cierre de un diálogo y la acción inferior de una hoja. La gente los recuerda casi tan bien como los primeros.",
+  "Representa el recuerdo frente a la posición y la forma es una U, alta en ambos extremos y baja en el medio. Cualquier cosa que la gente deba recordar desde el medio de una secuencia necesita ayuda extra: énfasis, repetición o reubicación.",
+  "Coloca los destinos más importantes al principio y al final de menús y barras de pestañas. Por ejemplo, pon Inicio en un extremo y el perfil o el carrito en el otro. El medio es un buen lugar para los destinos secundarios.",
+  "La caída no es espacio desperdiciado. Es donde deben ir los elementos de bajo riesgo. Las subpáginas de ajustes, las opciones de casos límite y los enlaces legales pueden estar a mitad de lista sin coste. Así los extremos quedan libres para lo que la gente debe encontrar y recordar.",
+  "En el onboarding y el checkout, los usuarios recuerdan cómo empezó el flujo y cómo terminó. Empieza con el valor y termina con el logro. Deja las partes tediosas (formularios, permisos) en el medio, donde se difuminan.",
+  "Los modelos siguen con más fiabilidad las instrucciones al principio y al final de un prompt largo que las enterradas en el medio. La misma forma de primacía y recencia que gobierna las listas humanas gobierna a qué atiende un modelo.",
+  "Los modelos de contexto largo recuerdan mejor el inicio y el final de su contexto, y la calidad de recuperación baja para el material intermedio. Si das a un modelo 100 documentos, los del medio necesitan el realce más deliberado."
  ],
  ".meta .label": [
   "Posición",
@@ -107,14 +107,14 @@
   "La posición serial en la era de la IA"
  ],
  ".ai-divider p": [
-  "Los modelos tienen su propio problema con el medio — los contextos largos recuerdan mejor su inicio y su final. La vieja curva de la memoria encontró una máquina nueva."
+  "Los modelos tienen su propio problema con el medio: los contextos largos recuerdan mejor su inicio y su final. La vieja curva de la memoria aparece ahora en las máquinas."
  ],
  ".apply-list li": [
   "Se reordena una barra de pestañas y el equipo debe decidir qué destino merece el primer lugar.",
   "Estás ordenando un flujo de alta que mezcla el relato de valor con permisos y formularios de cuenta.",
-  "En un prompt de sistema largo, las instrucciones del medio se ignoran una y otra vez durante las evaluaciones.",
+  "Una función de IA ignora una y otra vez las instrucciones del medio de un prompt de sistema largo durante las evaluaciones.",
   "Ordena los elementos del menú por importancia y ancla los dos principales en la primera y última posición.",
-  "Sitúa en el centro de la lista lo de menor peso: subpáginas de ajustes, enlaces legales y casos extremos.",
-  "Abre el flujo con el valor y ciérralo con el logro, dejando formularios y permisos en medio."
+  "Sitúa en el centro de la lista el contenido de bajo riesgo, como subpáginas de ajustes, enlaces legales y casos límite.",
+  "Abre el flujo con el valor y ciérralo con el logro. Deja los formularios y permisos en medio."
  ]
 }

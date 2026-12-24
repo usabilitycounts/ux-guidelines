@@ -6,14 +6,14 @@
   "Under 400 millisekunder blir arbetet ett samtal."
  ],
  "header .subtitle": [
-  "Walter Doherty och A. J. Thadanis forskning på IBM från 1982: när ett system svarar på under 400 millisekunder skjuter produktiviteten i höjden – användaren och datorn håller samma tankegång. Här tillsammans med de klassiska gränserna för svarstid som varje gränssnitt fortfarande lever efter."
+  "Walter Doherty och A. J. Thadanis forskning på IBM från 1982 visade att produktiviteten stiger kraftigt när ett system svarar på under 400 millisekunder. Datorn hinner med användarens tankegång. Den här sidan kombinerar resultatet med de klassiska gränserna för svarstid som fortfarande gäller för varje gränssnitt."
  ],
  ".law-origin .body-text": [
-  "Walter J. Doherty och A. J. Thadani var forskare på IBM som studerade ekonomin i interaktiv databehandling. Deras artikel The Economic Value of Rapid Response Time från 1982 kullkastade tidens antagande att svarstider på två sekunder var tillräckligt bra – produktiviteten steg kraftigt när svarstiderna sjönk under 400 millisekunder.",
+  "Walter J. Doherty och A. J. Thadani var forskare på IBM som studerade ekonomin i interaktiv databehandling. Deras artikel The Economic Value of Rapid Response Time från 1982 kullkastade tidens antagande att svarstider på två sekunder var tillräckligt bra. Produktiviteten steg kraftigt när svarstiderna sjönk under 400 millisekunder.",
   "Fyndet gjorde systemets hastighet till ett ekonomiskt argument: snabbare maskiner betalade sig genom återvunnen mänsklig uppmärksamhet. Årtionden senare dyker samma tröskel upp i prestandabudgetar för webben, och <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsens</a> gränser för svarstid för ramverket vidare."
  ],
  ".law-content .law-desc": [
-  "Produktiviteten skjuter i höjden när en dator och dess användare samspelar i ett tempo – under 400 millisekunder – där ingen av dem behöver vänta på den andra. Under tröskeln känns arbetet som ett samtal, över den bryter varje paus användarens tankegång och felen ökar."
+  "Produktiviteten stiger kraftigt när en dator och dess användare samspelar i ett tempo under 400 millisekunder, så att ingen av dem behöver vänta på den andra. Under tröskeln känns arbetet som ett samtal. Över den bryter varje paus användarens tankegång, och felen ökar."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -46,14 +46,14 @@
   "Bekräfta, tänk sedan"
  ],
  ".card .desc": [
-  "Doherty och Thadani mätte transaktioner per timme medan svarstiden sjönk. Kurvan är inte linjär – under 400 ms slutar användarna att anpassa sitt tänkande efter maskinens pauser, och produktiviteten gör ett språng.",
-  "<a href=\"people.html#p-jakob-nielsen\">Jakob Nielsens</a> tre gränser står bredvid Dohertys tröskel: 0,1 sekund känns omedelbart, 1 sekund behåller tankeflödet och 10 sekunder är uppmärksamhetens yttersta gräns – efter det byter användarna uppgift.",
-  "När systemet inte kan svara på 400 ms kan det ändå bekräfta på 400 ms. Skelettskärmar, nedtryckta lägen och omedelbar lokal återkoppling får en långsam åtgärd att kännas responsiv – upplevd hastighet är ett designmaterial.",
-  "Genomför ändringen på skärmen innan nätverket bekräftar den. Meddelandet syns i tråden, reglaget slår om, objektet sorterar in sig – och systemet stämmer av i bakgrunden. Användaren väntar aldrig på en tur och retur.",
-  "Ingen enskild fördröjning dödar ett arbetsflöde – det är ackumuleringen som gör det. En sökning på 700 ms, ett filter på 900 ms, en sparning på 1,2 s: under en arbetsdag blir pauserna till bruten koncentration och klumpat, felbenäget arbete.",
-  "Behandla 400 ms som du behandlar en visuell specifikation. Ge varje interaktion en budget, mät den långsammaste vägen i verkligheten – inte på demomaskinen – och lägg utvecklingstiden där användarna faktiskt väntar.",
-  "En modell som tar åtta sekunder bryter mot varje gräns på den här sidan – om den inte streamar. Tokens som dyker upp i läshastighet håller användaren kvar i samtalet under 400 ms, även när hela svaret ligger sekunder bort.",
-  "Prompten ska landa omedelbart – återgiven i tråden inom 100 ms – medan modellen arbetar. Tröskeln styr bekräftelsen, inte svaret. Död luft efter att du skickat är den enda AI-fördröjning som inte går att förlåta."
+  "Doherty och Thadani mätte transaktioner per timme medan svarstiden sjönk. Kurvan är inte linjär. Under 400 millisekunder slutar användarna att anpassa sitt tänkande efter maskinens pauser, och produktiviteten gör ett språng.",
+  "<a href=\"people.html#p-jakob-nielsen\">Jakob Nielsens</a> tre gränser står bredvid Dohertys tröskel. Ett svar på 0,1 sekund känns omedelbart, och ett svar på en sekund behåller tankeflödet. Uppmärksamhetens yttersta gräns är 10 sekunder. Efter det byter användarna uppgift.",
+  "När systemet inte kan svara på 400 millisekunder kan det ändå bekräfta åtgärden på 400 millisekunder. Skelettskärmar, nedtryckta lägen och omedelbar lokal återkoppling får en långsam åtgärd att kännas responsiv. Upplevd hastighet är något du kan designa.",
+  "Genomför ändringen på skärmen innan nätverket bekräftar den. Meddelandet syns i tråden, reglaget slår om och objektet sorterar in sig. Systemet stämmer av ändringen i bakgrunden. Användaren väntar aldrig på nätverket.",
+  "Ingen enskild fördröjning förstör ett arbetsflöde, men många fördröjningar tillsammans gör det. Tänk på en sökning på 700 millisekunder, ett filter på 900 millisekunder och en sparning på 1,2 sekunder. Under en arbetsdag blir pauserna till bruten koncentration och klumpat, felbenäget arbete.",
+  "Behandla 400 millisekunder som du behandlar en visuell specifikation. Ge varje interaktion en budget, och mät den långsammaste vägen i verkligheten, inte på demomaskinen. Lägg utvecklingstiden där användarna faktiskt väntar.",
+  "En modell som tar åtta sekunder bryter mot varje gräns på den här sidan, om den inte streamar. Tokens som dyker upp i läshastighet håller användaren kvar i samtalet under 400 millisekunder, även när hela svaret ligger sekunder bort.",
+  "Prompten ska synas i tråden omedelbart, inom 100 millisekunder, medan modellen arbetar. Tröskeln styr bekräftelsen, inte svaret. Tystnad efter att användaren har skickat är den enda AI-fördröjning som användare inte förlåter."
  ],
  ".meta .label": [
   "Tröskel",
@@ -107,11 +107,11 @@
   "Dohertytröskeln i AI-eran"
  ],
  ".ai-divider p": [
-  "Modeller tar sekunder, inte millisekunder. Tröskeln ger inte efter – så gränssnittet måste använda väntetiden ärligt."
+  "Modeller tar sekunder, inte millisekunder. Tröskeln ändras inte, så gränssnittet måste använda väntetiden ärligt."
  ],
  ".apply-list li": [
   "Utvecklarna frågar om ett filter på 900 millisekunder är tillräckligt bra för att släppas, och ingen har en siffra att svara med.",
-  "Du granskar ett sparflöde där knappen står död i en sekund innan något syns hända.",
+  "Du granskar ett sparflöde där knappen inte ger någon respons på en sekund innan något syns hända.",
   "Supporten rapporterar att folk samlar ihop sina ändringar i ett stort pass i stället för att arbeta löpande under dagen.",
   "Budgetera varje interaktion till under 400 ms och skriv in målet i specifikationen bredvid de visuella kraven.",
   "Mät den långsammaste vägen i verkligheten på riktiga enheter och nätverk, inte på demodatorn på kontorets wifi.",
@@ -119,5 +119,8 @@
  ],
  ".law-formula-note": [
   "svarstiden under vilken uppmärksamhet, flöde och produktivitet håller."
+ ],
+ ".law-formula-eq": [
+  "Tröskel ≈ 400 ms"
  ]
 }

@@ -6,11 +6,11 @@
   "Wenn die Maschine es sagt, wird es stimmen."
  ],
  "header .subtitle": [
-  "Mosier und Skitka zeigten in den 1990ern, dass Menschen automatisierten Vorschlägen zu sehr vertrauen — ihnen folgen, wenn sie falsch sind, und übersehen, was die Maschine übersieht. Im KI-Zeitalter ist das der Bias, gegen den jedes Interface entworfen werden muss."
+  "Mosier und Skitka zeigten in den 1990ern, dass Menschen automatisierten Vorschlägen zu sehr vertrauen. Menschen folgen falschen Vorschlägen und übersehen, was die Maschine übersieht. Im KI-Zeitalter muss jedes Interface gegen diesen Bias entworfen werden."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> und Kathleen Mosier untersuchten in den 1990ern Flugbesatzungen mit Cockpit-Automatisierung. Bei einem fehlerhaften automatischen Hinweis folgten erfahrene Piloten ihm in Fehler, die sie allein nie gemacht hätten — und blieb die Automatik stumm, übersahen sie Ereignisse, für die sie trainiert waren.",
-  "Ihre Arbeit benannte den Automation Bias und teilte ihn in zwei Fehlerarten: Kommissionsfehler — tun, was die Maschine fälschlich vorschlägt — und Omissionsfehler — unterlassen, was die Maschine nicht gemeldet hat. Die Befunde wanderten in Medizin, Sicherheitskontrollen und jedes Interface mit automatischer Antwort."
+  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> und Kathleen Mosier untersuchten in den 1990ern Flugbesatzungen mit Cockpit-Automatisierung. War ein automatischer Hinweis fehlerhaft, folgten ihm erfahrene Piloten und machten Fehler, die sie allein nie gemacht hätten. Blieb die Automatik stumm, übersahen sie Ereignisse, für die sie trainiert waren.",
+  "Ihre Arbeit benannte den Automation Bias und teilte ihn in zwei Fehlerarten. Kommissionsfehler bedeuten, zu tun, was die Maschine fälschlich vorschlägt. Omissionsfehler bedeuten, zu unterlassen, was die Maschine nicht gemeldet hat. Die Befunde gelangten aus der Luftfahrt in Medizin, Sicherheitskontrollen und jedes Interface mit automatischer Antwort."
  ],
  ".law-content .law-desc": [
   "Menschen behandeln automatisierte Vorschläge als Ersatz für die eigene Wachsamkeit statt als eine Eingabe von mehreren. Das Vertrauen in die Maschine übersteigt ihre tatsächliche Zuverlässigkeit, die Aufmerksamkeit verfällt, und weder falsche Vorschläge noch stilles Versagen werden hinterfragt."
@@ -46,13 +46,13 @@
   "Die Nähte zeigen"
  ],
  ".card .desc": [
-  "Trainierte Piloten folgten im Simulator falschen automatischen Warnungen — und schalteten gesunde Triebwerke ab — während sie Ausfälle übersahen, die die Automatik nie meldete. Erfahrung schützte sie nicht; die bloße Anwesenheit einer automatischen Hilfe veränderte ihr Prüfen.",
-  "Kommission: tun, was die Maschine fälschlich vorschlägt. Omission: übersehen, was die Maschine nicht gemeldet hat. Das Zweite ist leiser und schlimmer — nichts auf dem Bildschirm hat je um Zweifel gebeten.",
-  "Ein vorausgefülltes Feld, ein erstes Ranking-Ergebnis, eine hervorgehobene Empfehlung — was das System zuerst anbietet, reichen die meisten ein. Automation Bias macht die Qualität von Vorgaben zur Sicherheitseigenschaft, nicht zum Komfort.",
-  "Das Ziel ist nicht weniger Vertrauen — sondern zutreffendes Vertrauen. Zeigen Sie Konfidenz, zeigen Sie, was geprüft wurde und was nicht, und machen Sie Zuverlässigkeit spürbar. Ein System, das Unsicherheit zugibt, erzeugt bessere Entscheidungen als eines, das immer sicher klingt.",
-  "Annehmen mit einem Tipp passt zu folgenlosen Vorschlägen und nicht zu folgenschweren. Passen Sie den Aufwand an die Kosten des Irrtums an: eine bewusste Bestätigung, ein Diff zum Prüfen, eine zweite Quelle — Reibung als Feature, sparsam eingesetzt.",
-  "Je besser die Automatik, desto weniger wird sie geprüft — bis zu dem Ausfall, der zählt. Prüfungen, die immer durchgewinkt werden, sind keine Prüfungen mehr. Ist ein Mensch das Sicherheitsnetz, muss das Interface ihn wirklich beteiligt halten.",
-  "Modell-Ausgaben kommen flüssig, selbstsicher und formatiert an — jedes Oberflächensignal sagt „fertig“. Nutzer übernehmen Code, den sie nicht gelesen, und Prosa, die sie nicht geprüft haben. Interfaces, die Prüfen leichter machen als Annehmen, sind das Gegengewicht.",
+  "Trainierte Piloten folgten im Simulator falschen automatischen Warnungen und schalteten gesunde Triebwerke ab. Sie übersahen auch Ausfälle, die die Automatik nie meldete. Erfahrung schützte sie nicht, denn die Anwesenheit einer automatischen Hilfe veränderte, wie sorgfältig sie hinsahen.",
+  "Kommission bedeutet, zu tun, was die Maschine fälschlich vorschlägt. Omission bedeutet, zu übersehen, was die Maschine nicht gemeldet hat. Omission ist leiser und schlimmer, denn nichts auf dem Bildschirm weckt Zweifel.",
+  "Die meisten Nutzer reichen ein, was das System zuerst anbietet: ein vorausgefülltes Feld, das erste Ergebnis im Ranking oder eine hervorgehobene Empfehlung. Automation Bias macht die Qualität von Vorgaben zur Sicherheitseigenschaft, nicht zum Komfort.",
+  "Das Ziel ist nicht weniger Vertrauen, sondern zutreffendes Vertrauen. Zeigen Sie Konfidenz, und zeigen Sie, was das System geprüft hat und was nicht, damit Menschen seine Zuverlässigkeit beurteilen können. Mit einem System, das Unsicherheit zeigt, treffen Menschen bessere Entscheidungen als mit einem, das immer sicher klingt.",
+  "Annehmen mit einem Tipp passt zu Vorschlägen mit geringem Risiko und nicht zu folgenschweren. Passen Sie den Aufwand an die Kosten des Irrtums an. Verlangen Sie eine bewusste Bestätigung, die Prüfung eines Diffs oder eine zweite Quelle. Reibung kann ein Feature sein, wenn Sie sie sparsam einsetzen.",
+  "Je besser die Automatik, desto weniger prüfen Menschen sie, bis zu dem Ausfall, der zählt. Prüfungen sind keine Prüfungen mehr, wenn Menschen immer ohne Kontrolle zustimmen. Ist ein Mensch das Sicherheitsnetz, muss das Interface ihn wirklich beteiligt halten.",
+  "Modell-Ausgaben sind flüssig, selbstsicher und formatiert, also sagt jedes Oberflächensignal, dass sie fertig sind. Nutzer übernehmen Code, den sie nicht gelesen, und Prosa, die sie nicht geprüft haben. Das Gegengewicht ist ein Interface, das Prüfen leichter macht als Annehmen.",
   "Legen Sie Quellen offen, zeigen Sie, was geprüft wurde, markieren Sie das Unsichere, und machen Sie Widerspruch gegen das Modell zur erstklassigen Aktion. Ein KI-Interface, das seine Nähte versteckt, lädt zu blindem Vertrauen ein; eines, das sie zeigt, zu Urteilskraft."
  ],
  ".meta .label": [
@@ -85,7 +85,7 @@
   "Schützte sie nicht",
   "Dem falschen Rat folgen",
   "Das stille Versagen übersehen",
-  "Omission — nichts weckt Zweifel",
+  "Omission: Nichts weckt Zweifel",
   "Am häufigsten gewählt",
   "Eine Sicherheitseigenschaft",
   "Was wählen wir vor?",
@@ -107,14 +107,14 @@
   "Automation Bias im KI-Zeitalter"
  ],
  ".ai-divider p": [
-  "Mosier und Skitka untersuchten ein Cockpit. Heute bietet jedes Schreibwerkzeug, jeder Code-Editor und jedes Suchfeld automatisierte Antworten — und der Annehmen-Knopf ist immer einen Tipp entfernt."
+  "Mosier und Skitka untersuchten ein Cockpit. Heute bietet jedes Schreibwerkzeug, jeder Code-Editor und jedes Suchfeld automatisierte Antworten, und der Annehmen-Knopf ist immer einen Tipp entfernt."
  ],
  ".apply-list li": [
-  "Ihr ergänzt einen Modellvorschlag in einem Feld, das eine Fachkraft bisher nach eigenem Urteil selbst ausgefüllt hat.",
+  "Sie ergänzen einen Modellvorschlag in einem Feld, das eine Fachkraft bisher nach eigenem Urteil selbst ausgefüllt hat.",
   "Ein Compliance-Workflow verlangt menschliche Prüfung, doch das Audit-Log zeigt Freigaben fast jedes Vorgangs innerhalb weniger Sekunden.",
   "Das Team entscheidet, welches von drei gerankten Ergebnissen in Suche oder Empfehlung als Standard vorausgewählt wird.",
-  "Prüft jeden vorbelegten Wert und jede Voreinstellung in der Spezifikation und behandelt deren Korrektheit als Sicherheitsanforderung, nicht als Komfort.",
-  "Koppelt den Bestätigungsaufwand an die Fehlerkosten: ein Tap bei harmlosen Vorschlägen, ein prüfbarer Diff bei folgenreichen Entscheidungen.",
-  "Zeigt Quellen, Konfidenz und das Ungeprüfte an und macht den Widerspruch gegen den Vorschlag zur gleichwertigen Aktion."
+  "Prüfen Sie jeden vorbelegten Wert und jede Voreinstellung in der Spezifikation und behandeln Sie deren Korrektheit als Sicherheitsanforderung, nicht als Komfort.",
+  "Koppeln Sie den Bestätigungsaufwand an die Fehlerkosten: ein Tap bei harmlosen Vorschlägen, ein prüfbarer Diff bei folgenreichen Entscheidungen.",
+  "Zeigen Sie Quellen, Konfidenz und das Ungeprüfte an und machen Sie den Widerspruch gegen den Vorschlag zur gleichwertigen Aktion."
  ]
 }

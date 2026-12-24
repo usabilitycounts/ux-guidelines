@@ -6,14 +6,14 @@
   "Diez <em>reglas generales</em> para detectar lo que falla"
  ],
  "header .subtitle": [
-  "Las diez heurísticas de usabilidad de Jakob Nielsen siguen siendo la lista de verificación más usada para encontrar problemas de interfaz — cada una explicada con un ejemplo moderno y práctico."
+  "Las 10 heurísticas de usabilidad de Jakob Nielsen siguen siendo la lista de verificación más usada para encontrar problemas de interfaz. Esta página explica cada una con un ejemplo moderno y práctico."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> es un ingeniero de usabilidad danés que popularizó métodos de usabilidad rápidos y baratos desde 1989, después en Sun Microsystems, antes de cofundar Nielsen Norman Group con <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> en 1998. Su movimiento de 'usabilidad de descuento' convirtió las pruebas con cinco usuarios en un estándar de la industria.",
-  "Las diez heurísticas se desarrollaron con <a href=\"https://uxmatters.com/authors/archives/2021/05/rolf_molich.php\" target=\"_blank\" rel=\"noopener\">Rolf Molich</a> en 1990 y se refinaron en 1994 a partir de un análisis factorial de 249 problemas de usabilidad. Siguen siendo la lista de verificación más usada en la revisión experta — perduran porque describen limitaciones humanas, no tecnologías."
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> es un ingeniero de usabilidad danés que popularizó métodos de «usabilidad de descuento» rápidos y baratos. Empezó en 1989, trabajó después en Sun Microsystems y cofundó Nielsen Norman Group con <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> en 1998. Su movimiento de «usabilidad de descuento» convirtió las pruebas con cinco usuarios en un estándar de la industria.",
+  "Nielsen desarrolló las 10 heurísticas con <a href=\"https://uxmatters.com/authors/archives/2021/05/rolf_molich.php\" target=\"_blank\" rel=\"noopener\">Rolf Molich</a> en 1990 y las refinó en 1994 a partir de un análisis factorial de 249 problemas de usabilidad. Siguen siendo la lista de verificación más usada en la revisión experta. Perduran porque describen limitaciones humanas, no tecnologías."
  ],
  ".law-content .law-desc": [
-  "Diez reglas generales amplias para el diseño de interfaces — visibilidad del estado, correspondencia con el mundo real, control del usuario, consistencia, prevención de errores, reconocimiento antes que recuerdo, flexibilidad, minimalismo, buenos mensajes de error y ayuda. No son leyes: heurísticas para encontrar problemas rápido."
+  "Son 10 reglas generales amplias para el diseño de interfaces. Cubren la visibilidad del estado, la correspondencia con el mundo real, el control del usuario, la consistencia y la prevención de errores. También cubren el reconocimiento antes que el recuerdo, la flexibilidad, el minimalismo, los buenos mensajes de error y la ayuda. No son leyes, sino heurísticas para encontrar problemas rápido."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -56,16 +56,16 @@
  ".card .desc": [
   "El sistema siempre debería mantener a los usuarios informados de lo que está pasando, mediante retroalimentación apropiada en un tiempo razonable.",
   "Habla el idioma del usuario. Usa palabras, frases y conceptos que le resulten familiares, no términos orientados al sistema. Sigue las convenciones del mundo real.",
-  "Los usuarios eligen funciones del sistema por error con frecuencia y necesitan una \"salida de emergencia\" claramente marcada para abandonar el estado no deseado — ofrece deshacer y rehacer.",
+  "Los usuarios eligen funciones del sistema por error con frecuencia y necesitan una «salida de emergencia» claramente marcada para abandonar el estado no deseado. Ofrece deshacer y rehacer.",
   "Los usuarios no deberían tener que preguntarse si distintas palabras, situaciones o acciones significan lo mismo. Sigue las convenciones de la plataforma y de la industria.",
-  "Mejor que un buen mensaje de error es un diseño cuidadoso que evita que el problema ocurra en primer lugar — barandillas antes que guías.",
+  "Un diseño cuidadoso que evita que el problema ocurra en primer lugar es mejor que los buenos mensajes de error. Elige barandillas antes que guías.",
   "Minimiza la carga de memoria haciendo visibles los objetos, acciones y opciones. Los usuarios no deberían tener que recordar información de una parte de la interfaz a otra.",
-  "Los aceleradores — invisibles para los novatos — pueden agilizar la interacción de los expertos, de modo que el sistema sirva a ambos. Deja que los usuarios personalicen las acciones frecuentes.",
+  "Los aceleradores, que los novatos no ven, pueden agilizar la interacción de los expertos, de modo que el sistema sirva a ambos. Deja que los usuarios personalicen las acciones frecuentes.",
   "Las interfaces no deberían contener información irrelevante o que rara vez se necesita. Cada unidad extra de información compite con las relevantes y disminuye su visibilidad.",
-  "Los mensajes de error deberían expresarse en lenguaje llano, indicar el problema con precisión y sugerir una solución de forma constructiva. Dile al usuario qué falla y cómo arreglarlo.",
-  "Aunque es mejor que el sistema pueda usarse sin documentación, puede ser necesario ofrecer ayuda. Esa información debería ser fácil de buscar y estar centrada en la tarea del usuario.",
-  "La visibilidad del estado del sistema ahora significa tokens en streaming, un brillo de \"pensando\" y el progreso de las llamadas a herramientas. Diez segundos de silencio durante la generación se leen como una app congelada y rota.",
-  "Control y libertad del usuario, edición IA: un botón de detener a mitad del stream y un regenerar después. La primera respuesta del modelo es un borrador, nunca un callejón sin salida."
+  "Expresa los mensajes de error en lenguaje llano, indica el problema con precisión y sugiere una solución de forma constructiva. Dile al usuario qué falla y cómo arreglarlo.",
+  "Es mejor que la gente pueda usar el sistema sin documentación, pero la ayuda puede seguir siendo necesaria. Esa información debería ser fácil de buscar y estar centrada en la tarea del usuario.",
+  "La visibilidad del estado del sistema ahora significa tokens en streaming, un brillo mientras el modelo trabaja y el progreso de las llamadas a herramientas. Diez segundos de silencio durante la generación parecen una app congelada y rota.",
+  "En un producto de IA, control y libertad del usuario significa un botón de detener durante la generación y un botón de regenerar después. La primera respuesta del modelo es un borrador, nunca un callejón sin salida."
  ],
  ".meta .label": [
   "Cuidado con",
@@ -130,7 +130,7 @@
   "Desorden visual · Exceso de información",
   "Onboarding · Landing · Estados vacíos",
   "Recorta todo lo que no se gane su lugar",
-  "\"Error 504\" · Textos vagos",
+  "«Error 504» · Textos vagos",
   "Formularios · APIs · Errores de sistema",
   "Explica qué, por qué y cómo arreglarlo",
   "Ayuda enterrada · Manuales largos",
@@ -147,14 +147,14 @@
   "Las heurísticas en la era de la IA"
  ],
  ".ai-divider p": [
-  "Las diez heurísticas siguen vigentes — pero \"estado del sistema\", \"control del usuario\" y \"prevención de errores\" cobran un significado nuevo cuando el sistema es un modelo probabilístico."
+  "Las 10 heurísticas siguen vigentes. Pero «estado del sistema», «control del usuario» y «prevención de errores» cobran un significado nuevo cuando el sistema es un modelo probabilístico."
  ],
  ".apply-list li": [
-  "Un lanzamiento sale en dos semanas y no hay presupuesto para un estudio de usabilidad antes de publicarlo.",
+  "Faltan dos semanas para un lanzamiento y no hay presupuesto para un estudio de usabilidad antes de publicarlo.",
   "Dos equipos publicaron la misma acción con nombres distintos y la revisión de diseño necesita un vocabulario común.",
   "Tu generación tarda diez segundos y los usuarios recargan la página porque nada en pantalla indica que algo esté ocurriendo.",
-  "Realiza una evaluación heurística con las diez reglas antes de contratar pruebas con usuarios, registrando cada hallazgo bajo su heurística.",
+  "Realiza una evaluación heurística con las 10 heurísticas antes de contratar pruebas con usuarios, y registra cada hallazgo bajo la heurística que incumple.",
   "Reescribe cada mensaje de error para nombrar el problema en lenguaje claro e indicar el único paso que lo resuelve.",
-  "Entrega un botón de detener durante el streaming y otro de regenerar después, para que la primera respuesta sea un borrador."
+  "Entrega un botón de detener durante la generación y otro de regenerar después. La primera respuesta del modelo es entonces un borrador y no un callejón sin salida."
  ]
 }

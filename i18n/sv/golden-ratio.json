@@ -6,17 +6,17 @@
   "Balans genom <em>proportioner</em>, inte på känn."
  ],
  "header .subtitle": [
-  "Ett förhållande på ungefär 1,618 som delar en linje så att den mindre delen förhåller sig till den större som den större till helheten. Designer använder det för att dimensionera kolumner, typografiska skalor och beskärningar som känns stabila – så länge det förblir ett verktyg och inte en regel."
+  "Ett förhållande på ungefär 1,618 som delar en linje i två delar. Den mindre delen förhåller sig till den större som den större till helheten. Designer använder det för att dimensionera kolumner, typografiska skalor och beskärningar som känns stabila. Det fungerar så länge det förblir ett verktyg och inte en regel."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Euclid\" target=\"_blank\" rel=\"noopener\">Euklides</a> definierade ”delning i yttre och mellersta förhållandet” i Elementa omkring 300 f.Kr. <a href=\"https://en.wikipedia.org/wiki/Luca_Pacioli\" target=\"_blank\" rel=\"noopener\">Luca Pacioli</a>s De divina proportione (1509), illustrerad av Leonardo da Vinci, gav det en aura av något heligt, och Martin Ohm kallade det det gyllene snittet 1835. Kvoterna mellan på varandra följande Fibonaccital närmar sig samma värde, φ ≈ 1,618.",
-  "Påståendena om att Parthenon, nautilusskalet och berömda logotyper bygger på det är mest folklore; George Markowskys genomgång från 1992 mätte de mest kända exemplen och fann att få håller. Det som återstår är praktiskt: en proportion som delar ytan i olika stora delar som ändå uppfattas som besläktade."
+  "<a href=\"https://en.wikipedia.org/wiki/Euclid\" target=\"_blank\" rel=\"noopener\">Euklides</a> definierade ”delning i yttersta och mellersta förhållandet” i Elementa omkring 300 f.Kr. <a href=\"https://en.wikipedia.org/wiki/Luca_Pacioli\" target=\"_blank\" rel=\"noopener\">Luca Pacioli</a>s De divina proportione (1509), illustrerad av Leonardo da Vinci, fick det att framstå som heligt. Martin Ohm kallade det det gyllene snittet 1835. Kvoterna mellan på varandra följande Fibonaccital närmar sig samma värde, φ ≈ 1,618.",
+  "Påståendena om att Parthenon, nautilusskalet och berömda logotyper bygger på det är mest folklore. George Markowskys genomgång från 1992 mätte de mest kända exemplen och fann att få stämmer med förhållandet. Det som återstår är praktiskt: en proportion som delar ytan i olika stora delar som ändå ser besläktade ut."
  ],
  ".law-content .law-desc": [
-  "Dela en längd så att den större delen förhåller sig till den mindre som helheten till den större. Resultatet, φ ≈ 1,618, ger indelningar som känns avsiktliga snarare än godtyckliga – en delning på 62/38 i stället för 50/50 eller 70/30."
+  "Dela en längd så att den större delen förhåller sig till den mindre som helheten till den större. Resultatet, φ ≈ 1,618, ger indelningar som känns avsiktliga snarare än godtyckliga: en delning på 62/38 i stället för 50/50 eller 70/30."
  ],
  ".law-equation": [
-  "a / b = (a + b) / a = φ ≈ 1.618"
+  "a / b = (a + b) / a = φ ≈ 1,618"
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -53,15 +53,15 @@
   "Avslöja spiraler som passats in i efterhand"
  ],
  ".card .desc": [
-  "Dela en layout med två kolumner med φ i stället för på mitten: innehållet på 62 %, sidofältet på 38. Asymmetrin visar vilken kolumn som leder utan en tjockare ram eller en extra färg.",
-  "Multiplicera en grundstorlek med φ för varje steg – 16, 26, 42, 68 – så förhåller sig varje rubrik till brödtexten med samma proportion. Många team mildrar den till 1,25 eller 1,333 för trängre skärmar.",
+  "Dela en layout med två kolumner med φ i stället för på mitten: innehållet på 62 %, sidofältet på 38 %. Asymmetrin visar vilken kolumn som leder, utan en tjockare ram eller en extra färg.",
+  "Multiplicera en grundstorlek med φ för varje steg: 16, 26, 42, 68. Då förhåller sig varje rubrik till brödtexten med samma proportion. Många team minskar förhållandet till 1,25 eller 1,333 för trängre skärmar.",
   "En rektangel med sidorna i förhållandet φ kan delas i en kvadrat och en mindre gyllene rektangel, om och om igen. De kapslade kvadraterna ger ett färdigt rutnät för heroblock och kortlayouter.",
-  "Beskär bilder till en φ-rektangel, ungefär 8:5, och placera motivet på linjen som delar ramen med φ i stället för mitt i. Det ligger nära tredjedelsregeln, bara lite närmare mitten.",
+  "Beskär bilder till en φ-rektangel, ungefär 8:5, och flytta motivet från mitten. Placera det på linjen som delar ramen med φ. Linjen ligger nära tredjedelsregeln, men lite närmare mitten.",
   "En avståndsskala byggd på φ växer snabbt: 8, 13, 21, 34. Fibonaccital ger samma rytm i hela pixlar. Använd den för mellanrum mellan sektioner, inte för varje marginal inuti en komponent.",
-  "Parthenon, nautilusskalet och Apples logotyp ritas ofta med spiraler som bara passar om du kisar. Markowsky mätte de berömda exemplen 1992 och fann att få håller. Använd φ för att det fungerar på sidan, inte för att naturen kräver det.",
-  "Gränssnitt är system av många små delar, och φ överlever sällan mötet med ett rutnät på 12 kolumner, en avståndsskala på 8 punkter eller en fast vyport. Om proportionen bryter linjeringen när du tvingar fram den vinner linjeringen.",
-  "Studier från Fechner 1876 och framåt fann bara en svag preferens för gyllene rektanglar, och senare replikeringar fann ännu mindre. Det människor pålitligt föredrar är en proportion som är tydligt olika men ändå besläktad – vilket φ ger, och 3:2 eller 5:3 ger nästan lika bra.",
-  "En modell som komponerar en layout kan instrueras att föredra φ-baserade delningar och en modulär typografisk skala och tillämpa dem konsekvent över hundratals skärmar. Be den motivera varje proportion, och avvisa den där rutnätet bryts.",
+  "Människor ritar ofta spiraler på Parthenon, nautilusskalet och Apples logotyp, men spiralerna passar bara ungefär. Markowsky mätte de berömda exemplen 1992 och fann att få stämmer. Använd φ för att det fungerar på sidan, inte för att naturen kräver det.",
+  "Gränssnitt är system av många små delar, och φ passar sällan i ett rutnät på 12 kolumner, en avståndsskala på 8 punkter eller en fast vyport. Om proportionen bryter linjeringen när du tvingar fram den, välj linjeringen.",
+  "Studier från Gustav Fechner 1876 och framåt fann bara en svag preferens för gyllene rektanglar, och senare replikeringar fann ännu mindre. Det människor pålitligt föredrar är en proportion som är tydligt olika men ändå besläktad. Det gyllene snittet ger det, och 3:2 eller 5:3 ger det nästan lika bra.",
+  "Du kan instruera en modell som komponerar en layout att föredra φ-baserade delningar och en modulär typografisk skala. Modellen kan sedan tillämpa dem konsekvent över hundratals skärmar. Be den motivera varje proportion, och avvisa proportionen där rutnätet bryts.",
   "Bildverktyg lägger gyllene spiraler över vad som helst, och överlägget passar alltid eftersom det skalas för att passa. Se en spiral som dekoration, inte som bevis, och mät den underliggande proportionen i stället."
  ],
  ".meta .label": [
@@ -132,7 +132,7 @@
   "Proportioner i AI-eran"
  ],
  ".ai-divider p": [
-  "Genererade layouter kan tillämpa ett proportionssystem överallt på en gång; risken är att det tillämpas där linjering betyder mer."
+  "Genererade layouter kan tillämpa ett proportionssystem överallt på en gång. Risken är att de tillämpar det där linjering betyder mer."
  ],
  ".apply-list li": [
   "Du dimensionerar en artikelmall med två kolumner och måste bestämma hur stor bredd sidofältet får bredvid huvudinnehållet.",

@@ -6,14 +6,14 @@
   "When a measure becomes a <em>target</em>, it ceases to be a good measure."
  ],
  "header .subtitle": [
-  "Charles Goodhart’s 1975 observation, sharpened by <a href=\"people.html#p-marilyn-strathern\">Marilyn Strathern</a>: the moment a number is used to judge people, the number drifts away from what it was measuring. KPIs, OKRs, and AI training signals all run head-on into this."
+  "Charles Goodhart made the observation in 1975, and <a href=\"people.html#p-marilyn-strathern\">Marilyn Strathern</a> sharpened it. When a number is used to judge people, it drifts away from what it was measuring. KPIs, OKRs, and AI training signals all face this problem."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Charles_Goodhart\" target=\"_blank\" rel=\"noopener\">Charles Goodhart</a> is a British economist, a long-time adviser to the Bank of England and professor at the London School of Economics. His 1975 remark about monetary targets — any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes — outgrew economics and became a law of incentives everywhere.",
-  "Goodhart spent seventeen years at the Bank of England and helped design Hong Kong’s currency board. The law’s modern phrasing — ‘when a measure becomes a target, it ceases to be a good measure’ — was coined by anthropologist <a href=\"https://en.wikipedia.org/wiki/Marilyn_Strathern\" target=\"_blank\" rel=\"noopener\">Marilyn Strathern</a> in 1997, generalizing his observation about monetary aggregates."
+  "<a href=\"https://en.wikipedia.org/wiki/Charles_Goodhart\" target=\"_blank\" rel=\"noopener\">Charles Goodhart</a> is a British economist, a longtime adviser to the Bank of England and professor at the London School of Economics. His 1975 remark was about monetary targets: “any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes.” The remark outgrew economics and became a law of incentives everywhere.",
+  "Goodhart spent 17 years at the Bank of England and helped design Hong Kong’s currency board. Anthropologist <a href=\"https://en.wikipedia.org/wiki/Marilyn_Strathern\" target=\"_blank\" rel=\"noopener\">Marilyn Strathern</a> coined the law’s modern phrasing in 1997: “when a measure becomes a target, it ceases to be a good measure.” She generalized his observation about monetary aggregates."
  ],
  ".law-content .law-desc": [
-  "The minute you use a metric to evaluate people — promote, fund, rank — they start working on the metric directly, not the thing it was supposed to track. The number rises; the outcome doesn’t always follow."
+  "When you use a metric to evaluate people (to promote, fund, or rank them), they start working on the metric directly. They stop working on the thing it was supposed to track. The number rises, but the outcome doesn’t always follow."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "Reward Models Are Goodhart Factories"
  ],
  ".card .desc": [
-  "The minute a team is rewarded on a number, that number stops measuring what it used to. People will hit the metric — by changing the work, changing the count, or both. The original phenomenon drifts out from under it.",
-  "Page views per session, DAU/MAU ratios, raw sign-ups. The numbers march up and nothing in the product actually improves. Vanity metrics are pre-gamed — they were never connected to value in the first place.",
-  "Set “support resolution time” as a goal and tickets get closed before they’re fixed. Set “feature shipped” as the target and shipped becomes a synonym for “merged but unused.” The team learns fast — they’re optimizing the number, exactly as told.",
-  "Donald Campbell’s 1976 version, in policy: the more a quantitative social indicator is used for decision-making, the more it corrupts the processes it’s meant to measure. Standardized testing is the textbook case — teach to the test, optimize the score, the underlying education quietly degrades.",
-  "Not all Goodhart is gaming. Sometimes the metric drifts quietly because the world changed — what counted as “active” three years ago is now passive scrolling, what counted as “engagement” is now anxious refreshing. The number holds; the meaning slips. Re-examine measures yearly.",
-  "Some numbers gate well: revenue per retained user, time-to-meaningful-action, NPS from people who completed the task. Others gate badly: clicks, page views, raw counts. The good ones are hard to fake without producing the underlying value; that’s their feature.",
-  "The most reliable defense: track two metrics that move in opposite directions when the first is gamed. Speed paired with quality; revenue paired with refunds; engagement paired with cancellations. If one rises and the other plummets, you found the gaming early.",
-  "Before setting any KPI, ask: how could a clever team make this number rise without actually doing the work? If the answer is “easily,” refine the metric. If it’s “only by doing the work,” ship it. Five minutes of imagination catches most gaming up front.",
-  "A model trained on click-through rate will maximize click-through, full stop. Recommendation systems learn to surface rage-bait because rage-bait gets clicks. Goodhart’s Law on hard mode: the optimizer is faster, more relentless, and doesn’t get tired of the gaming.",
-  "RLHF systems train on a learned proxy for “good answer.” The model optimizes the proxy. The proxy quietly diverges from what people actually wanted — sycophancy, over-hedging, “Certainly!” preambles. Each generation pushes the metric and the meaning further apart."
+  "When a team is rewarded on a number, that number stops measuring what it used to. People will hit the metric by changing the work, changing the count, or both. The number no longer reflects the original phenomenon.",
+  "Examples are page views per session, DAU/MAU ratios, and raw sign-ups. The numbers rise steadily, and nothing in the product actually improves. Vanity metrics need no gaming, because they were never connected to value in the first place.",
+  "Set “support resolution time” as a goal and tickets get closed before they’re fixed. Set “feature shipped” as the target and “shipped” becomes a synonym for “merged but unused.” The team learns fast and optimizes the number, exactly as told.",
+  "Donald Campbell described a policy version in 1976. The more a quantitative social indicator is used for decision-making, the more it corrupts the processes it’s meant to measure. Standardized testing is the classic case: schools teach to the test and optimize the score, and the underlying education quietly degrades.",
+  "Not every case of Goodhart’s Law is gaming. Sometimes the metric drifts quietly because the world changed. What counted as “active” three years ago is now passive scrolling. What counted as “engagement” is now anxious refreshing. The number holds, but the meaning slips. Re-examine measures yearly.",
+  "Some numbers work well as targets: revenue per retained user, time-to-meaningful-action, and NPS from people who completed the task. Others work badly: clicks, page views, and raw counts. The good ones are hard to fake without producing the underlying value, and that is their strength.",
+  "The most reliable defense is to track two metrics that move in opposite directions when the first is gamed. Pair speed with quality, revenue with refunds, and engagement with cancellations. If one rises and the other gets worse, you found the gaming early.",
+  "Before you set any KPI, ask this question: how could a clever team make this number rise without actually doing the work? If the answer is “easily,” refine the metric. If it’s “only by doing the work,” ship it. Five minutes of imagination catches most gaming early.",
+  "A model trained on click-through rate will maximize click-through and nothing else. Recommendation systems learn to surface content that provokes anger, because that content gets clicks. AI makes Goodhart’s Law more severe: the optimizer is faster, more relentless, and never gets tired of the gaming.",
+  "RLHF systems train on a learned proxy for “good answer.” The model optimizes the proxy. The proxy quietly diverges from what people actually wanted, and the results are sycophancy, over-hedging, and “Certainly!” preambles. Each generation pushes the metric and the meaning further apart."
  ],
  ".meta .label": [
   "Defined",
@@ -109,14 +109,14 @@
   "Goodhart’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI optimizes exactly what you measure — and finds the gaming move faster than any team ever could."
+  "AI optimizes exactly what you measure, and it finds ways to game the measure faster than any team could."
  ],
  ".apply-list li": [
   "Leadership is about to attach a quarterly bonus to support resolution time, and the team already knows which tickets close fastest.",
-  "A dashboard shows sign-ups climbing every week while activation, retention, and revenue sit flat for the third quarter running.",
+  "A dashboard shows sign-ups climbing every week, but activation, retention, and revenue have been flat for three quarters in a row.",
   "You inherit an OKR written three years ago whose definition of an active user now counts passive scrolling as engagement.",
-  "Run the gaming thought experiment for five minutes before any KPI is approved, asking how the number could rise without the work.",
-  "Pair every headline metric with a counterweight in the same report: speed with quality, revenue with refunds, engagement with cancellations.",
-  "Re-examine each measure once a year and rewrite the definitions that quietly stopped describing the behavior they were built to track."
+  "Run the gaming thought experiment for five minutes before any KPI is approved. Ask how the number could rise without the work.",
+  "Pair every headline metric with a second metric in the same report: speed with quality, revenue with refunds, engagement with cancellations.",
+  "Re-examine each measure once a year, and rewrite the definitions that no longer describe the behavior they were built to track."
  ]
 }

@@ -6,14 +6,14 @@
   "How Users <em>Actually</em> Read Your Interface"
  ],
  "header .subtitle": [
-  "Decades of eye-tracking research show people don’t read interfaces — they scan them in predictable shapes. Here are the six patterns and where each one shows up."
+  "Decades of eye-tracking research show that people don’t read interfaces. They scan them in predictable shapes. Here are the six patterns and where each one shows up."
  ],
  ".law-origin .body-text": [
-  "The eye-scanning patterns come mostly from two decades of eye-tracking research by Nielsen Norman Group (the Z-pattern is a designer’s heuristic rather than an eyetracking finding), the consultancy founded by <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> and <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> in 1998. Their 2006 F-pattern study, based on recordings of hundreds of users reading thousands of pages, became one of the most cited findings in web usability.",
-  "Follow-up studies broadened the picture: the F-shape is what people fall back on when a page gives them no better structure. Strong headings, front-loaded copy, and clear visual hierarchy replace lazy scanning with purposeful reading."
+  "The eye-scanning patterns come mostly from two decades of eye-tracking research by Nielsen Norman Group. (The Z-pattern is a designer’s heuristic rather than an eye-tracking finding.) <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> and <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> founded the consultancy in 1998. The group’s 2006 F-pattern study used recordings of hundreds of users reading thousands of pages. It became one of the most cited findings in web usability.",
+  "Follow-up studies broadened the picture: The F-pattern is what people use when a page gives them no better structure. Strong headings, front-loaded copy, and clear visual hierarchy replace lazy scanning with purposeful reading."
  ],
  ".law-content .law-desc": [
-  "People rarely read interfaces word by word. They scan in predictable shapes — F, Z, layer-cake, spotted — determined by the page’s structure and their goal. Design for the scan, not the read."
+  "People rarely read interfaces word by word. They scan in predictable shapes (F, Z, layer-cake, spotted), which depend on the page’s structure and their goal. Design for scanning, not for reading."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -46,14 +46,14 @@
   "Scanning for Citations"
  ],
  ".card .desc": [
-  "Users read the top of a page across, drop down a bit and scan part of the next line, then trail their eyes down the left edge — describing the shape of an F. Dominant on text-heavy pages with weak visual hierarchy.",
-  "Eyes travel across the top, diagonally down to the lower-left, then across the bottom — tracing a Z. Common on sparse pages with a few focal elements and a clear call-to-action.",
-  "A reader’s gaze sticks to one vertical band while scrolling — typically the center column. Common on mobile and during continuous-scroll reading where the cursor or thumb leads the eye.",
-  "Users skip large sections of content and land on visually distinct spots — buttons, prices, numbers, or boldface — like finding islands of meaning across a sea of text.",
-  "Eyes glide from heading to heading down the page, skipping body text entirely — only diving in when a heading promises something relevant. Hierarchy carries the entire experience.",
-  "When lines share repeated openings — “Step 1:”, “Note:”, or the identical leading word in every row of a table — readers skip the prefix entirely and jump straight to the unique content. It’s the dominant pattern for scanning tables and lists of structured information, where the eye bypasses the redundant text down each column.",
-  "When a generated answer sits above the page, users read it instead of scanning what’s beneath. The F- and Z-patterns collapse into “read the answer, maybe glance below.”",
-  "In an AI answer the new fixation target is the citation. Users skim past the prose to find — and click — the source that proves the claim before they trust it."
+  "Users read across the top of a page, then drop down a bit and scan part of the next line. After that, their eyes move down the left edge and complete an F shape. This pattern is dominant on text-heavy pages with weak visual hierarchy.",
+  "Eyes travel across the top, diagonally down to the lower left, then across the bottom, and trace a Z shape. This pattern is common on sparse pages with a few focal elements and a clear call to action.",
+  "During scrolling, a reader’s gaze stays on one vertical band, typically the center column. This pattern is common on mobile and in continuous-scroll reading, where the cursor or thumb leads the eye.",
+  "Users skip large sections of content and land on visually distinct spots, such as buttons, prices, numbers, or boldface. These spots are like islands of meaning in a sea of text.",
+  "Eyes move from heading to heading down the page and skip body text entirely. People stop to read only when a heading promises something relevant. Hierarchy carries the entire experience.",
+  "Lines sometimes share repeated openings, such as “Step 1:”, “Note:”, or the same first word in every row of a table. Readers then skip the prefix entirely and jump straight to the unique content. This pattern is the dominant one for scanning tables and lists of structured information. The eye bypasses the redundant text down each column.",
+  "When a generated answer sits above the page, users read it instead of scanning what is beneath. The F- and Z-patterns become “read the answer, maybe glance below.”",
+  "In an AI answer, the new fixation target is the citation. Users skim past the prose to find and click the source that supports the claim before they trust it."
  ],
  ".meta .label": [
   "Audience",
@@ -151,13 +151,13 @@
   "Eye Scanning in the Age of AI"
  ],
  ".ai-divider p": [
-  "When an AI answer sits at the top of the page, the classic scan patterns give way to reading the response — and verifying its sources."
+  "When an AI answer sits at the top of the page, the classic scan patterns give way to reading the response and verifying its sources."
  ],
  ".apply-list li": [
   "A long article page is losing readers midway, and its subheadings say things like Overview and More Information.",
   "You are laying out a sparse landing page with one call to action and arguing about where it goes.",
   "A settings table repeats the same leading word in every row, and users keep missing the value that changed.",
-  "Front-load the first two words of every heading and link with the term the reader is hunting for.",
+  "Front-load the first two words of every heading and link with the term the reader is looking for.",
   "Place the primary call to action at the terminal corner of the Z on sparse marketing pages.",
   "Vary row openings in tables and lists so the eye is not bypassing an identical prefix down the column."
  ]

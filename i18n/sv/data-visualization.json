@@ -6,7 +6,7 @@
   "Diagram som faktiskt <em>kommunicerar</em>"
  ],
  "header .subtitle": [
-  "Sexton diagramtyper grupperade efter frågan de besvarar – jämförelse, samband, fördelning och sammansättning. Välj diagrammet som passar frågan, inte det som ser imponerande ut."
+  "Sexton diagramtyper grupperade efter frågan de besvarar: jämförelse, samband, fördelning och sammansättning. Välj diagrammet som passar frågan, inte det som ser imponerande ut."
  ],
  ".card .tag": [
   "Rangordning",
@@ -50,23 +50,23 @@
  ],
  ".card .desc": [
   "Liggande staplar är utmärkta för rangordning. Långa kategorinamn läses naturligt från vänster till höger, och dussintals poster staplas prydligt nedåt sidan utan att etiketterna blir svårlästa.",
-  "Arbetshästen för jämförelser. Stående staplar låter ögat bedöma längd mot en gemensam baslinje – en av de mest exakta visuella kodningarna för kategoriska data med korta etiketter.",
-  "Det tydligaste sättet att visa förändring över en kontinuerlig variabel – oftast tid. Lutningen visar riktning, brantheten visar takt och korsningarna visar var en serie går om en annan.",
-  "Visar flera kvantitativa variabler på ekrar som strålar ut från ett gemensamt centrum. Bäst för att jämföra den övergripande ”formen” hos några få objekt över samma uppsättning mått.",
-  "Varje punkt är en observation över två variabler. Avslöjar korrelation, kluster och avvikare – diagrammet som låter datans egen struktur träda fram i stället för att påtvinga den en.",
-  "Ett punktdiagram där en tredje variabel kodas som punktstorlek. Avslöjar samband i tre dimensioner på en gång – x-position, y-position och storlek.",
-  "Ett punktdiagram vars punkter är sammanbundna i tidsordning. Visar hur sambandet mellan två variabler utvecklas – en bana i stället för ett statiskt moln.",
-  "Ett rutnät där färgintensiteten kodar ett tredje värde över två dimensioner. Utmärkt för att se täthet och mönster med en blick – kalenderanvändning, korrelationsmatriser, geografiska kluster.",
-  "Ett stapeldiagram för en enda kontinuerlig variabel, indelad i intervall. Avslöjar fördelningens form – var tyngdpunkten ligger, om den är skev och om du tittar på en population eller flera.",
-  "En kompakt sammanfattning av en fördelning: median, kvartiler, variationsbredd och avvikare – allt i ett och samma tecken. Oumbärligt när du jämför spridningen i många grupper sida vid sida.",
-  "Ett lådagram korsat med en täthetskurva – bredden vid varje värde visar var datan klumpar ihop sig. Avslöjar flertoppiga former som ett vanligt lådagram skulle dölja.",
-  "Varje observation plottad längs en axel, lätt förskjuten för att undvika överlapp. Ärligt om urvalsstorlek och avvikare – du ser de verkliga datapunkterna, inte en sammanfattning av dem.",
-  "Delar av en helhet, uttryckta som vinklar. Pålitligt bara för två eller tre segment – därefter kan ögat inte skilja små vinkelskillnader åt, och ett stapeldiagram blir tydligare.",
-  "Ett linjediagram där ytan under linjen är ifylld. Ger visuell tyngd som betonar volym eller ackumulerad storlek – användbart för att visa hur en total växer eller hur delar staplas på varandra.",
-  "Hierarkiska andelar packade i en rektangel. Varje blocks yta motsvarar dess värde, och nästlingen visar vad som ingår i vad – ett effektivt sätt att visa både andel och struktur i en enda tät vy.",
-  "Visar flöden mellan tillstånd. Varje bands tjocklek motsvarar den överförda mängden – det bästa diagrammet för att följa hur en användare, en dollar eller en elektron rör sig genom ett system.",
+  "Standarddiagrammet för jämförelser. Stående staplar låter ögat bedöma längd mot en gemensam baslinje. Längd är en av de mest exakta visuella kodningarna för kategoriska data med korta etiketter.",
+  "Det tydligaste sättet att visa förändring över en kontinuerlig variabel, oftast tid. Lutningen visar riktning, brantheten visar takt och korsningarna visar var en serie går om en annan.",
+  "Ett radardiagram visar flera kvantitativa variabler på ekrar som går ut från ett gemensamt centrum. Det är bäst för att jämföra den övergripande ”formen” hos några få objekt över samma uppsättning mått.",
+  "Varje punkt är en observation över två variabler. Ett punktdiagram avslöjar korrelation, kluster och avvikare. Det låter datans egen struktur träda fram i stället för att påtvinga den en.",
+  "Ett punktdiagram där en tredje variabel kodas som punktstorlek. Det avslöjar samband i tre dimensioner på en gång: x-position, y-position och storlek.",
+  "Ett punktdiagram vars punkter är sammanbundna i tidsordning. Det visar hur sambandet mellan två variabler utvecklas, som en bana i stället för ett statiskt moln.",
+  "Ett rutnät där färgintensiteten kodar ett tredje värde över två dimensioner. Det är utmärkt för att snabbt se täthet och mönster, som i kalenderanvändning, korrelationsmatriser och geografiska kluster.",
+  "Ett stapeldiagram för en enda kontinuerlig variabel, indelad i intervall. Det avslöjar fördelningens form: var tyngdpunkten ligger, om den är skev och om du tittar på en population eller flera.",
+  "En kompakt sammanfattning av en fördelning: median, kvartiler, variationsbredd och avvikare, allt i ett och samma tecken. Det är oumbärligt när du jämför spridningen i många grupper sida vid sida.",
+  "Ett lådagram kombinerat med en täthetskurva. Bredden vid varje värde visar var datan samlas. Ett violindiagram avslöjar flertoppiga former som ett vanligt lådagram skulle dölja.",
+  "Varje observation plottas längs en axel och förskjuts lätt för att undvika överlapp. Ett remsdiagram är ärligt om urvalsstorlek och avvikare, eftersom du ser de verkliga datapunkterna, inte en sammanfattning av dem.",
+  "Delar av en helhet, uttryckta som vinklar. Cirkel- och ringdiagram är pålitliga bara för två eller tre segment. Vid fler segment kan ögat inte skilja små vinkelskillnader åt, och ett stapeldiagram är tydligare.",
+  "Ett linjediagram där ytan under linjen är ifylld. Fyllningen ger visuell tyngd som betonar volym eller ackumulerad storlek. Det är användbart för att visa hur en total växer eller hur staplade delar summeras.",
+  "Hierarkiska andelar packade i en rektangel. Varje blocks yta motsvarar dess värde, och nästlingen visar vad som ingår i vad. En trädkarta är ett effektivt sätt att visa både andel och struktur i en enda tät vy.",
+  "Ett Sankeydiagram visar flöden mellan tillstånd. Varje bands tjocklek motsvarar den överförda mängden. Det är det bästa diagrammet för att följa hur en användare, en dollar eller en elektron rör sig genom ett system.",
   "Diagram med naturligt språk: ”visa intäkter per region som staplar” ger diagrammet. Prompten ersätter väljaren för diagramtyp och axelmenyerna.",
-  "Utifrån rådata kan en modell föreslå rätt diagramtyp och formulera slutsatsen i klartext ovanför den – ett första utkast som en människa fortfarande redigerar."
+  "Utifrån rådata kan en modell föreslå rätt diagramtyp och formulera slutsatsen i klartext ovanför diagrammet. Resultatet är ett första utkast som en människa fortfarande redigerar."
  ],
  ".meta .label": [
   "Bäst för",
@@ -162,7 +162,7 @@
   "Visa varje observation",
   "Tusentals punkter överlappar",
   "Uppdelningar i två delar",
-  "≤ 3 segment · Helhet = 100 %",
+  "≤ 3 segment · Helhet = 100 %",
   "Många segment · Närliggande värden",
   "Volym + trend tillsammans",
   "Ackumulerade eller staplade totaler",
@@ -184,7 +184,7 @@
   "Datavisualisering i AI-eran"
  ],
  ".ai-divider p": [
-  "Diagram genereras allt oftare från en enda mening – och modellen kan välja kodningen och formulera insikten åt dig."
+  "Människor genererar allt oftare diagram från en enda mening. Modellen kan välja kodningen och formulera insikten åt dig."
  ],
  ".section-heading": [
   "Jämförelse",
@@ -196,7 +196,7 @@
   "En dashboardgenomgång blir ett gräl eftersom cirkeldiagrammet har nio segment och ingen kan rangordna dem.",
   "Du specificerar en analysvy och måste avgöra om frågan gäller jämförelse, samband, fördelning eller sammansättning.",
   "Teamet vill visa hur användare rör sig genom en tratt, och ett staplat stapeldiagram döljer avhoppen.",
-  "Skriv frågan som diagrammet besvarar ovanför det i specifikationen, och välj sedan den kodning som besvarar just den frågan.",
+  "Skriv frågan som diagrammet besvarar ovanför det i specifikationen. Välj sedan den kodning som besvarar den frågan.",
   "Begränsa cirkel- och ringdiagram till 3 segment, och flytta allt längre till ett rangordnat liggande stapeldiagram.",
   "Kontrollera varje AI-genererat diagram mot frågan som ställdes, eftersom en modell kan formulera en säker slutsats utifrån fel kodning."
  ]

@@ -6,14 +6,14 @@
   "Den minsta märkbara förändringen <em>växer med utgångsläget</em>."
  ],
  "header .subtitle": [
-  "Ernst Weber (1834) och Gustav Fechner (1860) formaliserade sambandet mellan fysisk stimulus och upplevd intensitet. Den minsta förändring vi kan upptäcka är inte en fast mängd – den är en fast andel av det som redan finns. Lagen syns i ljudvolym, ljusstyrka, pris, vikt, animationstider och kontrast i design."
+  "Ernst Weber (1834) och Gustav Fechner (1860) formaliserade sambandet mellan fysiskt stimulus och upplevd intensitet. Den minsta förändring vi kan upptäcka är inte en fast mängd. Den är en fast andel av det som redan finns. Lagen syns i ljudvolym, ljusstyrka, pris, vikt, animationstider och kontrast i design."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, en tysk läkare, mätte på 1830-talet hur mycket ett stimulus måste förändras innan människor märker det. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, hans yngre kollega i Leipzig, formaliserade sambandet som en logaritmisk lag 1860 – och grundade därmed psykofysiken.",
-  "Weber fastställde den minsta märkbara skillnaden genom noggranna experiment med vikter i Leipzig. Fechner – fysiker, filosof och emellanåt satiriker under pseudonymen Dr. Mises – fick sin insikt på morgonen den 22 oktober 1850, ett datum som psykofysiker fortfarande firar som Fechnerdagen."
+  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, en tysk läkare, mätte på 1830-talet hur mycket ett stimulus måste förändras innan människor märker det. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, hans yngre kollega i Leipzig, formaliserade sambandet som en logaritmisk lag 1860. Det arbetet grundade psykofysiken.",
+  "Weber fastställde den minsta märkbara skillnaden genom noggranna experiment med vikter i Leipzig. Fechner var fysiker, filosof och emellanåt satiriker under pseudonymen Dr. Mises. Han fick sin insikt på morgonen den 22 oktober 1850, ett datum som psykofysiker fortfarande firar som Fechnerdagen."
  ],
  ".law-content .law-desc": [
-  "Den minsta märkbara skillnaden (JND, just-noticeable difference) i ett stimulus är en konstant andel av själva stimulit. Att gå från en latte för 10 dollar till en för 11 märks. Att gå från en laptop för 1 000 dollar till en för 1 001 märks inte. Ögat, örat och plånboken räknar alla i kvoter, inte i absoluta tal."
+  "Den minsta märkbara skillnaden (JND, just-noticeable difference) i ett stimulus är en konstant andel av själva stimulit. Att gå från en latte för 10 dollar till en för 11 märks. Att gå från en laptop för 1 000 dollar till en för 1 001 märks inte. Människor bedömer synintryck, ljud och priser i kvoter, inte i absoluta tal."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -50,16 +50,16 @@
   "Genererad variation slår i Weber"
  ],
  ".card .desc": [
-  "Lyft en vikt på 200 g. Lägg till 5 g och du känner det. Lyft en vikt på 2 000 g. Lägg till 5 g och du känner det inte. Tröskeln för att upptäcka en förändring är inte 5 g – den är en liten fast andel av det du började med, ett par procent för vikt. Varje sinneskanal har sin egen Weberkvot, och de är förvånansvärt stabila.",
-  "Marknadsförare tog till sig detta för länge sedan. Rabatter uttrycks i procent, inte i belopp. En merförsäljning är ”bara 5 dollar till” på ett litet köp och ”knappt 5 %” på ett stort. Användarens upplevda prisförändring är en Weberkvot av ankaret.",
-  "Modulära typskalor – 1,125, 1,25, 1,333, 1,5, gyllene snittet – finns eftersom absoluta steg ser ojämna ut. En skala där varje steg är lika många procent större än det föregående läses som en proportionell hierarki: varje nivå är märkbart större än den under.",
-  "WCAG:s kontrastkvoter är Weber-Fechner under huven – upplevd kontrast följer kvoten mellan luminanser, inte skillnaden. Därför behöver mörkt och ljust läge olika absoluta färger för att kännas lika läsbara, men samma minsta kvot (4,5:1 för brödtext).",
-  "Animationens längd följer perceptionen, inte stoppuret. Lägg till 100 ms på en övergång på 100 ms och alla märker det. Lägg till samma 100 ms på en övergång på 1 000 ms och nästan ingen gör det. Det som registreras är kvoten, inte millisekunderna. Materials riktlinjer för rörelse bygger in detta – längderna följer elementets storlek och avstånd, inte råa pixlar.",
-  "En förbättring på 5 % vid en baslinje på 10 % konvertering är enorm. Samma 5 % vid en baslinje på 80 % går knappt att upptäcka. De flesta styrkeberäkningar för A/B-tester är Weber i förklädnad – du behöver översätta den absoluta skillnaden till en proportionell innan du avgör om den är värd att jaga.",
-  "Morgonens femtonde notis får mindre uppmärksamhet än den första – inte för att något har ändrats med just den notisen, utan för att den nu är 7 % av femton i stället för 100 % av en. Varje ny avisering bedöms mot det bakgrundsbrus den läggs till.",
-  "Weber-Fechner är mest pålitlig i mitten av ett sinnesregister. Vid mycket svaga stimuli (viskningar, bleka färger) och mycket intensiva (höga ljud, bländande ljus) driver kvoten iväg. För UX befinner du dig nästan alltid i mellanregistret, där lagen fungerar rent.",
-  "För ett år sedan var en automatisk sammanfattning något nytt. I dag är den osynlig eftersom varje produkt har en. Användarens utgångsläge flyttas hela tiden uppåt, och samma funktion måste bli bättre hela tiden för att kännas som samma skillnad. Weber-Fechner i rörelse: att lansera årets tredje bästa sammanfattning känns sämre än att lansera den bästa gjorde för två år sedan.",
-  "En modell som varierar en bild en aning mellan användare, eller justerar en notis med några procent, kan ligga under JND. Mycket finjustering som ser ambitiös ut i koden är osynlig för användarna. Kontrollera om variationen är meningsfull – eller bara brus som användaren inte kan uppfatta."
+  "Lyft en vikt på 200 g, lägg till 5 g och du känner det. Lyft en vikt på 2 000 g, lägg till 5 g och du känner det inte. Tröskeln för att upptäcka en förändring är inte 5 g. Den är en liten fast andel av vikten du började med, ungefär 2 % för vikt. Varje sinneskanal har sin egen Weberkvot, och kvoterna är förvånansvärt stabila.",
+  "Marknadsförare lärde sig den här principen för länge sedan. De uttrycker rabatter i procent, inte i belopp. En merförsäljning är ”bara 5 dollar till” på ett litet köp och ”knappt 5 %” på ett stort. Användarens upplevda prisförändring är en Weberkvot av ankaret.",
+  "Modulära typskalor (1,125, 1,25, 1,333, 1,5, gyllene snittet) finns eftersom absoluta steg ser ojämna ut. I en proportionell skala är varje steg lika många procent större än det föregående. Den läses som en tydlig hierarki eftersom varje nivå är märkbart större än den under.",
+  "WCAG:s kontrastkvoter följer samma idé som Weber-Fechner: upplevd kontrast följer kvoten mellan luminanser, inte skillnaden. Därför behöver mörkt och ljust läge olika absoluta färger för att kännas lika läsbara, men samma minsta kvot (4,5:1 för brödtext).",
+  "Animationens längd följer perceptionen, inte stoppuret. Lägg till 100 ms på en övergång på 100 ms och alla märker det. Lägg till samma 100 ms på en övergång på 1 000 ms och nästan ingen gör det. Människor märker kvoten, inte millisekunderna. Materials riktlinjer för rörelse bygger in den här principen: längderna följer elementets storlek och avstånd, inte råa pixlar.",
+  "En förbättring på 5 procentenheter vid en baslinje på 10 % konvertering är enorm. Samma 5 procentenheter vid en baslinje på 80 % går knappt att upptäcka. De flesta styrkeberäkningar för A/B-tester tillämpar Webers idé. Du behöver översätta den absoluta skillnaden till en proportionell innan du avgör om den är värd att arbeta vidare med.",
+  "Morgonens femtonde notis får mindre uppmärksamhet än den första. Ingenting har ändrats med just den notisen, men den är nu 7 % av 15 i stället för 100 % av en. Människor bedömer varje ny avisering mot de notiser som kom före den.",
+  "Weber-Fechner är mest pålitlig i mitten av ett sinnesregister. Vid mycket svaga stimuli (viskningar, bleka färger) och mycket intensiva (höga ljud, bländande ljus) avviker kvoten. I UX-arbete befinner du dig nästan alltid i mellanregistret, där lagen fungerar bra.",
+  "För ett år sedan var en automatisk sammanfattning något nytt. I dag är den osynlig eftersom varje produkt har en. Användarens utgångsläge flyttas hela tiden uppåt, och samma funktion måste bli bättre hela tiden för att kännas som samma förbättring. Den förskjutningen är Weber-Fechner i praktiken. Att lansera årets tredje bästa sammanfattning känns sämre än att lansera den bästa gjorde för två år sedan.",
+  "En modell som varierar en bild en aning mellan användare, eller ändrar en notis med några procent, kan ligga under JND. Mycket finjustering som ser omfattande ut i koden är osynlig för användarna. Kontrollera om variationen är meningsfull eller bara brus som användaren inte kan uppfatta."
  ],
  ".meta .label": [
   "Regel",
@@ -95,7 +95,7 @@
   "Lång ≠ proportionellt lång",
   "Tider efter avstånd",
   "Proportionellt, inte absolut",
-  "Weber i förklädnad",
+  "Weber i praktiken",
   "Varje Δ krymper mot baslinjen",
   "Skicka färre · tydligare",
   "Medelstarka stimuli",
@@ -109,17 +109,20 @@
   "Weber-Fechners lag i AI-eran"
  ],
  ".ai-divider p": [
-  "AI är det nya flödet av stimuli – och det kommer i en mängd som snabbt nollställer varje utgångsläge."
+  "AI är det nya flödet av stimuli, och det kommer i en mängd som snabbt nollställer varje utgångsläge."
  ],
  ".apply-list li": [
-  "Du ska sätta en rabatt och avgöra om den ska uttryckas som tio dollar eller femton procent.",
+  "Du ska sätta en rabatt och avgöra om den ska uttryckas som 10 dollar eller 15 %.",
   "Utvecklarna föreslår att kapa 100 ms från en övergång, och ingen kan säga om användarna kommer att märka skillnaden.",
   "En typskala byggs om eftersom rubriker och brödtext ser ojämna ut i sina nuvarande absoluta storlekar.",
   "Uttryck varje föreslagen förändring som en procentandel av sin baslinje innan du avgör om den är värd att bygga.",
   "Bygg typskalan på en fast kvot som 1,25 eller 1,333 så att varje nivå läses som ett steg.",
-  "Översätt skillnader i A/B-tester till proportionella termer, eftersom fem procentenheter över en baslinje på 10 % betyder mycket mer än över 80 %."
+  "Översätt skillnader i A/B-tester till proportionella termer, eftersom 5 procentenheter över en baslinje på 10 % betyder mycket mer än 5 procentenheter över 80 %."
  ],
  ".law-formula-note": [
   "den märkbara förändringen är en konstant andel av stimulit, så förnimmelsen växer logaritmiskt."
+ ],
+ ".law-formula-eq": [
+  "ΔI / I = k (Weber) och S = k · log(I) (Fechner)"
  ]
 }

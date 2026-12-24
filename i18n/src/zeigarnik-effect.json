@@ -6,14 +6,14 @@
   "Unfinished business stays in memory."
  ],
  "header .subtitle": [
-  "Bluma Zeigarnik found that interrupted, incomplete tasks are remembered far better than completed ones. Open loops pull people back — the engine behind progress bars, streaks, and every “complete your profile” nudge."
+  "Bluma Zeigarnik found that people remember interrupted, incomplete tasks far better than completed ones. Open loops pull people back. They are the engine behind progress bars, streaks, and every “complete your profile” nudge."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Bluma_Zeigarnik\" target=\"_blank\" rel=\"noopener\">Bluma Zeigarnik</a> was a Lithuanian-Soviet psychologist who studied under Kurt Lewin in Berlin. Legend says the idea began at a café: waiters recalled unpaid orders perfectly and forgot them the moment the bill was settled.",
-  "Her 1927 experiments confirmed it — participants interrupted mid-task recalled those tasks roughly twice as well as finished ones. She went on to co-found experimental pathopsychology in Moscow, and the open-loop effect that bears her name became a staple of product design."
+  "<a href=\"https://en.wikipedia.org/wiki/Bluma_Zeigarnik\" target=\"_blank\" rel=\"noopener\">Bluma Zeigarnik</a> was a Lithuanian-Soviet psychologist who studied under Kurt Lewin in Berlin. Legend says the idea began at a café: Waiters recalled unpaid orders perfectly and forgot them the moment the bill was settled.",
+  "Her 1927 experiments supported the idea. Participants interrupted mid-task recalled those tasks roughly twice as well as finished ones. She went on to co-found experimental pathopsychology in Moscow, and the open-loop effect that bears her name became a staple of product design."
  ],
  ".law-content .law-desc": [
-  "Interrupted or incomplete tasks are remembered better than completed ones. An open loop creates a low-grade tension that keeps pulling attention back until the loop closes — completion releases it, and the memory fades."
+  "Interrupted or incomplete tasks are remembered better than completed ones. An open loop creates a low-grade tension that keeps pulling attention back until the loop closes. Completion releases the tension, and the memory fades."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -46,14 +46,14 @@
   "Agents Keep Loops Open"
  ],
  ".card .desc": [
-  "An incomplete progress bar is a small psychological hook — the mind keeps a background thread on anything visibly unfinished. Products that show open loops get users back without sending a single notification.",
-  "A stepper that shows two of four steps done recruits the effect honestly: the user can see exactly what’s open and what closing it takes. Vague progress (“almost there!”) wastes the tension it creates.",
-  "Onboarding checklists work because every unchecked item is its own open loop. Three done and one open is nearly irresistible — which is why the best checklists are short, real, and finishable.",
-  "LinkedIn’s completeness meter is the canonical use: a visible 70% makes finishing feel necessary. It works when each remaining step genuinely improves the experience — and curdles when it’s just data harvesting.",
-  "Streaks that punish a missed day, carts that nag for weeks, fake “1 step left” prompts — manufactured incompleteness burns the trust the effect depends on. If the loop wasn’t opened by the user, closing it isn’t their job.",
-  "The effect has a second half: completion releases the tension, and that release is the reward. Clear done-states, satisfying confirmations, and empty inboxes give users the closure the open loop promised.",
-  "An assistant that leaves a visible draft — half an email, a paused edit — pulls the user back to finish the thought. Resumable state is the Zeigarnik effect working for the user instead of on them.",
-  "A background agent is an open loop the user didn’t used to have. Show the running task, its progress, and its finish — an invisible loop generates anxiety, a visible one generates trust."
+  "An incomplete progress bar is a small psychological hook, because the mind keeps track of anything visibly unfinished. Products that show open loops get users back without sending a single notification.",
+  "A stepper that shows two of four steps done uses the effect honestly. The user can see exactly what is open and what closing it takes. Vague progress (“almost there!”) wastes the tension it creates.",
+  "Onboarding checklists work because every unchecked item is its own open loop. Three done and one open is nearly irresistible, which is why the best checklists are short, real, and finishable.",
+  "LinkedIn’s completeness meter is the canonical use: A visible 70% makes finishing feel necessary. The meter works when each remaining step genuinely improves the experience. It fails when the steps only collect data.",
+  "Some products manufacture incompleteness: streaks that punish a missed day, carts that nag for weeks, fake “1 step left” prompts. These tactics destroy the trust that the effect depends on. If the user didn’t open the loop, closing it isn’t their job.",
+  "The effect has a second half: Completion releases the tension, and that release is the reward. Clear done-states, satisfying confirmations, and empty inboxes give users the closure the open loop promised.",
+  "An assistant that leaves a visible draft, such as half an email or a paused edit, pulls the user back to finish the thought. When work can be resumed, the Zeigarnik effect works for the user instead of against them.",
+  "A background agent is an open loop that the user didn’t have before. Show the running task, its progress, and its finish. An invisible loop creates anxiety, but a visible one creates trust."
  ],
  ".meta .label": [
   "Mechanism",
@@ -107,14 +107,14 @@
   "The Zeigarnik Effect in the Age of AI"
  ],
  ".ai-divider p": [
-  "Agents leave loops open on your behalf now — drafts, running tasks, half-finished jobs. Showing what’s unfinished is how trust survives the delegation."
+  "Agents now leave loops open on your behalf: drafts, running tasks, half-finished jobs. Show what is unfinished, and trust survives the delegation."
  ],
  ".apply-list li": [
   "You are designing onboarding and deciding how many setup steps to show before the user reaches real work.",
   "A profile completeness meter is proposed, and the team is arguing over which fields it should count.",
   "Background agents run for minutes with no visible state, and users keep reopening the tab to check.",
-  "Name the remaining steps explicitly in the stepper, since specific counts recruit the tension that vague encouragement wastes.",
-  "Keep onboarding checklists short, real, and finishable, and show completeness somewhere between 60 and 90 percent.",
+  "Name the remaining steps explicitly in the stepper, because specific counts use the tension that vague encouragement wastes.",
+  "Keep onboarding checklists short, real, and finishable, and show completeness somewhere between 60% and 90%.",
   "Design an unmistakable done-state for every loop you open, because the release is the reward users came for."
  ]
 }

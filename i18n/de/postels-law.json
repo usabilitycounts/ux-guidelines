@@ -6,14 +6,14 @@
   "Sei konservativ in dem, was du sendest, <em>liberal</em> in dem, was du akzeptierst."
  ],
  "header .subtitle": [
-  "Jon Postels Robustheitsprinzip von 1980 stammt aus der TCP-Spezifikation — eine Regel, damit Netzwerke schlampige Gegenstellen tolerieren, ohne selbst schlampig zu werden. Dieselbe Regel gilt für Interfaces: streng bei dem, was man erzeugt, nachsichtig mit dem, was Nutzer liefern."
+  "Jon Postels Robustheitsprinzip von 1980 stammt aus der TCP-Spezifikation. Mit dieser Regel sollten Netzwerke nachlässige Gegenstellen tolerieren, ohne selbst nachlässig zu werden. Dieselbe Regel gilt klar auch für Interfaces: Seien Sie streng bei dem, was Sie erzeugen, und nachsichtig mit dem, was Nutzer Ihnen geben."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> war ein amerikanischer Informatiker, der die RFC-Reihe herausgab und über Jahrzehnte zentrale Internetstandards betreute. Sein Robustheitsprinzip — sei konservativ in dem, was du sendest, liberal in dem, was du akzeptierst — erschien 1980 in seiner TCP-Spezifikation.",
-  "Postel führte die IANA — die Internet Assigned Numbers Authority — mehr als ein Vierteljahrhundert lang praktisch allein und erhielt dafür den inoffiziellen Titel „Gott des Internets“. Das Robustheitsprinzip bleibt im Protokolldesign umstritten: Zu viel Nachsicht beim Empfangen kann Fehler zu De-facto-Standards verfestigen."
+  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> war ein amerikanischer Informatiker, der die RFC-Reihe herausgab und über Jahrzehnte zentrale Internetstandards betreute. Sein Robustheitsprinzip erschien 1980 in seiner TCP-Spezifikation: Sei konservativ in dem, was du sendest, liberal in dem, was du akzeptierst.",
+  "Postel führte die Internet Assigned Numbers Authority (IANA) mehr als ein Vierteljahrhundert lang praktisch allein. Dafür erhielt er den inoffiziellen Titel „Gott des Internets“. Das Robustheitsprinzip bleibt im Protokolldesign umstritten, weil zu viel Nachsicht beim Empfangen Fehler zu De-facto-Standards machen kann."
  ],
  ".law-content .law-desc": [
-  "Ein System sollte sauberen, strikten Output senden, aber großzügigen, unordentlichen Input akzeptieren. Im Netzwerk hielt das inkompatible TCP-Implementierungen im Gespräch; im Interface bewahrt es Menschen davor, dafür bestraft zu werden, dass sie Dinge in ihrem eigenen Format eintippen."
+  "Ein System sollte sauberen, strikten Output senden, aber vielfältigen, unordentlichen Input akzeptieren. Im Netzwerk sorgte dieses Prinzip dafür, dass inkompatible TCP-Implementierungen weiter miteinander kommunizierten. Im Interface bewahrt es Menschen davor, dafür bestraft zu werden, dass sie Dinge in ihrem eigenen Format eintippen."
  ],
  ".law-meta .label": [
   "Geprägt von",
@@ -50,16 +50,16 @@
   "Das Risiko: stille Festlegung"
  ],
  ".card .desc": [
-  "Akzeptieren Sie das Format des Nutzers und normalisieren Sie es selbst. Telefonnummern mit Punkten, Schrägstrichen oder Leerzeichen; Daten als „morgen“ oder „12/3“; E-Mail-Adressen mit überflüssigen Leerzeichen — alles vernünftige Eingaben. Bereinigen, parsen und die saubere Version speichern, ohne dass der Nutzer seine Eingabe wiederholen muss.",
-  "Die andere Hälfte des Gesetzes: Was Sie erzeugen, sollte präzise, standardkonform und eindeutig sein. Daten in ISO 8601, IDs in bekannter Form, JSON mit konsistentem Schema. Liberale Eingaben funktionieren nur, weil die Ausgaben einen Vertrag einhalten, auf den sich der Rest des Systems verlassen kann.",
-  "Ist die Eingabe mehrdeutig, leiten Sie die wahrscheinliche Absicht ab und bestätigen Sie sie — werfen Sie den Nutzer nicht auf ein leeres Feld zurück. „Meinten Sie den 3. Dezember?“ schlägt einen roten Rahmen und einen „Format ungültig“-Fehler. Die Rettung ist schneller, freundlicher und führt zu mehr abgeschlossenen Abläufen.",
-  "Seien Sie liberal mit dem, was ältere Clients, ältere URLs und ältere Daten Ihnen senden. Brechen Sie keine Links, wenn sich Pfade ändern — leiten Sie um. Weisen Sie gespeicherte Dateien im Format des Vorjahres nicht zurück — aktualisieren Sie sie stillschweigend. Der Nutzer sollte nicht für Ihr Refactoring bezahlen.",
-  "Namen mit Bindestrichen, Adressen mit Wohnungsnummern, Preise mit Währungssymbolen — lassen Sie den Parser die Arbeit machen. Der Nutzer hat eine mentale Form für das, was er eingibt; kommen Sie ihm dort entgegen, statt eine striktere Form aufzuzwingen, die nur Ihre Datenbank interessiert.",
-  "Ein Feld mit einem klugen Standardwert akzeptiert „ist mir egal“ als gültige Eingabe. Land per IP vorausgefüllt, Währung per Locale, Rolle per Team — jede sichere Annahme ist eine Sache weniger, die der Nutzer senden muss. Strikte Ausgaben gelten weiterhin; das System hat nur gut geraten.",
-  "Postels Gesetz hat einen Gegenfall: Zu tolerante Parser lassen schlechte Daten in der Spezifikation verkalken, und das System erbt Jahre von „na ja, das akzeptieren wir eben“-Altlasten. Die strikte Hälfte zählt — liberal am Rand, strikt im Kern, und echte Mehrdeutigkeit nicht mit einer Vermutung übertünchen.",
-  "Postel und Tesler kommen aus entgegengesetzten Richtungen zum selben Schluss. Tesler sagt, Komplexität muss irgendwo leben; Postel sagt, wenn sie an der Grenze lebt, gehört sie auf die Systemseite. Das nachsichtige Interface ist das System, das die Unordnung der realen Welt absorbiert.",
-  "„Buch mir einen Flug am Freitag“ brauchte früher ein präzises Formular. Jetzt nicht mehr. Modelle akzeptieren vage Angaben, Tippfehler, gemischtsprachige Eingaben, Sprache und Text zusammen — die Postel-konformste Eingangstür, die wir je ausgeliefert haben. Die Formularfelder sind nicht verschwunden; sie sind ins Modell gewandert.",
-  "Ein liberaler Parser, der sich still auf eine Interpretation festlegt, ist gefährlich. Der Nutzer sagte „Freitag“ — das Modell hat einen ausgewählt. Postels Vertrag gilt weiterhin: Zeigen Sie, was Sie verstanden haben, lassen Sie den Nutzer korrigieren, und lassen Sie echte Mehrdeutigkeit nie zu einer selbstsicheren Antwort zusammenfallen."
+  "Akzeptieren Sie das Format des Nutzers und normalisieren Sie es dann selbst. Telefonnummern mit Punkten, Schrägstrichen oder Leerzeichen, Daten wie „morgen“ oder „12/3“ und E-Mail-Adressen mit überflüssigen Leerzeichen sind alles vernünftige Eingaben. Bereinigen und parsen Sie die Eingabe und speichern Sie die saubere Version, ohne dass Nutzer sie noch einmal eintippen müssen.",
+  "Die andere Hälfte des Gesetzes: Was Sie erzeugen, sollte strikt, standardkonform und eindeutig sein. Verwenden Sie Daten in ISO 8601, IDs in bekannter Form und JSON mit konsistentem Schema. Liberale Eingaben funktionieren nur, weil die Ausgaben einen Vertrag einhalten, auf den sich der Rest des Systems verlassen kann.",
+  "Ist die Eingabe mehrdeutig, leiten Sie die wahrscheinliche Absicht ab und bestätigen Sie sie. Schicken Sie den Nutzer nicht zu einem leeren Feld zurück. „Meinten Sie den 3. Dezember?“ ist besser als ein roter Rahmen und ein „Format ungültig“-Fehler. Die Korrektur ist schneller und freundlicher und führt zu mehr abgeschlossenen Abläufen.",
+  "Seien Sie liberal mit dem, was ältere Clients, ältere URLs und ältere Daten Ihnen senden. Wenn sich Pfade ändern, leiten Sie die alten Links um, damit sie weiter funktionieren. Wenn eine gespeicherte Datei das Format des Vorjahres verwendet, aktualisieren Sie sie stillschweigend, statt sie zurückzuweisen. Der Nutzer sollte nicht für Ihr Refactoring bezahlen.",
+  "Akzeptieren Sie Namen mit Bindestrichen, Adressen mit Wohnungsnummern und Preise mit Währungssymbolen und lassen Sie den Parser die Arbeit machen. Nutzer haben eine mentale Form für das, was sie eingeben. Akzeptieren Sie diese Form, statt eine striktere aufzuzwingen, die nur Ihre Datenbank interessiert.",
+  "Ein Feld mit einem klugen Standardwert akzeptiert „ist mir egal“ als gültige Eingabe. Füllen Sie das Land per IP, die Währung per Locale und die Rolle per Team vorab aus. Jede sichere Annahme ist eine Sache weniger, die der Nutzer senden muss. Strikte Ausgaben gelten weiterhin. Das System hat nur gut geraten.",
+  "Es gibt ein Gegenargument zu Postels Gesetz. Zu tolerante Parser lassen schlechte Daten Teil der Spezifikation werden, und das System erbt Jahre von „na ja, das akzeptieren wir eben“-Ausnahmen. Die strikte Hälfte zählt: Seien Sie liberal am Rand und strikt im Kern. Verbergen Sie echte Mehrdeutigkeit nicht hinter einer Vermutung.",
+  "Postel und Larry Tesler kommen aus entgegengesetzten Richtungen zum selben Schluss. Tesler sagt, dass Komplexität irgendwo bleiben muss. Postel sagt, dass das System sie übernehmen sollte, wenn sie an der Grenze liegt. In einem nachsichtigen Interface fängt das System die Unordnung der realen Welt auf.",
+  "„Buch mir einen Flug am Freitag“ brauchte früher ein präzises Formular. Jetzt nicht mehr. Modelle akzeptieren vage Angaben, Tippfehler, gemischte Sprachen sowie Stimme und Text zusammen. Kein früheres Interface ist der liberalen Hälfte von Postels Gesetz so genau gefolgt. Die Formularfelder sind nicht verschwunden. Sie sind ins Modell gewandert.",
+  "Ein liberaler Parser, der sich still auf eine Interpretation festlegt, ist gefährlich. Der Nutzer sagte „Freitag“, und das Modell hat einen ausgewählt. Postels Vertrag gilt weiterhin: Zeigen Sie, was Sie verstanden haben, lassen Sie den Nutzer korrigieren und machen Sie aus echter Mehrdeutigkeit nie eine selbstsichere Antwort."
  ],
  ".meta .label": [
   "Akzeptieren",
@@ -102,7 +102,7 @@
   "Vorhersagbar für alles Nachgelagerte",
   "Die wahrscheinliche Absicht",
   "„Meinten Sie …?“",
-  "Auf leeres Feld zurückwerfen",
+  "Zurück zum leeren Feld",
   "Alte URLs · alte Daten",
   "Umleiten · automatisch aktualisieren",
   "Keine Links brechen",
@@ -112,9 +112,9 @@
   "Alles, was sich sicher raten lässt",
   "IP · Locale · Verlauf",
   "Weniger zu tippen",
-  "Altlasten verkalken zur Spezifikation",
+  "Schlechte Daten werden zur Spezifikation",
   "Liberaler Rand · strikter Kern",
-  "Mehrdeutigkeit übertünchen",
+  "Mehrdeutigkeit verbergen",
   "Teslers Gesetz",
   "System absorbiert Unordnung",
   "Müheloses Gefühl",
@@ -129,14 +129,14 @@
   "Postels Gesetz im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Modelle sind die liberalsten Input-Parser, die je gebaut wurden — und das strengste Gremium bei der Frage, auf welche Interpretation sie sich festlegen."
+  "Modelle sind die liberalsten Input-Parser, die je gebaut wurden, aber sie legen sich trotzdem auf eine einzige Interpretation fest."
  ],
  ".apply-list li": [
-  "Ein Registrierungsformular lehnt Telefonnummern mit Leerzeichen oder Punkten ab, und der Support hört ständig, dass dieses Feld blockiert.",
-  "Hunderte alte Links, Lesezeichen und gespeicherte Dateien zeigen auf URLs, die eine Umstrukturierung gleich verändert.",
+  "Ein Registrierungsformular lehnt Telefonnummern mit Leerzeichen oder Punkten ab, und der Support hört ständig, dass Menschen das Feld nicht ausfüllen können.",
+  "Hunderte alte Links, Lesezeichen und gespeicherte Dateien zeigen auf URLs, die eine Umstrukturierung bald ändern wird.",
   "Ein Assistent deutet eine vage Anfrage wie eine Buchung am Freitag und legt sich still auf eine einzige Lesart fest.",
-  "Legen Sie je Feld die akzeptierten Eingabeformate fest und normalisieren Sie auf einen kanonischen Wert, statt erneutes Tippen zu verlangen.",
-  "Verpflichten Sie Ausgaben in der API-Spezifikation auf einen strikten Vertrag mit ISO 8601-Daten und einem stabilen Schema.",
+  "Legen Sie für jedes Feld die akzeptierten Eingabeformate fest. Normalisieren Sie dann auf einen kanonischen gespeicherten Wert, statt den Nutzer erneut tippen zu lassen.",
+  "Verpflichten Sie Ausgaben in der API-Spezifikation auf einen strikten Vertrag. Verwenden Sie ISO-8601-Daten und ein stabiles Schema, auf das sich nachgelagerte Systeme verlassen können.",
   "Ersetzen Sie Formatfehler durch eine bestätigbare Deutung und richten Sie Weiterleitungen ein, damit alte URLs und Dateien weiter funktionieren."
  ]
 }

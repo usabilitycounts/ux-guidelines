@@ -6,14 +6,14 @@
   "Größe wird an ihrer <em>Umgebung</em> gemessen."
  ],
  "header .subtitle": [
-  "Zwei gleich große Kreise wirken unterschiedlich groß, wenn der eine von großen und der andere von kleinen Kreisen umgeben ist. Jede Größe auf dem Bildschirm wird im Verhältnis zu ihrer Umgebung gelesen, sodass ein Button, ein Icon oder eine Blase in einem Diagramm größer oder kleiner wirken kann, als sie ist."
+  "Zwei gleich große Kreise wirken unterschiedlich groß, wenn der eine von großen und der andere von kleinen Kreisen umgeben ist. Menschen lesen jede Größe auf dem Bildschirm im Verhältnis zu ihrer Umgebung. Ein Button, ein Icon oder eine Blase in einem Diagramm kann daher größer oder kleiner wirken, als sie ist."
  ],
  ".law-origin .body-text": [
   "Die Täuschung ist nach Hermann Ebbinghaus benannt, dem deutschen Psychologen, der vor allem durch seine Experimente zu Gedächtnis und Vergessen bekannt ist. Edward B. Titchener machte sie 1901 in einem Lehrbuch der experimentellen Psychologie im englischsprachigen Raum bekannt, daher ihr zweiter Name: Titchener-Kreise.",
-  "Die Größe erklärt nur einen Teil des Effekts. Eine Studie von 2005 zeigte, dass auch der Abstand zählt: Kreise nahe am Zentrum lassen es größer wirken, entfernte Kreise kleiner. Weil große Kreise nicht so nah heranrücken können wie kleine, hatten viele frühere Studien beide Ursachen vermischt."
+  "Die Größe erklärt nur einen Teil des Effekts. Eine Studie von 2005 zeigte, dass auch der Abstand zählt. Kreise nahe am Zentrum lassen es größer wirken, entfernte Kreise kleiner. Weil große Kreise nicht so nah heranrücken können wie kleine, hatten viele frühere Studien beide Ursachen vermischt."
  ],
  ".law-content .law-desc": [
-  "Das Auge beurteilt die Größe einer Form im Vergleich zu ihren Nachbarn, statt sie für sich zu messen. Von größeren Kreisen umgeben, wirkt ein Kreis kleiner; von kleineren umgeben, wirkt er größer. Auch wie nah diese Nachbarn stehen, verändert den Effekt."
+  "Das Auge beurteilt die Größe einer Form im Vergleich zu ihren Nachbarn, statt sie für sich zu messen. Von größeren Kreisen umgeben, wirkt ein Kreis kleiner. Von kleineren umgeben, wirkt er größer. Auch der Abstand zu diesen Nachbarn verändert den Effekt."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -60,12 +60,12 @@
  ".card .desc": [
   "Derselbe Kreis wirkt zwischen großen Kreisen kleiner und zwischen kleinen größer. Am Kreis selbst ändert sich nichts, nur der Bezug, an dem das Auge ihn misst.",
   "Kreise nahe am Zentrum lassen es größer wirken, entfernte Kreise kleiner. Der Abstand gehört zur Täuschung, nicht nur die Größe der Nachbarn.",
-  "Ein primärer Button neben einem großen Bild oder einer Überschrift wirkt kleiner, als er ist, während derselbe Button in einer spärlichen Werkzeugleiste groß wirkt. Beurteilen Sie seine Größe dort, wo er stehen wird.",
+  "Ein primärer Button neben einem großen Bild oder einer Überschrift wirkt kleiner, als er ist. Derselbe Button wirkt in einer spärlichen Werkzeugleiste groß. Beurteilen Sie die Größe eines Buttons dort, wo Menschen ihn sehen werden.",
   "Ein Icon neben größeren Icons wirkt zu klein, dasselbe Icon zwischen kleineren wirkt schwer. Die optische Größe muss im Kontext geprüft werden, nicht nur im Icon-Raster.",
   "In Blasendiagrammen, Karten und Treemaps wirkt eine Form zwischen größeren Formen kleiner als eine zwischen kleineren. Flächen sind ohnehin schwer zu beurteilen, und die Täuschung verschärft das.",
-  "Wenn Größen genau verglichen werden müssen, nehmen Sie die Umgebung aus dem Urteil: Richten Sie die Elemente aus, geben Sie ihnen eine gemeinsame Grundlinie oder schreiben Sie die Zahl daneben.",
-  "Studierende wurden häufiger getäuscht als Kinder bis zehn Jahre, die weniger auf Kontext achten. Größe über ihre Umgebung zu lesen, scheint sich mit dem Alter zu entwickeln.",
-  "In einer Studie von Melvyn Goodale passten Personen, die nach der mittleren Scheibe griffen, ihren Griff an deren tatsächliche Größe an, nicht an die scheinbare; andere Arbeiten fanden auch die Hand getäuscht. Die Debatte stützte die Theorie getrennter visueller Bahnen für Wahrnehmung und Handlung.",
+  "Wenn Größen genau verglichen werden müssen, nehmen Sie die Umgebung aus dem Urteil. Richten Sie die Elemente aus, geben Sie ihnen eine gemeinsame Grundlinie, oder schreiben Sie die Zahl daneben.",
+  "In Studien täuschte die Illusion Studierende häufiger als Kinder bis zehn Jahre, die weniger auf Kontext achten. Größe über ihre Umgebung zu lesen, scheint sich mit dem Alter zu entwickeln.",
+  "In einer Studie von Melvyn Goodale griffen Personen nach der mittleren Scheibe. Sie passten ihren Griff an deren tatsächliche Größe an, nicht an die scheinbare. Andere Arbeiten fanden, dass die Illusion auch die Hand täuschte. Die Debatte stützte die Theorie getrennter visueller Bahnen für Wahrnehmung und Handlung.",
   "Ein Modell erzeugt in Sekunden ein Blasendiagramm oder eine Treemap mit Flächen, die mathematisch korrekt und optisch irreführend sind. Prüfen Sie Flächenkodierungen so, wie Leser sie sehen werden.",
   "Automatisierte Designprüfungen messen Pixel, nicht die wahrgenommene Größe, und lassen Elemente durch, die Menschen als ungleich lesen. Ergänzen Sie sie um einen Blick auf das Layout im Kontext."
  ],
@@ -137,6 +137,6 @@
   "Die Täuschung im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Layouts und Diagramme entstehen heute schneller, als jemand sie im Kontext prüft, sodass Größen, die isoliert stimmen, ungeprüft bei den Menschen ankommen."
+  "KI kann Layouts und Diagramme heute schneller erzeugen, als jemand sie im Kontext prüft. Deshalb kommen Größen, die isoliert stimmen, ungeprüft bei den Menschen an."
  ]
 }

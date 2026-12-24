@@ -6,14 +6,14 @@
   "Once you know, you can’t imagine not knowing."
  ],
  "header .subtitle": [
-  "Named by economists Camerer, Loewenstein, and Weber in 1989: once you know something, you can no longer simulate the mind of someone who doesn’t. It’s why experts write confusing docs and teams ship jargon."
+  "Economists Camerer, Loewenstein, and Weber named it in 1989: when you know something, you can no longer simulate the mind of someone who doesn’t. It’s why experts write confusing docs and teams ship jargon."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Colin_Camerer\" target=\"_blank\" rel=\"noopener\">Colin Camerer</a>, <a href=\"https://en.wikipedia.org/wiki/George_Loewenstein\" target=\"_blank\" rel=\"noopener\">George Loewenstein</a>, and Martin Weber coined the term in a 1989 economics paper: better-informed traders couldn’t ignore their own knowledge when predicting the behavior of less-informed ones.",
-  "Elizabeth Newton’s 1990 tapping study made it famous — tappers drumming well-known songs predicted listeners would name half of them; listeners got 2.5%. Chip and Dan Heath’s Made to Stick carried the idea into communication and design."
+  "<a href=\"https://en.wikipedia.org/wiki/Colin_Camerer\" target=\"_blank\" rel=\"noopener\">Colin Camerer</a>, <a href=\"https://en.wikipedia.org/wiki/George_Loewenstein\" target=\"_blank\" rel=\"noopener\">George Loewenstein</a>, and Martin Weber coined the term in a 1989 economics paper. They found that better-informed traders couldn’t ignore their own knowledge when they predicted the behavior of less-informed ones.",
+  "Elizabeth Newton’s 1990 tapping study made it famous. Tappers drummed well-known songs and predicted that listeners would name half of them. Listeners got 2.5%. Chip and Dan Heath’s Made to Stick carried the idea into communication and design."
  ],
  ".law-content .law-desc": [
-  "Knowledge is one-way glass: once acquired, it silently rewrites your model of what other people can see. Experts systematically overestimate how much novices know — not from arrogance, but because un-knowing is cognitively impossible."
+  "Knowledge works like one-way glass. After you acquire it, it silently rewrites your model of what other people can see. Experts systematically overestimate how much novices know. The cause is not arrogance: un-knowing is cognitively impossible."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -46,14 +46,14 @@
   "The Model Is Cursed Too"
  ],
  ".card .desc": [
-  "Newton’s tappers heard the full song in their heads and predicted a 50% success rate. Listeners heard knuckles on a table and named 2.5%. Every expert demoing their product is a tapper.",
-  "Inside the team, “sync,” “workspace,” and “instance” are plain words. To a new user they’re a locked door. The curse hides exactly which of your words are jargon — only outsiders can see the list.",
-  "Onboarding fails when it’s designed by people who can’t remember not understanding the product. The empty state that “explains everything” explains it in the vocabulary of someone on the other side of the curse.",
-  "To its designer, the icon obviously means export. To users it means whatever their history says it means — often nothing. Pair icons with labels until recognition is proven, not assumed.",
-  "The only reliable cure is borrowed ignorance: five first-time users narrating their confusion will find what no expert review can, because the experts literally cannot see it. Usability testing is curse removal.",
-  "The fix for cursed writing isn’t dumbing down — it’s supplying context. Assume intelligence, assume zero shared vocabulary, define terms at first use, and lead with what the reader can already picture.",
-  "A prompt that fails often fails as a tapper: the writer heard the full song — the codebase, the constraints, the goal — and typed three words of it. The model, like the listener, gets knuckles on a table.",
-  "A model that knows everything explains accordingly — the response assumes vocabulary the reader may not have. Asking for the audience (“explain for a new hire”) is de-cursing the machine."
+  "Newton’s tappers heard the full song in their heads and predicted a 50% success rate. Listeners heard knuckles on a table and named 2.5%. Every expert who demos their product is a tapper.",
+  "Inside the team, “sync,” “workspace,” and “instance” are plain words. To a new user, they’re a locked door. The curse hides exactly which of your words are jargon, and only outsiders can see the list.",
+  "Onboarding fails when the people who design it can’t remember not understanding the product. The empty state that “explains everything” uses the vocabulary of someone who already knows the product.",
+  "To its designer, the icon obviously means export. To users, it means whatever their history says it means, which is often nothing. Pair icons with labels until a test shows that users recognize them.",
+  "The only reliable cure is borrowed ignorance. Five first-time users who narrate their confusion will find what no expert review can, because the experts literally cannot see it. Usability testing removes the curse.",
+  "The fix for cursed writing isn’t to make it simplistic. It’s to supply context. Assume intelligence, assume zero shared vocabulary, define terms at first use, and lead with what the reader can already picture.",
+  "A prompt that fails often fails the way a tapper does. The writer heard the full song (the codebase, the constraints, the goal) and typed three words of it. The model, like the listener, gets knuckles on a table.",
+  "A model draws on far more knowledge than the reader has, and its response assumes vocabulary that the reader might not know. Name the audience (“explain for a new hire”) to remove the curse from the answer."
  ],
  ".meta .label": [
   "Tappers predicted",
@@ -99,7 +99,7 @@
   "At first use",
   "The familiar",
   "A tapped song",
-  "Say the context out loud",
+  "State the context in full",
   "Assumes your vocabulary",
   "Name the audience"
  ],
@@ -107,14 +107,14 @@
   "The Curse of Knowledge in the Age of AI"
  ],
  ".ai-divider p": [
-  "Prompts assume context the model doesn’t have — and models explain with knowledge the reader doesn’t have. The curse now runs in both directions."
+  "Prompts assume context that the model doesn’t have, and models explain with knowledge that the reader doesn’t have. The curse now runs in both directions."
  ],
  ".apply-list li": [
-  "A support ticket keeps repeating the same question about a feature your team considers self-explanatory, and nobody internally can see why.",
-  "You are naming a new object in the product, and the word the team already uses in standups feels perfectly plain.",
-  "Onboarding copy and the empty state were drafted by the engineer who built the feature, and activation has not moved.",
+  "Support tickets keep repeating the same question about a feature that your team considers self-explanatory, and nobody internally can see why.",
+  "You are naming a new object in the product, and the word that the team already uses in daily meetings feels perfectly plain.",
+  "The engineer who built the feature drafted the onboarding copy and the empty state, and activation has not moved.",
   "Run a five-person usability test with people who have never seen the product, and record the exact words they use.",
   "Circle every noun in your onboarding copy that only exists inside your company, then define each one at first use.",
-  "Pair each icon with a visible label until a test proves recognition, instead of assuming the export glyph is obvious."
+  "Pair each icon with a visible label until a test shows recognition, instead of assuming that the export glyph is obvious."
  ]
 }

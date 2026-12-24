@@ -6,14 +6,14 @@
   "Por debajo de 400 milisegundos, el trabajo se vuelve una conversación."
  ],
  "header .subtitle": [
-  "La investigación de Walter Doherty y A. J. Thadani en IBM (1982): cuando un sistema responde en menos de 400 milisegundos, la productividad se dispara — el usuario y la computadora se mantienen en el mismo hilo de pensamiento. Acompañado aquí de los límites clásicos de tiempo de respuesta que toda interfaz sigue respetando."
+  "La investigación de Walter Doherty y A. J. Thadani en IBM, de 1982, halló que la productividad sube con fuerza cuando un sistema responde en menos de 400 milisegundos. El ordenador sigue el hilo de pensamiento del usuario. Esta página une el hallazgo con los límites clásicos de tiempo de respuesta, que siguen valiendo para toda interfaz."
  ],
  ".law-origin .body-text": [
-  "Walter J. Doherty y A. J. Thadani eran investigadores de IBM que estudiaban la economía de la computación interactiva. Su artículo de 1982, The Economic Value of Rapid Response Time, tumbó la suposición de la época de que dos segundos de respuesta bastaban — la productividad subía con fuerza cuando las respuestas bajaban de 400 milisegundos.",
+  "Walter J. Doherty y A. J. Thadani eran investigadores de IBM que estudiaban la economía de la computación interactiva. Su artículo de 1982, The Economic Value of Rapid Response Time, refutó la suposición de la época de que dos segundos de respuesta bastaban. La productividad subía con fuerza cuando las respuestas bajaban de 400 milisegundos.",
   "El hallazgo replanteó la velocidad del sistema como argumento económico: las máquinas más rápidas se pagaban solas en atención humana recuperada. Décadas después el mismo umbral aparece en los presupuestos de rendimiento web, y los límites de tiempo de respuesta de <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> llevan el marco hacia adelante."
  ],
  ".law-content .law-desc": [
-  "La productividad se dispara cuando una computadora y sus usuarios interactúan a un ritmo — menos de 400 milisegundos — que garantiza que ninguno espere al otro. Por debajo del umbral, el trabajo se siente como una conversación; por encima, cada pausa rompe el hilo de pensamiento del usuario y los errores aumentan."
+  "La productividad sube con fuerza cuando un ordenador y sus usuarios interactúan a un ritmo de menos de 400 milisegundos, de modo que ninguno espera al otro. Por debajo del umbral, el trabajo se siente como una conversación. Por encima, cada pausa rompe el hilo de pensamiento del usuario y los errores aumentan."
  ],
  ".law-meta .label": [
   "Origen",
@@ -46,14 +46,14 @@
   "Acusa recibo, luego piensa"
  ],
  ".card .desc": [
-  "Doherty y Thadani midieron transacciones por hora a medida que caía el tiempo de respuesta. La curva no es lineal — por debajo de 400 ms, los usuarios dejan de organizar su pensamiento alrededor de las pausas de la máquina y la productividad salta.",
-  "Los tres límites de Jakob Nielsen conviven con el umbral de Doherty: 0,1 segundos se siente instantáneo, 1 segundo mantiene el hilo de pensamiento y 10 segundos es el borde exterior de la atención — pasado ese punto, los usuarios cambian de tarea.",
-  "Cuando el sistema no puede responder en 400 ms, aún puede acusar recibo en 400 ms. Los skeleton screens, los estados presionados y el eco local instantáneo hacen que una operación lenta se sienta receptiva — la velocidad percibida es un material de diseño.",
-  "Confirma el cambio en pantalla antes de que la red lo confirme. El mensaje aparece en el hilo, el interruptor cambia, el elemento se archiva solo — y el sistema reconcilia entre bastidores. El usuario nunca espera un viaje de ida y vuelta.",
-  "Ningún retraso aislado mata un flujo de trabajo — la acumulación sí. Una búsqueda de 700 ms, un filtro de 900 ms, un guardado de 1,2 s: a lo largo de una jornada, las pausas suman concentración rota y trabajo por lotes, propenso a errores.",
-  "Trata los 400 ms como tratas una especificación visual. Da a cada interacción un presupuesto, mide la ruta real más lenta — no la máquina de la demo — y gasta el tiempo de ingeniería donde los usuarios de verdad esperan.",
-  "Un modelo que tarda ocho segundos viola todos los límites de esta página — salvo que haga streaming. Los tokens apareciendo a velocidad de lectura mantienen al usuario dentro de la conversación de 400 ms aunque la respuesta completa esté a segundos de distancia.",
-  "El prompt debe aterrizar al instante — con eco en el hilo en menos de 100 ms — mientras el modelo trabaja. El umbral gobierna el acuse de recibo, no la respuesta. El silencio muerto tras un envío es la única latencia de IA imperdonable."
+  "Doherty y Thadani midieron transacciones por hora a medida que caía el tiempo de respuesta. La curva no es lineal. Por debajo de 400 milisegundos, los usuarios dejan de organizar su pensamiento alrededor de las pausas de la máquina y la productividad salta.",
+  "Los tres límites de Jakob Nielsen acompañan al umbral de Doherty. Una respuesta en 0,1 segundos se siente instantánea, y una en un segundo mantiene el hilo de pensamiento. El límite exterior de la atención son 10 segundos. Después, los usuarios cambian de tarea.",
+  "Cuando el sistema no puede responder en 400 milisegundos, aún puede confirmar que recibió la acción en 400 milisegundos. Los skeleton screens, los estados presionados y el eco local instantáneo hacen que una operación lenta se sienta receptiva. La velocidad percibida es algo que puedes diseñar.",
+  "Aplica el cambio en pantalla antes de que la red lo confirme. El mensaje aparece en el hilo, el interruptor cambia y el elemento se archiva solo. El sistema reconcilia el cambio en segundo plano. El usuario nunca espera a la red.",
+  "Ningún retraso aislado arruina un flujo de trabajo, pero muchos retrasos juntos sí. Piensa en una búsqueda de 700 milisegundos, un filtro de 900 milisegundos y un guardado de 1,2 segundos. A lo largo de una jornada, las pausas suman concentración rota y trabajo por lotes, propenso a errores.",
+  "Trata los 400 milisegundos como tratas una especificación visual. Da a cada interacción un presupuesto y mide la ruta real más lenta, no la máquina de la demo. Dedica el tiempo de ingeniería a los puntos donde los usuarios de verdad esperan.",
+  "Un modelo que tarda ocho segundos viola todos los límites de esta página, salvo que haga streaming. Los tokens que aparecen a velocidad de lectura mantienen al usuario dentro de la conversación de 400 milisegundos, aunque la respuesta completa esté a segundos de distancia.",
+  "El prompt debe aparecer en el hilo al instante, en menos de 100 milisegundos, mientras el modelo trabaja. El umbral gobierna el acuse de recibo, no la respuesta. El silencio tras un envío es el único retraso de la IA que los usuarios no perdonan."
  ],
  ".meta .label": [
   "Umbral",
@@ -107,17 +107,20 @@
   "El umbral de Doherty en la era de la IA"
  ],
  ".ai-divider p": [
-  "Los modelos tardan segundos, no milisegundos. El umbral no cede — así que la interfaz tiene que gastar la espera con honestidad."
+  "Los modelos tardan segundos, no milisegundos. El umbral no cambia, así que la interfaz tiene que usar la espera con honestidad."
  ],
  ".law-formula-note": [
   "el tiempo de respuesta bajo el cual la atención, el flujo y la productividad se mantienen."
  ],
  ".apply-list li": [
   "Ingeniería pregunta si un filtro de 900 milisegundos es suficiente para lanzar, y nadie tiene una cifra con la que responder.",
-  "Estás revisando un flujo de guardado donde el botón se queda muerto un segundo antes de que ocurra algo visible.",
+  "Estás revisando un flujo de guardado donde el botón no responde durante un segundo antes de que ocurra algo visible.",
   "Soporte informa de que la gente acumula sus ediciones en una sola sesión larga en lugar de trabajar durante el día.",
-  "Asigna a cada interacción un presupuesto por debajo de 400 ms y deja ese objetivo escrito en la especificación junto a lo visual.",
+  "Asigna a cada interacción un presupuesto por debajo de 400 milisegundos y deja ese objetivo escrito en la especificación junto a los requisitos visuales.",
   "Mide la ruta real más lenta en dispositivos y redes reales, no en el portátil de demo conectado al wifi de la oficina.",
-  "Confirma en menos de 100 ms con un esqueleto, un estado presionado o una actualización optimista cuando la respuesta tarde más."
+  "Confirma en menos de 100 milisegundos con un esqueleto, un estado presionado o una actualización optimista cuando la respuesta real tarde más."
+ ],
+ ".law-formula-eq": [
+  "Umbral ≈ 400 ms"
  ]
 }

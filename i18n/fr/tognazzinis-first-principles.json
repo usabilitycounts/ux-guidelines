@@ -3,17 +3,17 @@
   "<em>Premiers principes</em> de Tognazzini"
  ],
  "header .tagline": [
-  "Dix-neuf <em>règles</em> de travail pour concevoir des logiciels qui respectent l'utilisateur."
+  "Dix-neuf <em>règles</em> de travail pour concevoir des logiciels qui respectent l’utilisateur."
  ],
  "header .subtitle": [
-  "Les First Principles of Interaction Design de Bruce « Tog » Tognazzini, écrits et affinés sur AskTog.com au fil de décennies chez Apple, Sun et Nielsen Norman Group. Moins un catéchisme qu'un ensemble de règles de travail — chacune tirée de produits livrés et de patterns qui ont tenu à l'échelle."
+  "Les First Principles of Interaction Design de Bruce « Tog » Tognazzini, écrits et affinés sur AskTog.com au fil de décennies chez Apple, Sun et Nielsen Norman Group. C’est un ensemble de règles de travail, pas une doctrine. Chaque règle vient de produits livrés et de patterns qui ont tenu à l’échelle."
  ],
  ".law-origin .body-text": [
-  "Bruce « Tog » Tognazzini fut l'employé numéro 66 d'Apple, écrivit les premières directives d'interface humaine de l'entreprise et façonna l'interface humaine d'Apple pendant quatorze ans et huit éditions des directives.",
-  "Après Apple, il a travaillé chez Sun et WebMD avant de rejoindre Nielsen et Norman comme troisième associé du Nielsen Norman Group. Ses First Principles of Interaction Design, publiés sur son site AskTog au début des années 2000 et enrichis en 2014, rassemblent le métier en une liste canonique."
+  "Bruce « Tog » Tognazzini fut l’employé numéro 66 d’Apple et écrivit les premières directives d’interface humaine de l’entreprise. Il façonna l’interface humaine d’Apple pendant quatorze ans et huit éditions des directives.",
+  "Après Apple, Tognazzini a travaillé chez Sun et WebMD avant de rejoindre Nielsen et Norman comme troisième associé du Nielsen Norman Group. Il a publié ses First Principles of Interaction Design sur son site AskTog au début des années 2000 et les a enrichis en 2014. Ils rassemblent le métier en une seule liste de référence."
  ],
  ".law-content .law-desc": [
-  "Une check-list vivante des fondamentaux du design d'interaction — anticipation, autonomie, cohérence, découvrabilité, efficience, interfaces explorables, loi de Fitts, réduction de la latence, apprenabilité, et plus encore."
+  "Une check-list vivante des fondamentaux du design d’interaction : anticipation, autonomie, cohérence, découvrabilité, efficience, interfaces explorables, loi de Fitts, réduction de la latence, apprenabilité, et plus encore."
  ],
  ".law-meta .label": [
   "Formulé par",
@@ -36,36 +36,36 @@
   "Confiance",
   "Continuité",
   "Repérage",
-  "✦ Ère de l'IA",
-  "✦ Ère de l'IA"
+  "✦ Ère de l’IA",
+  "✦ Ère de l’IA"
  ],
  ".card h3": [
   "Anticipation",
   "Autonomie",
   "Cohérence",
   "Valeurs par défaut",
-  "Efficience de l'utilisateur",
+  "Efficience de l’utilisateur",
   "Interfaces explorables",
   "Réduction de la latence",
-  "Protéger le travail de l'utilisateur",
-  "Suivre l'état de l'utilisateur",
+  "Protéger le travail de l’utilisateur",
+  "Suivre l’état de l’utilisateur",
   "Navigation visible",
-  "L'anticipation à l'échelle",
+  "L’anticipation à l’échelle",
   "Le compromis de la latence"
  ],
  ".card .desc": [
-  "Apportez à l'utilisateur ce dont il aura probablement besoin ensuite — informations, outils, options — avant qu'il ait à le demander. Anticiper l'action suivante est ce qui sépare un outil compétent d'un outil qui semble intelligent.",
-  "C'est l'utilisateur, pas le système, qui commande. Affichez l'état clairement, ne piégez jamais quelqu'un dans un parcours sans issue, et rendez les règles explicites pour qu'on puisse les contourner. Un logiciel qui décide à la place de l'utilisateur sans demander est un logiciel qu'on désinstalle.",
-  "La même action doit avoir le même aspect et le même comportement partout — dans le produit, à travers la suite, et face aux conventions de la plateforme. L'incohérence est une charge cognitive gratuite. Ne la rompez que si vous avez une bien meilleure réponse, et en un seul point du parcours.",
-  "Donnez aux utilisateurs un état de départ sûr. Les valeurs par défaut doivent être réversibles, utiles à la plupart des utilisateurs dans la plupart des cas, et clairement choisies — pas « on a oublié de décider ». Une excellente valeur par défaut fait le travail que l'utilisateur s'apprêtait à faire, puis s'efface.",
-  "Optimisez le temps de l'utilisateur, pas celui du système. Épargner dix secondes à l'ingénieur au prix de dix secondes utilisateur, dix mille fois par jour, est un mauvais échange. Actions groupées, raccourcis clavier, collage intelligent et éléments récents rendent des minutes à ceux qui font le travail.",
-  "Récompensez la curiosité. Laissez les utilisateurs essayer sans crainte — les actions doivent être évidentes à trouver et évidentes à annuler. La note de Tog : chaque action a besoin d'un chemin de retour. Sans annulation, chaque clic est un engagement, et la plupart des utilisateurs cessent de cliquer.",
-  "Là où le système ne peut pas être plus rapide, faites-le paraître plus rapide. L'interface optimiste valide le changement avant la confirmation du réseau ; les écrans squelettes donnent à l'œil où se poser ; le son et l'animation accusent réception d'un clic avant l'arrivée de la réponse. La latence perçue est le levier du design.",
-  "La règle la plus importante de toutes. Enregistrez automatiquement en permanence, récupérez après les plantages, versionnez tout, n'écrasez jamais en silence. Rien n'érode la confiance plus vite que de perdre le travail d'un utilisateur. Une fois que c'est arrivé, cet utilisateur enregistre compulsivement, pour toujours — ou cesse d'utiliser le produit.",
-  "Souvenez-vous d'où l'utilisateur s'est arrêté. Ouvrez le document qu'il éditait, faites défiler jusqu'à la ligne qu'il lisait, restaurez le filtre qu'il avait appliqué. La continuité entre sessions coûte peu à livrer et évite à l'utilisateur de reconstruire son espace de travail chaque matin.",
-  "L'utilisateur ne devrait jamais se demander « où suis-je, où puis-je aller, et comment revenir ? ». Une navigation visible, un fil d'Ariane et des états actifs clairs coûtent quelques pixels et se remboursent à chaque session. C'est l'un des principes les plus négligés du web design moderne.",
-  "Le principe d'anticipation de Tog portait sur des actions suivantes choisies à la main. Les modèles le font de manière générative, par utilisateur, par instant. Bien fait, c'est ce que le logiciel a produit de plus proche du « semble intelligent ». Fait négligemment, c'est un flot constant de suppositions presque justes, et l'utilisateur se met à ignorer les suggestions.",
-  "Les modèles sont intelligents, mais ils ne sont pas rapides. Une réponse qui prend quatre secondes viole tout ce que Tog a écrit sur la latence. Le streaming des tokens aide ; préchauffer le modèle aide ; les réponses squelettes aident. Sans cela, même une excellente réponse arrive avec la sensation d'un produit lent."
+  "Apportez à l’utilisateur les informations, les outils et les options dont il aura probablement besoin ensuite, avant qu’il ait à les demander. Anticiper l’action suivante est ce qui sépare un outil compétent d’un outil qui semble intelligent.",
+  "C’est l’utilisateur, pas le système, qui commande. Affichez l’état clairement, ne piégez jamais quelqu’un dans un parcours sans issue, et rendez les règles explicites pour qu’on puisse les contourner. Les gens désinstallent les logiciels qui décident à leur place sans demander.",
+  "La même action doit avoir le même aspect et le même comportement partout : dans le produit, à travers la suite, et face aux conventions de la plateforme. L’incohérence ajoute une charge cognitive que vous auriez pu éviter. Ne rompez la cohérence que si vous avez une bien meilleure réponse, et en un seul point du parcours.",
+  "Donnez aux utilisateurs un état de départ sûr. Les valeurs par défaut doivent être réversibles, utiles à la plupart des utilisateurs dans la plupart des cas, et clairement choisies, pas « on a oublié de décider ». Une excellente valeur par défaut fait le travail que l’utilisateur s’apprêtait à faire, puis s’efface.",
+  "Optimisez le temps de l’utilisateur, pas celui du système. Épargner dix secondes à l’ingénieur est un mauvais échange si cela coûte dix secondes aux utilisateurs, dix mille fois par jour. Actions groupées, raccourcis clavier, collage intelligent et éléments récents rendent des minutes à ceux qui font le travail.",
+  "Récompensez la curiosité. Laissez les utilisateurs essayer sans crainte : les actions doivent être faciles à trouver et faciles à annuler. La note de Tog : chaque action a besoin d’un chemin de retour. Sans annulation, chaque clic est un engagement, et la plupart des utilisateurs cessent de cliquer.",
+  "Là où le système ne peut pas être plus rapide, faites-le paraître plus rapide. L’interface optimiste valide le changement avant la confirmation du réseau. Les écrans squelettes donnent quelque chose à regarder. Le son et l’animation accusent réception d’un clic avant l’arrivée de la réponse. La latence perçue est la partie que le design peut changer.",
+  "C’est la règle la plus importante. Enregistrez automatiquement en permanence, récupérez après les plantages, gardez des versions de tout et n’écrasez jamais en silence. Rien n’érode la confiance plus vite que de perdre le travail d’un utilisateur. Une fois que c’est arrivé, cet utilisateur enregistre sans cesse de façon compulsive, ou cesse d’utiliser le produit.",
+  "Souvenez-vous d’où l’utilisateur s’est arrêté. Ouvrez le document qu’il éditait, faites défiler jusqu’à la ligne qu’il lisait, restaurez le filtre qu’il avait appliqué. La continuité entre sessions coûte peu à livrer et évite à l’utilisateur de reconstruire son espace de travail chaque matin.",
+  "L’utilisateur ne devrait jamais se demander « où suis-je, où puis-je aller, et comment revenir ? ». Une navigation visible, un fil d’Ariane et des états actifs clairs coûtent quelques pixels et aident à chaque session. La navigation visible est l’un des principes les plus souvent négligés du web design moderne.",
+  "Le principe d’anticipation de Tog portait sur des actions suivantes que les designers choisissaient à la main. Les modèles les génèrent pour chaque utilisateur, à chaque instant. Bien faites, ces suggestions sont ce que le logiciel a produit de plus proche du « semble intelligent ». Mal faites, elles forment un flot constant de suppositions pas tout à fait justes, et l’utilisateur se met à les ignorer.",
+  "Les modèles sont capables, mais ils ne sont pas rapides. Une réponse qui prend quatre secondes viole tout ce que Tog a écrit sur la latence. Le streaming des tokens, le préchauffage du modèle et les réponses squelettes aident tous. Sans ces techniques, même une excellente réponse donne la sensation d’un produit lent."
  ],
  ".meta .label": [
   "Définition",
@@ -96,8 +96,8 @@
   "À travers",
   "Résultat",
   "Montrer",
-  "S'associe à",
-  "Coût de l'impasse",
+  "S’associe à",
+  "Coût de l’impasse",
   "Bien fait",
   "Mal fait",
   "Test",
@@ -109,21 +109,21 @@
   "Apporter la suite, maintenant",
   "Actions suggérées · préremplissage",
   "Intelligence",
-  "L'utilisateur tient le volant",
+  "L’utilisateur aux commandes",
   "État · porte de sortie",
   "Piéger ou décider en silence",
   "Écrans · suite · plateforme",
-  "De la rompre : réapprendre",
+  "De la rompre : réapprendre",
   "Une bien meilleure idée",
   "Sûres · réversibles · sensées",
   "IP · historique · le plus courant",
-  "S'en servir comme dark pattern",
-  "Les secondes de l'utilisateur",
+  "S’en servir comme dark pattern",
+  "Les secondes de l’utilisateur",
   "Groupé · raccourcis · récents",
-  "L'exécuter 100 fois",
-  "Sûr d'essayer, facile de reculer",
+  "L’exécuter 100 fois",
+  "Sûr d’essayer, facile de reculer",
   "Annulation pour tout",
-  "La confiance d'explorer",
+  "La confiance d’explorer",
   "Latence perçue &gt; réelle",
   "UI optimiste · squelettes",
   "Mentir sur le succès",
@@ -138,22 +138,22 @@
   "Utilisateurs perdus",
   "Semble intelligent",
   "Bruit · les utilisateurs décrochent",
-  "Taux d'adoption &gt; 30 % ?",
+  "Taux d’adoption &gt; 30 % ?",
   "Malin mais lent",
   "Streamer · préchauffer · squelette",
   "Jamais muet &gt; 1 s"
  ],
  ".ai-divider h2": [
-  "Les principes de Tog à l'ère de l'IA"
+  "Les principes de Tog à l’ère de l’IA"
  ],
  ".ai-divider p": [
-  "L'anticipation et la réduction de la latence — deux des plus anciens principes de Tog — sont exactement les leviers qu'un modèle vous donne, et exactement ceux qu'il menace de casser."
+  "L’anticipation et la réduction de la latence sont deux des plus anciens principes de Tog. Elles sont exactement ce qu’un modèle peut améliorer, et exactement ce qu’il menace de casser."
  ],
  ".apply-list li": [
   "Un parcours perd le document, le filtre et la position de défilement chaque fois que l’utilisateur revient.",
   "Une réponse d’IA met quatre secondes et l’écran reste muet pendant que l’on se demande si tout a planté.",
   "Des utilisateurs avancés répètent la même tâche cent fois par jour dans une interface pensée pour un élément.",
-  "Auditez un parcours au regard des dix-neuf principes, en commençant par protéger le travail : sauvegarde automatique, historique, récupération.",
+  "Auditez un parcours au regard des 19 principes, en commençant par la protection du travail : sauvegarde automatique, historique des versions et récupération après plantage.",
   "Ajoutez actions groupées, raccourcis clavier et éléments récents, puis chronométrez la tâche exécutée cent fois.",
   "Diffusez la réponse en continu ou affichez un squelette pour que rien ne reste muet plus d’une seconde."
  ]

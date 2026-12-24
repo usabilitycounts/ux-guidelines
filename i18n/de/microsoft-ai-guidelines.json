@@ -6,14 +6,14 @@
   "Eine Checkliste für die Teile der KI, die <em>dem Nutzer zugewandt sind</em>."
  ],
  "header .subtitle": [
-  "Achtzehn Richtlinien für die Gestaltung KI-gestützter Produkte, gruppiert danach, wann sie greifen: was Sie vorab versprechen, wie Sie sich während der Nutzung verhalten, was passiert, wenn das System falsch liegt, und wie es sich über die Zeit verändert. Die vierte Gruppe überspringen die meisten Teams."
+  "Achtzehn Richtlinien für die Gestaltung KI-gestützter Produkte, gruppiert danach, wann sie greifen. Sie behandeln, was Sie vorab versprechen, wie Sie sich während der Nutzung verhalten, was nach einem Fehler passiert und wie sich das System über die Zeit verändert. Die vierte Gruppe überspringen die meisten Teams."
  ],
  ".law-origin .body-text": [
-  "Die Sammlung wurde auf der CHI 2019 von dreizehn Forschenden und Designern veröffentlicht: <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a>, <a href=\"people.html#p-jina-suh\">Jina Suh</a>, <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a> und <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Zwölf von ihnen arbeiteten bei Microsoft in Redmond, der dreizehnte kam von der Paul G. Allen School der University of Washington. Erfunden wurde sie nicht: Das Team trug mehr als 150 Empfehlungen aus zwei Jahrzehnten Forschung und Fachliteratur zusammen, strich die Dopplungen und schickte den Rest durch vier Testrunden.",
-  "Die letzte Runde lohnt sich zu kennen. Neunundvierzig Design-Praktikerinnen und -Praktiker wandten die Kandidaten auf zwanzig KI-Produkte an, die sie täglich nutzten, und beurteilten, wo jede eingehalten oder gebrochen wurde. So überlebten achtzehn, und deshalb ist jede so formuliert, dass man sie in einem Screen suchen kann, statt als Prinzip, dem man nur zustimmt."
+  "Dreizehn Forschende und Designer veröffentlichten die Sammlung auf der CHI 2019. Sieben von ihnen waren <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a> und <a href=\"people.html#p-jina-suh\">Jina Suh</a>. Die anderen sechs waren <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a> und <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Zwölf der 13 arbeiteten bei Microsoft in Redmond, eine Person kam von der Paul G. Allen School der University of Washington. Die Richtlinien bauen auf früheren Arbeiten auf. Das Team trug mehr als 150 Empfehlungen aus zwei Jahrzehnten Forschung und Fachliteratur zusammen. Dann führte es die Dopplungen zusammen und prüfte die übrigen Empfehlungen in vier Testrunden.",
+  "Die letzte Runde zu kennen, ist am nützlichsten. Darin wandten 49 Design-Praktikerinnen und -Praktiker die vorläufigen Richtlinien auf 20 KI-Produkte an, die sie täglich nutzten. Sie beurteilten, wo jede Richtlinie eingehalten oder gebrochen wurde. So blieben 18 Richtlinien übrig. Deshalb beschreibt auch jede etwas, das man in einem Screen suchen kann, und kein Prinzip, dem man leicht zustimmt."
  ],
  ".law-content .law-desc": [
-  "KI-gestützte Produkte scheitern an den Nahtstellen, nicht am Modell. Die Richtlinien benennen diese Nahtstellen und ordnen sie danach, wann sie wehtun: das Versprechen vor der Nutzung, die Manieren währenddessen, die Wiedergutmachung im Fehlerfall und die Art, wie man sich über die Zeit unter jemandem verändert."
+  "KI-gestützte Produkte scheitern an den Stellen, an denen sie auf Menschen treffen, nicht am Modell. Die Richtlinien benennen diese Stellen und ordnen sie danach, wann sie Schaden anrichten. Zuerst kommen das Versprechen vor der Nutzung und Ihr Verhalten während der Nutzung. Dann folgen die Wiedergutmachung, die Sie im Fehlerfall anbieten, und die Art, wie Sie sich über die Zeit verändern."
  ],
  ".law-meta .label": [
   "Veröffentlicht von",
@@ -26,12 +26,12 @@
   "Ein Feature gegen alle vier Phasen prüfen"
  ],
  ".apply-list li": [
-  "Ein Feature, das vorhersagt, vorschlägt, sortiert oder generiert, wird gerade spezifiziert, und niemand hat aufgeschrieben, was es tun soll, wenn es falsch liegt.",
-  "Ein Assistent wird zu einem Produkt hinzugefügt, das bereits funktioniert, und das Team entscheidet, wie präsent er sein soll.",
+  "Ihr Team spezifiziert ein Feature, das vorhersagt, vorschlägt, sortiert oder generiert, und niemand hat aufgeschrieben, was es tun soll, wenn es falsch liegt.",
+  "Ihr Team fügt einem Produkt, das bereits funktioniert, einen Assistenten hinzu und muss entscheiden, wie präsent er sein soll.",
   "Ein Modell fängt gleich an, aus Verhalten zu lernen, und niemand hat entschieden, was der Nutzer sehen oder abschalten kann.",
   "Führen Sie ein Feature in der richtigen Reihenfolge durch alle vier Phasen und schreiben Sie zu jeder Richtlinie eine konkrete Antwort statt eines Urteils, dass es erledigt sei.",
-  "Geben Sie der Fehlerphase dasselbe Gewicht wie dem Idealpfad, denn fünf der achtzehn handeln von Wiedergutmachung, und genau die bleiben in Erinnerung.",
-  "Behandeln Sie die Gruppe für die lange Sicht als Release-Anforderung, denn Erinnern, Lernen und stilles Verändern zeigen sich erst nach Monaten der Nutzung."
+  "Geben Sie der Fehlerphase dasselbe Gewicht wie den Phasen, in denen alles funktioniert. Fünf der 18 Richtlinien handeln von Wiedergutmachung, und genau diese bleiben in Erinnerung.",
+  "Behandeln Sie die Gruppe für die lange Sicht als Release-Anforderung, denn Erinnern, Lernen und unauffälliges Verändern zeigen ihre Wirkung erst nach Monaten der Nutzung."
  ],
  ".card .tag": [
   "Zu Beginn",
@@ -79,25 +79,25 @@
  ],
  ".card .desc": [
   "Bevor sich jemand auf das Feature verlässt, sollte er erkennen können, wozu es da ist. Nennen Sie die Fähigkeit in klaren Worten dort, wo sie genutzt wird, nicht in einer Hilfeseite, die niemand öffnet.",
-  "Sagen Sie, wie oft das System danebenliegt. Diese Richtlinie überspringen Produkte am häufigsten, weil das Eingeständnis einer Trefferquote sich wie das Eingeständnis eines Fehlers anfühlt statt wie eine gesetzte Erwartung.",
+  "Sagen Sie, wie oft das System falsch liegt. Diese Richtlinie überspringen Produkte am häufigsten, weil sich die Angabe einer Trefferquote wie das Eingeständnis eines Mangels anfühlt statt wie das Setzen einer Erwartung.",
   "Handeln oder unterbrechen Sie passend zur Aufgabe, die vor der Person liegt. Ein richtiger Vorschlag zur falschen Zeit ist eine Unterbrechung und wird auch so bewertet.",
   "Zeigen Sie, was zur aktuellen Aufgabe gehört, und sonst nichts. Relevanz ist ein Filter auf das, was Sie zeigen, kein Ranking, das Sie anlegen, nachdem Sie bereits alles gezeigt haben.",
-  "Liefern Sie die Erfahrung so, wie Menschen es in ihrem sozialen und kulturellen Kontext erwarten. Ton, Förmlichkeit und Direktheit werden sofort gelesen und lassen sich später nicht durch eine Entschuldigung heilen.",
+  "Liefern Sie die Erfahrung so, wie Menschen es in ihrem sozialen und kulturellen Kontext erwarten. Menschen nehmen Ton, Förmlichkeit und Direktheit sofort wahr, und eine spätere Entschuldigung macht die falsche Wahl nicht ungeschehen.",
   "Sprache und Verhalten des Systems sollten keine unfairen Stereotype verstärken. Autovervollständigung, Ranking und Voreinstellungen tragen die Annahmen ihrer Trainingsdaten bis in die Oberfläche.",
-  "Machen Sie das System leicht aufrufbar, wenn es gewünscht ist. Auf eine Fähigkeit, die nur erscheint, wenn sie es selbst beschließt, lässt sich nichts stützen.",
-  "Machen Sie es leicht, das System zu ignorieren oder wegzuwinken. Genau gegen diese Richtlinie argumentiert der kommerzielle Druck, denn ein Feature, das niemand abweisen kann, sieht in der Nutzungskurve besser aus.",
-  "Lassen Sie Menschen bearbeiten, nachschärfen oder zurückkehren, wenn das System falsch liegt. Falschliegen ist überlebbar; falschliegen ohne Rückweg macht aus einem Fehler eine Beschwerde.",
-  "Wenn das System nicht weiß, was gemeint war, sollte es nachfragen oder weniger tun, statt selbstbewusst zu raten. Drei gute Optionen schlagen eine falsche Antwort ohne den Hauch eines Zweifels.",
-  "Geben Sie Menschen Zugang zu einer Erklärung des Verhaltens. Keine Modellkarte: der Grund für diese Route, dieses Ergebnis, diese Reihenfolge, genau dort, wo sie darauf schauen.",
-  "Halten Sie ein Kurzzeitgedächtnis vor, damit Menschen zurückverweisen können, statt sich zu wiederholen. Ohne es beginnt jeder Austausch bei null, und die Last trägt die Person.",
-  "Personalisieren Sie aus dem, was Menschen tatsächlich tun, nicht aus dem, was sie einmal in den Einstellungen gesagt haben. Verhalten ist das ehrlichere Signal, und es wird fortlaufend gratis geliefert.",
-  "Begrenzen Sie störende Veränderung. Ein System, das über Nacht besser wird, hat auch alles verschoben, was die Person gelernt hatte, und die Kosten des Umlernens trägt sie, nicht Sie.",
+  "Machen Sie das System leicht aufrufbar, wenn es gewünscht ist. Menschen können sich nicht auf eine Fähigkeit verlassen, die nur erscheint, wenn das System sie auslöst.",
+  "Machen Sie es leicht, das System zu ignorieren oder abzuweisen. Kommerzieller Druck wirkt gegen diese Richtlinie, denn ein Feature, das niemand abweisen kann, sieht in der Nutzungskurve besser aus.",
+  "Lassen Sie Menschen bearbeiten, nachschärfen oder zurückkehren, wenn das System falsch liegt. Menschen können einen Fehler akzeptieren, den sie rückgängig machen können. Ein Fehler ohne Rückweg wird zur Beschwerde.",
+  "Wenn unklar ist, was der Nutzer gemeint hat, sollte das System nachfragen oder weniger tun, statt selbstbewusst zu raten. Drei gute Optionen sind besser als eine falsche Antwort ohne jedes Zeichen von Zweifel.",
+  "Geben Sie Menschen Zugang zu einer Erklärung des Verhaltens. Eine Modellkarte reicht nicht. Nennen Sie den Grund für diese Route, dieses Ergebnis oder diese Reihenfolge genau dort, wo sie darauf schauen.",
+  "Halten Sie ein Kurzzeitgedächtnis vor, damit Menschen zurückverweisen können, statt sich zu wiederholen. Ohne dieses Gedächtnis beginnt jeder Austausch von vorn, und die Person hat die zusätzliche Arbeit.",
+  "Personalisieren Sie aus dem, was Menschen tatsächlich tun, nicht aus dem, was sie einmal in den Einstellungen gesagt haben. Verhalten ist das ehrlichere Signal, und Menschen liefern es fortlaufend kostenlos.",
+  "Begrenzen Sie störende Veränderung. Ein System, das über Nacht besser wird, hat auch alles verändert, was die Person gelernt hatte. Die Kosten des Umlernens trägt diese Person, nicht Sie.",
   "Lassen Sie Menschen das System im normalen Gebrauch in kleinen, konkreten Schritten korrigieren. Ein Daumen nach unten für eine ganze Sitzung sagt weit weniger als eine Korrektur an einem einzelnen Element.",
   "Zeigen Sie, was eine Korrektur verändert. Feedback, das im System verschwindet, lehrt Menschen, dass ihre Eingabe nichts bewirkt, und sie hören auf, es zu geben.",
-  "Bieten Sie einen Ort, an dem sich einstellen lässt, was das System beobachtet und wie es sich verhält. Kontrollen pro Element ersetzen nicht die Möglichkeit, das Ganze herunterzudrehen.",
+  "Bieten Sie einen Ort, an dem sich einstellen lässt, was das System beobachtet und wie es sich verhält. Kontrollen für einzelne Elemente ersetzen nicht eine Kontrolle, die das ganze System herunterregelt.",
   "Sagen Sie, wenn Fähigkeiten hinzukommen oder sich ändern. Menschen bauen Gewohnheiten um das, was ein System letzten Monat konnte, und stille Updates brechen diese Gewohnheiten ohne Erklärung.",
-  "Zu sagen, wie gut das System arbeitet, war bei einem Empfehlungssystem schon unangenehm und ist bei einem Modell, das in jeder Konfidenz flüssige Prosa schreibt, schwerer. Die zweite Richtlinie ist heute die am schlechtesten bediente der achtzehn.",
-  "Effizientes Abweisen war immer die Richtlinie, gegen die der kommerzielle Druck argumentiert. Ein Assistent auf jeder Oberfläche macht das Ignorieren zur Hauptinteraktion, und die Kosten eines Fehlers dabei summieren sich."
+  "Zu sagen, wie gut das System arbeitet, war bei einem Empfehlungssystem unangenehm. Bei einem Modell, das bei jeder Konfidenz flüssige Prosa schreibt, ist es schwerer. Von den 18 Richtlinien ist die zweite heute die, die Produkte am schlechtesten erfüllen.",
+  "Kommerzieller Druck wirkte schon immer gegen effizientes Abweisen. Erscheint ein Assistent auf jeder Oberfläche, wird das Ignorieren zur Hauptinteraktion. Die Kosten eines schlecht gelösten Abweisens wachsen dann immer weiter."
  ],
  ".meta .label": [
   "Am besten für",
@@ -227,7 +227,7 @@
   "Die Richtlinien im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "2019 für Empfehlungssysteme und Autovervollständigung geschrieben, dann einer Generation von Systemen übergeben, die zurücksprechen. Das meiste gilt weiter; einiges trifft heute anders."
+  "Die Richtlinien wurden 2019 für Empfehlungssysteme und Autovervollständigung geschrieben und dann auf eine Generation von Systemen angewandt, die Gespräche führen. Die meisten gelten weiter, aber einige wirken heute anders."
  ],
  ".phase-head h2": [
   "Zu Beginn",
@@ -238,7 +238,7 @@
  ".phase-head .phase-note": [
   "Was das Produkt verspricht, bevor sich jemand darauf verlässt.",
   "Wie es sich verhält, während jemand mitten in einer Aufgabe steckt.",
-  "Was es anbietet, wenn es bereits falsch lag.",
-  "Wie es sich über Monate der Nutzung unter jemandem verändert."
+  "Was es anbietet, nachdem es einen Fehler gemacht hat.",
+  "Wie es sich für eine Person über Monate der Nutzung verändert."
  ]
 }

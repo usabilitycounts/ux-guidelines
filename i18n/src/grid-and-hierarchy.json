@@ -6,7 +6,7 @@
   "The Invisible <em>Scaffolding</em>"
  ],
  "header .subtitle": [
-  "Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it’s right."
+  "Grids organize space, and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface. Users never notice this layer when it’s right."
  ],
  ".card .tag": [
   "Foundation",
@@ -37,18 +37,18 @@
   "Per-User Hierarchy"
  ],
  ".card .desc": [
-  "The workhorse of web layout. Twelve divides evenly into 2, 3, 4, and 6 — letting a single grid host nearly any composition without breaking rhythm.",
-  "Equal cells in both axes form a chessboard of modules. Content sits in one cell or spans many — perfect for card-based UIs, dashboards, and image-heavy layouts.",
-  "Horizontal lines on which every line of text sits — vertical rhythm borrowed from print. When baselines align across columns, the whole page feels calmly composed.",
-  "A proportion (≈1.618) long favored in design and often, if loosely, claimed for nature. Divide your canvas in this ratio and the parts feel inherently balanced — useful for hero blocks, sidebars, and image crops.",
-  "Divide the canvas into three columns and three rows. Place focal elements at the four intersections — they read as natural anchors for the eye, not as the dead center.",
-  "Size signals importance before anything else. A clear 3-step scale — heading, subhead, body — tells readers what to look at first, second, and last, with no other formatting needed.",
-  "Same size, different weight. A bold word inside a paragraph pulls focus instantly — and lets you create hierarchy without resorting to a second font size or color.",
-  "High contrast pulls attention; muted tones recede. Use this sparingly — one accent against many neutrals reads loud and clear. Two competing accents read like noise.",
-  "Negative space isn’t empty — it’s the breathing room that makes content feel premium and helps the eye separate one group from the next. The fastest design upgrade is usually more space.",
-  "Every element should align with something else — there’s no element placed arbitrarily. When edges line up, the eye perceives a hidden vertical (or horizontal) line, and the whole layout feels intentional even before content is read.",
-  "AI can compose a grid on the fly from the content and the user’s intent. The layout becomes an output of the system, not a fixed input the designer hand-places.",
-  "Models re-rank what’s prominent for each person. Visual hierarchy stops being authored once and becomes computed every session — powerful, but harder to QA."
+  "The standard grid for web layout. Twelve divides evenly into two, three, four, and six, so a single grid can hold nearly any composition without breaking rhythm.",
+  "Equal cells in both axes form a chessboard of modules. Content sits in one cell or spans many. This grid is a good fit for card-based UIs, dashboards, and image-heavy layouts.",
+  "Horizontal lines on which every line of text sits. They create a vertical rhythm borrowed from print. When baselines align across columns, the whole page feels calmly composed.",
+  "A proportion (≈1.618) long favored in design and often, if loosely, said to appear in nature. Divide your canvas in this ratio, and the parts can feel inherently balanced. The ratio is useful for hero blocks, sidebars, and image crops.",
+  "Divide the canvas into three columns and three rows. Place focal elements at the four intersections. These points are natural anchors for the eye, unlike the exact center.",
+  "Size signals importance before anything else. A clear three-step scale (heading, subhead, body) tells readers what to look at first, second, and last, with no other formatting needed.",
+  "The size is the same, but the weight is different. A bold word inside a paragraph draws attention instantly. Weight lets you create hierarchy without a second font size or color.",
+  "High contrast pulls attention, and muted tones recede. Use contrast sparingly. One accent against many neutrals is clear, but two competing accents look like noise.",
+  "Whitespace isn’t empty. It gives content room, makes the content feel premium, and helps the eye separate one group from the next. The fastest design upgrade is usually more space.",
+  "Every element should align with something else, so that no element is placed arbitrarily. When edges line up, the eye perceives a hidden vertical (or horizontal) line. The whole layout then feels intentional, even before people read the content.",
+  "AI can compose a grid in real time from the content and the user’s intent. The layout becomes an output of the system, not a fixed input that the designer places by hand.",
+  "Models rerank what’s prominent for each person. Designers no longer author visual hierarchy once, because the system computes it in every session. This approach is powerful, but harder to QA."
  ],
  ".meta .label": [
   "Best for",
@@ -130,18 +130,18 @@
   "Layout in the Age of AI"
  ],
  ".ai-divider p": [
-  "Grids and hierarchy are starting to be generated per-user and per-intent rather than authored once as a fixed template."
+  "Systems are starting to generate grids and hierarchy for each user and each intent. Until now, designers authored them once as a fixed template."
  ],
  ".section-heading": [
   "Grid Systems",
   "Visual Hierarchy"
  ],
  ".apply-list li": [
-  "A dashboard of cards has drifted over three releases and tiles now start at four different left edges.",
+  "A dashboard of cards has drifted over three releases, and tiles now start at four different left edges.",
   "Marketing wants a second accent color on a page that already has an orange primary button competing with a red banner.",
   "You are specifying a long-form article template where headings, subheads, and body copy must be told apart at a glance.",
-  "Adopt a 12-column grid in the spec so the same structure hosts two, three, four, and six column compositions.",
-  "Set a 3-step type scale for headings, subheads, and body, and let one accent color carry emphasis so nothing competes.",
-  "Check every edge against another element in design review, since the one item aligned to nothing is what makes a layout feel accidental."
+  "Adopt a 12-column grid in the spec, so that the same structure holds two-, three-, four-, and six-column compositions.",
+  "Set a three-step type scale for headings, subheads, and body, and let one accent color carry emphasis, so that nothing competes.",
+  "In design review, check every edge against another element, because one item that aligns to nothing makes a layout feel accidental."
  ]
 }

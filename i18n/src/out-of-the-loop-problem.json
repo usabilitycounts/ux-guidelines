@@ -6,11 +6,11 @@
   "The <em>better</em> it runs, the less you can take over."
  ],
  "header .subtitle": [
-  "The out-of-the-loop performance problem: monitoring automation erodes the very skills needed to take over when it fails. The longer the system runs well, the less practice the person watching it gets — and the handover always arrives at the hardest moment."
+  "The out-of-the-loop performance problem: People who monitor automation lose the very skills that they need to take over when it fails. The longer the system runs well, the less practice the person watching it gets. And the handover usually arrives at the hardest moment."
  ],
  ".law-origin .body-text": [
-  "Lisanne Bainbridge set out the shape of it in 1983 in Ironies of Automation: automation takes over the easy parts of a job, leaves the operator whatever was too hard to automate, and then expects that operator, now out of practice, to step in at the moment the machine reaches its limit.",
-  "Mica Endsley and Esin Kiris named and measured the effect in Human Factors in 1995, finding that people supervising an automated task recovered more slowly from a failure than people who had been doing the task themselves. Three threads run through it: situation awareness fades, vigilance decays across a quiet watch, and manual skill erodes from disuse."
+  "Lisanne Bainbridge described the problem in 1983 in Ironies of Automation. Automation takes over the easy parts of a job and leaves the operator whatever was too hard to automate. It then expects that operator, now out of practice, to step in at the moment the machine reaches its limit.",
+  "Mica Endsley and Esin Kiris named and measured the effect in Human Factors in 1995. They found that people who supervised an automated task recovered more slowly from a failure than people who had been doing the task themselves. The problem has three parts: Situation awareness fades, vigilance decays during a quiet watch, and manual skill erodes from disuse."
  ],
  ".law-content .law-desc": [
   "Put a person in charge of watching rather than doing, and their ability to take over decays while the system runs well. The cost is invisible until the handover, which arrives with the hardest case and the least time."
@@ -26,12 +26,12 @@
   "Give the monitor something real to do"
  ],
  ".apply-list li": [
-  "An automated feature is replacing work someone does by hand, and that person stays responsible for the result when it fails.",
+  "An automated feature is replacing work that someone does by hand, and that person stays responsible for the result when it fails.",
   "A monitoring screen is the whole of somebody’s shift, and the event they are watching for almost never arrives.",
   "A team is deciding to automate the routine cases and leave the exceptions to whoever happens to be on duty.",
-  "Give the monitor a real share of the work rather than a screen to watch, so the loop stays warm between failures.",
-  "Put manual practice into the rota, and treat degraded-mode drills as part of the job rather than as training overhead.",
-  "Design the handover as a briefing: what was tried, what the system believes, and how long the person has before it matters."
+  "Give the monitor a real share of the work rather than a screen to watch, so that the person stays in practice between failures.",
+  "Put manual practice into the work schedule, and treat degraded-mode drills as part of the job rather than as training overhead.",
+  "Design the handover as a briefing: what was tried, what the system concluded, and how long the person has before it matters."
  ],
  ".card .tag": [
   "Awareness",
@@ -59,15 +59,15 @@
  ],
  ".card .desc": [
   "A person who watches rather than acts stops building a model of what the system is doing. When the alarm sounds they must construct that picture from nothing, under time pressure, before they can act at all.",
-  "People are poor at sustained watch for rare events, and detection falls off within the first half hour of a quiet shift. A monitor with nothing to do is not a safeguard.",
-  "Manual ability decays through disuse. The operator asked to take the controls may not have held them in months, and the moment they are handed back is rarely a calm one.",
-  "Bainbridge’s point in one line: automation takes the easy parts of a job and leaves the parts nobody could automate, then asks an out-of-practice person to handle exactly those.",
-  "Automation tends to give up precisely when conditions turn abnormal. The handover therefore arrives carrying the hardest case, the least context, and the least time to act on either.",
-  "Keep the person in the task rather than beside it. Let them handle a share of the cases, confirm the decisions that matter, or steer at intervals, so the loop stays warm.",
-  "Someone can only stay in the loop if the system says what it is doing, how sure it is, and what it intends next. Silence through normal operation guarantees surprise at the end of it.",
+  "People are poor at watching for rare events over a long time, and detection drops within the first half hour of a quiet shift. A monitor with nothing to do is not a safeguard.",
+  "Manual ability decays through disuse. The operator who is asked to take the controls might not have held them in months. The moment of the handover is rarely a calm one.",
+  "Bainbridge’s point is simple. Automation takes the easy parts of a job and leaves the parts that nobody could automate. Then it asks an out-of-practice person to handle exactly those parts.",
+  "Automation tends to give up precisely when conditions turn abnormal. The handover therefore arrives with the hardest case, the least context, and the least time to act on either.",
+  "Keep the person in the task rather than beside it. Let them handle a share of the cases, confirm the decisions that matter, or steer at intervals, so that they stay in practice.",
+  "Someone can only stay in the loop if the system says what it is doing, how sure it is, and what it will do next. Silence through normal operation guarantees surprise at the end of it.",
   "Schedule the manual case rather than waiting for it. Drills, periodic hands-on work, and deliberate degraded modes keep the skill alive at the cost of a little efficiency.",
   "A person who accepts generated code, copy, or analysis all day gradually loses the fluency that made their review worth anything. The check erodes the checker.",
-  "When an agent stops, it should hand over what it tried, what it believes, and how much time remains, rather than dropping a half-finished task on someone who has been watching."
+  "When an agent stops, it should hand over what it tried, what it concluded, and how much time remains. It should not drop a half-finished task on someone who has been watching."
  ],
  ".meta .label": [
   "Best for",
@@ -137,6 +137,6 @@
   "Out of the Loop in the Age of AI"
  ],
  ".ai-divider p": [
-  "Copilots moved the problem from the cockpit to the desk: the reviewer who accepts suggestions all day slowly loses the fluency that the review depends on."
+  "Copilots moved the problem from the cockpit to the desk. The reviewer who accepts suggestions all day slowly loses the fluency that the review depends on."
  ]
 }

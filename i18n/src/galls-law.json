@@ -6,14 +6,14 @@
   "Complex systems that work <em>evolved</em> from simple systems that worked."
  ],
  "header .subtitle": [
-  "John Gall’s 1975 observation, from <em>Systemantics</em>: you can’t design a complex system from scratch and have it work. The complex ones are descendants of simple ones that were shipped and used. Skip the simple ancestor and the descendant never breathes."
+  "John Gall’s 1975 observation, from <em>Systemantics</em>: You can’t design a complex system from scratch and have it work. The complex systems that work are descendants of simple ones that people shipped and used. Skip the simple ancestor and the descendant never works."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/John_Gall_(author)\" target=\"_blank\" rel=\"noopener\">John Gall</a> was an American pediatrician and systems theorist. His 1975 book Systemantics collected wry observations on why systems fail; its best-known passage — complex systems that work evolve from simple systems that worked — became Gall’s Law.",
-  "Gall practiced pediatrics in Ann Arbor, Michigan for decades while writing wry systems theory on the side. Systemantics went through three editions, the third retitled The Systems Bible; its axioms — like ‘a complex system designed from scratch never works’ — are quoted in software engineering far more than in medicine."
+  "<a href=\"https://en.wikipedia.org/wiki/John_Gall_(author)\" target=\"_blank\" rel=\"noopener\">John Gall</a> was an American pediatrician and systems theorist. His 1975 book Systemantics collected wry observations on why systems fail. Its best-known passage became Gall’s Law: Complex systems that work evolve from simple systems that worked.",
+  "Gall practiced pediatrics in Ann Arbor, Michigan, for decades and wrote wry systems theory on the side. Systemantics went through three editions, and the third was retitled The Systems Bible. Its axioms, such as “a complex system designed from scratch never works,” are quoted in software engineering far more than in medicine."
  ],
  ".law-content .law-desc": [
-  "Big systems are grown, not designed. Start with the smallest thing that works end-to-end, ship it, learn from it, then grow it. The grand design built from scratch — the one no simple version ever shipped — rarely survives contact with the real world."
+  "Big systems are grown, not designed. Start with the smallest thing that works end to end, ship it, learn from it, then grow it. A grand design built from scratch, with no simple version ever shipped, rarely survives in the real world."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "Iterate Faster, Iterate the Same"
  ],
  ".card .desc": [
-  "The first version should do the smallest possible thing end-to-end. Sign in, post one thing, see it. The walking skeleton proves the path exists; the muscles get built on top of a working spine.",
-  "The classic Gall violation. Two years on a “from scratch” replacement, no working version in sight, deadline keeps slipping. By the time it ships, the requirements have changed and the people who knew them have left. The system never finds the version where it actually worked.",
-  "HTTP started as one page-fetching protocol. The web today — apps, video, payments, AI — is the same protocol with thirty years of layers welded on. Every working complex system reads like that: TCP, Linux, the iPhone OS, Notion, your codebase. None of them were built right; they were built first.",
-  "Lean, Agile, <a href=\"people.html#p-eric-ries\">Eric Ries</a> — all of them are Gall in different vocabulary. Ship the smallest thing that proves the idea, learn from real users, iterate. The MVP isn’t a marketing concept; it’s the only way most working complex systems come into existence.",
-  "Material, HIG, your own design system — none of them were specced from the top. They started as a button, a font scale, a color. They grew because the simple version was used. The “let’s design the whole system first” approach has produced a graveyard of unused tokens and dead components.",
-  "Gall’s other warning: a system that worked at a small scale won’t necessarily work at a larger one — and you discover the breaks only by growing into them. Don’t extrapolate; observe. The simple version proves <em>this</em> case worked, not every future case.",
-  "Gall isn’t universal. Bridges, planes, payment systems, surgery robots — anything where iterating in production is catastrophic — need formal specs up front. The rule applies where iteration is cheap and recoverable, which is most of software, most of the time.",
-  "When a teammate proposes the perfect architecture three quarters out, the Gall response is: what’s the smallest version of this we can ship next sprint? Force the working ancestor. The grand plan can survive that question; if it can’t, it wasn’t grand, it was just big.",
-  "“Build me an entire app” produces output that looks like a system. But it has no ancestor — no simple version that anyone ran in anger, no scars from real use. The code may compile, but the design hasn’t earned the right to be complex. Use AI to ship a simple thing fast, not a complex thing untested.",
-  "The upside is real. AI shortens the cycle between “working version 1” and “working version 2” — code, copy, design, all generated faster. Gall’s law isn’t repealed; it’s accelerated. You still need a working ancestor at every step. You just get to make many more of them."
+  "The first version should do the smallest possible thing end to end. Sign in, post one thing, see it. The walking skeleton shows that the path exists. Build everything else on top of that working version.",
+  "The classic violation of Gall’s Law: Two years into a “from scratch” replacement, there is no working version, and the deadline keeps slipping. By the time the system ships, the requirements have changed and the people who knew them have left. The system never reaches a version that actually works.",
+  "HTTP started as a protocol for fetching one page. The web today, with its apps, video, payments, and AI, is the same protocol with 30 years of layers added. Every complex system that works has a similar history: TCP, Linux, the iPhone OS, Notion, your codebase. None of them were built right. They were built first.",
+  "Lean, Agile, and <a href=\"people.html#p-eric-ries\">Eric Ries</a> all express Gall’s Law in different words. Ship the smallest thing that tests the idea, learn from real users, and iterate. The minimum viable product (MVP) isn’t a marketing concept. It is the only way most complex systems that work come into existence.",
+  "Material, HIG, your own design system: None of them were specified from the top down. They started as a button, a font scale, a color. They grew because people used the simple version. The “let’s design the whole system first” approach has left behind many unused tokens and dead components.",
+  "Gall’s other warning: A system that worked at a small scale won’t necessarily work at a larger one. You discover what breaks only by growing to that scale. Don’t extrapolate; observe. The simple version shows that <em>this</em> case worked, not every future case.",
+  "Gall’s Law isn’t universal. Some things need formal specs up front because iterating in production is catastrophic: bridges, planes, payment systems, surgery robots. The rule applies where iteration is cheap and recoverable, which is most of software, most of the time.",
+  "When a teammate proposes the perfect architecture for three quarters from now, ask Gall’s question. What is the smallest version of this plan that we can ship next sprint? Insist on the working ancestor. A grand plan can survive that question. If it can’t, it wasn’t grand, only big.",
+  "“Build me an entire app” produces output that looks like a system. But it has no ancestor: no simple version that anyone relied on, and no lessons from real use. The code might compile, but the design hasn’t earned the right to be complex. Use AI to ship a simple thing fast, not a complex thing untested.",
+  "The upside is real. AI shortens the cycle between “working version 1” and “working version 2,” because it generates code, copy, and design faster. Gall’s Law isn’t repealed; it’s accelerated. You still need a working ancestor at every step. You can now make many more of them."
  ],
  ".meta .label": [
   "Test",
@@ -94,10 +94,10 @@
   "Watch for"
  ],
  ".meta .value": [
-  "Does it work end-to-end?",
+  "Does it work end to end?",
   "Polish · scale · edge cases",
   "Grow from working code",
-  "Designed up-front · in full",
+  "Designed up front · in full",
   "Reality differs from spec",
   "Time · trust · people",
   "Web · Linux · iOS",
@@ -129,13 +129,13 @@
   "Gall’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI lets you generate a “complete” system in a day — and then ship something that has no working ancestor to grow from."
+  "AI lets you generate a “complete” system in a day, and then ship something that has no working ancestor to grow from."
  ],
  ".apply-list li": [
   "A team proposes a two-year rewrite of the billing system with no working version shipping before the end.",
   "You are scoping a design system and someone wants full token coverage for screens nobody has built yet.",
   "A feature that worked for 50 pilot accounts is about to be rolled out to every customer at once.",
-  "Ship a walking skeleton that does one thing end-to-end, skipping polish, scale, and edge cases until it runs.",
+  "Ship a walking skeleton that does one thing end to end, skipping polish, scale, and edge cases until it runs.",
   "Ask what the smallest shippable version is next sprint whenever a grand plan arrives at the review.",
   "Build only the component you have seen needed twice, and let the pattern library grow from shipped screens."
  ]

@@ -6,7 +6,7 @@
   "Help people know <em>where they are</em>, where they can go, and how to get back."
  ],
  "header .subtitle": [
-  "Navigation is the connective tissue of a product. Each layer does a different job — give them the right weight and the structure becomes invisible."
+  "Navigation connects the parts of a product. Each layer does a different job. Give each layer the right weight, and the structure becomes invisible."
  ],
  ".card .tag": [
   "Primary",
@@ -27,13 +27,13 @@
   "Adaptive and Surfaced Destinations"
  ],
  ".card .desc": [
-  "The persistent top-level nav present across the whole product. It exposes the main sections of the site or app and stays put as users move around — the stable map everything else hangs off of.",
-  "Contextual nav within a section, showing the siblings and children of the current area. It lets people browse around where they already are without zooming all the way back out to the top level.",
-  "Account, settings, search, help, cart — the supporting tools that sit apart from the content hierarchy, often in the top-right. They’re available everywhere but aren’t part of the main browsing path.",
-  "Show the user’s location in the hierarchy and provide a path back up. Best for deep, hierarchical structures where people need to understand how far down they are and step back out one level at a time.",
-  "A catch-all for legal links, secondary links, and sitemap-style access. Lower priority than the primary nav, but useful for completeness and for SEO — it’s where people look when the main nav doesn’t have what they need.",
-  "A prompt box is becoming a parallel way to navigate: instead of clicking through sections, users describe the destination and the assistant takes them there. Menus stay as the visible map of what’s possible — and the safety net when the ask falls short.",
-  "AI can reorder, surface, or hide destinations based on what a user is likely to need next. Powerful for relevance — but keep the global chrome stable, or you erode the predictable map that makes navigation trustworthy."
+  "The persistent top-level navigation is present across the whole product. It exposes the main sections of the site or app and stays in place as users move around. It is the stable map that everything else depends on.",
+  "Contextual navigation within a section shows the siblings and children of the current area. People can browse around where they already are without going all the way back to the top level.",
+  "Account, settings, search, help, and cart are the supporting tools. They sit apart from the content hierarchy, often at the top right. They’re available everywhere but aren’t part of the main browsing path.",
+  "Show the user’s location in the hierarchy, and provide a path back up. Breadcrumbs are best for deep, hierarchical structures. There, people need to understand how far down they are and go back up one level at a time.",
+  "A place for legal links, secondary links, and sitemap-style access. The footer has lower priority than the primary navigation, but it is useful for completeness and for SEO. People look there when the primary navigation doesn’t have what they need.",
+  "A prompt box is becoming a parallel way to navigate. Instead of clicking through sections, users describe the destination, and the assistant takes them there. Menus stay as the visible map of what’s possible. They are also the fallback when the request doesn’t work.",
+  "AI can reorder, surface, or hide destinations based on what a user is likely to need next. These changes can improve relevance. But keep the global chrome stable, or you erode the predictable map that makes navigation trustworthy."
  ],
  ".meta .label": [
   "Scope",
@@ -85,14 +85,14 @@
   "Navigation in the Age of AI"
  ],
  ".ai-divider p": [
-  "Asking is starting to replace browsing. The nav doesn’t disappear — it becomes a fallback and a map for what the assistant can do."
+  "Asking is starting to replace browsing. The navigation doesn’t disappear. It becomes a fallback and a map of what the assistant can do."
  ],
  ".apply-list li": [
-  "A new section is being added and nobody can say whether it belongs in global nav, local nav, or the footer.",
+  "The team is adding a new section, and nobody can say whether it belongs in the global navigation, the local navigation, or the footer.",
   "Analytics show users landing three levels deep from search with no sense of where they sit in the hierarchy.",
-  "A prompt box is being added to the product and the team wonders whether menus are still worth maintaining.",
-  "Assign each destination to one layer — global, local, utility, or footer — and write the rule into the navigation spec.",
-  "Add breadcrumbs reading Home, Section, Page wherever the hierarchy runs deep enough that users need a path back up.",
-  "Treat the assistant as a parallel route, keeping menus as the visible map of what is possible and the fallback."
+  "The team is adding a prompt box to the product and wonders whether menus are still worth maintaining.",
+  "Assign each destination to one layer (global, local, utility, or footer), and write the rule into the navigation spec.",
+  "Add breadcrumbs that read Home, Section, Page wherever the hierarchy is so deep that users need a path back up.",
+  "Treat the assistant as a parallel route, and keep menus as the visible map of what is possible and as the fallback."
  ]
 }

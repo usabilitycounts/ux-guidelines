@@ -6,14 +6,14 @@
   "Gränssnittet talar för sig självt – annars <em>fungerar det inte</em>."
  ],
  "header .subtitle": [
-  "Don Normans ”The Design of Everyday Things” (1988) lade fram ett litet antal designprinciper som blev grunden för MDI (människa–datorinteraktion). Grundtanken: ett väldesignat föremål berättar vad det gör, hur du använder det och om du gjorde rätt – utan bruksanvisning."
+  "Don Normans The Design of Everyday Things (1988) lade fram några få designprinciper som blev grunden för människa–datorinteraktion. Grundtanken är att ett väldesignat föremål inte behöver någon bruksanvisning. Det berättar vad det gör, hur du använder det och om du gjorde rätt."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> är en amerikansk kognitionsforskare som ledde Institute for Cognitive Science vid UC San Diego, var Apple Fellow – där han myntade titeln ”user experience architect” – och var med och grundade Nielsen Norman Group.",
-  "The Design of Everyday Things (1988, ursprungligen The Psychology of Everyday Things) gav designen dess grundläggande ordförråd: affordanser, mappning, feedback, begränsningar och konceptuella modeller. Bokens exempel på förvirrande dörrar gjorde ”Norman-dörr” till en etablerad term."
+  "<a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> är en amerikansk kognitionsforskare som ledde Institute for Cognitive Science vid UC San Diego. Han var också Apple Fellow, och i den rollen myntade han titeln ”user experience architect”. Han var med och grundade Nielsen Norman Group.",
+  "The Design of Everyday Things (1988, ursprungligen The Psychology of Everyday Things) gav designen dess grundläggande ordförråd: affordanser, mappning, feedback, begränsningar och konceptuella modeller. Bokens exempel på förvirrande dörrar gjorde ”Norman-dörr” till en etablerad term inom design."
  ],
  ".law-content .law-desc": [
-  "Bra design gör möjliga handlingar synliga, kopplar reglage till deras effekter och visar vad som hände. När användare misslyckas ligger felet oftast i hur designen kommunicerar – inte hos användaren."
+  "Bra design gör möjliga handlingar synliga, kopplar reglage till deras effekter och visar vad som hände. När användare misslyckas ligger felet oftast i hur designen kommunicerar, inte hos användaren."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -50,16 +50,16 @@
   "Feedback för genererat innehåll"
  ],
  ".card .desc": [
-  "De egenskaper hos ett föremål som antyder hur det kan användas. Ett handtag inbjuder till att dra, en knapp till att trycka, ett vred till att vrida. I mjukvara är affordanser oftast upplevda – en knapp ”ser klickbar ut” för att formen påminner om en fysisk knapp. När affordansen ljuger misslyckas användaren.",
-  "Norman lade till ”signifikator” i andra upplagan eftersom ”affordans” hade fått för många betydelser. En signifikator är den synliga signalen – en etikett, en understrykning, en pil – som visar var en handling är möjlig. Affordansen är den underliggande förmågan; signifikatorn är det användaren faktiskt ser.",
-  "Förhållandet mellan reglage och deras effekter. Strömbrytare som placeras som lamporna de styr, spisvred i linje med sina plattor, volymreglage som går uppåt när ljudet blir starkare. Dålig mappning är anledningen till att hotellduschar och tvättmaskiner är UX-världens stående skämt.",
-  "Varje handling får en synlig, hörbar eller kännbar respons. Utan feedback får användaren gissa om något hände och börjar klicka igen, skicka igen och betala två gånger. Spinners, toast-meddelanden, ripple-effekter, haptiska vibrationer, ljud – små signaler som ger stor trygghet.",
-  "Gränser som förhindrar ogiltiga handlingar innan de sker. En USB-kontakt som bara passar åt ett håll, en datumväljare som inte låter dig välja ett datum före i dag, en deklarationsblankett som gråar ut fält som inte gäller dig. Bra begränsningar förhindrar fel osynligt; dåliga bara frustrerar.",
-  "Den förenklade bild av hur saken fungerar som användaren bär med sig i huvudet. Mappmetaforen på skrivbordet, sidmetaforen i webbläsaren, kedjan av meddelanden i en chatt. När systemets faktiska beteende avviker från användarens konceptuella modell blir varje handling en gissning.",
-  "Allt som går att göra ska synas. Dolda reglage, kortkommandon som bara finns med ⌘ och funktioner du bara hittar ”om du vet var du ska leta” bryter mot detta. Användaren ska inte behöva komma ihåg; gränssnittet ska visa. Upptäckbarhet är det som gör en kraftfull produkt användbar.",
-  "Samma sak ska alltid se likadan ut och bete sig likadant. Mellan skärmar, mellan produkter och i förhållande till de plattformskonventioner användarna redan har lärt sig. Inkonsekvens tvingar användarna att hela tiden lära om, vilket undergräver alla andra principer på den här sidan.",
-  "Normans ”utförandeklyfta” – avståndet mellan vad du vill göra och hur du gör det – stängdes nästan helt av gränssnitt med direkt manipulation. En tom chattruta öppnar den igen. Det finns ingen signifikator för vad modellen kan göra. Visa affordanserna för användaren: exempel, föreslagna prompter, tips om vad modellen klarar.",
-  "När modellen svarar öppnas användarens utvärderingsklyfta igen – ”förstod den mig, använde den rätt källor?” Normans feedbackprincip gäller fortfarande. Visa resonemanget, källorna, säkerheten. Ett snyggt svar utan stöttning känns snabbt men raserar förtroendet vid första felet."
+  "De egenskaper hos ett föremål som antyder hur det kan användas. Ett handtag inbjuder till att dra, en knapp till att trycka, ett vred till att vrida. I mjukvara är affordanser oftast upplevda. En knapp ”ser klickbar ut” för att formen påminner om en fysisk knapp. När affordansen är missvisande misslyckas användaren.",
+  "Norman lade till ”signifikator” i andra upplagan eftersom ”affordans” hade fått för många betydelser. En signifikator är den synliga signalen, till exempel en etikett, en understrykning eller en pil, som visar var en handling är möjlig. En affordans är den underliggande förmågan. En signifikator är det användaren faktiskt kan se.",
+  "Förhållandet mellan reglage och deras effekter. Bra exempel är strömbrytare som är placerade som lamporna de styr och spisvred i linje med sina plattor. Ett annat är ett volymreglage som går uppåt när ljudet blir starkare. Dålig mappning är anledningen till att UX-designer så ofta klagar på hotellduschar och tvättmaskiner.",
+  "Varje handling får en synlig, hörbar eller kännbar respons. Utan feedback måste användarna gissa om något hände, så de klickar igen, skickar igen och betalar två gånger. Spinners, toast-meddelanden, ripple-effekter, haptiska vibrationer och ljud är små signaler som ger stor trygghet.",
+  "Gränser som förhindrar ogiltiga handlingar innan de sker. Exempel är en USB-kontakt som bara passar åt ett håll och en datumväljare som spärrar dagarna före i dag. Ett annat är en deklarationsblankett som gråar ut fält som inte gäller dig. Bra begränsningar förhindrar fel osynligt, men dåliga frustrerar bara.",
+  "Den förenklade bild av hur saken fungerar som användaren bär med sig i huvudet. Exempel är mappmetaforen på skrivbordet, sidmetaforen i webbläsaren och kedjan av meddelanden i en chatt. När systemets faktiska beteende avviker från användarens konceptuella modell blir varje handling en gissning.",
+  "Allt som går att göra ska synas. Dolda reglage, kortkommandon som bara finns med ⌘ och funktioner du bara hittar ”om du vet var du ska leta” bryter alla mot den här principen. Användaren ska inte behöva komma ihåg vad som är möjligt, eftersom gränssnittet ska visa det. Upptäckbarhet är det som gör en kraftfull produkt användbar.",
+  "Samma sak ska alltid se likadan ut och bete sig likadant. Regeln gäller mellan skärmar, mellan produkter och för de plattformskonventioner som användarna redan har lärt sig. Inkonsekvens tvingar användarna att hela tiden lära om, vilket undergräver alla andra principer på den här sidan.",
+  "Normans ”utförandeklyfta” är avståndet mellan vad du vill göra och hur du gör det. Gränssnitt med direkt manipulation stängde nästan klyftan. En tom chattruta öppnar den igen, eftersom ingen signifikator visar vad modellen kan göra. Visa affordanserna för användaren igen: exempel, föreslagna prompter och tips om vad modellen klarar.",
+  "När modellen svarar öppnas användarens utvärderingsklyfta igen: ”förstod den mig, använde den rätt källor?” Normans feedbackprincip gäller fortfarande. Visa resonemanget, källorna och säkerheten. Ett snyggt svar utan det stödet känns snabbt men skadar förtroendet vid första felet."
  ],
  ".meta .label": [
   "Definition",
@@ -129,14 +129,14 @@
   "Normans principer i AI-eran"
  ],
  ".ai-divider p": [
-  "Det konversationella gränssnittet ställer var och en av Normans frågor på nytt – vad kan jag göra, fungerade det, vad vet den om min modell?"
+  "Det konversationella gränssnittet ställer var och en av Normans frågor på nytt. Vad kan jag göra? Fungerade det? Vad vet den om min modell?"
  ],
  ".apply-list li": [
   "Användbarhetstester visar att folk missar ett reglage eftersom det ser ut som en etikett snarare än något som går att trycka på.",
-  "En inställning sparas i det tysta och supporten ser användare som klickar på den om och om igen, osäkra på om något registrerades.",
+  "En inställning sparas i det tysta. Supporten ser användare klicka på den om och om igen, eftersom de är osäkra på om något registrerades.",
   "Du lanserar en tom chattruta och användarna kan inte se vad modellen kan göra för dem.",
-  "Para ihop varje affordans med en synlig signifikator – en etikett, en understrykning, en pil – så att förmåga och signal aldrig går isär.",
-  "Specificera feedback för varje handling i specen och ange kanal – visuell, auditiv eller haptisk – och timing.",
+  "Para ihop varje affordans med en synlig signifikator, till exempel en etikett, en understrykning eller en pil, så att förmåga och signal aldrig går isär.",
+  "Definiera feedback för varje handling i specifikationen. Ange kanal (visuell, auditiv eller haptisk) och timing.",
   "Fyll den tomma prompten med föreslagna exempel, och visa resonemang och källor i svaren så att båda klyftorna förblir stängda."
  ]
 }

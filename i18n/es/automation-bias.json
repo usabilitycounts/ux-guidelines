@@ -6,14 +6,14 @@
   "Si lo dice la máquina, será verdad."
  ],
  "header .subtitle": [
-  "Mosier y Skitka demostraron en los años noventa que confiamos demasiado en las sugerencias automatizadas — siguiéndolas cuando son erróneas y pasando por alto lo que la máquina pasa por alto. En la era de la IA, este es el sesgo contra el que toda interfaz debe diseñarse."
+  "Mosier y Skitka mostraron en los años noventa que la gente confía demasiado en las sugerencias automatizadas. Sigue sugerencias erróneas y pasa por alto lo que la máquina pasa por alto. En la era de la IA, toda interfaz debe diseñarse contra este sesgo."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> y Kathleen Mosier estudiaron en los años noventa a tripulaciones que trabajaban con automatización de cabina. Ante una señal automatizada defectuosa, pilotos experimentados la siguieron hasta errores que jamás habrían cometido solos — y cuando la automatización callaba, pasaron por alto eventos que estaban entrenados para detectar.",
-  "Su trabajo bautizó el sesgo de automatización y lo dividió en dos fallos: errores de comisión — hacer lo que la máquina sugiere erróneamente — y errores de omisión — no hacer lo que la máquina no señaló. Los hallazgos pasaron a la medicina, los controles de seguridad y toda interfaz que ofrece una respuesta automatizada."
+  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> y Kathleen Mosier estudiaron en los años noventa a tripulaciones que trabajaban con automatización de cabina. Ante una señal automatizada defectuosa, pilotos experimentados la siguieron hasta errores que jamás habrían cometido solos. Cuando la automatización callaba, pasaban por alto eventos que estaban entrenados para detectar.",
+  "Su trabajo dio nombre al sesgo de automatización y lo dividió en dos fallos. Los errores de comisión consisten en hacer lo que la máquina sugiere erróneamente. Los errores de omisión consisten en no hacer lo que la máquina no señaló. Los hallazgos pasaron de la aviación a la medicina, los controles de seguridad y toda interfaz que ofrece una respuesta automatizada."
  ],
  ".law-content .law-desc": [
-  "La gente trata las sugerencias automatizadas como sustituto de su propia vigilancia y no como un dato más. La confianza en la máquina supera su fiabilidad real, la atención decae, y ni las sugerencias erróneas ni los silencios se cuestionan."
+  "La gente trata las sugerencias automatizadas como sustituto de su propia vigilancia y no como un dato más. La confianza en la máquina supera su fiabilidad real, la atención decae, y nadie cuestiona ni las sugerencias erróneas ni los fallos silenciosos."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -46,13 +46,13 @@
   "Mostrar las costuras"
  ],
  ".card .desc": [
-  "Pilotos entrenados siguieron en simulador falsas alertas automatizadas — apagando motores sanos — y pasaron por alto fallos que la automatización nunca anunció. La pericia no los protegió; la presencia de una ayuda automatizada cambió su forma de comprobar.",
-  "Comisión: hacer lo que la máquina sugiere erróneamente. Omisión: no ver lo que la máquina no señaló. La segunda es más silenciosa y peor — nada en la pantalla pidió jamás ser puesto en duda.",
-  "Un campo prellenado, un primer resultado, una recomendación destacada — lo que el sistema ofrece primero es lo que la mayoría envía. El sesgo de automatización convierte la calidad de lo predeterminado en una propiedad de seguridad, no en una comodidad.",
-  "La meta no es menos confianza — es confianza precisa. Muestra niveles de certeza, muestra qué comprobó el sistema y qué no, y deja que la fiabilidad se sienta. Un sistema que admite incertidumbre gana mejores decisiones que uno que siempre suena seguro.",
-  "Aceptar con un toque va bien para sugerencias sin riesgo y mal para las decisivas. Ajusta el esfuerzo al costo del error: una confirmación deliberada, un diff que revisar, una segunda fuente — la fricción como virtud, aplicada con mesura.",
-  "Cuanto mejor la automatización, menos se comprueba — hasta el fallo que importa. Las revisiones que siempre se aprueban dejan de ser revisiones. Si un humano es la red de seguridad, la interfaz debe mantenerlo genuinamente atento.",
-  "La salida del modelo llega fluida, segura y formateada — cada señal superficial dice terminado. La gente acepta código que no leyó y prosa que no comprobó. Las interfaces que hacen la revisión más fácil que la aceptación son el contrapeso.",
+  "Pilotos entrenados siguieron en simuladores falsas alertas automatizadas y apagaron motores sanos. También pasaron por alto fallos que la automatización nunca anunció. La pericia no los protegió, porque la presencia de una ayuda automatizada cambió el cuidado con el que miraban.",
+  "La comisión es hacer lo que la máquina sugiere erróneamente. La omisión es no ver lo que la máquina no señaló. La omisión es más silenciosa y peor, porque nada en la pantalla invita a dudar.",
+  "La mayoría de los usuarios envía lo que el sistema ofrece primero: un campo prellenado, el primer resultado o una recomendación destacada. Por el sesgo de automatización, la calidad de lo predeterminado es una propiedad de seguridad, no una comodidad.",
+  "La meta no es menos confianza, sino confianza precisa. Muestra niveles de certeza, y muestra qué comprobó el sistema y qué no, para que la gente pueda juzgar su fiabilidad. La gente toma mejores decisiones con un sistema que muestra incertidumbre que con uno que siempre suena seguro.",
+  "Aceptar con un toque va bien para sugerencias de bajo riesgo y mal para las decisivas. Ajusta el esfuerzo al coste del error. Pide una confirmación deliberada, una revisión del diff o una segunda fuente. La fricción puede ser una virtud cuando se aplica con mesura.",
+  "Cuanto mejor es la automatización, menos la comprueba la gente, hasta que llega el fallo que importa. Las revisiones dejan de ser revisiones cuando la gente siempre aprueba sin comprobar. Si un humano es la red de seguridad, la interfaz debe mantenerlo realmente atento.",
+  "La salida del modelo es fluida, segura y formateada, así que cada señal superficial dice que está terminada. Los usuarios aceptan código que no leyeron y prosa que no comprobaron. El contrapeso es una interfaz que hace la revisión más fácil que la aceptación.",
   "Expón las fuentes, muestra qué se comprobó, marca lo incierto y haz de discrepar con el modelo una acción de primera clase. Una interfaz de IA que oculta sus costuras invita a la confianza ciega; una que las muestra invita al juicio."
  ],
  ".meta .label": [
@@ -85,7 +85,7 @@
   "No los protegió",
   "Seguir el mal consejo",
   "No ver el fallo silencioso",
-  "La omisión — nada invita a dudar",
+  "La omisión: nada invita a dudar",
   "El más elegido",
   "Una propiedad de seguridad",
   "¿Qué preseleccionamos?",
@@ -94,7 +94,7 @@
   "Mejores decisiones humanas",
   "Un toque basta",
   "Pasos deliberados",
-  "El esfuerzo sigue al costo del error",
+  "El esfuerzo sigue al coste del error",
   "La fiabilidad adormece la atención",
   "Una revisión solo de nombre",
   "Mantener al humano atento",
@@ -107,7 +107,7 @@
   "El sesgo de automatización en la era de la IA"
  ],
  ".ai-divider p": [
-  "Mosier y Skitka estudiaron una cabina. Ahora cada herramienta de escritura, editor de código y buscador ofrece respuestas automatizadas — y el botón de aceptar está siempre a un toque."
+  "Mosier y Skitka estudiaron una cabina. Ahora cada herramienta de escritura, editor de código y buscador ofrece respuestas automatizadas, y el botón de aceptar está siempre a un toque."
  ],
  ".apply-list li": [
   "Vas a añadir una sugerencia del modelo en un campo que hasta ahora rellenaba una persona con su propio criterio.",

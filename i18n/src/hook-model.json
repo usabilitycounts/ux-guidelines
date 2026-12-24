@@ -6,14 +6,14 @@
   "Trigger · Action · Variable Reward · <em>Investment</em>."
  ],
  "header .subtitle": [
-  "Nir Eyal’s 2014 framework for building habit-forming products. Four phases the user runs through, repeatedly, until the product becomes a reflex. The book also draws the line between hooks the user is glad you built and hooks they regret."
+  "Nir Eyal’s 2014 framework for building habit-forming products. The user goes through four phases, repeatedly, until using the product becomes a reflex. The book also separates hooks that the user is glad you built from hooks that they regret."
  ],
  ".law-origin .body-text": [
   "<a href=\"https://en.wikipedia.org/wiki/Nir_Eyal\" target=\"_blank\" rel=\"noopener\">Nir Eyal</a> is an author and lecturer on behavioral design who taught at Stanford’s Graduate School of Business. His 2014 book Hooked distilled habit-forming products into a four-step loop: trigger, action, variable reward, and investment.",
-  "Eyal spent years in the video-gaming and advertising industries before distilling what he saw into the Hook Model. Notably, he followed Hooked with Indistractable — a book about defending yourself against the very techniques he documented — arguing the ethics depend on whether products serve users’ own intentions."
+  "Eyal spent years in the video game and advertising industries before distilling what he saw into the Hook Model. After Hooked, he wrote Indistractable, a book about defending yourself against the very techniques he documented. In it he argues that the ethics depend on whether products serve users’ own intentions."
  ],
  ".law-content .law-desc": [
-  "Most habit-forming products run the same four-step loop. A trigger fires, the user takes a low-cost action, gets a variable reward, and invests something — content, data, a relationship — that re-arms the next trigger. Each turn strengthens the habit and raises the switch cost."
+  "Most habit-forming products run the same four-step loop. A trigger fires, and the user takes a low-cost action and gets a variable reward. The user then invests something, such as content, data, or a relationship, that sets up the next trigger. Each turn strengthens the habit and raises the switch cost."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "The Ethical Bar Goes Up"
  ],
  ".card .desc": [
-  "An external trigger nudges; a low-friction action follows; a variable reward fires; the user invests something that re-arms the next trigger. Cycle four times and you have a habit; cycle forty and you have a daily app.",
-  "The first triggers come from outside the user: a notification, an email, an ad, a friend sharing. The product cannot yet rely on memory. Each external trigger is one attempt to start the loop; most fail. The ones that complete the action teach the next trigger to be cheaper.",
-  "The product wins when the trigger comes from inside the user. Boredom triggers Instagram, anxiety triggers Twitter, loneliness triggers Tinder. No notification needed; the emotion is the cue. Internal triggers separate apps people use from apps people reach for.",
-  "The action has to be smaller than the motivation. Open the app, pull down, tap, type one word. Anything above the friction line breaks the loop. Stories, swipes, double-taps, infinite scroll — all engineered to lower action cost below whatever the trigger could supply.",
-  "The third step is the addictive one. If every refresh gave the same content, the loop would die. The reward is variable: usually meh, occasionally great. Slot machines, Twitter feeds, dating apps, and inboxes all share this shape. The unpredictability is the engine.",
-  "The fourth step is what builds the next trigger. Posting, following, customizing, uploading, rating, friending — all are user investment that loads value into the product. The more the user has invested, the more the product becomes irreplaceable. Switch cost compounds with each turn.",
-  "In Hooked’s chapter on the ethics of manipulation, Eyal draws a sharp line between hooks for things users will be glad they did (Duolingo, language learning) and hooks for things they regret (slot apps, doom-scrolling). The model itself is neutral; the test is whether the user would thank you for the loop in a calm moment.",
-  "Walk through the four steps for a feature: trigger, action, reward, investment. If any step is weak, the loop will not catch — the user touches the product once and forgets. If every step is engineered for the user’s regret, you built a slot machine and should fix it.",
-  "A model can pick the right trigger for this user at this moment, generate the action smaller, vary the reward better, and frame the investment more cleverly. The Hook Model used to be one tuned loop; now it is millions, each tuned to one person. Done with intent: phenomenal. Done without: slot machines at scale.",
-  "When the loop is tuned for one person, the user cannot see the version other people get; they cannot tell whether their loop was tuned for retention or for them. Transparency, opt-out, and “show me what is set for me” become moral requirements, not features."
+  "An external trigger prompts the user, and a low-friction action follows. The user gets a variable reward, then invests something that sets up the next trigger. After four cycles you have a habit; after 40 you have a daily app.",
+  "The first triggers come from outside the user: a notification, an email, an ad, or a friend sharing. The product cannot yet rely on memory. Each external trigger is one attempt to start the loop, and most attempts fail. When a trigger does lead to the action, the next trigger can be cheaper.",
+  "The product wins when the trigger comes from inside the user. Boredom leads to Instagram, anxiety to Twitter, and loneliness to Tinder. No notification is needed, because the emotion is the cue. Internal triggers separate apps that people use from apps that people open without thinking.",
+  "The effort of the action has to be smaller than the motivation. Open the app, pull down, tap, type one word. Any more effort than that breaks the loop. Stories, swipes, double-taps, and infinite scroll are all engineered to keep the effort below the motivation that the trigger supplies.",
+  "The third step is the addictive one. If every refresh gave the same content, the loop would die. The reward is variable: usually dull, occasionally great. Slot machines, Twitter feeds, dating apps, and inboxes all share this pattern. The unpredictability is what drives the loop.",
+  "The fourth step is what builds the next trigger. Posting, following, customizing, uploading, rating, and adding friends are all user investments that store value in the product. The more the user has invested, the harder the product is to replace. Switch cost compounds with each turn.",
+  "In Hooked’s chapter on the ethics of manipulation, Eyal separates two kinds of hooks. Some are for things that users will be glad they did (Duolingo, language learning). Others are for things that they regret (slot apps, doomscrolling). The model itself is neutral. The test is whether the user would thank you for the loop in a calm moment.",
+  "Walk through the four steps for a feature: trigger, action, reward, investment. If any step is weak, the loop will not work, and the user will try the product one time and forget it. If every step is engineered for the user’s regret, you built a slot machine and should fix it.",
+  "A model can pick the right trigger for this user at this moment. It can also make the action smaller, vary the reward better, and frame the investment more cleverly. The Hook Model used to be one tuned loop. Now it is millions, each tuned to one person. With good intent, the result is phenomenal. Without it, the result is slot machines at scale.",
+  "When the loop is tuned for one person, the user cannot see the version that other people get. They cannot tell whether their loop was tuned for retention or for them. Transparency, opt-out, and “show me what is set for me” become moral requirements, not features."
  ],
  ".meta .label": [
   "From",
@@ -87,7 +87,7 @@
   "Nir Eyal, 2014",
   "Self-reinforcing",
   "Push · email · ad",
-  "Numbing the channel",
+  "Overusing the channel",
   "Map the feeling",
   "Boredom · anxiety",
   "Action ≪ motivation",
@@ -109,14 +109,14 @@
   "The Hook Model in the Age of AI"
  ],
  ".ai-divider p": [
-  "Models can personalize every step of the loop in real time — for good and for ill."
+  "Models can personalize every step of the loop in real time, for good or for harm."
  ],
  ".apply-list li": [
-  "You are reviewing a retention roadmap where every proposed feature adds notifications but none of them give the user anything to invest in.",
-  "A feature launched, got opened once per user, and never came back, so the team needs to find which of the four steps broke.",
-  "Leadership asks for daily active users to climb, and someone proposes a streak mechanic that users would resent in a calm moment.",
-  "Map the internal trigger first, naming the emotion that should bring the user back before designing any notification copy.",
-  "Cut the action to a single tap or one field so the effort stays below whatever motivation the trigger can supply.",
-  "Run the five-minute loop audit on a feature spec, checking trigger, action, variable reward, and investment, then fix the weakest step."
+  "You are reviewing a retention roadmap where every proposed feature adds notifications, but no feature gives the user anything to invest in.",
+  "A feature launched, and each user opened it one time and never came back. The team needs to find which of the four steps broke.",
+  "Leadership asks for daily active users to increase, and someone proposes a streak mechanic that users would resent in a calm moment.",
+  "Map the internal trigger first. Name the emotion that should bring the user back before you design any notification copy.",
+  "Cut the action to a single tap or one field so that the effort stays below the motivation that the trigger can supply.",
+  "Run the five-minute loop audit on a feature spec. Check the trigger, action, variable reward, and investment, then fix the weakest step."
  ]
 }

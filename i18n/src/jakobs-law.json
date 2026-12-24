@@ -6,14 +6,14 @@
   "Users spend most of their time on <em>other</em> sites."
  ],
  "header .subtitle": [
-  "People spend most of their time on other sites, so they expect yours to work the same way. Follow convention — and watch closely, because AI is rewriting what convention means."
+  "People spend most of their time on other sites, so they expect yours to work the same way. Follow convention, but watch closely, because AI is changing what convention means."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> — the same Danish usability engineer behind the ten heuristics — stated his law of the internet user experience in 2000, at the height of every site inventing its own navigation.",
-  "The law is an argument from arithmetic: users spend nearly all their time on sites other than yours, so your site is the exception to their habits, not the rule. Familiarity is a feature you get for free by following convention."
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> is the Danish usability engineer who also wrote the 10 heuristics. He stated his law of the internet user experience in 2000, at a time when every site was inventing its own navigation.",
+  "The law is an argument from arithmetic. Users spend nearly all their time on sites other than yours, so your site is the exception to their habits, not the rule. When you follow convention, you get familiarity for free."
  ],
  ".law-content .law-desc": [
-  "Users spend most of their time on other sites, so they expect yours to work the same way. Break convention only where the payoff clearly outweighs the relearning cost."
+  "Users spend most of their time on other sites, so they expect yours to work the same way. Break convention only where the gain clearly outweighs the relearning cost."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "The Convention Is Being Rewritten"
  ],
  ".card .desc": [
-  "Users form their mental model of how an interface should work from every other interface they’ve used. The closer yours matches that accumulated expectation, the less they have to learn — and the more usable it feels.",
-  "Every product a user has touched leaves a deposit of expectation. They arrive at yours already “knowing” where the cart, the search, and the menu should be — because a hundred other sites put them there.",
-  "Logo top-left links home. Cart top-right. Primary nav across the top. Underlined blue text is a link. These aren’t laws of nature — they’re conventions so widely shared they may as well be.",
-  "A “creative” date picker, a novel scrollbar, a bespoke dropdown — these almost always cost more than they’re worth. Familiar controls work because users have thousands of reps with them already.",
-  "Users don’t read your UI fresh — they match it against an internal model built from experience. When your interface matches the model, it feels intuitive. When it conflicts, it feels broken.",
-  "Convention isn’t a cage. Break it only when the gain clearly outweighs the cost of re-learning — and when your new pattern is so much better that it could become the next convention.",
-  "ChatGPT trained hundreds of millions of people on a single pattern: a message box at the bottom, streaming responses above, a thumbs up/down. That’s now an expectation users bring to <em>every</em> AI feature.",
-  "Users increasingly expect to <em>type what they want</em> instead of hunting through menus. The command palette and the AI prompt are converging — “tell me what you need” is becoming the new front door.",
-  "AI can generate a different interface for every user — the opposite of Jakob’s Law’s call for sameness. The tension is real: personalization boosts relevance but erodes the shared conventions users rely on.",
-  "Jakob’s Law still holds — but the body of “other sites” it points to is changing fast. The safe baseline now includes AI affordances: a prompt box, streaming output, “regenerate,” cited sources, and an undo for anything the model touched."
+  "Users form their mental model of how an interface should work from every other interface that they’ve used. The closer yours matches those expectations, the less they have to learn, and the more usable it feels.",
+  "Every product that a user has touched adds to their expectations. They arrive at yours already “knowing” where the cart, the search, and the menu should be, because a hundred other sites put them there.",
+  "The logo at top left links home. The cart is at top right. The primary navigation runs across the top. Underlined blue text is a link. These aren’t laws of nature, but the conventions are so widely shared that they work like laws.",
+  "A “creative” date picker, a novel scrollbar, or a custom dropdown almost always costs more than it’s worth. Familiar controls work because users have already practiced with them thousands of times.",
+  "Users don’t read your UI as if it were new. They match it against an internal model built from experience. When your interface matches the model, it feels intuitive. When it conflicts, it feels broken.",
+  "You can break convention, but only when the gain clearly outweighs the cost of relearning. Your new pattern should be so much better that it could become the next convention.",
+  "ChatGPT trained hundreds of millions of people on one pattern: a message box at the bottom, streaming responses above, and thumbs up/down buttons. Users now bring that expectation to <em>every</em> AI feature.",
+  "Users increasingly expect to <em>type what they want</em> instead of searching through menus. The command palette and the AI prompt are converging, and “tell me what you need” is becoming the new starting point.",
+  "AI can generate a different interface for every user, which is the opposite of the sameness that Jakob’s Law calls for. The tension is real: Personalization increases relevance but erodes the shared conventions that users rely on.",
+  "Jakob’s Law still holds, but the “other sites” that it points to are changing fast. The safe baseline now includes AI affordances: a prompt box, streaming output, “regenerate,” cited sources, and an undo for anything that the model changed."
  ],
  ".meta .label": [
   "Coined by",
@@ -102,19 +102,19 @@
   "Zero learning curve",
   "Logo · Cart · Nav · Links",
   "Near-universal across the web",
-  "User has to re-learn",
+  "User has to relearn",
   "Native controls · known patterns",
   "Does novelty add real value?",
-  "Innovation theater",
+  "Novelty for show",
   "Prior experience",
   "Feels intuitive · invisible",
   "Feels broken · frustrating",
-  "Gain ≫ re-learning cost",
+  "Gain ≫ relearning cost",
   "Pull-to-refresh · swipe gestures",
   "Confusion · abandonment",
   "ChatGPT · Claude · Copilot",
   "Message box · streaming · feedback",
-  "Match the chat idiom users know",
+  "Match the chat pattern users know",
   "Navigate → describe",
   "⌘K palette + AI prompt",
   "Hiding discoverability entirely",
@@ -123,20 +123,20 @@
   "Adapt content, keep the chrome stable",
   "Match user expectations",
   "Prompt · stream · regenerate · cite",
-  "Re-check conventions every cycle"
+  "Recheck conventions every cycle"
  ],
  ".ai-divider h2": [
   "Jakob’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI is rewriting the conventions users carry with them. The reference point is shifting from “every website” to “every AI tool.”"
+  "AI is changing the conventions that users bring with them. The reference point is shifting from “every website” to “every AI tool.”"
  ],
  ".apply-list li": [
-  "A designer pitches a custom date picker or a novel scrollbar, and you have to price the relearning cost against the novelty.",
+  "A designer proposes a custom date picker or a novel scrollbar, and you have to weigh the relearning cost against the novelty.",
   "You are placing the cart, search, and logo on a new commerce template, and someone wants the layout to feel distinctive.",
-  "Your team is adding its first AI feature and must decide whether to match the chat idiom users already learned elsewhere.",
-  "Reuse native controls and established patterns by default, reserving invention for the one place where the gain clearly outweighs relearning.",
-  "Audit the new AI baseline every cycle: prompt box, streaming output, regenerate, cited sources, and undo for anything the model touched.",
-  "Let personalization change the content while the global chrome stays fixed, so users keep one shared map of the product."
+  "Your team is adding its first AI feature and must decide whether to match the chat pattern that users already learned elsewhere.",
+  "Reuse native controls and established patterns by default. Save invention for the one place where the gain clearly outweighs relearning.",
+  "Audit the new AI baseline every cycle: prompt box, streaming output, regenerate, cited sources, and undo for anything that the model changed.",
+  "Let personalization change the content while the global chrome stays fixed, so that users keep one shared map of the product."
  ]
 }

@@ -20,8 +20,8 @@ GROUPS = [
 
 def main():
     out = ['# UX Guidelines', '',
-           '> A library of research-backed UX references — laws, heuristics, and design',
-           '> patterns — each explained with its origin, practice guidance, and what',
+           '> A library of research-backed UX references (laws, heuristics, and design',
+           '> patterns). Each one is explained with its origin, practice guidance, and what',
            '> changes in the age of AI. Available in English, German, Swedish, Spanish,',
            '> French, Chinese, Japanese, and Korean (language-prefixed URLs, e.g. /fr/).', '']
     for group, pages in GROUPS:

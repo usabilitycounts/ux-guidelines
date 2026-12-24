@@ -6,14 +6,14 @@
   "Montrez ce qui compte maintenant. Révélez le reste à la demande."
  ],
  "header .subtitle": [
-  "La divulgation progressive relègue les options avancées ou rarement utilisées à une couche secondaire, gardant le premier écran centré sur ce dont la plupart des utilisateurs ont besoin la plupart du temps. C'est le compromis de travail entre puissance et simplicité."
+  "La divulgation progressive relègue les options avancées ou rarement utilisées à une couche secondaire. Le premier écran reste centré sur ce dont la plupart des utilisateurs ont besoin la plupart du temps. C’est le compromis pratique entre puissance et simplicité."
  ],
  ".law-origin .body-text": [
-  "La technique a été étudiée chez IBM au début des années 1980, où l'interface « training wheels » de <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a> réduisait les erreurs des novices en masquant les fonctions avancées jusqu'à ce qu'ils soient prêts.",
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> a popularisé le pattern pour le design d'interface, qualifiant la divulgation progressive de l'un des meilleurs moyens de satisfaire à la fois novices et experts avec une seule interface."
+  "La technique a été étudiée chez IBM au début des années 1980. L’interface « training wheels » de <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a> y réduisait les erreurs des novices en masquant les fonctions avancées jusqu’à ce qu’ils soient prêts.",
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> a popularisé le pattern pour le design d’interface. Il a qualifié la divulgation progressive de l’un des meilleurs moyens de satisfaire à la fois novices et experts avec une seule interface."
  ],
  ".law-content .law-desc": [
-  "Ne montrez aux utilisateurs que ce dont ils ont besoin pour la tâche en cours, et offrez un chemin clairement libellé vers le reste. Les options primaires restent immédiates ; les options avancées, rares ou dangereuses se tiennent à un pas délibéré — présentes, mais pas dans le passage."
+  "Ne montrez aux utilisateurs que ce dont ils ont besoin pour la tâche en cours, et offrez un chemin clairement libellé vers le reste. Les options primaires restent immédiates. Les options avancées, rares ou dangereuses se trouvent une étape délibérée plus loin : présentes, mais pas gênantes."
  ],
  ".law-meta .label": [
   "Origine",
@@ -22,7 +22,7 @@
  ],
  ".law-meta .value": [
   "Jack Carroll (1984) · Jakob Nielsen",
-  "Études « training wheels », IBM",
+  "Études « training wheels », IBM",
   "Le primaire maintenant, le reste à la demande"
  ],
  ".card .tag": [
@@ -32,28 +32,28 @@
   "Séquence",
   "Échec",
   "Détail",
-  "À l'ère de l'IA",
-  "À l'ère de l'IA"
+  "À l’ère de l’IA",
+  "À l’ère de l’IA"
  ],
  ".card h3": [
   "Deux couches, une interface",
-  "Choisir l'ensemble primaire",
-  "Accordéons, tiroirs et « Avancé »",
+  "Choisir l’ensemble primaire",
+  "Accordéons, tiroirs et « Avancé »",
   "Les assistants sont de la divulgation dans le temps",
-  "N'enterrez pas l'essentiel",
+  "N’enterrez pas l’essentiel",
   "Les détails à la demande",
-  "La réponse courte d'abord",
+  "La réponse courte d’abord",
   "Le raisonnement à la demande"
  ],
  ".card .desc": [
-  "Le geste central : un petit ensemble primaire montré immédiatement, et une porte libellée vers tout le reste. Les novices ne rencontrent jamais la complexité ; les experts l'atteignent en un clic. Les deux groupes utilisent le même produit.",
-  "Le pattern vit ou meurt selon ce qui entre dans la couche un. Les données d'usage tranchent : la poignée d'options qui couvre la grande majorité des tâches reste visible. Devinez mal et vous avez enterré le cœur du produit.",
-  "Les contrôles de divulgation forment une petite famille : l'accordéon, le lien « Afficher les options avancées », le menu de dépassement, le tiroir de détails. Chacun exige un libellé honnête — l'utilisateur doit prédire ce qui se trouve derrière la porte avant de l'ouvrir.",
-  "Un assistant multi-étapes divulgue progressivement dans le temps plutôt que dans l'espace : chaque étape montre l'interface d'une seule décision. Le formulaire complet terrifierait ; la séquence semble gérable.",
-  "Le mode d'échec du pattern est le sur-masquage : quand une option fréquemment nécessaire atterrit dans la couche deux, chaque utilisateur paie un clic pour toujours, et les tickets de support disent « où est passé X ? ». C'est la fréquence, pas la complexité, qui décide du placement.",
-  "Infobulles, popovers et lignes dépliables divulguent la profondeur sur place — le résumé reste balayable pendant que le détail attend dessous. Le mantra de Shneiderman s'applique : la vue d'ensemble d'abord, les détails à la demande.",
-  "Une bonne réponse de modèle est de la divulgation progressive en prose : la réponse directe en haut, la démonstration dépliable en dessous. Déverser le raisonnement complet sur tout le monde, c'est l'erreur du mur de formulaire, réécrite en texte.",
-  "Traces d'agents, appels d'outils et chaînes de raisonnement ont leur place derrière une divulgation : assez visibles pour être audités, assez repliés pour ne pas gêner. La confiance exige que la porte existe ; la fluidité exige qu'elle soit fermée par défaut."
+  "L’interface montre immédiatement un petit ensemble primaire et offre un chemin libellé vers tout le reste. Les novices ne rencontrent jamais la complexité, et les experts l’atteignent en un clic. Les deux groupes utilisent le même produit.",
+  "Le pattern réussit ou échoue selon ce qui entre dans la première couche. Laissez les données d’usage décider : les quelques options qui couvrent la grande majorité des tâches restent visibles. Si vous devinez mal, vous masquez le cœur du produit.",
+  "Il n’existe que quelques contrôles de divulgation : l’accordéon, le lien « Afficher les options avancées », le menu de dépassement et le tiroir de détails. Chacun exige un libellé honnête, car l’utilisateur doit prédire ce qu’il contient avant de l’ouvrir.",
+  "Un assistant multi-étapes divulgue progressivement dans le temps plutôt que dans l’espace : chaque étape ne montre que l’interface d’une seule décision. Le formulaire complet submergerait les gens, mais la séquence semble gérable.",
+  "Le pattern échoue quand il masque trop. Quand une option fréquemment nécessaire se trouve dans la deuxième couche, chaque utilisateur paie un clic de plus à chaque fois. Les tickets de support demandent alors « où est passé X ? ». C’est la fréquence, pas la complexité, qui décide du placement.",
+  "Infobulles, popovers et lignes dépliables divulguent la profondeur sur place. Le résumé reste facile à parcourir, et le détail attend dessous. Le mantra de Ben Shneiderman s’applique : la vue d’ensemble d’abord, les détails à la demande.",
+  "Une bonne réponse de modèle est de la divulgation progressive en prose : la réponse directe d’abord, la démonstration dépliable en dessous. Montrer le raisonnement complet à tout le monde répète l’erreur de mettre un formulaire entier sur un seul écran.",
+  "Traces d’agents, appels d’outils et chaînes de raisonnement ont leur place derrière un contrôle de divulgation. Ils doivent être assez visibles pour être audités, mais assez repliés pour ne pas gêner. La confiance exige que ce contrôle existe ; la fluidité exige qu’il soit fermé par défaut."
  ],
  ".meta .label": [
   "Couche un",
@@ -68,7 +68,7 @@
   "Divulgue",
   "Chaque étape",
   "Tue",
-  "Mode d'échec",
+  "Mode d’échec",
   "Placement selon",
   "Symptôme",
   "Sur place",
@@ -83,38 +83,38 @@
   "Ce dont la plupart ont besoin",
   "À un pas libellé",
   "Novice et expert",
-  "L'usage, pas l'opinion",
+  "L’usage, pas l’opinion",
   "Couvre la plupart des tâches",
-  "Enterre le cœur",
+  "Masque le cœur",
   "Accordéon · tiroir · plus",
   "Prédire le contenu",
-  "Ne s'ouvrent jamais",
+  "Ne s’ouvrent jamais",
   "Dans le temps",
   "Une décision",
-  "Le mur de formulaire",
-  "Sur-masquage",
-  "Fréquence d'usage",
-  "« Où est passé X ? »",
+  "Formulaire entier sur un écran",
+  "Trop masquer",
+  "Fréquence d’usage",
+  "« Où est passé X ? »",
   "Infobulle · popover · ligne",
   "Reste balayable",
-  "Vue d'ensemble d'abord",
+  "Vue d’ensemble d’abord",
   "La réponse directe",
   "La démonstration",
-  "La porte existe",
+  "Le contrôle existe",
   "Fermée par défaut"
  ],
  ".ai-divider h2": [
-  "La divulgation progressive à l'ère de l'IA"
+  "La divulgation progressive à l’ère de l’IA"
  ],
  ".ai-divider p": [
-  "Réponses de chat et raisonnement d'agent sont des problèmes de divulgation : la réponse courte d'abord, la démonstration pour qui la demande."
+  "Réponses de chat et raisonnement d’agent sont des problèmes de divulgation : donnez d’abord la réponse courte, et montrez la démonstration à qui la demande."
  ],
  ".apply-list li": [
-  "Un écran de réglages a grossi jusqu’à soixante contrôles et les nouveaux venus ne savent pas lesquels les concernent vraiment.",
-  "Tous les champs tiennent sur un seul écran, et c’est devant ce mur que la plupart des gens abandonnent le parcours.",
+  "Un écran de réglages a grossi jusqu’à 60 contrôles, et les nouveaux utilisateurs ne savent pas quels sont les trois dont ils ont vraiment besoin.",
+  "Tous les champs tiennent sur un seul écran, et c’est devant cette longue liste que la plupart des gens abandonnent complètement le parcours.",
   "Les tickets de support demandent sans arrêt où est passée une option, déplacée derrière un menu de débordement intitulé Plus.",
-  "Choisissez la première couche à partir des données d’usage plutôt que des avis, en laissant visible ce qui couvre la grande majorité des tâches.",
-  "Étiquetez chaque contrôle de révélation pour qu’on devine ce qu’il cache : un accordéon nommé Plus ne s’ouvre jamais.",
+  "Choisissez la première couche à partir des données d’usage plutôt que des avis. Ne laissez visibles que les options qui couvrent la grande majorité des tâches.",
+  "Étiquetez chaque contrôle de divulgation pour qu’on devine ce qu’il cache, car personne n’ouvre jamais un accordéon nommé Plus.",
   "Découpez un long formulaire en assistant avec une décision par étape, et réservez les infobulles au détail qui reste sur place."
  ]
 }

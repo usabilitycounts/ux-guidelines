@@ -6,11 +6,11 @@
   "Gör det som människor <em>förväntar sig</em>."
  ],
  "header .subtitle": [
-  "En komponent ska bete sig så som de flesta av dess användare förväntar sig. Varje överraskning kostar uppmärksamhet och förtroende, så följ konventioner som människor redan känner till, välj rimliga standardval och låt varje kontroll göra det den ser ut att göra."
+  "En komponent ska bete sig så som de flesta av dess användare förväntar sig. Varje överraskning kostar uppmärksamhet och förtroende, så följ de konventioner som människor redan känner till. Välj rimliga standardval och låt varje kontroll göra det den ser ut att göra."
  ],
  ".law-origin .body-text": [
-  "En tidig hänvisning till en ”Law of Least Astonishment” dök upp i PL/I Bulletin 1967. IBM:s PL/I hade blivit ökänt för att bryta mot den: på grund av språkets precisionsregler kunde 25 + 1/3 stoppa med ett fatalt fel eller ge 5,33 i stället för 25,33. Lagen kom första gången i tryck 1972, i en artikel om programspråk för systemprogrammering av Bergeron, Gannon, Shecter, Tompa och van Dam, som krävde att varje konstruktion skulle bete sig exakt som dess syntax antyder.",
-  "<a href=\"people.html#p-eric-s-raymond\">Eric S. Raymond</a> gjorde den till Rule of Least Surprise i The Art of Unix Programming (2003): låna från funktionellt liknande program som dina användare redan känner till. <a href=\"people.html#p-joshua-bloch\">Joshua Bloch</a> tillämpade den på API-design 2006. Inom gränssnittsdesign sammanfattas den ofta med en rad ur läroböckerna: människor är en del av systemet, och designen ska stämma med deras erfarenheter, förväntningar och mentala modeller."
+  "En tidig hänvisning till en ”Law of Least Astonishment” dök upp i PL/I Bulletin 1967. IBM:s PL/I hade blivit ökänt för att bryta mot den lagen. På grund av språkets precisionsregler kunde 25 + 1/3 stoppa med ett fatalt fel eller ge 5,33 i stället för 25,33. Lagen kom första gången i tryck 1972, i en artikel om programspråk för systemprogrammering av Bergeron, Gannon, Shecter, Tompa och van Dam. Artikeln krävde att varje konstruktion skulle bete sig exakt som dess syntax antyder.",
+  "<a href=\"people.html#p-eric-s-raymond\">Eric S. Raymond</a> gjorde den till Rule of Least Surprise i The Art of Unix Programming (2003). Regeln säger att du ska låna från funktionellt liknande program som dina användare redan känner till. <a href=\"people.html#p-joshua-bloch\">Joshua Bloch</a> tillämpade den på API-design 2006. Inom gränssnittsdesign sammanfattas den ofta med en rad ur läroböckerna: människor är en del av systemet. Designen ska stämma med deras erfarenheter, förväntningar och mentala modeller."
  ],
  ".law-content .law-desc": [
   "En komponent ska bete sig så som de flesta av dess användare förväntar sig. När beteende och förväntan skiljer sig åt, ändra beteendet snarare än användarna: följ etablerade konventioner, välj rimliga standardval och låt varje kontroll göra det dess utseende antyder."
@@ -60,7 +60,7 @@
  ".card .desc": [
   "PL/I:s precisionsregler gjorde att 25 + 1/3 kunde stoppa med ett fatalt fel eller, med felen undertryckta, ge 5,33 i stället för 25,33. Språket gjorde exakt vad dess regler sa och överraskade alla som använde det.",
   "Människor tar med sig förväntningar från alla andra appar. F1 öppnar hjälpen i Windows, och ? visar kortkommandona i Gmail, YouTube och Jira. Att återanvända en konvention kostar användarna ingenting att lära sig.",
-  "En knapp eller länk ska tala om exakt vad man kan vänta sig. En Ladda ner-knapp som öppnar ett registreringsformulär, eller en Fortsätt-knapp som drar pengar från kortet, bryter löftet och förtroendet som hör till det.",
+  "En knapp eller länk ska tala om exakt vad man kan vänta sig. En Ladda ner-knapp som öppnar ett registreringsformulär bryter det löftet. Det gör också en Fortsätt-knapp som drar pengar från kortet. Båda bryter även förtroendet som hör till löftet.",
   "JavaScripts parseInt läste en gång ”08” som oktalt på grund av den inledande nollan, ett standardbeteende som orsakade buggar i åratal tills ECMAScript 5 tog bort det. Ett standardval ska motsvara det de flesta menar.",
   "Saker som ser likadana ut ska fungera likadant. Två identiska knappar som gör olika saker, eller en svepning som arkiverar på en skärm och raderar på en annan, överraskar människor varje gång.",
   "Vad som är minst överraskande beror på vem som använder det. Kommandoradsanvändare förväntar sig Unix-konventioner för flaggor, Windows-användare förväntar sig dess kortkommandon och nybörjare förväntar sig inget av det. Designa för den målgrupp du faktiskt har.",

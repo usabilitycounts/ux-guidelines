@@ -6,14 +6,14 @@
   "Siempre tarda más de lo que esperas — <em>incluso teniendo en cuenta esta ley</em>."
  ],
  "header .subtitle": [
-  "Del libro de Douglas Hofstadter (1979) Gödel, Escher, Bach. El chiste autorreferencial que también es una regla práctica de estimación de software: cada proyecto tarda más que tu estimación honesta, y acolchar la estimación no lo arregla. La ley se ha vuelto fundamental para cómo los equipos lanzan producto — y para las barras de progreso que los usuarios miran fijamente."
+  "La ley viene del libro de Douglas Hofstadter de 1979 Gödel, Escher, Bach. Es un chiste autorreferencial y también una regla práctica de estimación de software. Cada proyecto tarda más que tu estimación honesta, y añadir margen a la estimación no lo arregla. La ley se ha vuelto fundamental para cómo los equipos lanzan producto y para las barras de progreso que los usuarios miran."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Douglas_Hofstadter\" target=\"_blank\" rel=\"noopener\">Douglas Hofstadter</a> es un científico cognitivo estadounidense y autor ganador del Pulitzer. Acuñó su ley recursiva — siempre tarda más de lo que esperas, incluso teniendo en cuenta la ley de Hofstadter — en su libro de 1979 Gödel, Escher, Bach.",
-  "Hofstadter ganó el Premio Pulitzer por Gödel, Escher, Bach a los 35 años. Profesor de ciencia cognitiva en la Universidad de Indiana, ha dedicado su carrera a estudiar la analogía y la autorreferencia — la ley misma es un chiste autorreferencial que resulta ser empíricamente cierto en todo proyecto de software."
+  "<a href=\"https://en.wikipedia.org/wiki/Douglas_Hofstadter\" target=\"_blank\" rel=\"noopener\">Douglas Hofstadter</a> es un científico cognitivo estadounidense y autor ganador del Pulitzer. Acuñó su ley recursiva en su libro de 1979 Gödel, Escher, Bach. La ley dice que siempre se tarda más de lo que esperas, incluso teniendo en cuenta la ley de Hofstadter.",
+  "Hofstadter ganó el Premio Pulitzer por Gödel, Escher, Bach a los 35 años. Profesor de ciencia cognitiva en la Universidad de Indiana, ha dedicado su carrera a estudiar la analogía y la autorreferencia. La ley misma es un chiste autorreferencial que también describe la mayoría de los proyectos de software."
  ],
  ".law-content .law-desc": [
-  "Las estimaciones son sistemáticamente optimistas. Añades un margen; el proyecto se lo come. Añades un margen mayor; también se lo come. El truco no es más colchón — es el pronóstico por clase de referencia, el progreso real y la honestidad con los usuarios sobre qué significa realmente \"casi terminado\"."
+  "Las estimaciones son sistemáticamente optimistas. Añades un margen y el proyecto lo supera. Añades un margen mayor y el proyecto también lo supera. Más margen no es la respuesta. Lo que ayuda es el pronóstico por clase de referencia, el progreso real y la honestidad con los usuarios sobre qué significa realmente «casi terminado»."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -42,7 +42,7 @@
   "Pronóstico por clase de referencia",
   "Barras de progreso honestas",
   "Muestra tiempo, no porcentaje",
-  "La larga cola del \"terminado\"",
+  "La larga cola del «terminado»",
   "Acolchar no lo arregla",
   "Los puntos de historia esconden el sesgo",
   "Estima dos veces",
@@ -50,16 +50,16 @@
   "Muestra el progreso del flujo de tokens"
  ],
  ".card .desc": [
-  "El nombre que Kahneman y Tversky dieron al mismo fallo que describió Hofstadter. La gente estima como si todo fuera a salir bien, incluso sabiendo — en abstracto — que nunca es así. Cada paso individual parece razonable; la suma falla de forma fiable. La falacia es robusta, está bien documentada y sobrevive a un entrenamiento extenso para superarla.",
-  "La solución que recomienda Kahneman: deja de estimar desde dentro. Busca cinco proyectos pasados similares. Usa su duración media, no tu plan de abajo arriba. La vista externa gana sistemáticamente a la interna porque incluye las sorpresas que no puedes predecir pero que estadísticamente tienden a repetirse.",
-  "Una barra de progreso que llega al 99 % y se queda ahí dos minutos es la UX de Hofstadter por antonomasia. La barra se construyó sobre una estimación optimista; la larga cola del \"terminando\" nunca se contabilizó. Las barras honestas reservan presupuesto para el último 10 % — o admiten que no pueden medirlo y cambian a un spinner indeterminado.",
-  "\"4 minutos restantes\" es una promesa de Hofstadter que el sistema probablemente incumplirá. \"Iniciado hace 2 minutos\" es simplemente cierto. Tiempo transcurrido + pasos completados es más honesto que el tiempo proyectado hasta el final, porque la proyección es exactamente la estimación que siempre se desliza. La mayoría de los gestores de descargas modernos han abandonado discretamente la predicción.",
-  "Los proyectos de software no terminan; llegan a estar suficientemente terminados. El último 10 % de una funcionalidad contiene el 90 % de las sorpresas — casos límite, accesibilidad, rendimiento, textos que deben salir en tres idiomas más. La planificación honesta da a la larga cola su propio presupuesto en vez de fingir que vive dentro de la estimación original.",
-  "La defensa ingenua — duplicar la estimación — mueve la fecha límite sin cambiar el sesgo. El equipo interpreta la nueva fecha como la real, y el comportamiento se expande hasta llenarla. La ley de Parkinson encima de la de Hofstadter. La solución no es más colchón; es otra forma de estimar, y una política explícita para lo que se desliza.",
-  "Los equipos ágiles usan puntos de historia para esquivar la trampa de Hofstadter, y luego la reintroducen discretamente al tratar la velocidad como una promesa. La gracia de la estimación relativa es que no sabes cuánto tarda ninguna cosa concreta — dejas que la curva emerja. Intentar extraer una fecha de la velocidad es traer a Hofstadter de vuelta.",
-  "Una regla práctica: escribe tu estimación intuitiva y luego duplícala. Compárala con la vista externa. Si esos tres números divergen mucho, el proyecto es estructuralmente incierto — dilo en voz alta. La mayoría de las fechas incumplidas empiezan como estimaciones que alguien sabía en privado que eran optimistas pero dijo de todos modos.",
-  "\"La IA nos dejará lanzar esto en dos días\" es la frase con más forma de Hofstadter del año. La IA sí recorta algunos pasos; también añade nuevos — revisión, ajuste de prompts, evaluación, arreglar la salida equivocada pero segura de sí misma. El total sigue derivando. La ley aplica a los proyectos acelerados por IA exactamente igual que a los manuales; la constante es el optimismo humano, no las herramientas.",
-  "La pregunta de UI de Hofstadter aparece en cada funcionalidad de IA. Un spinner durante 8 segundos de razonamiento del modelo se siente roto; los tokens en streaming, \"leyendo 12 fuentes\" y los mensajes de \"pensando\" paso a paso reencuadran la espera como movimiento. El total es el mismo; lo que cambia es la experiencia del usuario de \"casi terminado\"."
+  "Es el nombre que Daniel Kahneman y Amos Tversky dieron al mismo problema que describió Hofstadter. La gente estima como si todo fuera a salir bien, incluso sabiendo que nunca es así. Cada paso individual parece razonable, pero el total se queda corto de forma sistemática. La falacia es robusta, está bien documentada y sobrevive a un entrenamiento extenso para superarla.",
+  "Kahneman recomienda esta solución: deja de estimar desde dentro. Busca cinco proyectos pasados similares. Usa su duración media, no tu plan de abajo arriba. La vista externa gana sistemáticamente a la interna porque incluye sorpresas que no puedes predecir pero que estadísticamente tienden a repetirse.",
+  "Una barra de progreso que llega al 99 % y se queda ahí dos minutos es el ejemplo clásico de la ley de Hofstadter en UX. La barra se construyó sobre una estimación optimista que nunca contó la larga cola del «terminando». Las barras honestas reservan presupuesto para el último 10 %. Si no pueden medirlo, cambian a un spinner indeterminado.",
+  "«4 minutos restantes» es una promesa que el sistema probablemente incumplirá. «Iniciado hace 2 minutos» es simplemente cierto. El tiempo transcurrido más los pasos completados es más honesto que una hora de finalización proyectada, porque la proyección es exactamente la estimación que siempre se retrasa. La mayoría de los gestores de descargas modernos han abandonado discretamente la predicción.",
+  "Los proyectos de software no terminan; llegan a estar suficientemente terminados. El último 10 % de una funcionalidad contiene el 90 % de las sorpresas: casos límite, accesibilidad, rendimiento y textos que deben salir en tres idiomas más. La planificación honesta da a la larga cola su propio presupuesto en vez de fingir que la estimación original la cubre.",
+  "La defensa ingenua es duplicar la estimación, pero eso mueve la fecha límite sin cambiar el sesgo. El equipo trata la nueva fecha como la real, y el trabajo se expande hasta llenarla. Eso suma la ley de Parkinson a la ley de Hofstadter. La solución no es más margen. Es otra forma de estimar y una política explícita para lo que se retrasa.",
+  "Los equipos ágiles usan puntos de historia para evitar la trampa de Hofstadter, y luego la reintroducen discretamente al tratar la velocidad como una promesa. El sentido de la estimación relativa es que no sabes cuánto tarda ninguna cosa concreta, así que dejas que emerja el patrón. Intentar extraer una fecha de la velocidad trae la trampa de vuelta.",
+  "Una regla práctica: escribe tu estimación intuitiva y luego duplícala. Compara ambos números con la vista externa. Si esos tres números divergen mucho, el proyecto es estructuralmente incierto, así que dilo abiertamente. La mayoría de las fechas incumplidas empiezan como estimaciones que alguien sabía en privado que eran optimistas pero dio de todos modos.",
+  "«La IA nos dejará lanzar esto en dos días» es una típica estimación de Hofstadter. La IA sí recorta algunos pasos, pero también añade nuevos: revisión, ajuste de prompts, evaluación y corrección de salidas seguras de sí mismas pero equivocadas. El total sigue desviándose. La ley se aplica a los proyectos acelerados por IA exactamente igual que a los manuales. La constante es el optimismo humano, no las herramientas.",
+  "La ley de Hofstadter afecta a la UI de cada funcionalidad de IA. Un spinner parece roto cuando el modelo tarda ocho segundos en responder. Los tokens en streaming, «leyendo 12 fuentes» y los mensajes de «pensando» paso a paso convierten la espera en progreso visible. El tiempo total es el mismo, pero cambia la experiencia del usuario de «casi terminado»."
  ],
  ".meta .label": [
   "Nombrada por",
@@ -91,7 +91,7 @@
   "Presupuesto para la larga cola",
   "Spinner indeterminado",
   "Tiempo transcurrido · pasos hechos",
-  "\"X min restantes\"",
+  "«X min restantes»",
   "Cola de sorpresas al final",
   "A11y · rendimiento · i18n · QA",
   "Un colchón mayor",
@@ -109,14 +109,14 @@
   "La ley de Hofstadter en la era de la IA"
  ],
  ".ai-divider p": [
-  "La IA acelera los pasos que puedes ver — y revela otros nuevos que no podías, exactamente como predice la ley."
+  "La IA acelera los pasos que puedes ver y revela otros nuevos que no podías ver, exactamente como predice la ley."
  ],
  ".apply-list li": [
-  "Un responsable pide fecha de lanzamiento en el kickoff, cuando el equipo solo tiene un plan de abajo arriba y ningún proyecto comparable citado.",
+  "Un responsable pide fecha de lanzamiento en el kickoff, cuando el equipo solo tiene un plan de abajo arriba y no cita ningún proyecto comparable.",
   "La demo de la funcionalidad va bien, pero accesibilidad, rendimiento, textos y tres idiomas más siguen sin estar planificados.",
-  "Una pantalla de exportación se queda en el 99 % durante dos minutos y los usuarios cierran la pestaña dando el proceso por colgado.",
-  "Estima a partir de la duración real de cinco proyectos pasados comparables en lugar de sumar una lista de tareas que nadie ha entregado antes.",
-  "Reserva una línea propia en el plan para el último 10 %, con presupuesto para casos límite, accesibilidad, rendimiento y localización.",
+  "Una pantalla de exportación se queda en el 99 % durante dos minutos y los usuarios empiezan a cerrar la pestaña porque suponen que el proceso se ha detenido.",
+  "Estima a partir de la duración real de cinco proyectos pasados comparables. No sumes una lista de tareas de abajo arriba que nadie ha entregado antes.",
+  "Reserva una línea propia en el plan para el último 10 %, con presupuesto para casos límite, accesibilidad, rendimiento y localización.",
   "Muestra el tiempo transcurrido y los pasos completados en procesos largos en vez de una cuenta atrás que el sistema casi seguro incumplirá."
  ]
 }

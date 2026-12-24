@@ -6,7 +6,7 @@
   "A handful of glyphs the whole world already <em>reads</em>."
  ],
  "header .subtitle": [
-  "A small set of glyphs has become a near-universal language. Use them as they’re understood, pair them with labels, and keep one consistent set."
+  "A small set of glyphs has become a near-universal language. Use them the way people already understand them, pair them with labels, and keep one consistent set."
  ],
  ".card .tag": [
   "Utility",
@@ -65,32 +65,32 @@
   "Don’t Auto-Generate Meaning"
  ],
  ".card .desc": [
-  "A head-and-shoulders silhouette means “you” — your profile, account, or sign-in. Conventionally sits top-right, often doubling as the entry to settings and sign-out.",
-  "The plus creates something new. As a floating action button it anchors the bottom-right of mobile screens — one per screen, reserved for the single most important creative action.",
-  "The left arrow means “go back one step.” On mobile it lives top-left of the title bar; on the web the browser owns it — an in-page back arrow should only appear inside stepped flows.",
-  "The shopping cart (or basket) means “items you intend to buy.” One of the most stable icons on the web — users expect it top-right, often with a count badge.",
-  "The X dismisses whatever it sits on — a modal, a banner, a chip. It belongs in the top-right corner of the thing it closes, and it should never be the only way out of an important flow.",
-  "The trash can means “remove.” Strongly understood, but because it’s destructive it deserves extra care — a confirmation, an undo, or both — and never as the only place an important action lives.",
-  "An arrow into a tray means “save a copy to your device.” Its mirror — the arrow out of the tray — means upload. Keep the pair consistent and users never mix them up.",
-  "The pencil means “change this.” It appears next to the thing it edits — a field, a row, a profile block — and switches the surface into an editable state.",
-  "A heart means “like” or “save” — but which? Platforms split between favoriting, bookmarking, and reacting. Because the meaning isn’t fixed, this is an icon that genuinely needs a label or tooltip.",
-  "The funnel narrows a list. It lives beside search at the top of results, often with a badge showing how many filters are active — and it should never silently hide everything.",
-  "The house means “back to the start.” Strong on mobile apps; on the web the logo top-left often does the same job, so the two can compete if you show both.",
-  "The teardrop pin means “a place.” Dropped on maps, prefixed to addresses, and used for “near me” features — one of the few icons whose meaning survives every platform.",
-  "The padlock means “secure” or “private.” Inside a field it marks protected input; on content it means restricted access. Closed reads as safe — open as exposed — so never decorate with it.",
-  "Three stacked lines mean “open the menu.” Drawn by Norm Cox for the Xerox Star in 1981 and revived on mobile, now understood almost everywhere — though on a wide screen a visible nav is usually better than hiding it behind this icon.",
-  "Three vertical dots mean “more actions for this item.” It sits at the right end of a row or card and opens a small menu — a safe home for secondary actions, never for the primary one.",
-  "The bell means “something happened while you were away.” Universally recognized in apps, almost always paired with a count or dot badge — and easily the most abused icon in software.",
-  "The magnifying glass is the most universally recognized icon in software. It reliably means “find” or “search” — one of the few glyphs that needs no label to be understood.",
-  "The cog signals “settings” or “configure.” Widely understood, though it can blur with system status or advanced options — a label removes any doubt about exactly what it opens.",
-  "“Share” has no single glyph — the connected-nodes mark, the iOS box-and-arrow, and others all compete. Recognition is good but the symbol varies by platform, so confirm it matches your users’ expectations.",
-  "The arrow out of a tray means “send a file from your device.” Understood in context — file pickers, attachments, publishing — though it can blur with share where both use an arrow. A label keeps them apart.",
-  "Outside the tiny universal set, an icon alone is a guessing game. A text label removes ambiguity, aids accessibility, and barely costs space — when in doubt, label it.",
-  "Icons work by borrowing meaning users already hold. A clever, novel symbol resets that to zero. Reach for the established metaphor before inventing your own — recognition beats originality.",
-  "Mixing icon families — different weights, corners, and fill styles — reads as sloppy and slows recognition. Pick a single set (or design to one spec) and use it everywhere.",
-  "A 16px glyph can still need a 44px touch target. Keep icon buttons comfortably tappable and give them breathing room — small, crowded icons are slow and error-prone (see <a href=\"fitts-law.html\">Fitts’s Law</a>).",
-  "Almost overnight, the four-point sparkle has come to mean “AI” — generate, summarize, assist. It’s the fastest-forming icon convention in years, and users now expect it to mark anything powered by a model.",
-  "AI can spit out an infinite supply of unique icons — but an icon only works if its meaning is already shared. A freshly generated glyph carries none. Keep generated art on the established metaphor, and label anything new."
+  "A head-and-shoulders silhouette means “you”: your profile, account, or sign-in. It conventionally sits at the top right, and it often opens settings and sign-out too.",
+  "The plus creates something new. As a floating action button, it anchors the bottom right of mobile screens. Use one per screen, and reserve it for the single most important creative action.",
+  "The left arrow means “go back one step.” On mobile, it sits at the top left of the title bar. On the web, the browser already has a back button, so an in-page back arrow should only appear inside stepped flows.",
+  "The shopping cart (or basket) means “items you intend to buy.” It is one of the most stable icons on the web. Users expect it at the top right, often with a count badge.",
+  "The X dismisses whatever it sits on: a modal, a banner, or a chip. It belongs in the top-right corner of the thing it closes, and it should never be the only way out of an important flow.",
+  "The trash can means “remove.” People understand it well, but it is destructive, so it deserves extra care: a confirmation, an undo, or both. It should never be the only place where an important action lives.",
+  "An arrow into a tray means “save a copy to your device.” Its mirror, the arrow out of the tray, means upload. Keep the pair consistent so that users do not confuse them.",
+  "The pencil means “change this.” It appears next to the thing it edits, such as a field, a row, or a profile block. It switches the surface into an editable state.",
+  "A heart means “like” or “save,” but which one? Platforms split between favoriting, bookmarking, and reacting. Because the meaning isn’t fixed, this icon genuinely needs a label or tooltip.",
+  "The funnel narrows a list. It sits beside search at the top of results, often with a badge that shows how many filters are active. It should never hide everything without telling the user.",
+  "The house means “back to the start.” It is strong in mobile apps. On the web, the logo at the top left often does the same job, so the two can compete if you show both.",
+  "The teardrop pin means “a place.” It is dropped on maps, placed before addresses, and used for “near me” features. It is one of the few icons that keep their meaning on every platform.",
+  "The padlock means “secure” or “private.” Inside a field, it marks protected input. On content, it means restricted access. A closed padlock reads as safe and an open one as exposed, so never use it as decoration.",
+  "Three stacked lines mean “open the menu.” Norm Cox drew the icon for the Xerox Star in 1981, and mobile design revived it. It is now understood almost everywhere. On a wide screen, though, a visible menu is usually better than one hidden behind this icon.",
+  "Three vertical dots mean “more actions for this item.” The icon sits at the right end of a row or card and opens a small menu. That menu is a safe home for secondary actions, never for the primary one.",
+  "The bell means “something happened while you were away.” It is universally recognized in apps and almost always paired with a count or dot badge. It is also easily the most overused icon in software.",
+  "The magnifying glass is the most universally recognized icon in software. It reliably means “find” or “search,” and it is one of the few glyphs that need no label.",
+  "The gear signals “settings” or “configure.” It is widely understood, though people can confuse it with system status or advanced options. A label removes any doubt about exactly what it opens.",
+  "“Share” has no single glyph. The connected-nodes mark, the iOS box-and-arrow, and others all compete. Recognition is good, but the symbol varies by platform, so confirm that it matches your users’ expectations.",
+  "The arrow out of a tray means “send a file from your device.” People understand it in context: file pickers, attachments, and publishing. They can confuse it with share where both use an arrow, so a label keeps them apart.",
+  "Outside the tiny universal set, users have to guess what an icon alone means. A text label removes ambiguity, aids accessibility, and takes very little space. When in doubt, label the icon.",
+  "Icons work by borrowing meaning that users already hold. A clever, novel symbol starts with no shared meaning. Use the established metaphor before you invent your own, because recognition beats originality.",
+  "Mixing icon families, with different weights, corners, and fill styles, looks careless and slows recognition. Pick a single set (or design to one spec) and use it everywhere.",
+  "A 16px glyph can still need a 44px touch target. Make icon buttons easy to tap and leave space around them. Small, crowded icons are slow to use and cause errors (see <a href=\"fitts-law.html\">Fitts’s Law</a>).",
+  "In a very short time, the four-point sparkle has come to mean “AI”: generate, summarize, assist. It’s the fastest-forming icon convention in years, and users now expect it to mark anything powered by a model.",
+  "AI can generate an endless supply of unique icons, but an icon only works if people already share its meaning. A freshly generated glyph has no shared meaning. Keep generated art on the established metaphor, and label anything new."
  ],
  ".meta .label": [
   "Means",
@@ -214,7 +214,7 @@
   "Decorative use",
   "Open navigation",
   "Very high",
-  "Hiding nav on desktop",
+  "Hiding the menu on desktop",
   "More actions",
   "Right end of a row",
   "Hiding the primary action",
@@ -234,7 +234,7 @@
   "High in context",
   "Blurring with share",
   "Icon + label",
-  "Clarity and a11y",
+  "Clarity and accessibility",
   "Only the universal set",
   "Known metaphors",
   "Recognition resets",
@@ -256,18 +256,18 @@
   "Icons in the Age of AI"
  ],
  ".ai-divider p": [
-  "A brand-new glyph is entering the universal set — and AI is also making it tempting to generate icons whose meaning users don’t yet share."
+  "A brand-new glyph is entering the universal set. AI also makes it tempting to generate icons whose meaning users don’t yet share."
  ],
  ".section-heading": [
   "The Universal Set",
   "Designing with Icons"
  ],
  ".apply-list li": [
-  "You are cutting labels from a crowded toolbar and have to decide which glyphs can survive without any text.",
+  "You are cutting labels from a crowded toolbar and have to decide which glyphs users will understand without any text.",
   "A design review turns up three icon families mixed across the app after two acquisitions and a redesign.",
-  "The team is picking a glyph for share or favorite, where meaning splits across platforms and products.",
-  "Ship icon-only controls for search, close, and menu; label everything outside that small universal set.",
-  "Consolidate on one icon set and spec its weight, corner radius, and fill so recognition stays fast.",
-  "Reserve the bottom-right plus for a single creative action per screen, and keep the kebab for secondary ones."
+  "The team is picking a glyph for share or favorite, and the meaning differs across platforms and products.",
+  "Ship icon-only controls for search, close, and menu. Label everything outside that small universal set.",
+  "Consolidate on one icon set and specify its weight, corner radius, and fill so that recognition stays fast.",
+  "Reserve the bottom-right plus for a single creative action per screen, and keep the kebab icon for secondary actions."
  ]
 }

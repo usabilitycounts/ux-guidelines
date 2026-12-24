@@ -6,14 +6,14 @@
   "Sé conservador en lo que envías, sé <em>liberal</em> en lo que aceptas."
  ],
  "header .subtitle": [
-  "El principio de robustez de Jon Postel (1980) salió de la especificación TCP — una regla para que las redes toleren pares descuidados sin volverse descuidadas. La misma regla aplica a las interfaces: estricto con lo que produces, tolerante con lo que te dan los usuarios."
+  "El principio de robustez de Jon Postel (1980) salió de la especificación TCP. Era una regla para que las redes toleren pares descuidados sin volverse descuidadas. La misma regla se aplica con claridad a las interfaces: sé estricto con lo que produces y tolerante con lo que te dan los usuarios."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> fue un informático estadounidense que editó la serie de RFC y custodió los estándares fundamentales de internet durante décadas. Su principio de robustez — sé conservador en lo que envías, liberal en lo que aceptas — apareció en su especificación TCP de 1980.",
-  "Postel dirigió la IANA — la Internet Assigned Numbers Authority — prácticamente en solitario durante más de un cuarto de siglo, lo que le valió el título informal de «dios de internet». El principio de robustez sigue debatiéndose en el diseño de protocolos: demasiada tolerancia con lo que se acepta puede convertir errores en estándares de facto."
+  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> fue un informático estadounidense que editó la serie de RFC y custodió los estándares fundamentales de internet durante décadas. Su principio de robustez apareció en su especificación TCP de 1980: sé conservador en lo que envías, liberal en lo que aceptas.",
+  "Postel dirigió la Internet Assigned Numbers Authority (IANA) prácticamente en solitario durante más de un cuarto de siglo. Eso le valió el título informal de «dios de internet». El principio de robustez sigue debatiéndose en el diseño de protocolos, porque aceptar demasiado puede convertir errores en estándares de facto."
  ],
  ".law-content .law-desc": [
-  "Un sistema debe enviar una salida limpia y estricta, pero aceptar una entrada generosa y desordenada. En la red, esto mantuvo hablando a implementaciones TCP incompatibles; en la interfaz, evita que las personas sean castigadas por escribir las cosas en su propio formato."
+  "Un sistema debe enviar una salida limpia y estricta, pero aceptar una entrada variada y desordenada. En la red, este principio permitió que implementaciones TCP incompatibles siguieran comunicándose. En la interfaz, evita que se castigue a las personas por escribir las cosas en su propio formato."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -50,16 +50,16 @@
   "El riesgo: compromiso silencioso"
  ],
  ".card .desc": [
-  "Acepta el formato del usuario y normalízalo tú. Teléfonos con puntos, barras o espacios; fechas como «mañana» o «12/3»; correos con espacios sueltos — todo es entrada razonable. Limpia, analiza y guarda la versión pulida sin obligar al usuario a repetir lo que escribió.",
-  "La otra mitad de la ley: lo que produces debe ser preciso, conforme a los estándares y sin ambigüedad. Fechas en ISO 8601, IDs con una forma conocida, JSON con un esquema consistente. Las entradas liberales solo funcionan porque las salidas mantienen un contrato en el que el resto del sistema puede confiar.",
-  "Cuando la entrada es ambigua, infiere la intención probable y confirma — no devuelvas al usuario a un campo en blanco. «¿Parece que querías decir 3 de dic?» gana a un borde rojo y un error de «formato inválido». La recuperación es más rápida, más amable y produce más flujos completados.",
-  "Sé liberal con lo que te envían los clientes antiguos, las URLs antiguas y los datos antiguos. No rompas enlaces cuando cambien las rutas — redirige. No rechaces archivos guardados en el formato del año pasado — actualízalos en silencio. El usuario no debería pagar por tu refactorización.",
-  "Nombres con guiones, direcciones con número de apartamento, precios con símbolos de moneda — deja que el analizador haga el trabajo. El usuario tiene una forma mental de lo que está introduciendo; sal a su encuentro en lugar de imponer una forma más estricta que solo le importa a tu base de datos.",
-  "Un campo con un valor predeterminado inteligente está aceptando «no me importa» como entrada válida. País prellenado por IP, moneda por región, rol por equipo — cada suposición segura es una cosa menos que el usuario tiene que enviar. Las salidas estrictas se mantienen; el sistema simplemente adivinó bien.",
-  "La ley de Postel tiene un contraargumento: los analizadores demasiado tolerantes dejan que los datos malos se calcifiquen en la especificación, y el sistema hereda años de lastre del tipo «bueno, eso lo aceptamos». La mitad estricta importa — sé liberal en el borde, estricto en el núcleo, y no tapes la ambigüedad genuina con una suposición.",
-  "Postel y Tesler llegan a la misma conclusión desde direcciones opuestas. Tesler dice que la complejidad tiene que vivir en algún sitio; Postel dice que cuando vive en la frontera, ponla del lado del sistema. La interfaz tolerante es el sistema absorbiendo el desorden del mundo real.",
-  "«Resérvame un vuelo el viernes» antes necesitaba un formulario preciso. Ya no. Los modelos aceptan vaguedades, erratas, entrada en idiomas mezclados, voz y texto a la vez — la puerta de entrada más fiel a Postel que hemos construido jamás. Los campos del formulario no han desaparecido; se han movido dentro del modelo.",
-  "Un analizador liberal que se compromete en silencio con una sola interpretación es peligroso. El usuario dijo «viernes» — el modelo eligió uno. El contrato de Postel sigue vigente: muestra lo que entendiste, deja que el usuario lo corrija y nunca colapses la ambigüedad genuina en una respuesta segura de sí misma."
+  "Acepta el formato del usuario y normalízalo tú. Los teléfonos con puntos, barras o espacios, las fechas como «mañana» o «12/3» y los correos con espacios de más son entradas razonables. Limpia, analiza y guarda la versión limpia sin obligar al usuario a escribirla de nuevo.",
+  "La otra mitad de la ley: lo que produces debe ser estricto, conforme a los estándares y sin ambigüedad. Usa fechas en ISO 8601, IDs con una forma conocida y JSON con un esquema consistente. Las entradas liberales solo funcionan porque las salidas mantienen un contrato en el que el resto del sistema puede confiar.",
+  "Cuando la entrada es ambigua, infiere la intención probable y confírmala. No devuelvas al usuario a un campo en blanco. «¿Parece que querías decir 3 de dic?» es mejor que un borde rojo y un error de «formato inválido». La recuperación es más rápida y más amable, y produce más flujos completados.",
+  "Sé liberal con lo que te envían los clientes antiguos, las URLs antiguas y los datos antiguos. Cuando cambien las rutas, redirige los enlaces antiguos para que sigan funcionando. Cuando un archivo guardado use el formato del año pasado, actualízalo en silencio en lugar de rechazarlo. El usuario no debería pagar por tu refactorización.",
+  "Acepta nombres con guiones, direcciones con número de apartamento y precios con símbolos de moneda, y deja que el analizador haga el trabajo. El usuario tiene una forma mental de lo que está introduciendo. Acepta esa forma en lugar de imponer una más estricta que solo le importa a tu base de datos.",
+  "Un campo con un valor predeterminado inteligente acepta «no me importa» como entrada válida. Rellena de antemano el país por IP, la moneda por región y el rol por equipo. Cada suposición segura es una cosa menos que el usuario tiene que enviar. Las salidas estrictas se mantienen; el sistema simplemente adivinó bien.",
+  "La ley de Postel tiene un contraargumento. Los analizadores demasiado tolerantes dejan que los datos malos pasen a formar parte de la especificación, y el sistema hereda años de excepciones del tipo «bueno, eso lo aceptamos». La mitad estricta importa: sé liberal en el borde y estricto en el núcleo. No ocultes la ambigüedad genuina con una suposición.",
+  "Postel y Larry Tesler llegan a la misma conclusión desde direcciones opuestas. Tesler dice que la complejidad tiene que vivir en algún sitio. Postel dice que, cuando vive en la frontera, debe encargarse de ella el sistema. En una interfaz tolerante, el sistema absorbe el desorden del mundo real.",
+  "«Resérvame un vuelo el viernes» antes necesitaba un formulario preciso. Ya no. Los modelos aceptan peticiones vagas, erratas, idiomas mezclados, y voz y texto a la vez. Ninguna interfaz anterior ha seguido tan de cerca la mitad liberal de la ley de Postel. Los campos del formulario no han desaparecido; se han movido dentro del modelo.",
+  "Un analizador liberal que se compromete en silencio con una sola interpretación es peligroso. El usuario dijo «viernes» y el modelo eligió uno. El contrato de Postel sigue vigente: muestra lo que entendiste, deja que el usuario lo corrija y nunca conviertas la ambigüedad genuina en una respuesta segura de sí misma."
  ],
  ".meta .label": [
   "Aceptar",
@@ -112,9 +112,9 @@
   "Todo lo seguro de adivinar",
   "IP · región · historial",
   "Menos que escribir",
-  "El lastre se calcifica",
+  "Los datos malos pasan a la especificación",
   "Borde liberal · núcleo estricto",
-  "Tapar la ambigüedad",
+  "Ocultar la ambigüedad",
   "Ley de Tesler",
   "El sistema absorbe el desorden",
   "Sensación sin esfuerzo",
@@ -129,14 +129,14 @@
   "La ley de Postel en la era de la IA"
  ],
  ".ai-divider p": [
-  "Los modelos son los analizadores de entrada más liberales jamás construidos — y los que con más aplomo se comprometen con una única interpretación."
+  "Los modelos son los analizadores de entrada más liberales jamás construidos, pero aun así se comprometen con una única interpretación."
  ],
  ".apply-list li": [
-  "Un formulario de registro rechaza teléfonos con espacios o puntos, y soporte oye una y otra vez que ese campo bloquea.",
+  "Un formulario de registro rechaza teléfonos con espacios o puntos, y soporte sigue oyendo que la gente no puede completar el campo.",
   "Cientos de enlaces antiguos, marcadores y archivos guardados apuntan a URL que una reestructuración está a punto de cambiar.",
   "Un asistente interpreta una petición vaga, como reservar algo el viernes, y se compromete en silencio con una sola lectura.",
-  "Especifica los formatos de entrada admitidos campo a campo y normaliza a un único valor canónico en vez de hacer reescribir al usuario.",
-  "Obliga a las salidas a un contrato estricto en la especificación de la API, con fechas ISO 8601 y un esquema estable.",
+  "Especifica los formatos de entrada admitidos en cada campo. Después normaliza a un único valor canónico guardado, en vez de hacer que el usuario vuelva a escribir.",
+  "Obliga a las salidas a cumplir un contrato estricto en la especificación de la API. Usa fechas ISO 8601 y un esquema estable en el que puedan confiar los sistemas que las reciben.",
   "Sustituye los errores de formato por una suposición que el usuario confirma, y añade redirecciones para que las URL antiguas sigan funcionando."
  ]
 }

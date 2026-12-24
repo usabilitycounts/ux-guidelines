@@ -6,14 +6,14 @@
   "Todo sistema tiene una complejidad que <em>no se puede eliminar</em> — solo mover."
  ],
  "header .subtitle": [
-  "Todo sistema carga una cantidad irreducible de complejidad. La única pregunta es quién la absorbe — el sistema o el usuario. El buen diseño asume silenciosamente toda la que puede."
+  "Todo sistema carga una cantidad irreducible de complejidad. La única pregunta es quién la absorbe: el sistema o el usuario. El buen diseño absorbe en silencio toda la que puede."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Larry_Tesler\" target=\"_blank\" rel=\"noopener\">Larry Tesler</a> fue un informático estadounidense en Xerox PARC y después en Apple, donde llegó a ser científico jefe. Inventó cortar, copiar y pegar, y pasó su carrera en cruzada contra los modos — su matrícula decía NO MODES.",
-  "Formuló la ley de conservación de la complejidad hacia 1984 mientras argumentaba que los ingenieros, que trabajan con un sistema una vez, deberían absorber la complejidad en lugar de empujarla hacia los usuarios, que la enfrentan cada día."
+  "<a href=\"https://en.wikipedia.org/wiki/Larry_Tesler\" target=\"_blank\" rel=\"noopener\">Larry Tesler</a> fue un informático estadounidense en Xerox PARC y después en Apple, donde llegó a ser científico jefe. Inventó cortar, copiar y pegar, y pasó su carrera en campaña contra los modos. Su matrícula decía NO MODES.",
+  "Tesler formuló la ley de conservación de la complejidad hacia 1984. Sostenía que los ingenieros, que trabajan con un sistema una vez, deberían absorber la complejidad en lugar de empujarla hacia los usuarios, que la enfrentan cada día."
  ],
  ".law-content .law-desc": [
-  "Toda aplicación tiene una cantidad irreducible de complejidad. La única pregunta es quién lidia con ella — el sistema y sus constructores, o cada usuario, cada vez."
+  "Toda aplicación tiene una cantidad irreducible de complejidad. La única pregunta es quién se ocupa de ella: el sistema y sus constructores, o cada usuario, cada vez."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -46,14 +46,14 @@
   "El riesgo: la complejidad se esconde"
  ],
  ".card .desc": [
-  "Toda aplicación tiene una cantidad inherente de complejidad que no puede eliminarse. La única elección es dónde vive: dentro del sistema, donde ingenieros y diseñadores forcejean con ella, o a la vista, donde deben hacerlo los usuarios.",
-  "Parte de la complejidad es esencial al problema — reservar un vuelo realmente implica fechas, asientos y tarifas. La complejidad accidental es la fricción extra que añadimos encima. Puedes borrar la accidental; la inherente solo puedes reubicarla.",
-  "Cada decisión de diseño empuja la carga hacia un lado o hacia el otro. Un campo de texto en blanco es simple de construir pero difícil de usar; un flujo guiado es más difícil de construir pero se completa sin esfuerzo. El trabajo no desaparece — alguien lo paga.",
-  "Los predeterminados inteligentes, el autocompletado, la detección de formato y la inferencia dejan que el producto haga el trabajo pesado. Cada campo que puedes prellenar o calcular es una decisión que el usuario nunca tiene que tomar — la carga absorbida donde corresponde.",
-  "Elimina la complejidad esencial y resurge como confusión, errores o tickets de soporte. Un flujo que oculta pasos necesarios no elimina el trabajo — solo deja que el usuario lo redescubra por las malas.",
-  "Cuando la complejidad debe llegar al usuario, revélala en capas. Muestra primero el camino común y guarda las opciones avanzadas detrás de «Más». La gente recibe una superficie simple sin perder la profundidad que ocasionalmente necesita.",
-  "Un modelo puede tomar una petición desordenada y ambigua y resolver los pasos por sí mismo — el desplazamiento definitivo de la complejidad del usuario al sistema. «Planifica mi viaje» sustituye a una docena de formularios. La carga se mueve hacia la máquina más que nunca.",
-  "Cuando el modelo lo absorbe todo, las partes necesarias también pueden desvanecerse — los supuestos, los compromisos y los casos límite que el usuario realmente necesitaba sopesar. La conservación se mantiene: haz visible lo que importa, con fuentes, controles y un deshacer."
+  "Toda aplicación tiene una cantidad inherente de complejidad que no puede eliminarse. La única elección es dónde vive. Puede estar dentro del sistema, donde se ocupan de ella ingenieros y diseñadores, o en la interfaz, donde deben hacerlo los usuarios.",
+  "Parte de la complejidad es esencial al problema. Reservar un vuelo realmente implica fechas, asientos y tarifas. La complejidad accidental es la fricción extra que añadimos encima. Puedes borrar la accidental, pero la inherente solo puedes reubicarla.",
+  "Cada decisión de diseño traslada la carga al sistema o al usuario. Un campo de texto en blanco es simple de construir pero difícil de usar. Un flujo guiado es más difícil de construir pero se completa sin esfuerzo. El trabajo no desaparece; alguien siempre tiene que hacerlo.",
+  "Los predeterminados inteligentes, el autocompletado, la detección de formato y la inferencia dejan que el producto haga la mayor parte del trabajo. Cada campo que puedes prellenar o calcular es una decisión que el usuario nunca tiene que tomar. El sistema absorbe la carga, que es donde corresponde.",
+  "Si eliminas la complejidad esencial, vuelve como confusión, errores o tickets de soporte. Un flujo que oculta pasos necesarios no elimina el trabajo. Deja que los usuarios descubran esos pasos por su cuenta, con más esfuerzo.",
+  "Cuando la complejidad debe llegar al usuario, revélala en capas. Muestra primero el camino común y pon las opciones avanzadas detrás de «Más». La gente recibe una superficie simple sin perder la profundidad que ocasionalmente necesita.",
+  "Un modelo puede tomar una petición desordenada y ambigua y resolver los pasos por sí mismo. Es el mayor desplazamiento de complejidad del usuario al sistema hasta ahora. «Planifica mi viaje» sustituye a una docena de formularios, y la carga se mueve hacia la máquina más que nunca.",
+  "Cuando el modelo lo absorbe todo, las partes necesarias también pueden desaparecer: los supuestos, los compromisos y los casos límite que el usuario realmente necesitaba sopesar. La conservación se mantiene, así que muestra lo que importa, con fuentes, controles y un deshacer."
  ],
  ".meta .label": [
   "Acuñado por",
@@ -86,7 +86,7 @@
   "Conservación de la complejidad",
   "La complejidad se mueve; nunca desaparece",
   "Esencial a la tarea",
-  "Fricción autoinfligida",
+  "Fricción que añadimos nosotros",
   "Borrar primero la accidental",
   "Barato de construir · caro de usar",
   "Caro de construir · fácil de usar",
@@ -96,9 +96,9 @@
   "Más lógica entre bastidores",
   "Ocultar pasos esenciales",
   "Errores · confusión · tickets",
-  "Absorberla, no enterrarla",
+  "Absorberla, no ocultarla",
   "Revelado en capas",
-  "El camino común del 80%",
+  "El camino común del 80 %",
   "Opciones avanzadas y raras",
   "Formularios → intención",
   "Pasos · elecciones · síntesis",
@@ -111,13 +111,13 @@
   "La ley de Tesler en la era de la IA"
  ],
  ".ai-divider p": [
-  "La IA es el absorbedor de complejidad más potente hasta la fecha — y el lugar más tentador para esconder la complejidad que el usuario todavía necesita ver."
+  "La IA absorbe más complejidad que cualquier herramienta anterior. También es el lugar más tentador para esconder la complejidad que el usuario todavía necesita ver."
  ],
  ".apply-list li": [
   "Un campo de texto vacío se construye rápido, pero cada usuario debe averiguar solo el formato aceptado.",
-  "Una iniciativa de simplificación propone ocultar pasos que la tarea necesita de verdad: fechas, asientos o tarifas.",
-  "Una función de IA resuelve una petición confusa de principio a fin y sus compromisos quedan invisibles.",
-  "Separa en la especificación la complejidad inherente de la fricción accidental, elimina la accidental y reparte el resto.",
+  "Un proyecto para simplificar el flujo propone ocultar pasos que la tarea necesita de verdad, como fechas, asientos o tarifas.",
+  "Una función de IA resuelve una petición confusa de principio a fin, y los compromisos que hizo quedan invisibles.",
+  "Separa en la especificación la complejidad inherente de la accidental. Elimina la accidental y después decide quién absorbe el resto.",
   "Traslada el trabajo al sistema con valores por defecto, autocompletado y detección de formato en vez de otro campo.",
   "Coloca las opciones avanzadas tras un control de Más para que el camino común siga siendo simple."
  ]

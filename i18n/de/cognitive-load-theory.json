@@ -6,14 +6,14 @@
   "Das Arbeitsgedächtnis ist der Engpass. Gut damit haushalten."
  ],
  "header .subtitle": [
-  "John Swellers Theorie, später verfeinert, teilt mentale Anstrengung in drei Lasten: intrinsisch (die Aufgabe selbst), extrinsisch (der Overhead des Interfaces) und lernbezogen (echtes Lernen). Die Aufgabe des Designs ist es, die mittlere zu senken."
+  "John Swellers Theorie, später verfeinert, teilt mentale Anstrengung in drei Lasten: intrinsisch (die Aufgabe selbst), extrinsisch (der Overhead des Interfaces) und lernbezogen (echtes Lernen). Die Aufgabe des Designs ist es, die extrinsische Last zu senken."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/John_Sweller\" target=\"_blank\" rel=\"noopener\">John Sweller</a>, ein australischer Bildungspsychologe an der University of New South Wales, begann 1988 mit der Entwicklung der Cognitive-Load-Theorie aus Studien dazu, wie Studierende aus ausgearbeiteten Beispielen lernen — im Vergleich zu rohem Problemlösen.",
-  "Seine Experimente zeigten, dass Unterricht scheitert, wenn das Arbeitsgedächtnis für das Format statt für den Inhalt aufgewendet wird — die Split-Attention- und Redundanzeffekte. Die Theorie wurde eines der meistzitierten Frameworks im Instructional Design und lässt sich direkt auf Interfaces übertragen."
+  "<a href=\"https://en.wikipedia.org/wiki/John_Sweller\" target=\"_blank\" rel=\"noopener\">John Sweller</a> ist ein australischer Bildungspsychologe an der University of New South Wales. Er begann 1988 mit der Entwicklung der Cognitive-Load-Theorie. Grundlage waren Studien dazu, wie Studierende aus ausgearbeiteten Beispielen lernen, verglichen mit reinem Problemlösen.",
+  "Seine Experimente zeigten, dass Unterricht scheitert, wenn das Arbeitsgedächtnis für das Format statt für den Inhalt aufgewendet wird. Dieses Scheitern beschreiben der Split-Attention- und der Redundanzeffekt. Die Theorie wurde eines der meistzitierten Frameworks im Instructional Design und lässt sich direkt auf Interfaces übertragen."
  ],
  ".law-content .law-desc": [
-  "Das Arbeitsgedächtnis ist stark begrenzt. Die Gesamtlast teilt sich in intrinsisch (die inhärente Schwierigkeit der Aufgabe), extrinsisch (durch die Darstellung auferlegte Anstrengung) und lernbezogen (Anstrengung, die Verständnis aufbaut). Extrinsische Last reduzieren, intrinsische Last steuern und den Rest für die lernbezogene Arbeit schützen."
+  "Das Arbeitsgedächtnis ist stark begrenzt. Die Gesamtlast teilt sich in intrinsisch (die inhärente Schwierigkeit der Aufgabe), extrinsisch (Anstrengung, die die Darstellung hinzufügt) und lernbezogen (Anstrengung, die Verständnis aufbaut). Extrinsische Last reduzieren, intrinsische Last steuern und den Rest für die lernbezogene Arbeit schützen."
  ],
  ".law-meta .label": [
   "Geprägt von",
@@ -22,7 +22,7 @@
  ],
  ".law-meta .value": [
   "John Sweller (1988)",
-  "Cognitive Science 12 — Problemlöse-Studien",
+  "Cognitive Science 12, Problemlöse-Studien",
   "Den Overhead des Interfaces senken"
  ],
  ".card .tag": [
@@ -46,14 +46,14 @@
   "Verifikation ist die neue Last"
  ],
  ".card .desc": [
-  "Intrinsische Last gehört zur Aufgabe — einen Flug zu buchen umfasst Daten und Tarife. Extrinsische Last kommt aus der Darstellung — die Jagd nach den Tarifbedingungen. Lernbezogene Last ist die nützliche Anstrengung des Verstehens. Nur eine der drei lässt sich löschen.",
-  "Jede Dekoration, jedes redundante Label, jeder konkurrierende Akzent und jeder verstreute Verweis kostet Arbeitsgedächtnis, das die Aufgabe gebraucht hätte. Die überladene und die aufgeräumte Version erledigen denselben Job; nur eine lässt Raum zum Denken.",
-  "Intrinsische Last lässt sich nicht löschen, aber sequenzieren. Wizards, sinnvolle Defaults und schrittweises Aufdecken halten die Schwierigkeit der Aufgabe konstant und begrenzen zugleich, wie viel davon auf einmal ankommt.",
-  "Swellers Split-Attention-Effekt: Wenn das Diagramm hier steht und seine Erklärung dort, ist die Integration reiner Overhead. Labels ans Objekt, Fehler ans Feld und Hilfe dorthin, wo die Frage entsteht.",
-  "Anfänger lernen mehr aus einem fertigen Beispiel als aus dem Lösen bei null — lernbezogene Last in Aktion. Templates, Beispieldaten und vorausgefüllte Startpunkte sind die Interface-Version des ausgearbeiteten Beispiels.",
-  "Überlastung hat Signaturen: dieselbe Zeile mehrfach lesen, mitten im Formular abbrechen, falsche Defaults akzeptieren, Support-Tickets, die das Interface wörtlich zitieren. Wenn Nutzer über das Werkzeug statt über die Aufgabe nachdenken, ist die Last falsch verteilt.",
-  "Ein Assistent, der die Doku liest, das Formular ausfüllt und die Formate abgleicht, löscht extrinsische Last im industriellen Maßstab. Die intrinsische Schwierigkeit der Aufgabe bleibt — aber der Overhead darum herum kollabiert.",
-  "Was KI an Mechanik entfernt, gibt sie teilweise als Prüfaufwand zurück: Ist die Zusammenfassung treu, die Zahl richtig, die Quelle echt? Für günstige Verifikation gestalten — Quellen inline, Diffs sichtbar — sonst kehrt die Last als Angst zurück."
+  "Intrinsische Last gehört zur Aufgabe: Einen Flug zu buchen umfasst Daten und Tarife. Extrinsische Last kommt aus der Darstellung, etwa aus der Suche nach den Tarifbedingungen. Lernbezogene Last ist die nützliche Anstrengung des Verstehens. Nur eine der drei lässt sich löschen: die extrinsische Last.",
+  "Jede Dekoration, jedes redundante Label, jeder konkurrierende Akzent und jeder verstreute Verweis kostet Arbeitsgedächtnis, das die Aufgabe gebraucht hätte. Die überladene und die aufgeräumte Version erledigen dieselbe Aufgabe, aber nur die aufgeräumte lässt Raum zum Denken.",
+  "Intrinsische Last lässt sich nicht löschen, aber in eine Abfolge bringen. Wizards, sinnvolle Defaults und schrittweises Aufdecken halten die Schwierigkeit der Aufgabe gleich, begrenzen aber, wie viel davon Menschen auf einmal vor sich haben.",
+  "Das ist Swellers Split-Attention-Effekt: Wenn ein Diagramm und seine Erklärung an verschiedenen Stellen stehen, ist das Verbinden reiner Overhead. Labels gehören ans Objekt, Fehler ans Feld und Hilfe dorthin, wo die Frage entsteht.",
+  "Anfänger lernen mehr aus einem fertigen Beispiel als aus dem Lösen eines Problems ohne Hilfe. Das ist lernbezogene Last in Aktion. Templates, Beispieldaten und vorausgefüllte Startpunkte sind die Interface-Version des ausgearbeiteten Beispiels.",
+  "Überlastung hat klare Anzeichen: Menschen lesen dieselbe Zeile mehrfach, brechen mitten im Formular ab, akzeptieren falsche Defaults oder zitieren das Interface in Support-Tickets. Wenn Nutzer über das Werkzeug statt über die Aufgabe nachdenken, ist die Last falsch verteilt.",
+  "Ein Assistent, der die Doku liest, das Formular ausfüllt und die Formate abgleicht, löscht extrinsische Last in sehr großem Maßstab. Die intrinsische Schwierigkeit der Aufgabe bleibt, aber der Overhead darum herum schrumpft stark.",
+  "KI nimmt mechanische Arbeit ab, gibt sie aber teilweise als Prüfaufwand zurück. Ist die Zusammenfassung treu, die Zahl richtig, die Quelle echt? Die Prüfung muss einfach sein, mit Quellen im Text und sichtbaren Diffs. Sonst kehrt die Last als Angst zurück."
  ],
  ".meta .label": [
   "Intrinsisch",
@@ -107,14 +107,14 @@
   "Kognitive Last im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Assistenten absorbieren enorme extrinsische Last — und prägen eine neue: die Anstrengung, zu verifizieren, was die Maschine behauptet."
+  "Assistenten nehmen enorme extrinsische Last ab, schaffen aber eine neue: die Anstrengung, zu verifizieren, was die Maschine sagt."
  ],
  ".apply-list li": [
   "Nutzende brechen ein mehrstufiges Formular auf halbem Weg ab, und Session-Aufzeichnungen zeigen sie dasselbe Feldlabel immer wieder lesen.",
-  "Ihr prüft ein dichtes Dashboard, in dem Hilfetext, Fehlermeldungen und Regeln allesamt einen Klick vom Bedienelement entfernt liegen.",
+  "Sie prüfen ein dichtes Dashboard, in dem Hilfetext, Fehlermeldungen und Regeln allesamt einen Klick vom Bedienelement entfernt liegen.",
   "Neukunden landen beim ersten Start in einem leeren Arbeitsbereich und fragen den Support, womit sie anfangen sollen.",
-  "Entfernt zuerst Dekoration, doppelte Labels und konkurrierende Akzente: die extrinsische Last ist die einzige der drei, die ihr löschen könnt.",
-  "Zerlegt die inhärente Schwierigkeit in einen Wizard oder sinnvolle Voreinstellungen, damit sie nicht vollständig in einer einzigen Ansicht auftrifft.",
-  "Ersetzt die leere Fläche durch Vorlagen, Beispieldaten oder einen vorbefüllten Startpunkt, die Interface-Fassung des ausgearbeiteten Beispiels."
+  "Entfernen Sie zuerst Dekoration, doppelte Labels und konkurrierende Akzente, denn die extrinsische Last ist die einzige der drei, die Sie löschen können.",
+  "Zerlegen Sie die inhärente Schwierigkeit in einen Wizard oder sinnvolle Voreinstellungen, damit Menschen sie nicht vollständig in einer einzigen Ansicht vor sich haben.",
+  "Ersetzen Sie die leere Fläche durch Vorlagen, Beispieldaten oder einen vorbefüllten Startpunkt, die Interface-Fassung des ausgearbeiteten Beispiels."
  ]
 }

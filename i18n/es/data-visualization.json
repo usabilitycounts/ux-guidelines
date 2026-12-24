@@ -6,7 +6,7 @@
   "Gráficos que realmente <em>comunican</em>"
  ],
  "header .subtitle": [
-  "Dieciséis tipos de gráficos agrupados por la pregunta que responden — comparación, relación, distribución y composición. Elige el gráfico que encaja con la pregunta, no el que parece impresionante."
+  "Dieciséis tipos de gráficos agrupados por la pregunta que responden: comparación, relación, distribución y composición. Elige el gráfico que encaja con la pregunta, no el que parece impresionante."
  ],
  ".card .tag": [
   "Ranking",
@@ -50,23 +50,23 @@
  ],
  ".card .desc": [
   "Las barras horizontales sobresalen en los rankings. Los nombres largos de categoría se leen con naturalidad de izquierda a derecha, y decenas de elementos se apilan con orden página abajo sin sacrificar la claridad de las etiquetas.",
-  "El caballo de batalla de la comparación. Las columnas verticales dejan que el ojo juzgue la longitud sobre una línea base común — una de las codificaciones visuales más precisas para datos categóricos con etiquetas cortas.",
-  "La forma más clara de mostrar el cambio sobre una variable continua — normalmente el tiempo. La pendiente indica dirección, la inclinación indica ritmo y los cruces indican dónde una serie adelanta a otra.",
-  "Traza varias variables cuantitativas sobre radios que salen de un centro compartido. Ideal para comparar la «forma» general de unos pocos elementos sobre el mismo conjunto de métricas.",
-  "Cada punto es una observación sobre dos variables. Revela correlación, grupos y valores atípicos — el gráfico que deja que la estructura de los datos se muestre sola, en lugar de imponer una.",
-  "Un diagrama de dispersión con una tercera variable codificada como tamaño del punto. Revela relaciones en tres dimensiones a la vez — posición x, posición y y magnitud.",
-  "Un diagrama de dispersión cuyos puntos se unen en orden temporal. Muestra cómo evoluciona la relación entre dos variables — trazando un camino en lugar de una nube estática.",
-  "Una cuadrícula donde la intensidad del color codifica un tercer valor sobre dos dimensiones. Excelente para detectar densidad y patrón de un vistazo — uso por calendario, matrices de correlación, agrupaciones geográficas.",
-  "Un gráfico de barras para una sola variable continua, agrupada en rangos. Revela la forma de una distribución — dónde está la masa, si está sesgada, si miras una población o varias.",
-  "Un resumen compacto de una distribución: mediana, cuartiles, rango y valores atípicos — todo en una sola marca. Indispensable al comparar la dispersión de muchos grupos lado a lado.",
-  "Un diagrama de caja cruzado con una curva de densidad — el ancho en cada valor muestra dónde se agrupan los datos. Revela formas multimodales que un diagrama de caja simple ocultaría.",
-  "Cada observación trazada sobre un eje, con desplazamiento aleatorio para evitar solaparse. Honesto con el tamaño de muestra y los atípicos — ves los puntos de datos reales, no un resumen de ellos.",
-  "Partes de un todo, expresadas como ángulo. Fiable solo con dos o tres porciones — más allá, el ojo no distingue diferencias angulares pequeñas y un gráfico de barras se leerá más claro.",
-  "Un gráfico de líneas con el área inferior rellena. Añade un peso visual que enfatiza el volumen o la magnitud acumulada — útil para mostrar cómo se acumula un total o cómo se apilan las partes.",
-  "Proporciones jerárquicas empaquetadas en un rectángulo. El área de cada bloque representa su valor, y el anidamiento muestra pertenencia — eficiente para mostrar cuota y estructura en una sola vista densa.",
-  "Muestra el flujo entre estados. El grosor de cada cinta representa la cantidad transferida — el mejor gráfico para rastrear cómo un usuario, un dólar o un electrón se mueve por un sistema.",
+  "El gráfico estándar para la comparación. Las columnas verticales dejan que el ojo juzgue la longitud sobre una línea base común. La longitud es una de las codificaciones visuales más precisas para datos categóricos con etiquetas cortas.",
+  "La forma más clara de mostrar el cambio sobre una variable continua, normalmente el tiempo. La pendiente indica dirección, la inclinación indica ritmo y los cruces indican dónde una serie adelanta a otra.",
+  "Un gráfico de radar traza varias variables cuantitativas sobre radios que salen de un centro compartido. Es ideal para comparar la «forma» general de unos pocos elementos sobre el mismo conjunto de métricas.",
+  "Cada punto es una observación sobre dos variables. Un diagrama de dispersión revela correlación, grupos y valores atípicos. Deja que la estructura de los datos se muestre sola, en lugar de imponer una.",
+  "Un diagrama de dispersión con una tercera variable codificada como tamaño del punto. Revela relaciones en tres dimensiones a la vez: las posiciones x e y, y la magnitud.",
+  "Un diagrama de dispersión cuyos puntos se unen en orden temporal. Muestra cómo evoluciona la relación entre dos variables, como un camino en lugar de una nube estática.",
+  "Una cuadrícula donde la intensidad del color codifica un tercer valor sobre dos dimensiones. Es excelente para detectar densidad y patrones de un vistazo, como en el uso por calendario, las matrices de correlación y las agrupaciones geográficas.",
+  "Un gráfico de barras para una sola variable continua, agrupada en rangos. Revela la forma de una distribución: dónde está la masa, si está sesgada y si miras una población o varias.",
+  "Un resumen compacto de una distribución: mediana, cuartiles, rango y valores atípicos, todo en una sola marca. Es indispensable al comparar la dispersión de muchos grupos lado a lado.",
+  "Un diagrama de caja combinado con una curva de densidad. El ancho en cada valor muestra dónde se agrupan los datos. Un gráfico de violín revela formas multimodales que un diagrama de caja simple ocultaría.",
+  "Cada observación se traza sobre un eje, con desplazamiento aleatorio para evitar solapamientos. Un gráfico de puntos es honesto con el tamaño de muestra y los atípicos, porque ves los puntos de datos reales, no un resumen de ellos.",
+  "Partes de un todo, expresadas como ángulos. Los gráficos circulares y de anillo solo son fiables con dos o tres porciones. Más allá, el ojo no distingue diferencias angulares pequeñas y un gráfico de barras es más claro.",
+  "Un gráfico de líneas con el área inferior rellena. El relleno añade un peso visual que enfatiza el volumen o la magnitud acumulada. Es útil para mostrar cómo se acumula un total o cómo se suman las partes apiladas.",
+  "Proporciones jerárquicas empaquetadas en un rectángulo. El área de cada bloque representa su valor, y el anidamiento muestra pertenencia. Un treemap es eficiente para mostrar cuota y estructura en una sola vista densa.",
+  "Un diagrama de Sankey muestra el flujo entre estados. El grosor de cada cinta representa la cantidad transferida. Es el mejor gráfico para rastrear cómo un usuario, un dólar o un electrón se mueve por un sistema.",
   "Graficar en lenguaje natural: «muestra los ingresos por región como barras» produce el gráfico. El prompt reemplaza al selector de tipo de gráfico y a los menús de ejes.",
-  "Con datos en bruto, un modelo puede sugerir el tipo de gráfico correcto y narrar la conclusión en lenguaje llano encima — un primer borrador que un humano todavía edita."
+  "Con datos en bruto, un modelo puede sugerir el tipo de gráfico correcto y narrar la conclusión en lenguaje llano encima del gráfico. El resultado es un primer borrador que un humano todavía edita."
  ],
  ".meta .label": [
   "Ideal para",
@@ -162,7 +162,7 @@
   "Mostrar cada observación",
   "Miles de puntos se solapan",
   "Divisiones en dos partes",
-  "≤ 3 porciones · el todo = 100 %",
+  "≤ 3 porciones · el todo = 100 %",
   "Muchas porciones · valores cercanos",
   "Volumen y tendencia juntos",
   "Totales acumulados o apilados",
@@ -184,7 +184,7 @@
   "La visualización de datos en la era de la IA"
  ],
  ".ai-divider p": [
-  "Los gráficos se generan cada vez más a partir de una frase — y el modelo puede elegir la codificación y narrar la conclusión por ti."
+  "La gente genera cada vez más gráficos a partir de una frase. El modelo puede elegir la codificación y narrar la conclusión por ti."
  ],
  ".section-heading": [
   "Comparación",
@@ -196,7 +196,7 @@
   "Una revisión de dashboard acaba en discusión porque el gráfico circular tiene nueve porciones y nadie consigue ordenarlas.",
   "Estás especificando una pantalla de analítica y debes decidir si la pregunta es de comparación, relación, distribución o composición.",
   "El equipo quiere mostrar cómo avanzan los usuarios por un embudo y la columna apilada oculta dónde abandonan.",
-  "Escribe en la especificación, encima del gráfico, la pregunta que responde y elige después la codificación que la contesta.",
+  "Escribe en la especificación, encima del gráfico, la pregunta que responde. Después elige la codificación que contesta esa pregunta.",
   "Limita los gráficos circulares y de anillo a 3 porciones y lleva el resto a un gráfico de barras horizontales ordenado.",
   "Contrasta cada gráfico generado por IA con la pregunta planteada, porque un modelo narra con seguridad una codificación equivocada."
  ]

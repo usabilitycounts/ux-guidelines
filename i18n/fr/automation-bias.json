@@ -6,11 +6,11 @@
   "Si la machine le dit, ce doit être vrai."
  ],
  "header .subtitle": [
-  "Mosier et Skitka ont montré dans les années 1990 que l’on fait trop confiance aux suggestions automatisées — en les suivant quand elles sont fausses et en ratant ce que la machine rate. À l’ère de l’IA, c’est le biais contre lequel chaque interface doit être conçue."
+  "Dans les années 1990, Mosier et Skitka ont montré que l’on fait trop confiance aux suggestions automatisées. On suit les suggestions fausses et on rate ce que la machine rate. À l’ère de l’IA, chaque interface doit être conçue contre ce biais."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> et Kathleen Mosier ont étudié dans les années 1990 des équipages travaillant avec l’automatisation du cockpit. Face à un signal automatisé défectueux, des pilotes expérimentés le suivaient jusqu’à des erreurs qu’ils n’auraient jamais commises seuls — et quand l’automatisation restait muette, ils rataient des événements qu’ils étaient entraînés à repérer.",
-  "Leurs travaux ont nommé le biais d’automatisation et l’ont scindé en deux échecs : les erreurs de commission — faire ce que la machine suggère à tort — et les erreurs d’omission — ne pas faire ce que la machine n’a pas signalé. Les résultats ont gagné la médecine, la sûreté et toute interface qui propose une réponse automatisée."
+  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> et Kathleen Mosier ont étudié dans les années 1990 des équipages travaillant avec l’automatisation du cockpit. Face à un signal automatisé défectueux, des pilotes expérimentés le suivaient jusqu’à des erreurs qu’ils n’auraient jamais commises seuls. Quand l’automatisation restait muette, ils rataient des événements qu’ils étaient entraînés à repérer.",
+  "Leurs travaux ont nommé le biais d’automatisation et l’ont scindé en deux échecs. Les erreurs de commission consistent à faire ce que la machine suggère à tort. Les erreurs d’omission consistent à ne pas faire ce que la machine n’a pas signalé. Les résultats se sont étendus de l’aviation à la médecine, aux contrôles de sûreté et à toute interface qui propose une réponse automatisée."
  ],
  ".law-content .law-desc": [
   "Les gens traitent les suggestions automatisées comme un substitut à leur propre vigilance plutôt que comme une donnée parmi d’autres. La confiance dans la machine dépasse sa fiabilité réelle, l’attention décline, et ni les suggestions fausses ni les silences ne sont remis en cause."
@@ -46,14 +46,14 @@
   "Montrer les coutures"
  ],
  ".card .desc": [
-  "En simulateur, des pilotes entraînés ont suivi de fausses alertes automatisées — éteignant des moteurs sains — et ont manqué des pannes que l’automatisation n’annonçait pas. L’expertise ne les a pas protégés : la présence d’une aide automatisée a changé leur façon de vérifier.",
-  "Commission : faire ce que la machine suggère à tort. Omission : rater ce que la machine n’a pas signalé. La seconde est plus silencieuse et pire — rien à l’écran n’a jamais demandé à être mis en doute.",
-  "Un champ prérempli, un premier résultat classé, une recommandation mise en avant — ce que le système propose en premier est ce que la plupart des gens valident. Le biais d’automatisation fait de la qualité des défauts une propriété de sécurité, pas un confort.",
-  "L’objectif n’est pas moins de confiance — c’est une confiance juste. Affichez les niveaux de certitude, montrez ce qui a été vérifié ou non, et laissez la fiabilité se ressentir. Un système qui avoue son incertitude produit de meilleures décisions qu’un système toujours sûr de lui.",
-  "L’acceptation en un geste convient aux suggestions sans enjeu et pas aux décisions lourdes. Ajustez l’effort au coût de l’erreur : une confirmation délibérée, un diff à relire, une seconde source — la friction comme qualité, appliquée avec parcimonie.",
-  "Plus l’automatisation est bonne, moins on la vérifie — jusqu’à la panne qui compte. Une relecture toujours approuvée d’office cesse d’être une relecture. Si un humain est le filet de sécurité, l’interface doit le garder réellement engagé.",
-  "La sortie du modèle arrive fluide, confiante, mise en forme — chaque indice de surface dit « terminé ». On accepte du code qu’on n’a pas lu et de la prose qu’on n’a pas vérifiée. Les interfaces qui rendent la relecture plus facile que l’acceptation sont le contrepoids.",
-  "Exposez les sources, montrez ce qui a été vérifié, marquez les passages incertains, et faites du désaccord avec le modèle une action de premier ordre. Une interface d’IA qui cache ses coutures invite à la confiance aveugle ; celle qui les montre invite au jugement."
+  "En simulateur, des pilotes entraînés ont suivi de fausses alertes automatisées et éteint des moteurs sains. Ils ont aussi manqué des pannes que l’automatisation n’annonçait pas. L’expertise ne les a pas protégés, car la présence d’une aide automatisée a changé le soin avec lequel ils vérifiaient.",
+  "Commission : faire ce que la machine suggère à tort. Omission : rater ce que la machine n’a pas signalé. L’omission est plus silencieuse et pire, car rien à l’écran n’incite au doute.",
+  "La plupart des utilisateurs valident ce que le système propose en premier : un champ prérempli, le premier résultat du classement ou une recommandation mise en avant. À cause du biais d’automatisation, la qualité des valeurs par défaut est une propriété de sécurité, pas un confort.",
+  "L’objectif n’est pas moins de confiance, mais une confiance juste. Affichez les niveaux de certitude, et montrez ce que le système a vérifié ou non, pour que l’on puisse juger sa fiabilité. On prend de meilleures décisions avec un système qui montre son incertitude qu’avec un système toujours sûr de lui.",
+  "L’acceptation en un geste convient aux suggestions sans enjeu, pas à celles qui ont des conséquences. Ajustez l’effort au coût de l’erreur. Demandez une confirmation délibérée, la relecture du diff ou une seconde source. La friction peut être une qualité quand on l’applique avec parcimonie.",
+  "Plus l’automatisation est bonne, moins on la vérifie, jusqu’à la panne qui compte. Une relecture toujours approuvée sans vérification cesse d’être une relecture. Si un humain est le dernier garde-fou, l’interface doit le garder réellement engagé.",
+  "La sortie du modèle est fluide, assurée et mise en forme : chaque indice de surface dit qu’elle est terminée. Les utilisateurs acceptent du code qu’ils n’ont pas lu et de la prose qu’ils n’ont pas vérifiée. Le contrepoids est une interface qui rend la relecture plus facile que l’acceptation.",
+  "Exposez les sources, montrez ce qui a été vérifié, marquez les passages incertains, et faites du désaccord avec le modèle une action de premier ordre. Une interface d’IA qui cache ses coutures invite à la confiance aveugle ; celle qui les montre invite au jugement."
  ],
  ".meta .label": [
   "Cadre",
@@ -85,10 +85,10 @@
   "Ne les a pas protégés",
   "Suivre le mauvais conseil",
   "Rater la panne silencieuse",
-  "L’omission — rien n’incite au doute",
+  "L’omission : rien n’incite au doute",
   "Choisi le plus souvent",
   "Une propriété de sécurité",
-  "Que présélectionnons-nous ?",
+  "Que présélectionnons-nous ?",
   "Confiance juste, pas aveugle",
   "Certitude et couverture",
   "De meilleures décisions humaines",
@@ -107,14 +107,14 @@
   "Le biais d’automatisation à l’ère de l’IA"
  ],
  ".ai-divider p": [
-  "Mosier et Skitka ont étudié un cockpit. Désormais chaque outil d’écriture, éditeur de code et moteur de recherche propose des réponses automatisées — et le bouton accepter est toujours à un geste."
+  "Mosier et Skitka ont étudié un cockpit. Désormais, chaque outil d’écriture, éditeur de code et moteur de recherche propose des réponses automatisées, et le bouton accepter est toujours à un geste."
  ],
  ".apply-list li": [
   "Vous ajoutez une suggestion du modèle dans un champ qu’un opérateur remplissait auparavant lui-même, selon son propre jugement.",
   "Un flux de conformité exige une relecture humaine, et le journal d’audit montre des validations en quelques secondes, presque à chaque fois.",
   "L’équipe doit choisir lequel des trois résultats classés sera présélectionné par défaut dans une recherche ou une recommandation.",
-  "Auditez chaque valeur pré-remplie et chaque option présélectionnée de la spécification : leur exactitude est une exigence de sécurité, pas un confort.",
-  "Calibrez l’effort de confirmation sur le coût de l’erreur : un tap pour les suggestions mineures, un diff à relire pour les décisions lourdes.",
+  "Auditez chaque valeur pré-remplie et chaque option présélectionnée de la spécification : leur exactitude est une exigence de sécurité, pas un confort.",
+  "Calibrez l’effort de confirmation sur le coût de l’erreur : un tap pour les suggestions mineures, un diff à relire pour les décisions lourdes.",
   "Affichez les sources, le niveau de confiance et ce qui n’a pas été vérifié, et faites du désaccord une action de premier plan."
  ]
 }

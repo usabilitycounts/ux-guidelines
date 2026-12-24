@@ -6,14 +6,14 @@
   "El tiempo para realizar una tarea cae como una <em>potencia</em> de las repeticiones."
  ],
  "header .subtitle": [
-  "Snoddy (1926) lo observó y Newell y Rosenbloom (1981) lo formalizaron: al repetir una tarea, el tiempo sigue una curva de ley de potencia. Ganancias fuertes al principio, más suaves después, y una larga cola donde la práctica aún paga — solo menos."
+  "Snoddy observó el patrón en 1926, y Newell y Rosenbloom lo formalizaron en 1981. Cuando la gente repite una tarea, el tiempo que tarda sigue una curva de ley de potencia. Las ganancias son grandes al principio y más pequeñas después. En la larga cola, practicar más aún compensa, solo que menos."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Allen_Newell\" target=\"_blank\" rel=\"noopener\">Allen Newell</a>, figura fundadora de la inteligencia artificial, y <a href=\"https://sites.usc.edu/rosenbloom/\" target=\"_blank\" rel=\"noopener\">Paul Rosenbloom</a>, su colaborador en Carnegie Mellon, demostraron en 1981 que la mejora con la práctica sigue una ley de potencia — ganancias rápidas al principio y rendimientos cada vez menores después.",
-  "Newell fue un padre fundador de la inteligencia artificial — cocreador del Logic Theorist, el primer programa de IA — y ganó el Premio Turing en 1975. Rosenbloom pasó a codirigir la arquitectura cognitiva Soar. Investigaciones posteriores sugieren que las curvas de aprendizaje individuales se acercan más a una exponencial; la ley de potencia emerge al promediar entre aprendices."
+  "<a href=\"https://en.wikipedia.org/wiki/Allen_Newell\" target=\"_blank\" rel=\"noopener\">Allen Newell</a> fue una figura fundadora de la inteligencia artificial, y <a href=\"https://sites.usc.edu/rosenbloom/\" target=\"_blank\" rel=\"noopener\">Paul Rosenbloom</a> fue su colaborador en Carnegie Mellon. En 1981 mostraron que la mejora con la práctica sigue una ley de potencia: ganancias rápidas al principio y rendimientos cada vez menores después.",
+  "Newell fue cocreador del Logic Theorist, el primer programa de IA, y ganó el Premio Turing en 1975. Rosenbloom pasó a codirigir la arquitectura cognitiva Soar. Investigaciones posteriores sugieren que las curvas de aprendizaje individuales se acercan más a una exponencial. La ley de potencia emerge cuando los investigadores promedian entre aprendices."
  ],
  ".law-content .law-desc": [
-  "Representa el tiempo por tarea frente a las repeticiones en ejes log-log y obtienes una línea recta. Las mayores ganancias llegan pronto — del minuto uno al minuto diez todo cambia. A partir de ahí, cada duplicación de la práctica produce la misma ganancia proporcional, así que la ganancia absoluta se reduce pero nunca llega a cero."
+  "Representa el tiempo por tarea frente a las repeticiones en ejes log-log y obtienes una línea recta. Las mayores ganancias llegan pronto, entre el minuto 1 y el minuto 10. A partir de ahí, cada duplicación de la práctica produce la misma ganancia proporcional. La ganancia absoluta se reduce, pero nunca llega a cero."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -50,16 +50,16 @@
   "La práctica sigue importando · para el criterio"
  ],
  ".card .desc": [
-  "El tiempo por tarea y las repeticiones forman una caída pronunciada. Los primeros diez intentos eliminan la mayor parte del coste. De la repetición cien a la mil el tiempo sigue bajando — pero despacio, en una curva que se aplana hacia una asíntota en lugar de hacia cero.",
-  "La mayoría de las decisiones de onboarding dependen de esto. La primera hora de práctica vale más que las diez siguientes. Las diez siguientes valen más que las cien posteriores. Pero la curva continúa — los expertos en cualquier herramienta compleja siguen ganando velocidad años después, solo que a un ritmo que un principiante no notaría.",
-  "Como la mayor parte del aprendizaje ocurre al principio, las decisiones de onboarding tienen una palanca desproporcionada. Una primera experiencia que reduce la configuración de 8 minutos a 2 desplaza toda la curva hacia abajo — menos abandonos, menos tiempo hasta el valor y más usuarios que se quedan lo suficiente para llegar a la parte plana de la curva.",
-  "Las curvas de práctica rara vez son suaves. Los usuarios chocan con mesetas — tramos donde el tiempo deja de bajar pese a las repeticiones. A menudo la salida es una técnica nueva (un atajo, otro modelo mental), no más práctica con la misma. Diseña para la meseta: haz visible el siguiente movimiento, no te limites a contar repeticiones.",
-  "La pendiente de la curva depende de la técnica disponible. Un usuario que solo hace clic en el menú se queda en una curva más suave que uno que aprende los atajos de teclado. Muestra el camino rápido pronto y a menudo — los usuarios avanzados ahorran tiempo no por talento, sino por una curva de aprendizaje más empinada.",
-  "La investigación de Ericsson: la práctica deliberada — concentrada, con retroalimentación, al límite de la habilidad — produce una curva más empinada que las repeticiones mecánicas. La velocidad al teclear, al programar y al revisar diseño mejora más rápido cuando la retroalimentación es inmediata y el siguiente objetivo difícil está a la vista.",
-  "Gladwell convirtió la investigación de Ericsson en las «10.000 horas» — pero el trabajo original trataba de tipos concretos de práctica deliberada en dominios concretos. Diez mil horas mecánicas producen un usuario experimentado y plano, no a alguien de élite. La curva sigue aplicando; el multiplicador depende de la calidad de la práctica.",
-  "Tu producto lo usan personas en todos los puntos de la curva. El usuario del primer día necesita valores predeterminados visibles y una primera tarea con éxito. El de la semana 100 necesita atajos, acciones masivas y personalización. Cada cohorte está en una parte distinta de la curva — y todas ven la misma interfaz.",
-  "Un usuario de primer día con un asistente puede producir resultados de nivel experto. La parte empinada inicial de la curva de práctica — donde antes abandonaba la mayoría — se vuelve casi vertical. El experto y el novato están ahora más cerca que nunca, al menos en el resultado. Si están más cerca en criterio es otra pregunta.",
-  "El modelo se encarga de la mecánica; el humano todavía tiene que saber qué aspecto tiene lo bueno. La curva del criterio — saber qué resultado es correcto, cuál es un disparate plausible, cuál está sutilmente mal — no la ha aplanado nada. Las repeticiones siguen construyéndola, y los principiantes siguen necesitándolas."
+  "El tiempo por tarea cae con fuerza a medida que se acumulan las repeticiones. Los primeros 10 intentos eliminan la mayor parte del coste. De la repetición 100 a la 1.000 el tiempo sigue bajando, pero despacio. La curva se aplana hacia una asíntota en lugar de hacia cero.",
+  "La mayoría de las decisiones de onboarding dependen de este patrón. La primera hora de práctica vale más que las 10 siguientes. Las 10 siguientes valen más que las 100 posteriores. Pero la curva continúa. Los expertos en cualquier herramienta compleja siguen ganando velocidad años después, solo que a un ritmo que un principiante no notaría.",
+  "Como la mayor parte del aprendizaje ocurre al principio, las decisiones de onboarding tienen un efecto desproporcionado. Una primera experiencia que reduce la configuración de ocho minutos a dos desplaza toda la curva hacia abajo. Abandonan menos usuarios, y los usuarios llegan antes al valor. Más usuarios se quedan lo suficiente para llegar a la parte plana de la curva.",
+  "Las curvas de práctica rara vez son suaves. Los usuarios llegan a mesetas, donde el tiempo deja de bajar aunque sigan practicando. A menudo la salida es una técnica nueva (un atajo, otro modelo mental), no más práctica con la misma. Diseña para la meseta: haz visible el siguiente movimiento y no te limites a contar repeticiones.",
+  "La pendiente de la curva depende de la técnica disponible. Un usuario que solo hace clic en el menú se queda en una curva más suave que uno que aprende los atajos de teclado. Muestra el camino rápido pronto y a menudo. Los usuarios avanzados ahorran tiempo por una curva de aprendizaje más empinada, no por talento.",
+  "La investigación de Ericsson sugiere que la práctica deliberada produce una curva más empinada que la repetición mecánica. La práctica deliberada es concentrada, tiene retroalimentación y se mantiene al límite de la habilidad. La velocidad al teclear, al programar y al revisar diseño mejora más rápido cuando la retroalimentación es inmediata y el siguiente objetivo difícil está a la vista.",
+  "Gladwell convirtió la investigación de Ericsson en las «10.000 horas». Pero el trabajo original trataba de tipos concretos de práctica deliberada en dominios concretos. Diez mil horas mecánicas producen un usuario experimentado cuya habilidad no mejora, no a alguien de élite. La curva sigue siendo válida, pero el multiplicador depende de la calidad de la práctica.",
+  "Tu producto lo usan personas en todos los puntos de la curva. El usuario del primer día necesita valores predeterminados visibles y una primera tarea con éxito. El de la semana 100 necesita atajos, acciones masivas y personalización. Cada cohorte está en una parte distinta de la curva, pero todas ven la misma interfaz.",
+  "Un usuario de primer día con un asistente puede producir resultados de nivel experto. La parte empinada inicial de la curva de práctica, donde antes abandonaba la mayoría, se vuelve casi vertical. El experto y el novato están ahora más cerca que nunca, al menos en el resultado. Si están más cerca en criterio es otra pregunta.",
+  "El modelo se encarga de la mecánica, pero el humano todavía tiene que saber cómo es un buen resultado. Tener criterio es saber qué resultado es correcto, cuál es un disparate plausible y cuál está ligeramente mal. Nada ha aplanado la curva del criterio. Las repeticiones siguen construyéndolo, y los principiantes siguen necesitándolas."
  ],
  ".meta .label": [
   "Forma",
@@ -109,17 +109,20 @@
   "La ley de potencia en la era de la IA"
  ],
  ".ai-divider p": [
-  "Los modelos pueden dejar la parte inicial de la curva casi plana — y eso cambia quién cuenta como experto."
+  "Los modelos pueden eliminar la mayor parte del tramo inicial lento de la curva. Ese cambio afecta a quién cuenta como experto."
  ],
  ".law-formula-note": [
   "el tiempo por tarea (T) cae como una potencia del número de ensayos de práctica (P)."
  ],
  ".apply-list li": [
   "Las cuentas nuevas se caen durante la configuración, y la primera ejecución todavía tarda ocho minutos hasta el primer éxito.",
-  "Los usuarios diarios ya no van más rápido en una tarea repetida, atascados en una meseta que la interfaz no les ayuda a superar.",
-  "Un rediseño se juzga solo por la primera impresión mientras la cohorte veterana pierde en silencio los atajos con los que trabaja.",
-  "Instrumenta el tiempo hasta el primer éxito y reduce la configuración con valores por defecto, precarga y pasos que se puedan saltar.",
-  "Muestra la técnica más rápida en la propia interfaz, con atajos de teclado y paleta de comandos junto a la ruta de menú habitual.",
-  "Revisa cada pantalla frente a dos cohortes en la revisión de diseño: el usuario del primer día y el veterano que necesita acciones masivas."
+  "Los usuarios diarios han dejado de ganar velocidad en una tarea repetida. Están atascados en una meseta, y la interfaz actual no les ofrece forma de superarla.",
+  "Un rediseño se juzga solo por la primera impresión. Mientras tanto, la cohorte de la semana 100 pierde los atajos de los que depende.",
+  "Mide el tiempo hasta el primer éxito. Reduce la configuración con valores por defecto, campos ya rellenados y pasos que se puedan saltar, porque las primeras repeticiones concentran la mayor parte de la curva.",
+  "Muestra la técnica más rápida en la propia interfaz. Enseña los atajos de teclado y la paleta de comandos junto a la ruta de menú que la gente ya usa.",
+  "En la revisión de diseño, comprueba cada pantalla con dos cohortes: el usuario del primer día, que necesita valores por defecto, y el de la semana 100, que necesita acciones masivas."
+ ],
+ ".law-formula-eq": [
+  "T = a · P⁻ᵇ"
  ]
 }

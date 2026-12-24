@@ -6,14 +6,14 @@
   "The smallest noticeable change <em>scales with the original</em>."
  ],
  "header .subtitle": [
-  "Ernst Weber (1834) and Gustav Fechner (1860) formalized the relationship between physical stimulus and perceived intensity. The smallest detectable change isn’t a fixed amount — it’s a fixed proportion of what’s already there. The law shows up in volume, brightness, price, weight, animation timing, and design contrast."
+  "Ernst Weber (1834) and Gustav Fechner (1860) formalized the relationship between physical stimulus and perceived intensity. The smallest detectable change isn’t a fixed amount. It’s a fixed proportion of what’s already there. The law shows up in volume, brightness, price, weight, animation timing, and design contrast."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, a German physician, measured in the 1830s how much a stimulus must change before people notice. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, his younger Leipzig colleague, formalized the relationship as a logarithmic law in 1860 — founding the field of psychophysics.",
-  "Weber established the just-noticeable difference through meticulous weight-lifting experiments at Leipzig. Fechner — physicist, philosopher, and occasional satirist under the pen name Dr. Mises — had the insight on the morning of 22 October 1850, a date psychophysicists still celebrate as Fechner Day."
+  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, a German physician, measured in the 1830s how much a stimulus must change before people notice. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, his younger Leipzig colleague, formalized the relationship as a logarithmic law in 1860. That work founded the field of psychophysics.",
+  "Weber established the just-noticeable difference through meticulous weight-lifting experiments at Leipzig. Fechner was a physicist, a philosopher, and an occasional satirist under the pen name Dr. Mises. He had the insight on the morning of Oct. 22, 1850, a date that psychophysicists still celebrate as Fechner Day."
  ],
  ".law-content .law-desc": [
-  "The just-noticeable difference (JND) in a stimulus is a constant fraction of the stimulus itself. Going from a $10 latte to $11 is noticeable; going from a $1,000 laptop to $1,001 isn’t. The eye, the ear, and the wallet all run on ratios, not absolutes."
+  "The just-noticeable difference (JND) in a stimulus is a constant fraction of the stimulus itself. A change from a $10 latte to $11 is noticeable. A change from a $1,000 laptop to $1,001 isn’t. People judge sights, sounds, and prices by ratios, not absolute amounts."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "Generated Variation Hits Weber"
  ],
  ".card .desc": [
-  "Pick up a 200g weight; add 5g and you’ll feel it. Pick up a 2,000g weight; add 5g and you won’t. The threshold for detecting change isn’t 5g — it’s a small fixed fraction of whatever you started with, a couple of percent for weight. Every sensory channel has its own Weber fraction, and they’re surprisingly stable.",
-  "Marketers internalized this a long time ago. Discounts get framed as percentages, not amounts; an upsell is “just $5 more” on a small purchase and “barely 5%” on a big one. The user’s perceived price-change is a Weber fraction of the anchor.",
-  "Modular type scales — 1.125, 1.25, 1.333, 1.5, the golden ratio — exist because absolute jumps look uneven. A scale where each step is the same percentage larger than the last reads as a proportional hierarchy: each level is noticeably bigger than the one below it.",
-  "WCAG contrast ratios are Weber-Fechner under the hood — perceived contrast scales with the ratio of luminances, not the difference. That’s why dark mode and light mode need different absolute colors to feel equally readable, but the same minimum ratio (4.5:1 for body text).",
-  "Animation duration follows perception, not stopwatch. Add 100ms to a 100ms transition and everyone notices; add the same 100ms to a 1000ms transition and almost no one does. What registers is the ratio, not the milliseconds. Material’s motion guidelines bake this in — durations curve with element size and distance, not with raw pixels.",
-  "A 5% improvement at a baseline of 10% conversion is huge; the same 5% at a baseline of 80% is barely detectable. Most A/B test power calculations are Weber in disguise — you need to translate the absolute delta into a proportional one before judging whether it’s worth chasing.",
-  "The fifteenth notification of the morning gets less attention than the first — not because anything changed about that single notification, but because it’s now 7% of fifteen instead of 100% of one. Each new alert is judged against the baseline noise it’s added to.",
-  "Weber-Fechner is most reliable in the middle of a sensory range. At very faint stimuli (whispers, faint colors) and very intense ones (loud noises, blinding light) the ratio drifts. For UX purposes you’re almost always in the mid-range, where the law works cleanly.",
-  "A year ago, an auto-summary was novel. Today it is invisible because every product has one. The user’s baseline keeps shifting up, and the same feature has to keep getting better to feel like the same delta. Weber-Fechner in motion: shipping the third-best summary this year will feel worse than shipping the best summary did two years ago.",
-  "A model that varies an image slightly across users, or tweaks a notification by a few percent, may be operating below the JND. Lots of tuning that looks busy in code is invisible to users. Worth checking whether the variation is meaningful — or just noise the user can’t detect."
+  "Pick up a 200g weight, add 5g, and you’ll feel it. Pick up a 2,000g weight, add 5g, and you won’t. The threshold for detecting change isn’t 5g. It’s a small fixed fraction of the weight you started with, about 2% for weight. Every sensory channel has its own Weber fraction, and these fractions are surprisingly stable.",
+  "Marketers learned this principle a long time ago. They frame discounts as percentages, not amounts. An upsell is “just $5 more” on a small purchase and “barely 5%” on a big one. The price change that a user perceives is a Weber fraction of the anchor.",
+  "Modular type scales (1.125, 1.25, 1.333, 1.5, the golden ratio) exist because absolute jumps look uneven. In a proportional scale, each step is the same percentage larger than the last. It reads as a clear hierarchy because each level is noticeably bigger than the one below it.",
+  "WCAG contrast ratios follow the same idea as Weber-Fechner: perceived contrast scales with the ratio of luminances, not the difference. That’s why dark mode and light mode need different absolute colors to feel equally readable, but the same minimum ratio (4.5:1 for body text).",
+  "Animation duration follows perception, not the stopwatch. Add 100ms to a 100ms transition and everyone notices. Add the same 100ms to a 1,000ms transition and almost no one does. People notice the ratio, not the milliseconds. Material’s motion guidelines build this principle in: durations scale with element size and distance, not with raw pixels.",
+  "A 5-point improvement on a 10% conversion baseline is huge. The same 5 points on an 80% baseline are barely detectable. Most A/B test power calculations apply Weber’s idea. You need to translate the absolute difference into a proportional one before you judge whether it’s worth pursuing.",
+  "The 15th notification of the morning gets less attention than the first. Nothing changed about that single notification, but it’s now 7% of 15 instead of 100% of one. People judge each new alert against the notifications that came before it.",
+  "Weber-Fechner is most reliable in the middle of a sensory range. The ratio drifts at very faint stimuli (whispers, faint colors) and very intense ones (loud noises, blinding light). In UX work, you’re almost always in the mid-range, where the law works well.",
+  "A year ago, an auto-summary was novel. Today it is invisible because every product has one. The user’s baseline keeps shifting up, and the same feature has to keep getting better to feel like the same improvement. This shift is Weber-Fechner at work. Shipping the third-best summary this year will feel worse than shipping the best summary did two years ago.",
+  "A model that varies an image slightly across users, or changes a notification by a few percent, might be operating below the JND. A lot of tuning that looks busy in code is invisible to users. Check whether the variation is meaningful or just noise that the user can’t detect."
  ],
  ".meta .label": [
   "Rule",
@@ -95,8 +95,8 @@
   "Long ≠ proportionally long",
   "Distance-scaled timing",
   "Proportional, not absolute",
-  "Weber in disguise",
-  "Each Δ shrinks vs baseline",
+  "Weber applied",
+  "Each Δ shrinks versus baseline",
   "Send fewer · clearer",
   "Mid-range stimuli",
   "Very faint · very intense",
@@ -109,14 +109,20 @@
   "Weber-Fechner in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI is the new stimulus stream — and it arrives at a volume that quickly resets every baseline."
+  "AI is the new stream of stimuli, and it arrives at a volume that quickly resets every baseline."
  ],
  ".apply-list li": [
-  "You are setting a discount and deciding whether to frame it as ten dollars off or fifteen percent off.",
-  "Engineering proposes shaving 100ms off a transition, and nobody can say whether users will notice the change.",
+  "You are setting a discount and deciding whether to frame it as $10 off or 15% off.",
+  "Engineering proposes cutting 100ms from a transition, and nobody can say whether users will notice the change.",
   "A type scale is being rebuilt because headings and body copy look uneven at their current absolute sizes.",
   "Express every proposed change as a percentage of its baseline before deciding whether it is worth building.",
-  "Build the type scale on a fixed ratio such as 1.25 or 1.333 so each level reads as a step.",
-  "Translate A/B deltas into proportional terms, because five points above a 10 percent baseline means far more than above 80."
+  "Build the type scale on a fixed ratio such as 1.25 or 1.333 so that each level reads as a step.",
+  "Translate A/B differences into proportional terms, because 5 points above a 10% baseline means far more than 5 points above 80%."
+ ],
+ ".law-formula-eq": [
+  "ΔI / I = k (Weber) and S = k · log(I) (Fechner)"
+ ],
+ ".law-formula-note": [
+  "the noticeable change is a constant fraction of the stimulus, so sensation grows logarithmically."
  ]
 }

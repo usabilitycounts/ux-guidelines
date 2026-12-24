@@ -5,7 +5,7 @@
 <!-- The browser keeps the address that failed, so every relative URL on this
      page would resolve against that dead path. This pins them to the root. -->
 <base href="/">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=101','script');pl(['i18n',eff,'404'].join('/')+'.json?v=61','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=102','script');pl(['i18n',eff,'404'].join('/')+'.json?v=62','fetch');}}catch(e){}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RYQWVH971M"></script>
 <script>
@@ -30,7 +30,7 @@
   .not-found-links a { font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 3px; }
   .not-found-links a:hover { text-decoration-color: currentColor; }
 </style>
-<script defer src="tokens.js?v=165"></script>
+<script defer src="tokens.js?v=166"></script>
 </head>
 <body>
 
@@ -185,7 +185,7 @@
   <div class="hero-text">
   <h1>Page <em>Not Found</em></h1>
   <p class="tagline">That address doesn’t lead anywhere.</p>
-  <p class="subtitle">The page may have been renamed, or the link that brought you here may be out of date. The library itself is fine, so try the search in the bar above, or pick up one of the routes below.</p>
+  <p class="subtitle">The page might have been renamed, or the link that brought you here might be out of date. The library itself is fine, so try the search in the bar above, or choose one of the links below.</p>
   </div>
 </header>
 <main id="main" class="not-found-routes">
@@ -194,7 +194,7 @@
       <li><a href="index.html">The home page</a>, where every reference is grouped by page type and by task.</li>
       <li><a href="sitemap.html">The site map</a>, a plain list of every page on the site.</li>
       <li><a href="glossary.html">The glossary</a>, if you are looking for a single term.</li>
-      <li><a href="people.html">People</a>, if you are looking for whoever named the thing.</li>
+      <li><a href="people.html">People</a>, if you are looking for the person who named an idea.</li>
       <li><a href="by-year.html">By year</a>, if you know roughly when it was published.</li>
     </ul>
 </main>

@@ -6,14 +6,14 @@
   "A checklist for the parts of AI that <em>face the user</em>."
  ],
  "header .subtitle": [
-  "Eighteen guidelines for designing AI-infused products, grouped by when they bite: what you promise up front, how you behave during use, what happens when the system is wrong, and how it changes over time. The fourth group is the one most teams skip."
+  "Eighteen guidelines for designing AI-infused products, grouped by when they matter. They cover what you promise first, how you behave during use, what happens after an error, and how the system changes over time. The fourth group is the one that most teams skip."
  ],
  ".law-origin .body-text": [
-  "The set was published at CHI 2019 by thirteen researchers and designers: <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a>, <a href=\"people.html#p-jina-suh\">Jina Suh</a>, <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a>, and <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Twelve of them worked at Microsoft in Redmond; the thirteenth came from the Paul G. Allen School at the University of Washington. It was not invented from scratch: the team gathered more than 150 recommendations from two decades of research and industry writing, collapsed the duplicates, and put what survived through four rounds of testing.",
-  "The last round is the part worth knowing. Forty-nine design practitioners applied the candidate guidelines to twenty AI products they used daily, judging where each one was honoured or broken. That is how eighteen survived, and why each is written as something you can look for in a screen rather than a principle you nod along to."
+  "Thirteen researchers and designers published the set at CHI 2019. Seven of them were <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a>, and <a href=\"people.html#p-jina-suh\">Jina Suh</a>. The other six were <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a>, and <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Twelve of the 13 worked at Microsoft in Redmond, and the other came from the Paul G. Allen School at the University of Washington. The guidelines build on earlier work. The team gathered more than 150 recommendations from two decades of research and industry writing. The team then merged the duplicates and put the remaining recommendations through four rounds of testing.",
+  "The last round is the most useful one to know about. In that round, 49 design practitioners applied the candidate guidelines to 20 AI products that they used daily. They judged where each guideline was followed or broken. That is how 18 guidelines survived. It is also why each one describes something that you can look for in a screen, not a principle that is easy to accept."
  ],
  ".law-content .law-desc": [
-  "AI-infused products fail at the seams rather than in the model. The guidelines name those seams and order them by when they hurt: the promise you make before use, the manners you keep during it, the recovery you offer when you are wrong, and the way you change underneath someone over time."
+  "AI-infused products fail at the points where they meet people, rather than in the model. The guidelines name those points and order them by when they cause harm. First come the promise that you make before use and your behavior during use. Then come the recovery that you offer when you are wrong and the way that you change over time."
  ],
  ".law-meta .label": [
   "Published by",
@@ -26,12 +26,12 @@
   "Audit a feature against all four phases"
  ],
  ".apply-list li": [
-  "A feature that predicts, suggests, ranks, or generates is being specified, and nobody has written down what it should do when it is wrong.",
-  "An assistant is being added to a product that already works, and the team is deciding how present it should be.",
+  "Your team is specifying a feature that predicts, suggests, ranks, or generates, and nobody has written down what it should do when it is wrong.",
+  "Your team is adding an assistant to a product that already works, and must decide how present the assistant should be.",
   "A model is about to start learning from behavior, and nobody has decided what the user can see or switch off.",
-  "Walk one feature through all four phases in order, and write a concrete answer for each guideline rather than a judgement that it is handled.",
-  "Give the wrong-answer phase the same weight as the happy path, since five of the eighteen are about recovery and those are what people remember.",
-  "Treat the over-time group as a release requirement, because remembering, learning and changing quietly are the ones that only show up after months of use."
+  "Take one feature through all four phases in order, and write a concrete answer for each guideline rather than a judgment that it is handled.",
+  "Give the wrong-answer phase the same weight as the phases where everything works. Five of the 18 guidelines are about recovery, and those are what people remember.",
+  "Treat the over-time group as a release requirement, because remembering, learning, and changing quietly show their effects only after months of use."
  ],
  ".card .tag": [
   "Initially",
@@ -78,26 +78,26 @@
   "Dismissal Under Pressure"
  ],
  ".card .desc": [
-  "Before anyone relies on the feature, they should be able to tell what it is for. State the capability in plain words at the point of use, not in a help page nobody opens.",
-  "Say how often the system is wrong. This is the guideline products skip most often, because admitting a hit rate feels like admitting a flaw rather than setting an expectation.",
+  "Before anyone relies on the feature, they should be able to tell what it is for. State the capability in plain words at the point of use, not in a help page that nobody opens.",
+  "Say how often the system is wrong. Products skip this guideline most often, because stating a success rate feels like admitting a flaw rather than setting an expectation.",
   "Act or interrupt according to the task in front of the person. A correct suggestion at the wrong moment is an interruption, and it is judged as one.",
   "Display what belongs to the task at hand and nothing else. Relevance is a filter on what you show, not a ranking applied after you have shown everything.",
-  "Deliver the experience the way people expect in their social and cultural context. Tone, formality, and directness are read instantly and are not recoverable by an apology later.",
+  "Deliver the experience the way people expect in their social and cultural context. People read tone, formality, and directness instantly, and a later apology does not undo the wrong choice.",
   "The system’s language and behavior should not reinforce unfair stereotypes. Autocomplete, ranking, and defaults all carry assumptions from their training data into the interface.",
-  "Make the system easy to call when it is wanted. A capability that only appears when it decides to appear cannot be relied on for anything.",
-  "Make it easy to ignore or wave away. This is the one commercial pressure argues with, because a feature nobody can dismiss looks better in a usage chart.",
-  "Let people edit, refine, or recover when the system is wrong. Being wrong is survivable; being wrong with no way back is what turns a mistake into a complaint.",
-  "When the system does not know what was meant, it should ask or do less rather than guess confidently. Three good options beat one wrong answer delivered without a flicker of doubt.",
-  "Let people reach an explanation of the behavior. Not a model card: the reason for this route, this result, this ordering, in the place where they are looking at it.",
-  "Hold short-term memory so people can refer back instead of repeating themselves. Without it every exchange starts from nothing and the burden lands on the person.",
-  "Personalize from what people actually do rather than what they said once in a settings screen. Behavior is the more honest signal, and it keeps being given for free.",
-  "Limit disruptive change. A system that improves overnight has also moved everything the person learned, and the cost of relearning is charged to them, not to you.",
+  "Make the system easy to call when it is wanted. People cannot rely on a capability that appears only when the system triggers it.",
+  "Make the system easy to ignore or dismiss. Commercial pressure works against this guideline, because a feature that nobody can dismiss looks better in a usage chart.",
+  "Let people edit, refine, or recover when the system is wrong. People can accept a mistake that they can undo. A mistake with no way back becomes a complaint.",
+  "When the user’s meaning is unclear, the system should ask or do less rather than guess confidently. Three good options are better than one wrong answer given with no sign of doubt.",
+  "Let people reach an explanation of the behavior. A model card is not enough. Give the reason for this route, this result, or this order, in the place where they are looking at it.",
+  "Hold short-term memory so people can refer back instead of repeating themselves. Without this memory, every exchange starts from nothing, and the person has to do the extra work.",
+  "Personalize from what people actually do rather than what they said once in a settings screen. Behavior is the more honest signal, and people keep giving it at no cost.",
+  "Limit disruptive change. A system that improves overnight has also changed everything that the person learned. That person pays the cost of relearning, not you.",
   "Let people correct the system in small, specific ways during normal use. A thumbs-down on a whole session tells you far less than a correction on one item.",
-  "Show what a correction will change. Feedback that vanishes into the system teaches people their input does not matter, and they stop giving it.",
-  "Offer one place to customize what the system watches and how it behaves. Per-item controls are not a substitute for being able to turn the whole thing down.",
+  "Show what a correction will change. Feedback that vanishes into the system teaches people that their input does not matter, and they stop giving it.",
+  "Offer one place to customize what the system watches and how it behaves. Controls for single items do not replace one control that turns the whole system down.",
   "Say when capabilities are added or changed. People build habits around what a system could do last month, and silent updates break those habits without explanation.",
-  "Saying how well the system performs was awkward for a recommender and is harder for a model that writes fluent prose at any confidence. The second guideline is now the least well served of the eighteen.",
-  "Efficient dismissal was always the guideline commercial pressure argues with. An assistant placed in every surface makes ignoring it the main interaction, and the cost of getting that wrong compounds."
+  "Stating how well the system performs was awkward for a recommender. It is harder for a model that writes fluent prose at any level of confidence. Of the 18 guidelines, the second is now the one that products serve least well.",
+  "Commercial pressure has always worked against efficient dismissal. When an assistant appears on every surface, ignoring it becomes the main interaction. The cost of getting dismissal wrong then keeps growing."
  ],
  ".meta .label": [
   "Best for",
@@ -227,7 +227,7 @@
   "The Guidelines in the Age of AI"
  ],
  ".ai-divider p": [
-  "Written for recommenders and autocomplete in 2019, then handed a generation of systems that talk back. Most still hold; a few now land differently."
+  "The guidelines were written for recommenders and autocomplete in 2019, then applied to a generation of systems that hold conversations. Most still apply, but a few now work differently."
  ],
  ".phase-head h2": [
   "Initially",
@@ -238,7 +238,7 @@
  ".phase-head .phase-note": [
   "What the product promises before anyone relies on it.",
   "How it behaves while someone is in the middle of a task.",
-  "What it offers once it has already made a mistake.",
-  "How it changes underneath a person across months of use."
+  "What it offers after it has made a mistake.",
+  "How it changes for a person across months of use."
  ]
 }

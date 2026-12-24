@@ -6,14 +6,14 @@
   "La interfaz habla por sí misma — o <em>no funciona</em>."
  ],
  "header .subtitle": [
-  "\"The Design of Everyday Things\" (1988) de Don Norman estableció un pequeño conjunto de principios de diseño que se convirtió en el fundamento de la HCI. La premisa: un objeto bien diseñado te dice qué hace, cómo usarlo y si lo hiciste bien — sin manual."
+  "The Design of Everyday Things (1988), de Don Norman, estableció unos pocos principios de diseño que se convirtieron en el fundamento de la interacción persona-ordenador. La premisa es que un objeto bien diseñado no necesita manual. Te dice qué hace, cómo usarlo y si lo hiciste bien."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> es un científico cognitivo estadounidense que dirigió el Institute for Cognitive Science en UC San Diego, fue Apple Fellow — donde acuñó el título de 'arquitecto de experiencia de usuario' — y cofundó Nielsen Norman Group.",
-  "The Design of Everyday Things (1988, originalmente The Psychology of Everyday Things) dio al diseño su vocabulario esencial: affordances, mapeo, retroalimentación, restricciones y modelos conceptuales. Sus ejemplos de puertas confusas convirtieron 'puerta de Norman' en un término del oficio."
+  "<a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> es un científico cognitivo estadounidense que dirigió el Institute for Cognitive Science en UC San Diego. También fue Apple Fellow, y en ese puesto acuñó el título de «arquitecto de experiencia de usuario». Cofundó Nielsen Norman Group.",
+  "The Design of Everyday Things (1988, originalmente The Psychology of Everyday Things) dio al diseño su vocabulario esencial: affordances, mapeo, retroalimentación, restricciones y modelos conceptuales. Sus ejemplos de puertas confusas convirtieron «puerta de Norman» en un término habitual del diseño."
  ],
  ".law-content .law-desc": [
-  "El buen diseño hace visibles las acciones posibles, mapea los controles a sus efectos e informa de lo que ocurrió. Cuando los usuarios fallan, la culpa suele estar en la comunicación del diseño — no en el usuario."
+  "El buen diseño hace visibles las acciones posibles, mapea los controles a sus efectos e informa de lo que ocurrió. Cuando los usuarios fallan, la culpa suele estar en la comunicación del diseño, no en el usuario."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -50,16 +50,16 @@
   "Retroalimentación para la salida generada"
  ],
  ".card .desc": [
-  "Las propiedades de un objeto que sugieren cómo puede usarse. Un asa invita a tirar, un botón invita a pulsar, una perilla invita a girar. En software, las affordances son mayormente percibidas — un botón \"parece clicable\" porque su forma evoca una física. Cuando la affordance miente, el usuario falla.",
-  "Norman añadió \"significante\" a la segunda edición porque \"affordance\" se había sobrecargado. Un significante es la señal visible — una etiqueta, un subrayado, una flecha — que apunta a dónde es posible actuar. La affordance es la capacidad subyacente; el significante es lo que el usuario puede ver de verdad.",
-  "La relación entre los controles y sus efectos. Interruptores de luz que coinciden con la posición de las bombillas que controlan; perillas de la cocina alineadas con sus fogones; controles de volumen que suben cuando el sonido sube. El mal mapeo es la razón por la que las duchas de hotel y las lavadoras son el chiste recurrente de la UX.",
-  "Cada acción recibe una respuesta visible, audible o táctil. Sin retroalimentación, el usuario queda adivinando si pasó algo, y empieza a volver a hacer clic, reenviar y pagar dos veces. Spinners, toasts, efectos de onda, toques hápticos, sonido — señales pequeñas, confianza enorme.",
-  "Límites que impiden acciones inválidas antes de que ocurran. Un conector USB que solo entra de una forma, un selector de fecha que no deja elegir antes de hoy, un formulario fiscal que atenúa los campos irrelevantes para tu situación. Las buenas restricciones previenen errores de forma invisible; las malas solo frustran.",
-  "La imagen simplificada de cómo funciona la cosa que el usuario lleva en la cabeza. La metáfora de las carpetas en el escritorio, la metáfora de la página en el navegador, la cadena de mensajes en el chat. Cuando el comportamiento real del sistema diverge del modelo conceptual del usuario, cada acción se vuelve una conjetura.",
-  "Todo lo que se pueda hacer debería ser visible. Los controles ocultos, los atajos solo con ⌘ y las funciones de \"si supieras dónde mirar\" violan esto. El usuario no debería tener que recordar; la interfaz debería mostrar. La descubribilidad es lo que convierte un producto potente en uno usable.",
-  "Lo mismo debería verse siempre igual y comportarse siempre igual. Entre pantallas, entre productos y frente a las convenciones de plataforma que los usuarios ya han aprendido. La inconsistencia obliga a los usuarios a reaprender constantemente, socavando todos los demás principios de esta página.",
-  "El \"golfo de ejecución\" de Norman — la distancia entre lo que quieres hacer y cómo hacerlo — quedó casi cerrado por las interfaces de manipulación directa. Un cuadro de chat en blanco lo reabre. No hay significante de lo que el modelo puede hacer. Devuelve las affordances al usuario: ejemplos, prompts sugeridos, pistas de capacidades.",
-  "Cuando el modelo devuelve una respuesta, el golfo de evaluación del usuario se reabre — \"¿me entendió, usó las fuentes correctas?\". El principio de retroalimentación de Norman sigue aplicando. Muestra el razonamiento, las fuentes, la confianza. Una respuesta limpia sin andamiaje se siente rápida pero rompe la confianza al primer error."
+  "Las propiedades de un objeto que sugieren cómo puede usarse. Un asa invita a tirar, un botón invita a pulsar, una perilla invita a girar. En software, las affordances son mayormente percibidas. Un botón «parece clicable» porque su forma evoca uno físico. Cuando la affordance engaña, el usuario falla.",
+  "Norman añadió «significante» a la segunda edición porque «affordance» había adquirido demasiados significados. Un significante es la señal visible, como una etiqueta, un subrayado o una flecha, que apunta a dónde es posible actuar. La affordance es la capacidad subyacente. El significante es lo que el usuario puede ver de verdad.",
+  "La relación entre los controles y sus efectos. Buenos ejemplos son los interruptores de luz que coinciden con la posición de sus bombillas y las perillas de la cocina alineadas con sus fogones. Otro es un control de volumen que sube cuando el sonido sube. El mal mapeo es la razón por la que los diseñadores de UX se quejan tan a menudo de las duchas de hotel y las lavadoras.",
+  "Cada acción recibe una respuesta visible, audible o táctil. Sin retroalimentación, los usuarios tienen que adivinar si pasó algo, así que vuelven a hacer clic, reenvían y pagan dos veces. Spinners, toasts, efectos de onda, toques hápticos y sonido son señales pequeñas que dan a la gente mucha confianza.",
+  "Límites que impiden acciones inválidas antes de que ocurran. Algunos ejemplos son un conector USB que solo entra de una forma y un selector de fecha que bloquea los días anteriores a hoy. Otro es un formulario fiscal que atenúa los campos que no se aplican a tu situación. Las buenas restricciones previenen errores de forma invisible, pero las malas solo frustran.",
+  "La imagen simplificada de cómo funciona la cosa que el usuario lleva en la cabeza. Algunos ejemplos son la metáfora de las carpetas en el escritorio, la metáfora de la página en el navegador y la cadena de mensajes en el chat. Cuando el comportamiento real del sistema diverge del modelo conceptual del usuario, cada acción se vuelve una conjetura.",
+  "Todo lo que se pueda hacer debería ser visible. Los controles ocultos, los atajos solo con ⌘ y las funciones que solo se encuentran «si sabes dónde mirar» violan este principio. Los usuarios no deberían tener que recordar lo que es posible, porque la interfaz debería mostrarlo. La descubribilidad es lo que convierte un producto potente en uno usable.",
+  "Lo mismo debería verse siempre igual y comportarse siempre igual. Esta regla se aplica entre pantallas, entre productos y a las convenciones de plataforma que los usuarios ya han aprendido. La inconsistencia obliga a los usuarios a reaprender constantemente, lo que socava todos los demás principios de esta página.",
+  "El «golfo de ejecución» de Norman es la distancia entre lo que quieres hacer y cómo hacerlo. Las interfaces de manipulación directa casi lo cerraron. Un cuadro de chat en blanco lo reabre, porque ningún significante muestra lo que el modelo puede hacer. Vuelve a mostrar las affordances al usuario: ejemplos, prompts sugeridos y pistas de capacidades.",
+  "Cuando el modelo devuelve una respuesta, el golfo de evaluación del usuario se reabre: «¿me entendió, usó las fuentes correctas?». El principio de retroalimentación de Norman se sigue aplicando. Muestra el razonamiento, las fuentes y la confianza. Una respuesta limpia sin este apoyo se siente rápida, pero rompe la confianza al primer error."
  ],
  ".meta .label": [
   "Definición",
@@ -114,7 +114,7 @@
   "Cada acción es una conjetura",
   "Mostrar lo posible",
   "La memoria",
-  "\"Tienes que saberlo\"",
+  "«Tienes que saberlo»",
   "Pantallas · productos · plataformas",
   "Ley de Jakob",
   "Reaprender en todas partes",
@@ -129,14 +129,14 @@
   "Los principios de Norman en la era de la IA"
  ],
  ".ai-divider p": [
-  "La interfaz conversacional vuelve a plantear cada una de las preguntas de Norman — ¿qué puedo hacer?, ¿funcionó?, ¿qué sabe de mi modelo?"
+  "La interfaz conversacional vuelve a plantear cada una de las preguntas de Norman. ¿Qué puedo hacer? ¿Funcionó? ¿Qué sabe de mi modelo?"
  ],
  ".apply-list li": [
   "Las sesiones de usabilidad muestran que la gente pasa por alto un control porque parece una etiqueta y no algo pulsable.",
-  "Un interruptor de ajustes guarda en silencio y soporte ve usuarios que lo pulsan varias veces sin saber si quedó registrado.",
+  "Un interruptor de ajustes guarda en silencio. El equipo de soporte ve que los usuarios lo pulsan varias veces, porque no están seguros de si quedó registrado algo.",
   "Vas a lanzar un campo de chat en blanco y los usuarios no pueden saber qué es capaz de hacer el modelo.",
-  "Empareja cada affordance con un significante visible — una etiqueta, un subrayado, una flecha — para que capacidad y señal no diverjan.",
-  "Especifica la retroalimentación de cada acción indicando el canal — visual, sonoro o háptico — y el momento en que aparece.",
-  "Siembra el campo vacío con ejemplos sugeridos y muestra el razonamiento y las fuentes para cerrar ambos golfos."
+  "Empareja cada affordance con un significante visible, como una etiqueta, un subrayado o una flecha, para que capacidad y señal nunca diverjan.",
+  "En la especificación, define la retroalimentación de cada acción. Indica el canal (visual, sonoro o háptico) y el momento en que aparece.",
+  "Llena el prompt vacío con ejemplos sugeridos y muestra el razonamiento y las fuentes en la salida, para que ambos golfos sigan cerrados."
  ]
 }

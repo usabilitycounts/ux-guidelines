@@ -6,14 +6,14 @@
   "No quites una valla hasta saber por qué la pusieron."
  ],
  "header .subtitle": [
-  "La regla de G. K. Chesterton para reformadores: la valla que te parece inútil la construyó alguien con una razón. Entiende primero la razón — entonces te habrás ganado el derecho a quitarla."
+  "La regla de G. K. Chesterton para reformadores: la valla que te parece inútil la construyó alguien con una razón. Entiende primero la razón. Entonces te habrás ganado el derecho a quitarla."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/G._K._Chesterton\" target=\"_blank\" rel=\"noopener\">G. K. Chesterton</a>, el escritor y crítico inglés, planteó la parábola en The Thing (1929): un reformador encuentra una valla que cruza un camino y propone retirarla precisamente porque no le ve ningún uso.",
+  "<a href=\"https://en.wikipedia.org/wiki/G._K._Chesterton\" target=\"_blank\" rel=\"noopener\">G. K. Chesterton</a>, el escritor y crítico inglés, planteó la parábola en The Thing (1929). Un reformador encuentra una valla que cruza un camino. Propone retirarla precisamente porque no le ve ningún uso.",
   "La respuesta de Chesterton se convirtió en el principio: «Si no le ves el uso, desde luego no te dejaré quitarla. Vete y piensa. Luego, cuando vuelvas y me digas que sí le ves el uso, puede que te permita destruirla»."
  ],
  ".law-content .law-desc": [
-  "Nunca elimines algo cuyo propósito no entiendes. Ignorar la función de una cosa es un argumento para investigar, no para borrar — quien construyó la valla sabía algo, y hasta que tú también lo sepas, la valla se queda."
+  "Nunca elimines algo cuyo propósito no entiendes. Ignorar la función de una cosa es una razón para investigar, no para borrar. Quien construyó la valla sabía algo, y hasta que tú también lo sepas, la valla se queda."
  ],
  ".law-meta .label": [
   "Origen",
@@ -22,7 +22,7 @@
  ],
  ".law-meta .value": [
   "G. K. Chesterton (1929)",
-  "The Thing — «The Drift from Domesticity»",
+  "The Thing: «The Drift from Domesticity»",
   "Investiga antes de borrar"
  ],
  ".card .tag": [
@@ -46,14 +46,14 @@
   "Haz que la valla se explique"
  ],
  ".card .desc": [
-  "El instinto de «no veo por qué existe, así que puede irse» invierte la lógica: lo que persiste suele ganarse el sustento de formas que no se ven desde el camino. Misterioso no es lo mismo que inútil.",
-  "Todo producto maduro tiene funcionalidades sin defensor y sin propósito evidente — hasta el día de eliminarlas, cuando aparecen las facturas, los auditores o los dos clientes enterprise que dependen de ellas. Poco uso no es ningún uso.",
-  "El principio es una secuencia, no una prohibición: git blame, el ticket antiguo, la persona que estuvo allí, la analítica de la ruta extraña. Una vez conocida la razón — y comprobado que es obsoleta — eliminar no solo está permitido: ya toca.",
-  "Los rediseños desde cero arrasan vallas por hectáreas: el margen raro que esquivaba un bug del navegador, la doble confirmación que apagó un incendio de soporte. El diseño antiguo es un registro de problemas resueltos — léelo antes de reemplazarlo.",
-  "El sleep(100), la comprobación aparentemente redundante, el reintento que nadie recuerda haber añadido — las líneas más extrañas del código en producción suelen ser parches sobre modos de fallo invisibles. Borra después de entender, detrás de un flag, con reversión lista.",
-  "El principio corta en ambos sentidos: un equipo que nunca elimina nada está acumulando, no preservando. Chesterton autoriza la demolición — solo le pone el precio de una investigación. Paga el precio y poda con libertad.",
-  "Un refactor con IA juzga el código por lo que está escrito, pero las vallas se justifican por la historia — la caída, el cliente, la regulación. La memoria institucional vive en tickets y cabezas, no en el archivo que el modelo lee.",
-  "La solución duradera: escribe la razón donde mirará quien vaya a eliminar. Comentarios que dicen el porqué, ADRs y tickets enlazados convierten cada valla en una con letrero — legible por el próximo ingeniero y el próximo modelo por igual."
+  "El instinto de «no veo por qué existe, así que puede irse» invierte la lógica. Lo que persiste suele ser útil de formas que no se ven desde el camino. Misterioso no es lo mismo que inútil.",
+  "Todo producto maduro tiene funcionalidades sin defensor y sin propósito evidente. Llega el día de eliminarlas y aparecen las facturas, los auditores o los dos clientes enterprise que dependen de ellas. Poco uso no es ningún uso.",
+  "El principio es una secuencia, no una prohibición. Consulta git blame, el ticket antiguo y la analítica de la ruta extraña, y pregunta a la persona que estuvo allí. Una vez conocida la razón y comprobado que es obsoleta, eliminar no solo está permitido, sino que ya debería haberse hecho.",
+  "Los rediseños desde cero eliminan muchas vallas a la vez. Son ejemplos el margen raro que esquivaba un bug del navegador y la doble confirmación que acabó con una oleada de solicitudes de soporte. El diseño antiguo es un registro de problemas resueltos, así que léelo antes de reemplazarlo.",
+  "Las líneas más extrañas del código en producción suelen ser parches sobre modos de fallo invisibles: el sleep(100), la comprobación aparentemente redundante, el reintento que nadie recuerda haber añadido. Bórralas después de entenderlas, detrás de un flag y con reversión lista.",
+  "El principio funciona en ambos sentidos: un equipo que nunca elimina nada está acumulando, no preservando. Chesterton permite la demolición, pero el precio es una investigación. Paga el precio y poda con libertad.",
+  "Un refactor con IA juzga el código por lo que está escrito, pero las vallas se justifican por la historia: la caída, el cliente, la regulación. La memoria institucional vive en los tickets y en la cabeza de la gente, no en el archivo que el modelo lee.",
+  "La solución duradera es escribir la razón donde mirará quien vaya a eliminar. Los comentarios que dicen el porqué, los registros de decisiones de arquitectura (ADR) y los tickets enlazados convierten cada valla en una con letrero. El próximo ingeniero y el próximo modelo pueden leerlo."
  ],
  ".meta .label": [
   "Instinto",
@@ -92,7 +92,7 @@
   "Registro de problemas resueltos",
   "Suelen ser estructurales",
   "Luego reemplaza",
-  "Parches sobre fantasmas",
+  "Parches sobre fallos ocultos",
   "Detrás de un flag",
   "Una ruta de reversión",
   "Es acumular",
@@ -107,14 +107,14 @@
   "La valla de Chesterton en la era de la IA"
  ],
  ".ai-divider p": [
-  "Los modelos refactorizan código y rediseñan pantallas sin las notas de la reunión. La razón de la valla a menudo no vive en ningún lugar que la máquina pueda leer."
+  "Los modelos refactorizan código y rediseñan pantallas sin las notas de la reunión. La razón de la valla a menudo no está escrita en ningún lugar que la máquina pueda leer."
  ],
  ".apply-list li": [
   "En el refinamiento del backlog se propone borrar una función de poco uso que nadie del equipo actual mantiene.",
   "Estás acotando un rediseño desde cero y la pantalla vieja arrastra confirmaciones, avisos y márgenes que nadie sabe explicar.",
   "Un refactor propuesto por un modelo quiere eliminar un retry, un sleep o una comprobación redundante sin comentario que la justifique.",
   "Reconstruye el motivo con git blame, el ticket original y quien estaba entonces, antes de meter la eliminación en un sprint.",
-  "Publica el borrado tras una feature flag y con plan de reversión, para que una dependencia oculta aparezca como interruptor y no como incidente.",
-  "Anota el porqué en un comentario, un ADR o un ticket enlazado cada vez que la valla se queda, para quien llegue después."
+  "Publica el borrado tras una feature flag y con plan de reversión, para que una dependencia oculta acabe en un interruptor y no en un incidente.",
+  "Anota la razón en un comentario del código, un ADR o un ticket enlazado cada vez que la valla se queda, para que quien lea después encuentre el letrero."
  ]
 }

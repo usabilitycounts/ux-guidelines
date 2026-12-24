@@ -6,14 +6,14 @@
   "Haz <em>lo que la gente espera</em>."
  ],
  "header .subtitle": [
-  "Un componente debe comportarse como espera la mayoría de sus usuarios. Cada sorpresa cuesta atención y confianza, así que sigue las convenciones que la gente ya conoce, elige valores predeterminados sensatos y haz que cada control haga lo que parece que hace."
+  "Un componente debe comportarse como espera la mayoría de sus usuarios. Cada sorpresa cuesta atención y confianza, así que sigue las convenciones que la gente ya conoce. Elige valores predeterminados sensatos y haz que cada control haga lo que parece que hace."
  ],
  ".law-origin .body-text": [
-  "Una de las primeras menciones a una «ley de menor sorpresa» apareció en el PL/I Bulletin en 1967. El PL/I de IBM se había hecho famoso por incumplirla: por sus reglas de precisión, 25 + 1/3 podía terminar en un error fatal o devolver 5,33 en lugar de 25,33. La ley apareció impresa por primera vez en 1972, en un artículo sobre lenguajes de programación de sistemas de Bergeron, Gannon, Shecter, Tompa y van Dam, que pedía que cada construcción se comportara exactamente como sugiere su sintaxis.",
-  "<a href=\"people.html#p-eric-s-raymond\">Eric S. Raymond</a> la convirtió en la regla de menor sorpresa en The Art of Unix Programming (2003): inspírate en programas funcionalmente parecidos que tus usuarios ya conocen. <a href=\"people.html#p-joshua-bloch\">Joshua Bloch</a> la aplicó al diseño de API en 2006. En diseño de interfaces suele resumirse en una frase de manual: las personas forman parte del sistema, y el diseño debe encajar con su experiencia, sus expectativas y sus modelos mentales."
+  "Una de las primeras menciones a una «ley de menor sorpresa» apareció en el PL/I Bulletin en 1967. El PL/I de IBM se había hecho famoso por incumplirla. Por sus reglas de precisión, 25 + 1/3 podía terminar en un error fatal o devolver 5,33 en lugar de 25,33. La ley apareció impresa por primera vez en 1972, en un artículo sobre lenguajes de programación de sistemas de Bergeron, Gannon, Shecter, Tompa y van Dam. El artículo pedía que cada construcción se comportara exactamente como sugiere su sintaxis.",
+  "<a href=\"people.html#p-eric-s-raymond\">Eric S. Raymond</a> la convirtió en la regla de menor sorpresa en The Art of Unix Programming (2003). La regla dice que hay que inspirarse en programas funcionalmente parecidos que tus usuarios ya conocen. <a href=\"people.html#p-joshua-bloch\">Joshua Bloch</a> la aplicó al diseño de API en 2006. En diseño de interfaces suele resumirse en una frase de manual: las personas forman parte del sistema. El diseño debe encajar con su experiencia, sus expectativas y sus modelos mentales."
  ],
  ".law-content .law-desc": [
-  "Un componente debe comportarse como espera la mayoría de sus usuarios. Cuando el comportamiento y la expectativa no coinciden, cambia el comportamiento y no a los usuarios: sigue las convenciones establecidas, elige valores predeterminados sensatos y haz que cada control haga lo que sugiere su aspecto."
+  "Un componente debe comportarse como espera la mayoría de sus usuarios. Cuando el comportamiento y la expectativa no coinciden, cambia el comportamiento y no a los usuarios. Sigue las convenciones establecidas, elige valores predeterminados sensatos y haz que cada control haga lo que sugiere su aspecto."
  ],
  ".law-meta .label": [
   "Origen",
@@ -60,12 +60,12 @@
  ".card .desc": [
   "Por las reglas de precisión de PL/I, 25 + 1/3 podía terminar en un error fatal o, con los errores suprimidos, devolver 5,33 en lugar de 25,33. El lenguaje hacía exactamente lo que decían sus reglas y sorprendía a todo el que lo usaba.",
   "La gente trae expectativas de todas las demás apps. F1 abre la ayuda en Windows, y pulsar ? muestra los atajos de teclado en Gmail, YouTube y Jira. Reutilizar una convención no cuesta nada aprenderla.",
-  "Un botón o un enlace debe decir exactamente qué esperar. Un botón Descargar que abre un formulario de registro, o un botón Continuar que cobra una tarjeta, rompe la promesa y la confianza que la acompaña.",
+  "Un botón o un enlace debe decir exactamente qué esperar. Un botón Descargar que abre un formulario de registro rompe esa promesa. También la rompe un botón Continuar que cobra en una tarjeta. Ambos rompen además la confianza que acompaña a la promesa.",
   "La función parseInt de JavaScript leía antes «08» como octal por el cero inicial, un comportamiento predeterminado que causó años de errores hasta que ECMAScript 5 lo eliminó. Un valor predeterminado debe coincidir con lo que quiere decir la mayoría.",
   "Lo que se parece debe comportarse igual. Dos botones idénticos que hacen cosas distintas, o un deslizamiento que archiva en una pantalla y borra en otra, sorprenden cada vez.",
   "Lo que menos sorprende depende de quién lo use. Quien usa la línea de comandos espera las convenciones de opciones de Unix, quien usa Windows espera sus atajos y quien empieza no espera ninguna de las dos. Diseña para el público que tienes de verdad.",
   "Las funciones y los métodos deben hacer lo que prometen sus nombres, sin efectos secundarios que el nombre no sugiera. Lo mismo vale para las interfaces: un interruptor llamado Notificaciones no debería también darte de baja del correo.",
-  "El corolario: si una función necesaria tiene un alto factor de sorpresa, puede ser necesario rediseñarla. Las pruebas de usabilidad muestran la sorpresa directamente: dudas, clics repetidos y un «espera, ¿qué ha pasado?».",
+  "El corolario: si una función necesaria tiene un alto factor de sorpresa, puede ser necesario rediseñarla. Las pruebas de usabilidad muestran la sorpresa directamente en las dudas, los clics repetidos y las palabras «espera, ¿qué ha pasado?».",
   "Un asistente que reserva, envía o borra por su cuenta puede sorprender de formas difíciles de deshacer. Di qué va a pasar, muestra una vista previa y pregunta antes de actuar.",
   "La gente trata a un asistente como a una persona, un buscador o una línea de comandos, según a qué se parezca. Explica desde el principio sus capacidades y límites para que su comportamiento encaje con el modelo que trae la gente."
  ],

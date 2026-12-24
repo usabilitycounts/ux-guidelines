@@ -6,14 +6,14 @@
   "It always takes longer than you expect — <em>even when you take this law into account</em>."
  ],
  "header .subtitle": [
-  "From Douglas Hofstadter’s 1979 book Gödel, Escher, Bach. The self-referential joke that is also a working rule for software estimation: every project takes longer than your honest estimate, and padding the estimate doesn’t fix it. The law has become foundational for how teams ship — and for the progress bars users stare at."
+  "The law comes from Douglas Hofstadter’s 1979 book Gödel, Escher, Bach. It is a self-referential joke and also a working rule for software estimation. Every project takes longer than your honest estimate, and padding the estimate doesn’t fix it. The law has become foundational for how teams ship, and for the progress bars that users watch."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Douglas_Hofstadter\" target=\"_blank\" rel=\"noopener\">Douglas Hofstadter</a> is an American cognitive scientist and Pulitzer-winning author. He coined his recursive law — it always takes longer than you expect, even when you take Hofstadter’s Law into account — in his 1979 book Gödel, Escher, Bach.",
-  "Hofstadter won the Pulitzer Prize for Gödel, Escher, Bach at age 35. A professor of cognitive science at Indiana University, he has spent his career studying analogy-making and self-reference — the law itself is a self-referential joke that happens to be empirically true of every software project."
+  "<a href=\"https://en.wikipedia.org/wiki/Douglas_Hofstadter\" target=\"_blank\" rel=\"noopener\">Douglas Hofstadter</a> is an American cognitive scientist and Pulitzer-winning author. He coined his recursive law in his 1979 book Gödel, Escher, Bach. The law says that it always takes longer than you expect, even when you take Hofstadter’s Law into account.",
+  "Hofstadter won the Pulitzer Prize for Gödel, Escher, Bach at age 35. A professor of cognitive science at Indiana University, he has spent his career studying analogy-making and self-reference. The law itself is a self-referential joke that also describes most software projects."
  ],
  ".law-content .law-desc": [
-  "Estimates are systematically optimistic. You add a buffer; the project blows through the buffer. You add a bigger buffer; it blows through that too. The trick isn’t more padding — it’s reference-class forecasting, real progress, and honesty with users about what “almost done” actually means."
+  "Estimates are systematically optimistic. You add a buffer, and the project overruns the buffer. You add a bigger buffer, and the project overruns that buffer too. More padding is not the answer. What helps is reference-class forecasting, real progress, and honesty with users about what “almost done” actually means."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "Show Token-Stream Progress"
  ],
  ".card .desc": [
-  "Kahneman and Tversky’s name for the same bug Hofstadter described. People estimate as if everything will go right, even when they know — in the abstract — that it never does. Each individual step looks reasonable; the sum reliably misses. The fallacy is robust, well-documented, and survives extensive training to overcome it.",
-  "The fix Kahneman recommends: stop estimating from the inside. Find five similar past projects. Use their average duration, not your bottom-up plan. The outside view consistently beats the inside view because it includes the surprises you can’t predict but are statistically likely to recur.",
-  "A progress bar that hits 99% and stays there for two minutes is the canonical Hofstadter UX. The bar was built on an optimistic estimate; the long tail of “finishing” was never accounted for. Honest bars allocate a budget for the last 10% — or admit they can’t measure it and switch to an indeterminate spinner.",
-  "“4 minutes remaining” is a Hofstadter promise the system will probably miss. “Started 2 minutes ago” is just true. Elapsed time + steps completed is more honest than projected time-to-finish, because the projection is exactly the estimate that always slips. Most modern downloaders have quietly moved away from the prediction.",
-  "Software projects don’t end; they get done enough. The last 10% of a feature contains 90% of the surprises — edge cases, accessibility, performance, copy that has to ship in three more languages. Honest planning gives the long tail its own budget instead of pretending it lives inside the original estimate.",
-  "The naive defense — double the estimate — moves the deadline without changing the bias. The team interprets the new deadline as the real one, and behavior expands to fill it. Parkinson’s Law on top of Hofstadter’s. The fix isn’t more buffer; it’s a different way of estimating, and an explicit policy for what slips.",
-  "Agile teams use story points to dodge the Hofstadter trap, then quietly reintroduce it by treating velocity as a promise. The point of relative estimation is that you don’t know how long any single thing takes — you let the curve emerge. Trying to extract a date out of velocity is bringing Hofstadter back in.",
-  "A working rule: write your gut estimate, then double it. Compare against the outside view. If those three numbers diverge sharply, the project is structurally uncertain — say so out loud. Most missed deadlines start as estimates someone privately knew were optimistic but said anyway.",
-  "“AI will let us ship this in two days” is the most Hofstadter-shaped sentence of the year. AI does cut some steps; it also adds new ones — review, prompt tuning, eval, fixing the confidently-wrong output. The total still drifts. The law applies to AI-accelerated projects exactly as it applied to manual ones; the constant is human optimism, not the tooling.",
-  "The Hofstadter UI question shows up in every AI feature. A spinner during 8 seconds of model thinking feels broken; streaming tokens, “reading 12 sources,” and step-by-step “thinking” messages reframe the wait as motion. The total is the same; the user’s experience of “almost done” is what changes."
+  "This is Daniel Kahneman and Amos Tversky’s name for the same problem that Hofstadter described. People estimate as if everything will go right, even when they know that it never does. Each individual step looks reasonable, but the total is reliably too low. The fallacy is robust, well-documented, and survives extensive training to overcome it.",
+  "Kahneman recommends this fix: Stop estimating from the inside. Find five similar past projects. Use their average duration, not your bottom-up plan. The outside view consistently beats the inside view because it includes surprises that you can’t predict but that are statistically likely to recur.",
+  "A progress bar that reaches 99% and stays there for two minutes is the classic example of Hofstadter’s Law in UX. The bar was built on an optimistic estimate that never counted the long tail of “finishing.” Honest bars allocate a budget for the last 10%. If they can’t measure it, they switch to an indeterminate spinner.",
+  "“4 minutes remaining” is a promise that the system will probably miss. “Started 2 minutes ago” is simply true. Elapsed time plus completed steps is more honest than a projected finish time, because the projection is exactly the estimate that always slips. Most modern downloaders have quietly moved away from the prediction.",
+  "Software projects don’t end; they get done enough. The last 10% of a feature contains 90% of the surprises: edge cases, accessibility, performance, and copy that has to ship in three more languages. Honest planning gives the long tail its own budget instead of pretending that the original estimate covers it.",
+  "The naive defense is to double the estimate, but that moves the deadline without changing the bias. The team treats the new deadline as the real one, and the work expands to fill it. That adds Parkinson’s Law to Hofstadter’s Law. The fix isn’t more buffer. It’s a different way of estimating, and an explicit policy for what slips.",
+  "Agile teams use story points to avoid the Hofstadter trap, then quietly reintroduce it by treating velocity as a promise. The point of relative estimation is that you don’t know how long any single thing takes, so you let the pattern emerge. Trying to extract a date from velocity brings the trap back.",
+  "A working rule: Write your gut estimate, then double it. Compare both numbers with the outside view. If those three numbers diverge sharply, the project is structurally uncertain, so say that openly. Most missed deadlines start as estimates that someone privately knew were optimistic but gave anyway.",
+  "“AI will let us ship this in two days” is a typical Hofstadter estimate. AI does cut some steps, but it also adds new ones: review, prompt tuning, evaluation, and fixing output that is confident but wrong. The total still drifts. The law applies to AI-accelerated projects exactly as it applied to manual ones. The constant is human optimism, not the tooling.",
+  "Hofstadter’s Law affects the UI of every AI feature. A spinner feels broken when the model takes eight seconds to respond. Streaming tokens, “reading 12 sources,” and step-by-step “thinking” messages turn the wait into visible progress. The total time is the same, but the user’s experience of “almost done” changes."
  ],
  ".meta .label": [
   "Named by",
@@ -109,14 +109,14 @@
   "Hofstadter’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI accelerates the steps you can see — and reveals new ones you couldn’t, exactly the way the law predicts."
+  "AI accelerates the steps that you can see, and reveals new ones that you couldn’t, exactly the way the law predicts."
  ],
  ".apply-list li": [
-  "A stakeholder asks for a launch date during kickoff, when the team has only a bottom-up plan and no comparable projects cited.",
+  "A stakeholder asks for a launch date during kickoff, when the team has only a bottom-up plan and cites no comparable projects.",
   "The feature demo works, yet accessibility, performance, copy, and three more locales are all still unscheduled.",
-  "An export screen sits at 99 percent for two minutes and users start closing the tab, assuming the job has hung.",
-  "Forecast from the actual durations of five comparable past projects rather than summing a bottom-up task list nobody has shipped before.",
-  "Give the last 10 percent its own line in the plan, budgeted for edge cases, accessibility, performance, and localization.",
-  "Show elapsed time and completed steps in long-running UI instead of a projected countdown the system will very likely miss."
+  "An export screen stays at 99% for two minutes, and users start closing the tab because they assume that the job has stopped.",
+  "Forecast from the actual durations of five comparable past projects. Do not add up a bottom-up task list that nobody has shipped before.",
+  "Give the last 10% its own line in the plan, budgeted for edge cases, accessibility, performance, and localization.",
+  "Show elapsed time and completed steps in long-running UI instead of a projected countdown that the system will very likely miss."
  ]
 }

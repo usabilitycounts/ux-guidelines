@@ -6,11 +6,11 @@
   "Muestra <em>por qué</em>, no solo qué."
  ],
  "header .subtitle": [
-  "La IA explicable muestra a las personas por qué un sistema produjo un resultado, para que puedan juzgarlo, cuestionarlo y decidir hasta qué punto confiar en él. El objetivo no es más confianza, sino la justa."
+  "La IA explicable muestra a las personas por qué un sistema produjo un resultado. Así pueden juzgarlo, cuestionarlo y decidir hasta qué punto apoyarse en él. El objetivo no es más confianza, sino la justa."
  ],
  ".law-origin .body-text": [
-  "La explicación en la IA es más antigua que la caja negra. A comienzos de los años setenta, MYCIN, el sistema de investigación de <a href=\"people.html#p-edward-shortliffe\">Edward Shortliffe</a> en Stanford para diagnosticar infecciones de la sangre, podía mostrar cuáles de sus reglas escritas a mano habían llevado a un diagnóstico. Cuando se impusieron modelos opacos como las redes neuronales profundas, a menudo ni sus propios diseñadores podían decir por qué un modelo daba cierto resultado.",
-  "La IA explicable (XAI) se convirtió en un campo propio en la década de 2010, con métodos como LIME y SHAP, el programa XAI de DARPA y el derecho a una explicación del RGPD europeo. <a href=\"people.html#p-cynthia-rudin\">Cynthia Rudin</a> defendió que las decisiones de alto riesgo deberían usar modelos interpretables por diseño, y la investigación de Gagan Bansal, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a> y sus colegas mostró que las explicaciones pueden hacer que la gente acepte las respuestas erróneas de una IA tan fácilmente como las correctas."
+  "La explicación en la IA es más antigua que la caja negra. A comienzos de los años setenta, MYCIN, de <a href=\"people.html#p-edward-shortliffe\">Edward Shortliffe</a>, podía mostrar cuáles de sus reglas escritas a mano habían llevado a un diagnóstico. MYCIN era un sistema de investigación de Stanford para diagnosticar infecciones de la sangre. Después se impusieron modelos opacos como las redes neuronales profundas. A menudo ni sus propios diseñadores podían decir por qué un modelo daba cierto resultado.",
+  "La IA explicable (XAI) se convirtió en un campo propio en la década de 2010. Ese crecimiento incluyó métodos como LIME y SHAP, el programa XAI de DARPA y el derecho a una explicación del RGPD europeo. <a href=\"people.html#p-cynthia-rudin\">Cynthia Rudin</a> defendió que las decisiones de alto riesgo deberían usar modelos interpretables por diseño. Gagan Bansal, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a> y sus colegas estudiaron cómo usa la gente las explicaciones. Hallaron que las explicaciones pueden hacer que la gente acepte las respuestas erróneas de una IA tan fácilmente como las correctas."
  ],
  ".law-content .law-desc": [
   "La explicabilidad es la medida en que las personas pueden entender por qué un sistema de IA produjo un resultado concreto. La interpretabilidad trata de cómo funciona un modelo en conjunto; la explicabilidad trata de este resultado, para esta persona. Las buenas explicaciones permiten revisar una decisión, impugnarla y ajustar cuánto se confía en el sistema."
@@ -30,7 +30,7 @@
   "Las personas deben juzgar si confiar en una predicción o anularla.",
   "Las decisiones están sujetas a revisión, apelación o normas como el derecho a una explicación del RGPD.",
   "Explica el resultado concreto con palabras sencillas, nombrando los pocos factores que más pesaron.",
-  "Responde a la pregunta que la gente se hace de verdad, que suele ser por qué este resultado y no otro.",
+  "Responde a la pregunta que la gente se hace de verdad, que suele ser por qué obtuvo este resultado y no otro.",
   "Busca una confianza calibrada: muestra la incertidumbre y los límites, y comprueba si las explicaciones ayudan a detectar errores."
  ],
  ".card .tag": [
@@ -60,12 +60,12 @@
  ".card .desc": [
   "Un modelo de caja negra da una respuesta sin razón; un modelo de caja de cristal muestra su razonamiento. Las explicaciones deben decir qué hizo el sistema, qué está haciendo, qué hará después y en qué información se basa.",
   "La gente rara vez quiere saber cómo funciona un modelo entero; quiere saber por qué dijo esto sobre ella. Métodos locales como LIME y SHAP muestran qué datos de entrada subieron o bajaron una predicción concreta.",
-  "La gente suele preguntar por qué este resultado y no el que esperaba. La revisión de Tim Miller sobre investigación en ciencias sociales concluye que las buenas explicaciones son contrastivas y destacan unas pocas causas en lugar de enumerar todos los factores.",
+  "La gente suele preguntar por qué obtuvo este resultado y no el que esperaba. La revisión de Tim Miller sobre investigación en ciencias sociales halló que las buenas explicaciones son contrastivas y destacan unas pocas causas en lugar de enumerar todos los factores.",
   "La misma explicación puede resultar superficial para un experto y demasiado técnica para un principiante. Empieza con una razón breve en palabras sencillas y deja que la gente abra los detalles que necesite.",
   "En un estudio de 2019 sobre un algoritmo de admisiones, las explicaciones interactivas ayudaron a la gente a entender sus decisiones, pero no aumentaron su confianza en él. Lo seguían viendo demasiado rígido frente a personas que pueden considerar excepciones y apelaciones.",
   "Un estudio de 2021 halló que las explicaciones aumentaban la frecuencia con que la gente aceptaba la recomendación de una IA, tanto si era correcta como si no. El objetivo es una confianza calibrada: suficiente para usar el sistema, no tanta como para dejar de comprobar.",
   "Unos investigadores encontraron un clasificador de imágenes que reconocía caballos por una marca de copyright en la esquina de las fotos, no por el caballo. Las explicaciones ayudan a los equipos a detectar atajos así antes de que los vean los usuarios.",
-  "Cynthia Rudin sostiene que, en decisiones de alto riesgo, los modelos interpretables por diseño son mejores que las cajas negras con explicaciones añadidas después, porque una explicación aparte no puede ser del todo fiel al modelo que describe.",
+  "Cynthia Rudin sostiene que, en decisiones de alto riesgo, los modelos interpretables por diseño son mejores que las cajas negras con explicaciones añadidas después. La razón es que una explicación aparte no puede ser del todo fiel al modelo que describe.",
   "El razonamiento paso a paso de un modelo parece una explicación, pero no hay garantía de que refleje cómo se produjo realmente la respuesta. No lo presentes como prueba; acompáñalo de evidencias que la gente pueda comprobar.",
   "Vincula cada afirmación con la fuente de la que procede, para que la gente pueda verificarla por sí misma. Una cita permite comprobar una respuesta; un tono seguro solo pide que se la crean."
  ],
@@ -103,7 +103,7 @@
  ],
  ".meta .value": [
   "Explicar la idea",
-  "Un modelo decide sin decir por qué",
+  "Un modelo da un resultado sin decir por qué",
   "El resultado es trivial y de bajo riesgo",
   "Recomendaciones, puntuaciones y alertas",
   "Un resultado afecta a una persona",

@@ -6,14 +6,14 @@
   "En checklista för de delar av AI som <em>möter användaren</em>."
  ],
  "header .subtitle": [
-  "Arton riktlinjer för att designa AI-drivna produkter, grupperade efter när de gör skillnad: vad du lovar från början, hur systemet beter sig under användning, vad som händer när det har fel och hur det förändras över tid. Den fjärde gruppen är den som de flesta team hoppar över."
+  "Arton riktlinjer för att designa AI-drivna produkter, grupperade efter när de gör skillnad. De omfattar vad du lovar från början, hur systemet beter sig under användning, vad som händer efter ett fel och hur systemet förändras över tid. Den fjärde gruppen är den som de flesta team hoppar över."
  ],
  ".law-origin .body-text": [
-  "Riktlinjerna publicerades på CHI 2019 av tretton forskare och designers: <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a>, <a href=\"people.html#p-jina-suh\">Jina Suh</a>, <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a> och <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Tolv av dem arbetade på Microsoft i Redmond; den trettonde kom från Paul G. Allen School vid University of Washington. Riktlinjerna uppfanns inte från grunden: teamet samlade in över 150 rekommendationer från två decennier av forskning och branschtexter, slog ihop dubbletterna och lät det som återstod gå igenom fyra testomgångar.",
-  "Det är den sista omgången som är värd att känna till. Fyrtionio designpraktiker tillämpade de föreslagna riktlinjerna på tjugo AI-produkter som de använde dagligen och bedömde var varje riktlinje följdes eller bröts. Det var så arton blev kvar, och därför är var och en formulerad som något du kan leta efter på en skärm snarare än en princip du bara nickar instämmande åt."
+  "Tretton forskare och designer publicerade riktlinjerna på CHI 2019. Sju av dem var <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a> och <a href=\"people.html#p-jina-suh\">Jina Suh</a>. De andra sex var <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a> och <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Tolv av de 13 arbetade på Microsoft i Redmond, och den trettonde kom från Paul G. Allen School vid University of Washington. Riktlinjerna bygger på tidigare arbete. Teamet samlade in över 150 rekommendationer från två decennier av forskning och branschtexter. Sedan slog teamet ihop dubbletterna och lät de återstående rekommendationerna gå igenom fyra testomgångar.",
+  "Den sista omgången är den mest användbara att känna till. I den tillämpade 49 designpraktiker de föreslagna riktlinjerna på 20 AI-produkter som de använde dagligen. De bedömde var varje riktlinje följdes eller bröts. Det var så 18 riktlinjer blev kvar. Det är också därför var och en beskriver något som du kan leta efter på en skärm, inte en princip som är lätt att hålla med om."
  ],
  ".law-content .law-desc": [
-  "AI-drivna produkter brister i skarvarna snarare än i modellen. Riktlinjerna pekar ut skarvarna och ordnar dem efter när de gör ont: löftet du ger före användning, hyfsen du håller under den, återhämtningen du erbjuder när du har fel och hur du förändras under fötterna på någon över tid."
+  "AI-drivna produkter brister på de punkter där de möter människor, snarare än i modellen. Riktlinjerna pekar ut punkterna och ordnar dem efter när de gör skada. Först kommer löftet du ger före användning och hur du beter dig under den. Sedan kommer återhämtningen du erbjuder när du har fel och hur du förändras över tid."
  ],
  ".law-meta .label": [
   "Publicerad av",
@@ -26,12 +26,12 @@
   "Granska en funktion mot alla fyra faser"
  ],
  ".apply-list li": [
-  "En funktion som förutsäger, föreslår, rangordnar eller genererar håller på att specificeras, och ingen har skrivit ner vad den ska göra när den har fel.",
-  "En assistent läggs till i en produkt som redan fungerar, och teamet ska bestämma hur närvarande den ska vara.",
+  "Ditt team specificerar en funktion som förutsäger, föreslår, rangordnar eller genererar, och ingen har skrivit ner vad den ska göra när den har fel.",
+  "Ditt team lägger till en assistent i en produkt som redan fungerar, och måste bestämma hur närvarande assistenten ska vara.",
   "En modell ska börja lära sig av beteende, och ingen har bestämt vad användaren kan se eller stänga av.",
-  "Gå igenom en funktion genom alla fyra faser i tur och ordning, och skriv ett konkret svar för varje riktlinje i stället för ett omdöme om att den är hanterad.",
-  "Ge fasen för felaktiga svar samma vikt som den lyckade vägen, eftersom fem av de arton handlar om återhämtning och det är dem människor minns.",
-  "Behandla gruppen över tid som ett krav inför release, eftersom att minnas, lära sig och förändras i det tysta är det som visar sig först efter månader av användning."
+  "Ta en funktion genom alla fyra faser i tur och ordning. Skriv ett konkret svar för varje riktlinje i stället för ett omdöme om att den är hanterad.",
+  "Ge fasen för felaktiga svar samma vikt som faserna där allt fungerar. Fem av de 18 riktlinjerna handlar om återhämtning, och det är dem människor minns.",
+  "Behandla gruppen över tid som ett krav inför release. Att systemet minns, lär sig och förändras i det tysta visar sina effekter först efter månader av användning."
  ],
  ".card .tag": [
   "Från början",
@@ -79,25 +79,25 @@
  ],
  ".card .desc": [
   "Innan någon förlitar sig på funktionen ska det gå att se vad den är till för. Beskriv förmågan med enkla ord där den används, inte på en hjälpsida som ingen öppnar.",
-  "Berätta hur ofta systemet har fel. Det är den riktlinje som produkter oftast hoppar över, eftersom att redovisa träffsäkerheten känns som att erkänna en brist, inte som att sätta en förväntan.",
+  "Berätta hur ofta systemet har fel. Produkter hoppar oftast över den här riktlinjen, eftersom att ange träffsäkerheten känns som att erkänna en brist snarare än att sätta en förväntan.",
   "Agera eller avbryt utifrån uppgiften personen har framför sig. Ett korrekt förslag i fel ögonblick är ett avbrott, och det bedöms som ett.",
   "Visa det som hör till uppgiften och inget annat. Relevans är ett filter för vad du visar, inte en rangordning som du tillämpar efter att du har visat allt.",
-  "Leverera upplevelsen på det sätt som människor förväntar sig i sitt sociala och kulturella sammanhang. Ton, formalitet och rakhet uppfattas direkt och går inte att reparera med en ursäkt i efterhand.",
+  "Leverera upplevelsen på det sätt som människor förväntar sig i sitt sociala och kulturella sammanhang. Människor uppfattar ton, formalitet och rakhet direkt, och en ursäkt i efterhand gör inte fel val ogjort.",
   "Systemets språk och beteende ska inte förstärka orättvisa stereotyper. Autokomplettering, rangordning och standardval för alla med sig antaganden från träningsdatan in i gränssnittet.",
-  "Gör systemet enkelt att anropa när det behövs. En förmåga som bara dyker upp när den själv bestämmer sig för det går inte att lita på för någonting.",
-  "Gör det enkelt att ignorera eller vifta bort. Det är den riktlinje som kommersiellt tryck går emot, eftersom en funktion som ingen kan avfärda ser bättre ut i ett användningsdiagram.",
-  "Låt människor redigera, förfina eller återhämta sig när systemet har fel. Att ha fel går att överleva; att ha fel utan någon väg tillbaka är det som gör ett misstag till ett klagomål.",
-  "När systemet inte vet vad som menades ska det fråga eller göra mindre i stället för att gissa med självsäkerhet. Tre bra alternativ slår ett felaktigt svar som levereras utan minsta tvekan.",
-  "Låt människor nå en förklaring till beteendet. Inte ett modellkort, utan skälet till just den här rutten, det här resultatet, den här ordningen, på den plats där de tittar på det.",
-  "Ha ett korttidsminne så att människor kan hänvisa tillbaka i stället för att upprepa sig. Utan det börjar varje utbyte från noll, och bördan hamnar på personen.",
-  "Anpassa efter vad människor faktiskt gör snarare än vad de sa en gång i en inställningsvy. Beteende är den ärligare signalen, och den fortsätter att ges gratis.",
-  "Begränsa störande förändringar. Ett system som blir bättre över en natt har också flyttat på allt personen har lärt sig, och kostnaden för att lära om hamnar hos dem, inte hos dig.",
+  "Gör systemet enkelt att anropa när det behövs. Människor kan inte förlita sig på en förmåga som bara dyker upp när systemet utlöser den.",
+  "Gör systemet enkelt att ignorera eller avfärda. Kommersiellt tryck går emot den här riktlinjen, eftersom en funktion som ingen kan avfärda ser bättre ut i ett användningsdiagram.",
+  "Låt människor redigera, förfina eller återhämta sig när systemet har fel. Människor kan acceptera ett misstag som de kan ångra. Ett misstag utan någon väg tillbaka blir ett klagomål.",
+  "När det är oklart vad användaren menar ska systemet fråga eller göra mindre i stället för att gissa med självsäkerhet. Tre bra alternativ är bättre än ett felaktigt svar som ges utan tecken på tvekan.",
+  "Låt människor nå en förklaring till beteendet. Ett modellkort räcker inte. Ge skälet till just den här rutten, det här resultatet eller den här ordningen, på den plats där de tittar på det.",
+  "Ha ett korttidsminne så att människor kan hänvisa tillbaka i stället för att upprepa sig. Utan minnet börjar varje utbyte från noll, och personen måste göra det extra arbetet.",
+  "Anpassa efter vad människor faktiskt gör snarare än vad de sa en gång i en inställningsvy. Beteende är den ärligare signalen, och människor fortsätter att ge den utan kostnad.",
+  "Begränsa störande förändringar. Ett system som blir bättre över en natt har också ändrat allt personen har lärt sig. Det är personen som betalar kostnaden för att lära om, inte du.",
   "Låt människor rätta systemet på små, specifika sätt under vanlig användning. En tumme ner för en hel session säger dig mycket mindre än en rättelse av ett enskilt objekt.",
   "Visa vad en rättelse kommer att ändra. Feedback som försvinner in i systemet lär människor att deras input inte spelar någon roll, och då slutar de ge den.",
-  "Erbjud ett ställe där man kan anpassa vad systemet observerar och hur det beter sig. Kontroller per objekt ersätter inte möjligheten att skruva ner hela systemet.",
+  "Erbjud ett ställe där man kan anpassa vad systemet observerar och hur det beter sig. Kontroller för enskilda objekt ersätter inte en kontroll som skruvar ner hela systemet.",
   "Berätta när förmågor läggs till eller ändras. Människor bygger vanor kring vad ett system kunde göra förra månaden, och tysta uppdateringar bryter de vanorna utan förklaring.",
-  "Att berätta hur bra systemet presterar var besvärligt för ett rekommendationssystem och är svårare för en modell som skriver flytande prosa oavsett hur säker den är. Den andra riktlinjen är nu den sämst tillgodosedda av de arton.",
-  "Enkelt avfärdande har alltid varit den riktlinje som kommersiellt tryck går emot. En assistent som placeras på varje yta gör det till den huvudsakliga interaktionen att ignorera den, och kostnaden för att göra fel växer."
+  "Att berätta hur bra systemet presterar var besvärligt för ett rekommendationssystem. Det är svårare för en modell som skriver flytande prosa oavsett hur säker den är. Av de 18 riktlinjerna är den andra nu den som produkter uppfyller sämst.",
+  "Kommersiellt tryck har alltid gått emot enkelt avfärdande. När en assistent dyker upp på varje yta blir den huvudsakliga interaktionen att ignorera den. Kostnaden för att göra fel med avfärdandet fortsätter då att växa."
  ],
  ".meta .label": [
   "Bäst för",
@@ -227,7 +227,7 @@
   "Riktlinjerna i AI-eran"
  ],
  ".ai-divider p": [
-  "Skrivna för rekommendationssystem och autokomplettering 2019 och sedan överlämnade till en generation system som svarar tillbaka. De flesta håller fortfarande; några landar nu annorlunda."
+  "Riktlinjerna skrevs för rekommendationssystem och autokomplettering 2019 och tillämpades sedan på en generation system som för samtal. De flesta gäller fortfarande, men några fungerar nu annorlunda."
  ],
  ".phase-head h2": [
   "Från början",
@@ -238,7 +238,7 @@
  ".phase-head .phase-note": [
   "Vad produkten lovar innan någon förlitar sig på den.",
   "Hur den beter sig när någon är mitt i en uppgift.",
-  "Vad den erbjuder när den redan har gjort ett misstag.",
-  "Hur den förändras under fötterna på någon under månader av användning."
+  "Vad den erbjuder efter att den har gjort ett misstag.",
+  "Hur den förändras för en person under månader av användning."
  ]
 }

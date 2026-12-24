@@ -6,11 +6,11 @@
   "Visa <em>varför</em>, inte bara vad."
  ],
  "header .subtitle": [
-  "Förklarbar AI ger människor insyn i varför ett system gav ett visst resultat, så att de kan bedöma det, ifrågasätta det och avgöra hur mycket de ska lita på det. Målet är inte mer förtroende, utan lagom mycket."
+  "Förklarbar AI ger människor insyn i varför ett system gav ett visst resultat. Med den insynen kan de bedöma resultatet, ifrågasätta det och avgöra hur mycket de ska lita på det. Målet är inte mer förtroende, utan lagom mycket."
  ],
  ".law-origin .body-text": [
-  "Förklaringar inom AI är äldre än den svarta lådan. I början av 1970-talet kunde <a href=\"people.html#p-edward-shortliffe\">Edward Shortliffe</a>s MYCIN, ett forskningssystem vid Stanford för att diagnostisera blodinfektioner, visa vilka av dess handskrivna regler som ledde till en diagnos. När ogenomskinliga modeller som djupa neurala nätverk tog över kunde inte ens deras konstruktörer alltid säga varför en modell gav ett visst resultat.",
-  "Förklarbar AI (XAI) växte fram som ett eget fält under 2010-talet, med metoder som LIME och SHAP, DARPA:s XAI-program och rätten till förklaring i EU:s GDPR. <a href=\"people.html#p-cynthia-rudin\">Cynthia Rudin</a> hävdade att beslut med höga insatser bör fattas med modeller som är tolkbara från grunden, och forskning av Gagan Bansal, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a> och kollegor visade att förklaringar kan få människor att acceptera en AI:s felaktiga svar lika lätt som dess korrekta."
+  "Förklaringar inom AI är äldre än den svarta lådan. I början av 1970-talet kunde <a href=\"people.html#p-edward-shortliffe\">Edward Shortliffe</a>s MYCIN visa vilka av dess handskrivna regler som ledde till en diagnos. MYCIN var ett forskningssystem vid Stanford för att diagnostisera blodinfektioner. Sedan tog ogenomskinliga modeller som djupa neurala nätverk över, och ofta kunde inte ens deras konstruktörer säga varför en modell gav ett visst resultat.",
+  "Förklarbar AI (XAI) växte fram som ett eget fält under 2010-talet. Till utvecklingen hörde metoder som LIME och SHAP, DARPA:s XAI-program och rätten till förklaring i EU:s GDPR. <a href=\"people.html#p-cynthia-rudin\">Cynthia Rudin</a> hävdade att beslut med höga insatser bör fattas med modeller som är tolkbara från grunden. Gagan Bansal, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a> och kollegor studerade hur människor använder förklaringar. De fann att förklaringar kan få människor att acceptera en AI:s felaktiga svar lika lätt som dess korrekta."
  ],
  ".law-content .law-desc": [
   "Förklarbarhet är hur väl människor kan förstå varför ett AI-system gav ett visst resultat. Tolkbarhet handlar om hur en modell fungerar som helhet; förklarbarhet handlar om just det här resultatet, för just den här personen. Bra förklaringar låter människor kontrollera ett beslut, ifrågasätta det och kalibrera hur mycket de förlitar sig på systemet."
@@ -30,7 +30,7 @@
   "Människor behöver bedöma om de ska lita på en förutsägelse eller köra över den.",
   "Beslut granskas, överklagas eller omfattas av regler som GDPR:s rätt till förklaring.",
   "Förklara det specifika resultatet med enkla ord och nämn de få faktorer som betydde mest.",
-  "Besvara frågan som människor faktiskt ställer, vilket ofta är varför just det här resultatet och inte ett annat.",
+  "Besvara frågan som människor faktiskt ställer, vilket ofta är varför de fick just det här resultatet och inte ett annat.",
   "Sikta på kalibrerat förtroende: visa osäkerhet och begränsningar, och testa om förklaringarna hjälper människor att upptäcka misstag."
  ],
  ".card .tag": [
@@ -65,7 +65,7 @@
   "I en studie från 2019 av en antagningsalgoritm hjälpte interaktiva förklaringar människor att förstå dess beslut, men de fick dem inte att lita mer på den. De uppfattade den fortfarande som för stel jämfört med mänskliga beslutsfattare som kan väga in undantag och överklaganden.",
   "En studie från 2021 visade att förklaringar ökade hur ofta människor accepterade en AI:s rekommendation, oavsett om den var rätt eller fel. Målet är kalibrerat förtroende: tillräckligt för att använda systemet, men inte så mycket att människor slutar kontrollera.",
   "Forskare hittade en bildklassificerare som kände igen hästar på en upphovsrättsmärkning i hörnet av bilderna, inte på själva hästen. Förklaringar hjälper team att upptäcka sådana genvägar innan användarna stöter på dem.",
-  "Cynthia Rudin hävdar att för beslut med höga insatser slår modeller som är tolkbara från grunden svarta lådor med förklaringar som läggs till i efterhand, eftersom en separat förklaring aldrig helt kan återspegla den modell den beskriver.",
+  "Cynthia Rudin hävdar att modeller som är tolkbara från grunden är bättre för beslut med höga insatser än svarta lådor med förklaringar som läggs till i efterhand. Skälet är att en separat förklaring inte helt kan återspegla den modell den beskriver.",
   "En modells steg-för-steg-resonemang läses som en förklaring, men det finns ingen garanti för att det speglar hur svaret faktiskt togs fram. Presentera det inte som bevis; kombinera det med belägg som människor kan kontrollera.",
   "Koppla varje påstående till källan det kommer från, så att människor kan verifiera det själva. En källhänvisning låter människor kontrollera ett svar; en säker ton ber dem bara att tro på det."
  ],
@@ -103,7 +103,7 @@
  ],
  ".meta .value": [
   "Att förklara idén",
-  "En modell fattar beslut utan att säga varför",
+  "En modell ger ett resultat utan att säga varför",
   "Resultatet är trivialt och insatserna låga",
   "Rekommendationer, poäng och flaggningar",
   "Ett resultat påverkar en enskild person",

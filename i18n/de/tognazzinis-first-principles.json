@@ -6,14 +6,14 @@
   "Neunzehn <em>Arbeitsregeln</em> für Software, die den Nutzer respektiert."
  ],
  "header .subtitle": [
-  "Bruce „Tog“ Tognazzinis First Principles of Interaction Design, über Jahrzehnte bei Apple, Sun und der Nielsen Norman Group auf AskTog.com geschrieben und verfeinert. Weniger Katechismus als Arbeitsregeln — jede aus ausgelieferten Produkten und skalierten Mustern gewonnen."
+  "Bruce „Tog“ Tognazzinis First Principles of Interaction Design, über Jahrzehnte bei Apple, Sun und der Nielsen Norman Group auf AskTog.com geschrieben und verfeinert. Sie sind praktische Arbeitsregeln, keine Doktrin. Jede Regel stammt aus ausgelieferten Produkten und skalierten Mustern."
  ],
  ".law-origin .body-text": [
-  "Bruce „Tog“ Tognazzini war Apple-Mitarbeiter Nummer 66, schrieb die ersten Human Interface Guidelines des Unternehmens und prägte über vierzehn Jahre und acht Auflagen der Richtlinien Apples Human Interface.",
-  "Nach Apple arbeitete er bei Sun und WebMD, bevor er als dritter Partner zu Nielsen und Norman in die Nielsen Norman Group kam. Seine First Principles of Interaction Design, Anfang der 2000er auf seiner Website AskTog veröffentlicht und 2014 erweitert, bündeln das Handwerk in einer kanonischen Liste."
+  "Bruce „Tog“ Tognazzini war Apple-Mitarbeiter Nummer 66 und schrieb die ersten Human Interface Guidelines des Unternehmens. Er prägte über 14 Jahre und acht Auflagen der Richtlinien Apples Human Interface.",
+  "Nach Apple arbeitete Tognazzini bei Sun und WebMD, bevor er als dritter Partner zu Nielsen und Norman in die Nielsen Norman Group kam. Seine First Principles of Interaction Design veröffentlichte er Anfang der 2000er auf seiner Website AskTog und erweiterte sie 2014. Sie bündeln das Handwerk in einer maßgeblichen Liste."
  ],
  ".law-content .law-desc": [
-  "Eine lebendige Checkliste der Grundlagen des Interaktionsdesigns — Antizipation, Autonomie, Konsistenz, Auffindbarkeit, Effizienz, erkundbare Interfaces, Fitts' Gesetz, Latenzreduktion, Erlernbarkeit und mehr."
+  "Eine lebendige Checkliste der Grundlagen des Interaktionsdesigns: Antizipation, Autonomie, Konsistenz, Auffindbarkeit, Effizienz, erkundbare Interfaces, Fitts’ Gesetz, Latenzreduktion, Erlernbarkeit und mehr."
  ],
  ".law-meta .label": [
   "Geprägt von",
@@ -54,18 +54,18 @@
   "Der Latenz-Zielkonflikt"
  ],
  ".card .desc": [
-  "Bringen Sie dem Nutzer, was er als Nächstes wahrscheinlich braucht — Informationen, Werkzeuge, Optionen — bevor er fragen muss. Die nächste Aktion zu antizipieren ist das, was ein kompetentes Werkzeug von einem trennt, das sich intelligent anfühlt.",
-  "Der Nutzer hat das Sagen, nicht das System. Zeigen Sie den Status klar, sperren Sie niemanden in einen Ablauf ohne Ausweg und machen Sie Regeln explizit, damit man um sie herumsteuern kann. Software, die ungefragt für den Nutzer entscheidet, ist Software, die deinstalliert wird.",
-  "Dieselbe Aktion sollte überall gleich aussehen und sich gleich verhalten — innerhalb des Produkts, in der ganzen Suite und gegenüber den Plattformkonventionen. Inkonsistenz ist unerzwungene kognitive Last. Brechen Sie sie nur, wenn Sie eine viel bessere Antwort haben, und nur an einem Punkt im Ablauf.",
-  "Geben Sie Nutzern einen sicheren Ausgangszustand. Standardwerte sollten umkehrbar sein, für die meisten Nutzer in den meisten Fällen nützlich und erkennbar gewählt — nicht „wir haben vergessen, uns zu entscheiden“. Ein großartiger Standardwert erledigt die Arbeit, die der Nutzer ohnehin tun wollte, und geht aus dem Weg.",
-  "Optimieren Sie die Zeit des Nutzers, nicht die des Systems. Dem Ingenieur zehn Sekunden zu sparen, auf Kosten von zehn Nutzersekunden, zehntausendmal am Tag, ist ein schlechter Tausch. Massenaktionen, Tastenkürzel, kluges Einfügen und zuletzt verwendete Elemente geben den Menschen, die die Arbeit machen, Minuten zurück.",
-  "Belohnen Sie Neugier. Lassen Sie Nutzer Dinge ohne Angst ausprobieren — Aktionen sollten offensichtlich zu finden und offensichtlich umkehrbar sein. Togs Notiz: Jede Aktion braucht einen Weg zurück. Ohne Rückgängig ist jeder Klick eine Verpflichtung, und die meisten Nutzer hören auf zu klicken.",
-  "Wo das System nicht schneller werden kann, lassen Sie es schneller wirken. Optimistische Oberflächen übernehmen die Änderung, bevor das Netzwerk bestätigt; Skeleton-Screens geben dem Auge einen Landeplatz; Ton und Animation quittieren einen Klick, bevor die Antwort eintrifft. Gefühlte Latenz ist der Hebel des Designs.",
-  "Die wichtigste Regel überhaupt. Ständig automatisch speichern, nach Abstürzen wiederherstellen, alles versionieren, nie stillschweigend überschreiben. Nichts untergräbt Vertrauen schneller als der Verlust der Arbeit eines Nutzers. Ist es einmal passiert, greift dieser Nutzer für immer zwanghaft zur Speichertaste — oder hört auf, das Produkt zu benutzen.",
+  "Bringen Sie Nutzern die Informationen, Werkzeuge und Optionen, die sie als Nächstes wahrscheinlich brauchen, bevor sie fragen müssen. Die nächste Aktion zu antizipieren ist das, was ein kompetentes Werkzeug von einem trennt, das sich intelligent anfühlt.",
+  "Der Nutzer hat die Kontrolle, nicht das System. Zeigen Sie den Status klar, halten Sie niemanden in einem Ablauf ohne Ausweg fest und machen Sie Regeln explizit, damit Menschen sie umgehen können. Menschen deinstallieren Software, die ungefragt für sie entscheidet.",
+  "Dieselbe Aktion sollte überall gleich aussehen und sich gleich verhalten: innerhalb des Produkts, in der ganzen Suite und gegenüber den Plattformkonventionen. Inkonsistenz ist vermeidbare kognitive Last. Brechen Sie die Konsistenz nur, wenn Sie eine viel bessere Antwort haben, und nur an einem Punkt im Ablauf.",
+  "Geben Sie Nutzern einen sicheren Ausgangszustand. Standardwerte sollten umkehrbar sein, für die meisten Nutzer in den meisten Fällen nützlich und erkennbar gewählt, nicht „wir haben vergessen, uns zu entscheiden“. Ein großartiger Standardwert erledigt die Arbeit, die der Nutzer ohnehin tun wollte, und stört danach nicht.",
+  "Optimieren Sie die Zeit des Nutzers, nicht die des Systems. Dem Ingenieur zehn Sekunden zu sparen ist ein schlechter Tausch, wenn es Nutzer zehn Sekunden kostet, und das 10.000-mal am Tag. Massenaktionen, Tastenkürzel, kluges Einfügen und zuletzt verwendete Elemente geben den Menschen, die die Arbeit machen, Minuten zurück.",
+  "Belohnen Sie Neugier. Lassen Sie Nutzer Dinge ohne Angst ausprobieren: Aktionen sollten leicht zu finden und leicht umkehrbar sein. Togs Notiz: Jede Aktion braucht einen Weg zurück. Ohne Rückgängig ist jeder Klick eine Verpflichtung, und die meisten Nutzer hören auf zu klicken.",
+  "Wo das System nicht schneller werden kann, lassen Sie es schneller wirken. Optimistische Oberflächen übernehmen die Änderung, bevor das Netzwerk bestätigt. Skeleton-Screens geben Menschen etwas zum Ansehen. Ton und Animation quittieren einen Klick, bevor die Antwort eintrifft. Die gefühlte Latenz ist der Teil, den Design ändern kann.",
+  "Das ist die wichtigste Regel. Speichern Sie ständig automatisch, stellen Sie nach Abstürzen wieder her, versionieren Sie alles und überschreiben Sie nie stillschweigend. Nichts untergräbt Vertrauen schneller als der Verlust der Arbeit eines Nutzers. Von da an drückt dieser Nutzer zwanghaft die Speichertaste oder hört auf, das Produkt zu benutzen.",
   "Merken Sie sich, wo der Nutzer aufgehört hat. Öffnen Sie das Dokument, das er bearbeitet hat, scrollen Sie zur Zeile, die er gelesen hat, stellen Sie den Filter wieder her, den er gesetzt hatte. Kontinuität über Sitzungen hinweg kostet wenig und erspart dem Nutzer, jeden Morgen seinen Arbeitsplatz neu aufzubauen.",
-  "Nutzer sollten sich nie fragen: „Wo bin ich, wohin kann ich, und wie komme ich zurück?“ Sichtbare Navigation, Breadcrumbs und klare aktive Zustände kosten ein paar Pixel und zahlen sich in jeder Sitzung aus. Es gehört zu den am häufigsten übersehenen Prinzipien im modernen Webdesign.",
-  "Togs Antizipationsprinzip handelte von handverlesenen Folgeaktionen. Modelle tun es generativ, pro Nutzer, pro Moment. Gut gemacht, ist es das Nächste an „fühlt sich intelligent an“, das Software je erreicht hat. Schlampig gemacht, ist es ein steter Strom von Vermutungen, die nicht ganz stimmen, und der Nutzer beginnt, die Vorschläge zu ignorieren.",
-  "Modelle sind klug, aber nicht schnell. Eine Antwort, die vier Sekunden dauert, verletzt alles, was Tog über Latenz geschrieben hat. Token-Streaming hilft; das Vorwärmen des Modells hilft; Skeleton-Antworten helfen. Ohne sie fühlt sich selbst eine großartige Antwort nach einem langsamen Produkt an."
+  "Nutzer sollten sich nie fragen: „Wo bin ich, wohin kann ich, und wie komme ich zurück?“ Sichtbare Navigation, Breadcrumbs und klare aktive Zustände kosten ein paar Pixel und helfen in jeder Sitzung. Sichtbare Navigation gehört zu den am häufigsten übersehenen Prinzipien im modernen Webdesign.",
+  "Togs Antizipationsprinzip handelte von Folgeaktionen, die Designer von Hand auswählten. Modelle generieren sie für jeden Nutzer, in jedem Moment. Gut gemacht, sind diese Vorschläge das Nächste an „fühlt sich intelligent an“, das Software je erreicht hat. Schlecht gemacht, sind sie ein ständiger Strom von Vermutungen, die nicht ganz stimmen, und der Nutzer beginnt, sie zu ignorieren.",
+  "Modelle sind leistungsfähig, aber nicht schnell. Eine Antwort, die vier Sekunden dauert, verletzt alles, was Tog über Latenz geschrieben hat. Token-Streaming, das Vorwärmen des Modells und Skeleton-Antworten helfen. Ohne diese Techniken wirkt selbst eine großartige Antwort, als käme sie von einem langsamen Produkt."
  ],
  ".meta .label": [
   "Definiert",
@@ -109,7 +109,7 @@
   "Das Nächste jetzt bringen",
   "Vorgeschlagene Aktionen · Vorausfüllen",
   "Intelligenz",
-  "Der Nutzer hält das Steuer",
+  "Der Nutzer hat die Kontrolle",
   "Status · Ausweg",
   "Einsperren oder still entscheiden",
   "Bildschirme · Suite · Plattform",
@@ -138,7 +138,7 @@
   "Verlorene Nutzer",
   "Fühlt sich intelligent an",
   "Rauschen · Nutzer schalten ab",
-  "Annahmequote &gt; 30%?",
+  "Annahmequote &gt; 30 %?",
   "Klug, aber langsam",
   "Streamen · Vorwärmen · Skeleton",
   "Nie stumm für &gt; 1s"
@@ -147,14 +147,14 @@
   "Togs Prinzipien im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Antizipation und Latenzreduktion — zwei von Togs ältesten Prinzipien — sind genau die Hebel, die ein Modell Ihnen gibt, und genau die Hebel, die es zu brechen droht."
+  "Antizipation und Latenzreduktion sind zwei von Togs ältesten Prinzipien. Sie sind genau das, was ein Modell verbessern kann, und genau das, was es zu brechen droht."
  ],
  ".apply-list li": [
   "Ein Flow verliert Dokument, Filter und Scrollposition, sobald die Person am nächsten Morgen zurückkehrt.",
   "Eine KI-Antwort braucht vier Sekunden und der Bildschirm bleibt stumm, während alle einen Absturz vermuten.",
-  "Power-User wiederholen dieselbe Aufgabe hundertmal täglich in einer Oberfläche, die für Einzelobjekte gebaut wurde.",
-  "Prüfen Sie einen Flow gegen die neunzehn Prinzipien, beginnend beim Schutz der Arbeit: Auto-Save, Versionen, Wiederherstellung.",
-  "Ergänzen Sie Sammelaktionen, Tastenkürzel und zuletzt verwendete Objekte und stoppen Sie die Aufgabe hundertmal.",
+  "Power-User führen dieselbe Aufgabe 100-mal am Tag in einer Oberfläche aus, die für Einzelobjekte gebaut wurde.",
+  "Prüfen Sie einen Ablauf gegen die 19 Prinzipien, beginnend beim Schutz der Arbeit: automatisches Speichern, Versionsverlauf und Wiederherstellung nach Abstürzen.",
+  "Ergänzen Sie Massenaktionen, Tastenkürzel und zuletzt verwendete Elemente. Messen Sie dann die Zeit für die Aufgabe, wenn sie 100-mal ausgeführt wird.",
   "Streamen Sie die Antwort oder zeigen Sie ein Skeleton, damit nichts länger als eine Sekunde stumm bleibt."
  ]
 }

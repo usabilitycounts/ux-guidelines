@@ -6,14 +6,14 @@
   "The interface speaks for itself — or it <em>doesn’t work</em>."
  ],
  "header .subtitle": [
-  "Don Norman’s “The Design of Everyday Things” (1988) laid out a small set of design principles that became the foundation of HCI. The premise: a well-designed object tells you what it does, how to use it, and whether you got it right — without a manual."
+  "Don Norman’s The Design of Everyday Things (1988) set out a few design principles that became the foundation of human-computer interaction. The premise is that a well-designed object needs no manual. It tells you what it does, how to use it, and whether you got it right."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> is an American cognitive scientist who directed the Institute for Cognitive Science at UC San Diego, served as an Apple Fellow — where he coined the title ‘user experience architect’ — and co-founded Nielsen Norman Group.",
-  "The Design of Everyday Things (1988, originally The Psychology of Everyday Things) gave design its core vocabulary: affordances, mapping, feedback, constraints, and conceptual models. Its examples of confusing doors made ‘Norman door’ a term of art."
+  "<a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> is an American cognitive scientist who directed the Institute for Cognitive Science at UC San Diego. He also served as an Apple Fellow, and in that role he coined the title “user experience architect.” He co-founded Nielsen Norman Group.",
+  "The Design of Everyday Things (1988, originally The Psychology of Everyday Things) gave design its core vocabulary: affordances, mapping, feedback, constraints, and conceptual models. Its examples of confusing doors made “Norman door” a standard term in design."
  ],
  ".law-content .law-desc": [
-  "Good design makes possible actions visible, maps controls to effects, and reports what happened. When users fail, the fault usually lies in the design’s communication — not in the user."
+  "Good design makes possible actions visible, maps controls to effects, and reports what happened. When users fail, the fault usually lies in the design’s communication, not in the user."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "Feedback for Generated Output"
  ],
  ".card .desc": [
-  "The properties of an object that suggest how it can be used. A handle affords pulling, a button affords pushing, a knob affords turning. In software, affordances are mostly perceived — a button “looks clickable” because its shape echoes a physical one. When the affordance lies, the user fails.",
-  "Norman added “signifier” to the second edition because “affordance” had been overloaded. A signifier is the visible signal — a label, an underline, an arrow — that points to where action is possible. Affordance is the underlying capability; signifier is what the user can actually see.",
-  "The relationship between controls and their effects. Light switches that match the position of the bulbs they control; stove knobs aligned with their burners; volume sliders that go up when sound goes up. Bad mapping is why hotel showers and laundry machines are the running joke of UX.",
-  "Every action gets a visible, audible, or tactile response. Without feedback, the user is left guessing whether anything happened, and starts re-clicking, re-submitting, and double-paying. Spinners, toasts, ripple effects, haptic taps, sound — small cues, huge confidence.",
-  "Limits that prevent invalid actions before they happen. A USB plug that only fits one way, a date picker that won’t let you pick before today, a tax form that grays out fields irrelevant to your filing status. Good constraints prevent errors invisibly; bad ones just frustrate.",
-  "The simplified picture of how the thing works that the user carries in their head. The folder metaphor on the desktop, the page metaphor in a browser, the chain of messages in chat. When the system’s actual behavior diverges from the user’s conceptual model, every action becomes a guess.",
-  "Whatever can be done should be visible. Hidden controls, ⌘-only shortcuts, and “if you knew where to look” features all violate this. The user shouldn’t have to remember; the interface should show. Discoverability is what turns a powerful product into a usable one.",
-  "The same thing should always look the same and behave the same. Across screens, across products, and against the platform conventions users have already learned. Inconsistency forces users to constantly re-learn, undermining every other principle on this page.",
-  "Norman’s “gulf of execution” — the distance between what you want to do and how to do it — was nearly closed by direct manipulation interfaces. A blank chat box reopens it. There’s no signifier for what the model can do. Show the affordances back to the user: examples, suggested prompts, capability hints.",
-  "When the model returns an answer, the user’s gulf of evaluation reopens — “did it understand me, did it use the right sources?” Norman’s feedback principle still applies. Surface the reasoning, the sources, the confidence. A clean answer with no scaffolding feels fast but breaks trust on first error."
+  "The properties of an object that suggest how it can be used. A handle affords pulling, a button affords pushing, a knob affords turning. In software, affordances are mostly perceived. A button “looks clickable” because its shape echoes a physical one. When the affordance misleads, the user fails.",
+  "Norman added “signifier” to the second edition because “affordance” had taken on too many meanings. A signifier is the visible signal, such as a label, an underline, or an arrow, that points to where action is possible. An affordance is the underlying capability. A signifier is what the user can actually see.",
+  "The relationship between controls and their effects. Good examples are light switches that match the position of their bulbs, and stove knobs that are aligned with their burners. A volume slider that goes up when the sound goes up is another. Bad mapping is why UX designers complain so often about hotel showers and laundry machines.",
+  "Every action gets a visible, audible, or tactile response. Without feedback, users must guess whether anything happened, so they click again, submit again, and pay twice. Spinners, toasts, ripple effects, haptic taps, and sound are small cues that give people great confidence.",
+  "Limits that prevent invalid actions before they happen. Examples are a USB plug that fits only one way and a date picker that blocks the days before today. Another is a tax form that grays out the fields that do not apply to your filing status. Good constraints prevent errors invisibly, but bad ones only frustrate.",
+  "The simplified picture of how the thing works that the user carries in their head. Examples are the folder metaphor on the desktop, the page metaphor in a browser, and the chain of messages in chat. When the system’s actual behavior diverges from the user’s conceptual model, every action becomes a guess.",
+  "Whatever can be done should be visible. Hidden controls, ⌘-only shortcuts, and features that you find only “if you knew where to look” all violate this principle. Users shouldn’t have to remember what is possible, because the interface should show it. Discoverability is what turns a powerful product into a usable one.",
+  "The same thing should always look the same and behave the same. This rule applies across screens, across products, and to the platform conventions that users have already learned. Inconsistency forces users to relearn constantly, which undermines every other principle on this page.",
+  "Norman’s “gulf of execution” is the distance between what you want to do and how to do it. Direct manipulation interfaces nearly closed the gulf. A blank chat box reopens it, because no signifier shows what the model can do. Show the affordances to the user again: examples, suggested prompts, and capability hints.",
+  "When the model returns an answer, the user’s gulf of evaluation reopens: “did it understand me, did it use the right sources?” Norman’s feedback principle still applies. Show the reasoning, the sources, and the confidence. A clean answer without this support feels fast but breaks trust at the first error."
  ],
  ".meta .label": [
   "Defined",
@@ -117,7 +117,7 @@
   "“You have to know”",
   "Screens · products · platforms",
   "<a href=\"jakobs-law.html\">Jakob’s Law</a>",
-  "Re-learning everywhere",
+  "Relearning everywhere",
   "Gulf of execution",
   "Suggested prompts · examples",
   "Visibility · signifiers",
@@ -129,14 +129,14 @@
   "Norman’s Principles in the Age of AI"
  ],
  ".ai-divider p": [
-  "The conversational interface re-poses every one of Norman’s questions — what can I do, did it work, what does it know about my model?"
+  "The conversational interface raises every one of Norman’s questions again. What can I do? Did it work? What does it know about my model?"
  ],
  ".apply-list li": [
   "Usability sessions show people missing a control because it looks like a label rather than something that can be pressed.",
-  "A settings toggle saves silently and support sees users clicking it repeatedly, unsure whether anything was recorded.",
-  "You are shipping a blank chat box and users cannot tell what the model is able to do for them.",
-  "Pair every affordance with a visible signifier — a label, an underline, an arrow — so capability and signal never diverge.",
-  "Specify feedback for each action in the spec, naming the channel: visual, auditory, or haptic, and the timing.",
-  "Seed the empty prompt with suggested examples, and surface reasoning and sources on output so both gulfs stay closed."
+  "A settings toggle saves silently. The support team sees users click it repeatedly, because they are unsure whether anything was recorded.",
+  "You are shipping a blank chat box, and users cannot tell what the model is able to do for them.",
+  "Pair every affordance with a visible signifier, such as a label, an underline, or an arrow, so that capability and signal never diverge.",
+  "In the spec, define the feedback for each action. Name the channel (visual, auditory, or haptic) and the timing.",
+  "Fill the empty prompt with suggested examples, and show reasoning and sources on output, so that both gulfs stay closed."
  ]
 }

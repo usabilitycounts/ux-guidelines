@@ -6,14 +6,14 @@
   "Muestra lo que importa ahora. Revela el resto bajo demanda."
  ],
  "header .subtitle": [
-  "La divulgación progresiva relega las opciones avanzadas o poco usadas a una capa secundaria, manteniendo la primera pantalla centrada en lo que la mayoría de los usuarios necesita la mayor parte del tiempo. Es el compromiso funcional entre potencia y simplicidad."
+  "La divulgación progresiva traslada las opciones avanzadas o poco usadas a una capa secundaria. La primera pantalla sigue centrada en lo que la mayoría de los usuarios necesita la mayor parte del tiempo. Es el compromiso funcional entre potencia y simplicidad."
  ],
  ".law-origin .body-text": [
-  "La técnica se estudió en IBM a principios de los años 80, donde la interfaz con «ruedas de aprendizaje» de <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a> redujo los errores de los novatos al ocultar las funciones avanzadas hasta que los usuarios estuvieran listos para ellas.",
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> popularizó el patrón para el diseño de interfaces, llamando a la divulgación progresiva una de las mejores maneras de satisfacer a la vez a usuarios novatos y expertos con una sola interfaz."
+  "La técnica se estudió en IBM a principios de los años 80. Allí, la interfaz con «ruedas de aprendizaje» de <a href=\"https://en.wikipedia.org/wiki/John_M._Carroll_(information_scientist)\" target=\"_blank\" rel=\"noopener\">Jack Carroll</a> redujo los errores de los novatos al ocultar las funciones avanzadas hasta que los usuarios estuvieran listos para ellas.",
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> popularizó el patrón para el diseño de interfaces. Dijo que la divulgación progresiva es una de las mejores maneras de satisfacer a la vez a usuarios novatos y expertos con una sola interfaz."
  ],
  ".law-content .law-desc": [
-  "Muestra a los usuarios solo lo que necesitan para la tarea actual y ofrece un camino claramente etiquetado hacia el resto. Las opciones primarias quedan inmediatas; las avanzadas, raras o peligrosas se sitúan a un paso deliberado — presentes, pero sin estorbar."
+  "Muestra a los usuarios solo lo que necesitan para la tarea actual y ofrece un camino claramente etiquetado hacia el resto. Las opciones primarias quedan inmediatas. Las avanzadas, raras o peligrosas se sitúan a un paso deliberado: presentes, pero sin estorbar."
  ],
  ".law-meta .label": [
   "Origen",
@@ -46,14 +46,14 @@
   "Razonamiento bajo demanda"
  ],
  ".card .desc": [
-  "El movimiento central: un pequeño conjunto primario mostrado de inmediato y una puerta etiquetada hacia todo lo demás. Los novatos nunca se topan con la complejidad; los expertos la alcanzan en un clic. Ambos grupos usan el mismo producto.",
-  "El patrón vive o muere según lo que entra en la capa uno. Los datos de uso deciden: el puñado de opciones que cubre la gran mayoría de las tareas queda visible. Adivina mal y habrás enterrado el núcleo del producto.",
-  "Los controles de divulgación son una familia pequeña: el acordeón, el enlace «Mostrar avanzado», el menú de desbordamiento, el panel de detalles. Cada uno necesita una etiqueta honesta — los usuarios deben poder predecir qué hay detrás de la puerta antes de abrirla.",
-  "Un asistente de varios pasos divulga progresivamente en el tiempo en lugar de en el espacio: cada paso muestra la interfaz de una sola decisión. El formulario completo aterrorizaría; la secuencia se siente manejable.",
-  "El modo de fallo del patrón es ocultar de más: cuando una opción de uso frecuente cae en la capa dos, todos los usuarios pagan un clic para siempre, y los tickets de soporte dicen «¿dónde está X?». La frecuencia, no la complejidad, decide la ubicación.",
-  "Tooltips, popovers y filas expandibles divulgan profundidad en el sitio — el resumen sigue siendo escaneable mientras el detalle espera debajo. Aplica el mantra de Shneiderman: primero la vista general, detalles bajo demanda.",
-  "Una buena respuesta de un modelo es divulgación progresiva en prosa: la respuesta directa arriba, la derivación expandible debajo. Volcar todo el razonamiento sobre todos es el error del muro de formulario, reescrito en texto.",
-  "Las trazas de agentes, las llamadas a herramientas y la cadena de razonamiento pertenecen detrás de una divulgación: lo bastante visibles para auditar, lo bastante plegadas para no estorbar. La confianza necesita que la puerta exista; el flujo necesita que esté cerrada por defecto."
+  "La interfaz muestra de inmediato un pequeño conjunto primario y ofrece un camino etiquetado hacia todo lo demás. Los novatos nunca se encuentran con la complejidad, y los expertos la alcanzan en un clic. Ambos grupos usan el mismo producto.",
+  "El patrón acierta o falla según lo que entra en la primera capa. Deja que decidan los datos de uso: las pocas opciones que cubren la gran mayoría de las tareas quedan visibles. Si te equivocas, ocultas el núcleo del producto.",
+  "Solo hay unos pocos controles de divulgación: el acordeón, el enlace «Mostrar avanzado», el menú de desbordamiento y el panel de detalles. Cada uno necesita una etiqueta honesta, porque los usuarios deben predecir qué contiene antes de abrirlo.",
+  "Un asistente de varios pasos divulga progresivamente en el tiempo en lugar de en el espacio: cada paso muestra la interfaz de una sola decisión. El formulario completo abrumaría, pero la secuencia se siente manejable.",
+  "El patrón falla cuando oculta demasiado. Cuando una opción de uso frecuente está en la segunda capa, todos los usuarios pagan un clic más cada vez. Entonces los tickets de soporte preguntan «¿dónde está X?». La frecuencia, no la complejidad, decide la ubicación.",
+  "Los tooltips, los popovers y las filas expandibles divulgan profundidad en el sitio. El resumen sigue siendo fácil de recorrer con la vista, y el detalle espera debajo. Se aplica el mantra de Ben Shneiderman: primero la vista general, detalles bajo demanda.",
+  "Una buena respuesta de un modelo es divulgación progresiva en prosa: primero la respuesta directa, con la derivación expandible debajo. Mostrar todo el razonamiento a todo el mundo repite el error de poner un formulario entero en una sola pantalla.",
+  "Las trazas de agentes, las llamadas a herramientas y la cadena de razonamiento deben ir detrás de un control de divulgación. Deben ser lo bastante visibles para auditarlas y estar lo bastante plegadas para no estorbar. La confianza necesita que el control exista; el flujo necesita que esté cerrado por defecto."
  ],
  ".meta .label": [
   "Capa uno",
@@ -85,13 +85,13 @@
   "Novato y experto",
   "Uso, no opinión",
   "Cubre la mayoría de tareas",
-  "Entierra el núcleo",
+  "Oculta el núcleo",
   "Acordeón · panel · más",
   "Predecir el contenido",
   "Nunca se abren",
   "A lo largo del tiempo",
   "Una decisión",
-  "El muro de formulario",
+  "Todo el formulario en una pantalla",
   "Ocultar de más",
   "Frecuencia de uso",
   "«¿Dónde está X?»",
@@ -100,21 +100,21 @@
   "Primero la vista general",
   "La respuesta directa",
   "El desarrollo",
-  "La puerta existe",
+  "El control existe",
   "Cerrada por defecto"
  ],
  ".ai-divider h2": [
   "La divulgación progresiva en la era de la IA"
  ],
  ".ai-divider p": [
-  "Las respuestas de chat y el razonamiento de los agentes son problemas de divulgación: primero la respuesta corta, el desarrollo para quien lo pida."
+  "Las respuestas de chat y el razonamiento de los agentes son problemas de divulgación: da primero la respuesta corta y muestra el desarrollo a quien lo pida."
  ],
  ".apply-list li": [
-  "Una pantalla de ajustes ha crecido hasta sesenta controles y los usuarios nuevos no distinguen cuáles tres les importan.",
-  "Todos los campos están en una sola pantalla, y ante ese muro de inputs la mayoría abandona el flujo por completo.",
+  "Una pantalla de ajustes ha crecido hasta 60 controles, y los usuarios nuevos no distinguen cuáles son los tres que de verdad necesitan tocar.",
+  "Todos los campos están en una sola pantalla, y en esa larga lista de campos es donde la mayoría abandona el flujo por completo.",
   "Los tickets de soporte preguntan una y otra vez dónde quedó una opción tras moverla a un menú de desbordamiento llamado Más.",
-  "Elige la primera capa con datos de uso y no con opiniones, dejando visible solo lo que cubre la gran mayoría de las tareas.",
-  "Etiqueta cada control de revelación para que se pueda predecir su contenido, porque un acordeón llamado Más nunca se abre.",
+  "Elige la primera capa con datos de uso y no con opiniones. Deja visibles solo las opciones que cubren la gran mayoría de las tareas.",
+  "Etiqueta cada control de divulgación para que la gente pueda predecir qué hay detrás, porque nadie abre nunca un acordeón llamado Más.",
   "Divide un formulario largo en un asistente con una decisión por paso, y reserva los tooltips para el detalle que se queda en su sitio."
  ]
 }

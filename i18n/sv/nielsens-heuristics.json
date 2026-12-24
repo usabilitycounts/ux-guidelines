@@ -6,14 +6,14 @@
   "Tio <em>tumregler</em> för att hitta det som är fel"
  ],
  "header .subtitle": [
-  "Jakob Nielsens tio heuristiker för användbarhet är fortfarande den mest använda checklistan för att hitta problem i gränssnitt – här förklaras var och en med ett modernt, praktiskt exempel."
+  "Jakob Nielsens 10 heuristiker för användbarhet är fortfarande den mest använda checklistan för att hitta problem i gränssnitt. Den här sidan förklarar var och en med ett modernt, praktiskt exempel."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> är en dansk användbarhetsingenjör som från 1989, senare på Sun Microsystems, gjorde snabba och billiga metoder för ”discount usability” populära, innan han 1998 grundade Nielsen Norman Group tillsammans med <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a>. Hans rörelse för ”discount usability” gjorde test med fem användare till branschstandard.",
-  "De tio heuristikerna togs fram tillsammans med <a href=\"https://uxmatters.com/authors/archives/2021/05/rolf_molich.php\" target=\"_blank\" rel=\"noopener\">Rolf Molich</a> 1990 och förfinades 1994 utifrån en faktoranalys av 249 användbarhetsproblem. De är fortfarande den mest använda checklistan vid expertgranskningar – hållbara eftersom de beskriver mänskliga begränsningar, inte tekniker."
+  "<a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> är en dansk användbarhetsingenjör som gjorde snabba och billiga metoder för ”discount usability” populära. Han började 1989, arbetade senare på Sun Microsystems och grundade 1998 Nielsen Norman Group tillsammans med <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a>. Hans rörelse för ”discount usability” gjorde test med fem användare till branschstandard.",
+  "Nielsen tog fram de 10 heuristikerna tillsammans med <a href=\"https://uxmatters.com/authors/archives/2021/05/rolf_molich.php\" target=\"_blank\" rel=\"noopener\">Rolf Molich</a> 1990 och förfinade dem 1994 utifrån en faktoranalys av 249 användbarhetsproblem. De är fortfarande den mest använda checklistan vid expertgranskningar. De har hållit eftersom de beskriver mänskliga begränsningar, inte tekniker."
  ],
  ".law-content .law-desc": [
-  "Tio breda tumregler för gränssnittsdesign – synlig status, matchning mot verkligheten, användarkontroll, konsekvens, förebyggande av fel, igenkänning framför återkallning, flexibilitet, minimalism, bra felmeddelanden och hjälp. Inga lagar, utan heuristiker för att snabbt hitta problem."
+  "Det här är 10 breda tumregler för gränssnittsdesign. De omfattar synlig status, matchning mot verkligheten, användarkontroll, konsekvens och förebyggande av fel. De omfattar också igenkänning framför återkallning, flexibilitet, minimalism, bra felmeddelanden och hjälp. De är inga lagar, utan heuristiker för att snabbt hitta problem."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -56,16 +56,16 @@
  ".card .desc": [
   "Systemet ska alltid hålla användarna informerade om vad som händer, med lämplig feedback inom rimlig tid.",
   "Tala användarens språk. Använd ord, fraser och begrepp som de känner igen, inte systemorienterade termer. Följ konventioner från verkligheten.",
-  "Användare väljer ofta funktioner av misstag och behöver en tydligt markerad ”nödutgång” för att lämna det oönskade läget – stöd ångra och gör om.",
+  "Användare väljer ofta funktioner av misstag och behöver en tydligt markerad ”nödutgång” för att lämna det oönskade läget. Stöd ångra och gör om.",
   "Användare ska inte behöva undra om olika ord, situationer eller handlingar betyder samma sak. Följ plattformens och branschens konventioner.",
-  "Bättre än bra felmeddelanden är en genomtänkt design som förhindrar att problemet uppstår alls – skyddsräcken framför vägledning.",
+  "En genomtänkt design som förhindrar att problemet uppstår alls är bättre än bra felmeddelanden. Välj skyddsräcken framför vägledning.",
   "Minimera minnesbelastningen genom att göra objekt, handlingar och alternativ synliga. Användare ska inte behöva komma ihåg information från en del av gränssnittet till en annan.",
-  "Genvägar – osynliga för nybörjare – kan snabba upp arbetet för experter så att systemet passar båda. Låt användare anpassa handlingar de gör ofta.",
+  "Genvägar, som nybörjare inte ser, kan snabba upp arbetet för experter så att systemet passar båda. Låt användare anpassa handlingar de gör ofta.",
   "Gränssnitt ska inte innehålla information som är irrelevant eller sällan behövs. Varje extra informationsenhet konkurrerar med de relevanta och gör dem mindre synliga.",
-  "Felmeddelanden ska skrivas på klarspråk, peka ut problemet exakt och konstruktivt föreslå en lösning. Säg till användaren vad som är fel och hur det åtgärdas.",
-  "Även om det är bättre om systemet kan användas utan dokumentation kan hjälp behövas. Sådan information ska vara lätt att söka i och fokusera på användarens uppgift.",
-  "Synlig systemstatus betyder nu strömmande tokens, en skimrande tänkindikator och förlopp för verktygsanrop. Tio tysta sekunder under genereringen uppfattas som en frusen, trasig app.",
-  "Användarkontroll och frihet i AI-version: en stoppknapp mitt i strömmen och en knapp för att generera om efteråt. Modellens första svar är ett utkast, aldrig en återvändsgränd."
+  "Skriv felmeddelanden på klarspråk, peka ut problemet exakt och föreslå en lösning på ett konstruktivt sätt. Säg till användaren vad som är fel och hur det åtgärdas.",
+  "Det är bättre om människor kan använda systemet utan dokumentation, men hjälp kan ändå behövas. Sådan information ska vara lätt att söka i och fokusera på användarens uppgift.",
+  "Synlig systemstatus betyder nu strömmande tokens, en skimrande indikator medan modellen arbetar och förlopp för verktygsanrop. Tio tysta sekunder under genereringen ser ut som en frusen, trasig app.",
+  "I en AI-produkt betyder användarkontroll och frihet en stoppknapp under genereringen och en knapp för att generera om efteråt. Modellens första svar är ett utkast, aldrig en återvändsgränd."
  ],
  ".meta .label": [
   "Se upp för",
@@ -147,14 +147,14 @@
   "Heuristiker i AI-eran"
  ],
  ".ai-divider p": [
-  "De tio heuristikerna gäller fortfarande – men ”systemstatus”, ”användarkontroll” och ”förebyggande av fel” får ny innebörd när systemet är en probabilistisk modell."
+  "De 10 heuristikerna gäller fortfarande. Men ”systemstatus”, ”användarkontroll” och ”förebyggande av fel” får ny innebörd när systemet är en probabilistisk modell."
  ],
  ".apply-list li": [
   "En release ligger två veckor bort och det finns ingen budget för en användbarhetsstudie innan den släpps.",
   "Två team har släppt samma åtgärd under olika namn, och designgranskningen behöver ett gemensamt språk för problemet.",
   "Din genereringsendpoint tar tio sekunder och användarna laddar om sidan eftersom inget på skärmen visar att något händer.",
-  "Gör en heuristisk granskning mot alla tio innan du bokar användartester, och logga varje fynd under den heuristik det bryter mot.",
+  "Gör en heuristisk granskning mot alla 10 heuristiker innan du bokar användartester, och logga varje fynd under den heuristik det bryter mot.",
   "Skriv om varje felmeddelande så att det namnger problemet på klarspråk och anger det enda steg som löser det.",
-  "Lägg till en stoppknapp mitt i strömmen och en knapp för att generera om efteråt, så att modellens första svar blir ett utkast i stället för en återvändsgränd."
+  "Lägg till en stoppknapp under genereringen och en knapp för att generera om efteråt. Då blir modellens första svar ett utkast i stället för en återvändsgränd."
  ]
 }

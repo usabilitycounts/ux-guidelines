@@ -6,14 +6,14 @@
   "Det tar alltid längre tid än du tror – <em>även när du tar hänsyn till den här lagen</em>."
  ],
  "header .subtitle": [
-  "Från Douglas Hofstadters bok Gödel, Escher, Bach från 1979. Ett självrefererande skämt som också är en fungerande tumregel för tidsuppskattning i mjukvaruprojekt: varje projekt tar längre tid än din ärliga uppskattning, och att lägga på marginal löser inte problemet. Lagen har blivit grundläggande för hur team levererar – och för förloppsindikatorerna som användare stirrar på."
+  "Lagen kommer från Douglas Hofstadters bok Gödel, Escher, Bach från 1979. Den är ett självrefererande skämt och också en fungerande tumregel för tidsuppskattning i mjukvaruprojekt. Varje projekt tar längre tid än din ärliga uppskattning, och att lägga på marginal löser inte problemet. Lagen har blivit grundläggande för hur team levererar och för förloppsindikatorerna som användare tittar på."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Douglas_Hofstadter\" target=\"_blank\" rel=\"noopener\">Douglas Hofstadter</a> är en amerikansk kognitionsforskare och Pulitzerbelönad författare. Han myntade sin rekursiva lag – det tar alltid längre tid än du tror, även när du tar hänsyn till Hofstadters lag – i boken Gödel, Escher, Bach från 1979.",
-  "Hofstadter fick Pulitzerpriset för Gödel, Escher, Bach när han var 35 år. Som professor i kognitionsvetenskap vid Indiana University har han ägnat sin karriär åt att studera analogier och självreferens – lagen i sig är ett självrefererande skämt som råkar stämma empiriskt för varje mjukvaruprojekt."
+  "<a href=\"https://en.wikipedia.org/wiki/Douglas_Hofstadter\" target=\"_blank\" rel=\"noopener\">Douglas Hofstadter</a> är en amerikansk kognitionsforskare och Pulitzerbelönad författare. Han myntade sin rekursiva lag i boken Gödel, Escher, Bach från 1979. Lagen säger att det alltid tar längre tid än du tror, även när du tar hänsyn till Hofstadters lag.",
+  "Hofstadter fick Pulitzerpriset för Gödel, Escher, Bach när han var 35 år. Som professor i kognitionsvetenskap vid Indiana University har han ägnat sin karriär åt att studera analogier och självreferens. Lagen i sig är ett självrefererande skämt som också beskriver de flesta mjukvaruprojekt."
  ],
  ".law-content .law-desc": [
-  "Uppskattningar är systematiskt för optimistiska. Du lägger till en buffert, och projektet spräcker bufferten. Du lägger till en större buffert, och projektet spräcker den också. Lösningen är inte mer marginal – det är referensklassprognoser, verkliga framsteg och ärlighet mot användarna om vad ”nästan klart” faktiskt betyder."
+  "Uppskattningar är systematiskt för optimistiska. Du lägger till en buffert, och projektet överskrider bufferten. Du lägger till en större buffert, och projektet överskrider den också. Mer marginal är inte lösningen. Det som hjälper är referensklassprognoser, verkliga framsteg och ärlighet mot användarna om vad ”nästan klart” faktiskt betyder."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -50,16 +50,16 @@
   "Visa förloppet i tokenströmmen"
  ],
  ".card .desc": [
-  "Kahneman och Tverskys namn på samma bugg som Hofstadter beskrev. Människor uppskattar som om allt kommer att gå rätt, även när de – i teorin – vet att det aldrig gör det. Varje enskilt steg ser rimligt ut, men summan missar pålitligt. Felslutet är robust, väldokumenterat och överlever omfattande träning i att undvika det.",
-  "Lösningen Kahneman rekommenderar: sluta uppskatta inifrån. Hitta fem liknande tidigare projekt. Använd deras genomsnittliga längd, inte din plan nedifrån och upp. Utifrånperspektivet slår konsekvent inifrånperspektivet, eftersom det innefattar de överraskningar du inte kan förutse men som statistiskt sett sannolikt återkommer.",
-  "En förloppsindikator som når 99 % och stannar där i två minuter är den klassiska Hofstadter-upplevelsen. Indikatorn byggdes på en optimistisk uppskattning, och den långa svansen av att ”bli klar” räknades aldrig in. Ärliga indikatorer avsätter en budget för de sista 10 procenten – eller erkänner att de inte kan mäta dem och byter till en obestämd spinner.",
-  "”4 minuter kvar” är ett Hofstadter-löfte som systemet troligen inte håller. ”Startade för 2 minuter sedan” är helt enkelt sant. Förfluten tid plus avklarade steg är ärligare än beräknad tid kvar, eftersom beräkningen är just den uppskattning som alltid drar iväg. De flesta moderna nedladdningsverktyg har i tysthet lämnat prognosen bakom sig.",
-  "Mjukvaruprojekt tar aldrig slut, de blir tillräckligt klara. De sista 10 procenten av en funktion innehåller 90 procent av överraskningarna – kantfall, tillgänglighet, prestanda, text som ska ut på tre språk till. Ärlig planering ger den långa svansen en egen budget i stället för att låtsas att den ryms i den ursprungliga uppskattningen.",
-  "Det naiva försvaret – dubbla uppskattningen – flyttar deadline utan att ändra biasen. Teamet tolkar den nya deadlinen som den verkliga, och arbetet sväller för att fylla ut den. Parkinsons lag ovanpå Hofstadters. Lösningen är inte mer buffert, utan ett annat sätt att uppskatta och en tydlig policy för vad som får glida.",
-  "Agila team använder story points för att undvika Hofstadter-fällan, men smyger sedan tillbaka den genom att behandla velocity som ett löfte. Poängen med relativ uppskattning är att du inte vet hur lång tid en enskild sak tar – du låter kurvan växa fram. Att försöka pressa fram ett datum ur velocity är att bjuda in Hofstadter igen.",
-  "En tumregel: skriv ner din magkänsla och dubbla den sedan. Jämför med utifrånperspektivet. Om de tre siffrorna skiljer sig kraftigt är projektet strukturellt osäkert – säg det högt. De flesta missade deadlines börjar som uppskattningar som någon i tysthet visste var optimistiska men ändå sa.",
-  "”Med AI kan vi leverera det här på två dagar” är årets mest Hofstadter-formade mening. AI kapar visserligen vissa steg, men lägger också till nya – granskning, promptjustering, utvärdering, att rätta självsäkert felaktiga svar. Totalen glider ändå. Lagen gäller AI-accelererade projekt precis som den gällde manuella; det konstanta är mänsklig optimism, inte verktygen.",
-  "Hofstadters UI-fråga dyker upp i varje AI-funktion. En spinner under 8 sekunders modelltänkande känns trasig; strömmande tokens, ”läser 12 källor” och stegvisa ”tänker”-meddelanden gör väntan till rörelse. Totaltiden är densamma – det som ändras är användarens upplevelse av ”nästan klart”."
+  "Det här är Daniel Kahnemans och Amos Tverskys namn på samma problem som Hofstadter beskrev. Människor uppskattar som om allt kommer att gå rätt, även när de vet att det aldrig gör det. Varje enskilt steg ser rimligt ut, men summan är pålitligt för låg. Felslutet är robust, väldokumenterat och kvarstår även efter omfattande träning i att undvika det.",
+  "Kahneman rekommenderar den här lösningen: sluta uppskatta inifrån. Hitta fem liknande tidigare projekt. Använd deras genomsnittliga längd, inte din plan nedifrån och upp. Utifrånperspektivet slår konsekvent inifrånperspektivet, eftersom det innefattar överraskningar som du inte kan förutse men som statistiskt sett sannolikt återkommer.",
+  "En förloppsindikator som når 99 % och stannar där i två minuter är det klassiska exemplet på Hofstadters lag inom UX. Indikatorn byggdes på en optimistisk uppskattning som aldrig räknade in den långa svansen av att ”bli klar”. Ärliga indikatorer avsätter en budget för de sista 10 procenten. Om de inte kan mäta dem byter de till en obestämd spinner.",
+  "”4 minuter kvar” är ett löfte som systemet troligen inte håller. ”Startade för 2 minuter sedan” är helt enkelt sant. Förfluten tid plus avklarade steg är ärligare än en beräknad sluttid, eftersom beräkningen är just den uppskattning som alltid spricker. De flesta moderna nedladdningsverktyg har i tysthet övergett prognosen.",
+  "Mjukvaruprojekt tar aldrig slut, de blir tillräckligt klara. De sista 10 procenten av en funktion innehåller 90 % av överraskningarna: kantfall, tillgänglighet, prestanda och text som ska ut på tre språk till. Ärlig planering ger den långa svansen en egen budget i stället för att låtsas att den ryms i den ursprungliga uppskattningen.",
+  "Det naiva försvaret är att dubbla uppskattningen, men det flyttar deadline utan att ändra biasen. Teamet tolkar den nya deadlinen som den verkliga, och arbetet sväller för att fylla ut den. Då läggs Parkinsons lag till Hofstadters lag. Lösningen är inte mer buffert. Det som behövs är ett annat sätt att uppskatta och en tydlig policy för vad som får bli försenat.",
+  "Agila team använder story points för att undvika Hofstadter-fällan, men återinför den sedan i tysthet genom att behandla velocity som ett löfte. Poängen med relativ uppskattning är att du inte vet hur lång tid en enskild sak tar, så du låter mönstret växa fram. Att försöka få fram ett datum ur velocity för tillbaka fällan.",
+  "En tumregel: skriv ner din magkänsla och dubbla den sedan. Jämför båda siffrorna med utifrånperspektivet. Om de tre siffrorna skiljer sig kraftigt är projektet strukturellt osäkert, så säg det öppet. De flesta missade deadlines börjar som uppskattningar som någon i tysthet visste var optimistiska men ändå lämnade.",
+  "”Med AI kan vi leverera det här på två dagar” är en typisk Hofstadter-uppskattning. AI kapar visserligen vissa steg, men lägger också till nya: granskning, promptjustering, utvärdering och rättning av svar som är självsäkra men fel. Totalen glider ändå. Lagen gäller AI-accelererade projekt precis som den gällde manuella. Det konstanta är mänsklig optimism, inte verktygen.",
+  "Hofstadters lag påverkar gränssnittet i varje AI-funktion. En spinner känns trasig när modellen tar åtta sekunder på sig att svara. Strömmande tokens, ”läser 12 källor” och stegvisa ”tänker”-meddelanden gör väntan till synliga framsteg. Totaltiden är densamma, men användarens upplevelse av ”nästan klart” ändras."
  ],
  ".meta .label": [
   "Namngiven av",
@@ -109,13 +109,13 @@
   "Hofstadters lag i AI-eran"
  ],
  ".ai-divider p": [
-  "AI snabbar upp de steg du kan se – och avslöjar nya som du inte kunde se, precis som lagen förutsäger."
+  "AI snabbar upp de steg du kan se och avslöjar nya som du inte kunde se, precis som lagen förutsäger."
  ],
  ".apply-list li": [
   "En intressent ber om ett lanseringsdatum vid kickoffen, när teamet bara har en plan nedifrån och upp och inga jämförbara projekt att hänvisa till.",
   "Demon av funktionen fungerar, men tillgänglighet, prestanda, text och tre språkversioner till är fortfarande oplanerade.",
-  "En exportskärm står på 99 procent i två minuter och användarna börjar stänga fliken i tron att jobbet har hängt sig.",
-  "Gör prognoser utifrån den faktiska längden på fem jämförbara tidigare projekt i stället för att summera en uppgiftslista som ingen har levererat förut.",
+  "En exportskärm står på 99 % i två minuter, och användarna börjar stänga fliken eftersom de tror att jobbet har stannat.",
+  "Gör prognoser utifrån den faktiska längden på fem jämförbara tidigare projekt. Summera inte en uppgiftslista nedifrån och upp som ingen har levererat förut.",
   "Ge de sista 10 procenten en egen rad i planen, med budget för kantfall, tillgänglighet, prestanda och lokalisering.",
   "Visa förfluten tid och avklarade steg i långvariga gränssnitt i stället för en nedräkning som systemet med stor sannolikhet missar."
  ]

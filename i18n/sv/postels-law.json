@@ -6,14 +6,14 @@
   "Var strikt i det du skickar och <em>generös</em> i det du tar emot."
  ],
  "header .subtitle": [
-  "Jon Postels robusthetsprincip från 1980 kom ur TCP-specifikationen – en regel som lät nätverk tåla slarviga motparter utan att själva bli slarviga. Samma regel passar perfekt på gränssnitt: var strikt i det du producerar och förlåtande mot det användarna ger dig."
+  "Jon Postels robusthetsprincip från 1980 kom ur TCP-specifikationen. Regeln lät nätverk tåla slarviga motparter utan att själva bli slarviga. Samma regel gäller tydligt för gränssnitt: var strikt i det du producerar och förlåtande mot det användarna ger dig."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> var en amerikansk datavetare som redigerade RFC-serien och förvaltade internets grundläggande standarder i årtionden. Hans robusthetsprincip – var strikt i det du skickar, generös i det du tar emot – dök upp i hans TCP-specifikation från 1980.",
-  "Postel drev IANA – Internet Assigned Numbers Authority – i stort sett på egen hand i mer än ett kvartssekel och fick det informella epitetet ”internets gud”. Robusthetsprincipen är fortfarande omdebatterad inom protokolldesign: om du är för generös med vad du tar emot kan buggar stelna till de facto-standarder."
+  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> var en amerikansk datavetare som redigerade RFC-serien och förvaltade internets grundläggande standarder i årtionden. Hans robusthetsprincip dök upp i hans TCP-specifikation från 1980: var strikt i det du skickar, generös i det du tar emot.",
+  "Postel drev Internet Assigned Numbers Authority (IANA) i stort sett på egen hand i mer än ett kvartssekel. Han fick den informella titeln ”internets gud”. Robusthetsprincipen är fortfarande omdebatterad inom protokolldesign, eftersom buggar kan bli de facto-standarder om man tar emot för mycket."
  ],
  ".law-content .law-desc": [
-  "Ett system ska skicka ren, strikt utdata men ta emot generös, stökig indata. I nätverket fick det inkompatibla TCP-implementationer att fortsätta prata med varandra. I gränssnittet slipper människor straffas för att de skriver saker i sitt eget format."
+  "Ett system ska skicka ren, strikt utdata men ta emot varierad, stökig indata. I nätverket gjorde principen att inkompatibla TCP-implementationer kunde fortsätta kommunicera. I gränssnittet gör den att människor slipper straffas för att de skriver saker i sitt eget format."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -50,16 +50,16 @@
   "Risken: tyst bindning"
  ],
  ".card .desc": [
-  "Ta emot användarens format och normalisera det själv. Telefonnummer med punkter, snedstreck eller mellanslag, datum som ”i morgon” eller ”12/3”, e-postadresser med lösa blanksteg – allt är rimlig indata. Rensa, tolka och spara den rena versionen utan att användaren behöver skriva om något.",
-  "Lagens andra halva: det du producerar ska vara stramt, följa standarder och vara entydigt. Datum enligt ISO 8601, id:n i en känd form, JSON med ett konsekvent schema. Generös indata fungerar bara för att utdatan håller ett kontrakt som resten av systemet kan lita på.",
-  "När indatan är tvetydig: gissa den troliga avsikten och be om bekräftelse – skicka inte tillbaka användaren till ett tomt fält. ”Menade du 3 dec?” slår en röd ram och felet ”ogiltigt format”. Att rädda situationen går snabbare, är vänligare och ger fler slutförda flöden.",
-  "Var generös med vad äldre klienter, äldre URL:er och äldre data skickar dig. Bryt inte länkar när sökvägar ändras – omdirigera. Avvisa inte sparade filer i förra årets format – uppgradera dem i tysthet. Användaren ska inte betala för din refaktorering.",
-  "Namn med bindestreck, adresser med lägenhetsnummer, priser med valutasymboler – låt tolken göra jobbet. Användaren har en mental bild av vad hen skriver in. Möt hen där i stället för att tvinga på en striktare form som bara din databas bryr sig om.",
-  "Ett fält med ett smart standardvärde tar emot ”jag bryr mig inte” som giltig indata. Land ifyllt via IP, valuta via språkinställning, roll via team – varje säker gissning är en sak mindre som användaren behöver skicka. Utdatan är fortfarande strikt; systemet gissade bara bra.",
-  "Postels lag har ett motexempel: alltför toleranta tolkar låter dålig data stelna till specifikation, och systemet ärver år av ”ja, det tar vi emot också”-bråte. Den strikta halvan spelar roll – var generös i kanten, strikt i kärnan, och dölj inte verklig tvetydighet med en gissning.",
-  "Postel och Tesler når samma slutsats från motsatta håll. Tesler säger att komplexiteten måste bo någonstans. Postel säger att när den bor i gränssnittet ska den ligga på systemets sida. Det förlåtande gränssnittet är systemet som tar hand om den verkliga världens stök.",
-  "”Boka ett flyg till mig på fredag” krävde förr ett exakt formulär. Inte längre. Modeller tar emot vaga formuleringar, stavfel, blandade språk, röst och text på en gång – den mest Postel-trogna ytterdörr vi någonsin har lanserat. Formulärfälten har inte försvunnit; de har flyttat in i modellen.",
-  "En generös tolk som i tysthet bestämmer sig för en tolkning är farlig. Användaren sa ”fredag” – modellen valde en. Postels kontrakt gäller fortfarande: visa vad du förstod, låt användaren rätta det, och gör aldrig om verklig tvetydighet till ett självsäkert svar."
+  "Ta emot användarens format och normalisera det sedan själv. Telefonnummer med punkter, snedstreck eller mellanslag, datum som ”i morgon” eller ”12/3” och e-postadresser med extra blanksteg är alla rimlig indata. Rensa, tolka och spara den rena versionen utan att användaren behöver skriva om något.",
+  "Lagens andra halva: det du producerar ska vara strikt, följa standarder och vara entydigt. Använd datum enligt ISO 8601, id:n i en känd form och JSON med ett konsekvent schema. Generös indata fungerar bara för att utdatan håller ett kontrakt som resten av systemet kan lita på.",
+  "När indatan är tvetydig: dra en slutsats om den troliga avsikten och be om bekräftelse. Skicka inte tillbaka användaren till ett tomt fält. ”Menade du 3 dec?” är bättre än en röd ram och felet ”ogiltigt format”. Användaren kommer vidare snabbare, bemöts vänligare och slutför fler flöden.",
+  "Var generös med vad äldre klienter, äldre URL:er och äldre data skickar dig. När sökvägar ändras ska du omdirigera de gamla länkarna så att de fortsätter fungera. När en sparad fil har förra årets format ska du uppgradera den i bakgrunden i stället för att avvisa den. Användaren ska inte betala för din refaktorering.",
+  "Ta emot namn med bindestreck, adresser med lägenhetsnummer och priser med valutasymboler, och låt tolken göra jobbet. Användaren har en mental bild av vad hen skriver in. Acceptera den formen i stället för att tvinga på en striktare form som bara din databas bryr sig om.",
+  "Ett fält med ett smart standardvärde tar emot ”jag bryr mig inte” som giltig indata. Fyll i land via IP, valuta via språkinställning och roll via team. Varje säkert antagande är en sak mindre som användaren behöver skicka. Utdatan är fortfarande strikt; systemet gissade bara bra.",
+  "Postels lag har ett motargument. Alltför toleranta tolkar låter dålig data bli en del av specifikationen, och systemet ärver år av undantag av typen ”ja, det tar vi emot också”. Den strikta halvan spelar roll: var generös i kanten och strikt i kärnan. Dölj inte verklig tvetydighet med en gissning.",
+  "Postel och Larry Tesler når samma slutsats från motsatta håll. Tesler säger att komplexiteten måste finnas någonstans. Postel säger att när den finns i gränsytan ska systemet hantera den. I ett förlåtande gränssnitt tar systemet hand om den verkliga världens stök.",
+  "”Boka ett flyg till mig på fredag” krävde förr ett exakt formulär. Det gör det inte längre. Modeller tar emot vaga önskemål, stavfel, blandade språk samt röst och text tillsammans. Inget tidigare gränssnitt har följt den generösa halvan av Postels lag så nära. Formulärfälten har inte försvunnit; de har flyttat in i modellen.",
+  "En generös tolk som i tysthet bestämmer sig för en tolkning är farlig. Användaren sa ”fredag”, och modellen valde en. Postels kontrakt gäller fortfarande: visa vad du förstod, låt användaren rätta det och gör aldrig om verklig tvetydighet till ett självsäkert svar."
  ],
  ".meta .label": [
   "Ta emot",
@@ -112,7 +112,7 @@
   "Allt som är säkert att gissa",
   "IP · språkinställning · historik",
   "Mindre att skriva",
-  "Bråte stelnar till specifikation",
+  "Dålig data blir specifikation",
   "Generös kant · strikt kärna",
   "Dölja tvetydighet",
   "<a href=\"teslers-law.html\">Teslers lag</a>",
@@ -129,14 +129,14 @@
   "Postels lag i AI-eran"
  ],
  ".ai-divider p": [
-  "Modeller är de mest generösa tolkarna av indata som någonsin byggts – och samtidigt den strängaste instansen när det gäller vilken tolkning de binder sig vid."
+  "Modeller är de mest generösa tolkarna av indata som någonsin byggts, men de binder sig ändå vid en enda tolkning."
  ],
  ".apply-list li": [
-  "Ett registreringsformulär avvisar telefonnummer med mellanslag eller punkter, och supporten hör hela tiden att folk inte kommer förbi fältet.",
+  "Ett registreringsformulär avvisar telefonnummer med mellanslag eller punkter, och supporten hör hela tiden att folk inte kan fylla i fältet.",
   "Hundratals gamla länkar, bokmärken och sparade filer pekar på URL:er som en omstrukturering snart ska ändra.",
   "En assistent tolkar en vag förfrågan, till exempel att boka något på fredag, och bestämmer sig i tysthet för en tolkning.",
-  "Ange vilka indataformat varje fält tar emot och normalisera sedan till ett kanoniskt sparat värde i stället för att låta användaren skriva om.",
-  "Håll utdatan till ett strikt kontrakt i API-specifikationen, med datum enligt ISO 8601 och ett stabilt schema som system nedströms kan lita på.",
+  "Ange vilka indataformat varje fält tar emot. Normalisera sedan till ett kanoniskt sparat värde i stället för att skicka tillbaka användaren för att skriva om.",
+  "Håll utdatan till ett strikt kontrakt i API-specifikationen. Använd datum enligt ISO 8601 och ett stabilt schema som system nedströms kan lita på.",
   "Ersätt fel om ogiltigt format med en gissning som användaren bekräftar, och lägg till omdirigeringar så att gamla URL:er och sparade filer fortsätter att fungera."
  ]
 }

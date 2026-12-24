@@ -6,14 +6,14 @@
   "Varje system har en komplexitet som <em>inte kan tas bort</em> – bara flyttas."
  ],
  "header .subtitle": [
-  "Varje system bär på en viss mängd komplexitet som inte går att minska. Frågan är bara vem som tar hand om den – systemet eller användaren. Bra design tar i det tysta på sig så mycket som möjligt."
+  "Varje system bär på en viss mängd komplexitet som inte går att minska. Frågan är bara vem som tar hand om den: systemet eller användaren. Bra design tar i det tysta på sig så mycket som möjligt."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Larry_Tesler\" target=\"_blank\" rel=\"noopener\">Larry Tesler</a> var en amerikansk datavetare på Xerox PARC och senare Apple, där han blev chefsforskare. Han uppfann klipp ut, kopiera och klistra in, och ägnade sin karriär åt att bekämpa lägen – på hans registreringsskylt stod det NO MODES.",
-  "Han formulerade lagen om komplexitetens bevarande omkring 1984, när han argumenterade för att utvecklare, som arbetar med ett system en gång, ska ta hand om komplexiteten i stället för att skjuta över den på användarna, som möter den varje dag."
+  "<a href=\"https://en.wikipedia.org/wiki/Larry_Tesler\" target=\"_blank\" rel=\"noopener\">Larry Tesler</a> var en amerikansk datavetare på Xerox PARC och senare Apple, där han blev chefsforskare. Han uppfann klipp ut, kopiera och klistra in, och ägnade sin karriär åt att bekämpa lägen. På hans registreringsskylt stod det NO MODES.",
+  "Tesler formulerade lagen om komplexitetens bevarande omkring 1984. Han menade att utvecklare ska ta hand om komplexiteten i stället för att skjuta över den på användarna. Utvecklare arbetar med ett system en gång, men användarna möter det varje dag."
  ],
  ".law-content .law-desc": [
-  "Varje applikation har en viss mängd komplexitet som inte går att minska. Frågan är bara vem som hanterar den – systemet och de som bygger det, eller varje användare, varje gång."
+  "Varje applikation har en viss mängd komplexitet som inte går att minska. Frågan är bara vem som hanterar den: systemet och de som bygger det, eller varje användare, varje gång."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -46,14 +46,14 @@
   "Risken: komplexiteten döljs"
  ],
  ".card .desc": [
-  "Varje applikation har en inneboende mängd komplexitet som inte går att ta bort. Det enda valet är var den bor: inne i systemet, där utvecklare och designer brottas med den, eller ute i det öppna, där användarna måste göra det.",
-  "Viss komplexitet är en nödvändig del av problemet – att boka en flygresa innebär faktiskt datum, platser och priser. Onödig komplexitet är den extra friktion vi lägger ovanpå. Den onödiga kan du ta bort; den inneboende kan du bara flytta.",
-  "Varje designbeslut skjuter bördan åt det ena eller andra hållet. Ett tomt textfält är enkelt att bygga men svårt att använda; ett guidat flöde är svårare att bygga men enkelt att slutföra. Arbetet försvinner inte – någon betalar för det.",
-  "Smarta standardval, autofyll, formatigenkänning och slutledning låter produkten göra grovjobbet. Varje fält du kan förifylla eller beräkna är ett beslut användaren aldrig behöver fatta – bördan hamnar där den hör hemma.",
-  "Rensa bort nödvändig komplexitet så dyker den upp igen som förvirring, fel eller supportärenden. Ett flöde som döljer nödvändiga steg tar inte bort arbetet – det lämnar bara användaren att upptäcka det igen den hårda vägen.",
-  "När komplexiteten måste nå användaren, visa den i lager. Visa den vanliga vägen först och göm avancerade alternativ bakom ”Mer”. Människor får en enkel yta utan att förlora det djup de ibland behöver.",
-  "En modell kan ta en rörig, tvetydig förfrågan och själv lösa stegen – den ultimata förflyttningen av komplexitet från användare till system. ”Planera min resa” ersätter ett dussin formulär. Bördan flyttas längre mot maskinen än någonsin tidigare.",
-  "När modellen tar hand om allt kan de nödvändiga delarna också försvinna – antagandena, avvägningarna och kantfallen som användaren faktiskt behövde väga. Bevarandet gäller fortfarande: lyft fram det som spelar roll, med källor, kontroller och en ångra-funktion."
+  "Varje applikation har en inneboende mängd komplexitet som inte går att ta bort. Det enda valet är var den finns. Den kan finnas inne i systemet, där utvecklare och designer hanterar den, eller i gränssnittet, där användarna måste göra det.",
+  "Viss komplexitet är en nödvändig del av problemet. Att boka en flygresa innebär faktiskt datum, platser och priser. Onödig komplexitet är den extra friktion som vi lägger ovanpå. Den onödiga komplexiteten kan du ta bort, men den inneboende kan du bara flytta.",
+  "Varje designbeslut flyttar bördan till systemet eller till användaren. Ett tomt textfält är enkelt att bygga men svårt att använda. Ett guidat flöde är svårare att bygga men enkelt att slutföra. Arbetet försvinner inte; någon måste alltid göra det.",
+  "Smarta standardval, autofyll, formatigenkänning och slutledning låter produkten göra det mesta av arbetet. Varje fält som du kan förifylla eller beräkna är ett beslut som användaren aldrig behöver fatta. Systemet tar på sig bördan, där den hör hemma.",
+  "Om du tar bort nödvändig komplexitet kommer den tillbaka som förvirring, fel eller supportärenden. Ett flöde som döljer nödvändiga steg tar inte bort arbetet. Det låter användarna upptäcka stegen på egen hand, med större ansträngning.",
+  "När komplexiteten måste nå användaren, visa den i lager. Visa den vanliga vägen först och lägg avancerade alternativ bakom ”Mer”. Människor får en enkel yta utan att förlora det djup de ibland behöver.",
+  "En modell kan ta en rörig, tvetydig förfrågan och själv lösa stegen. Det är den hittills största förflyttningen av komplexitet från användare till system. ”Planera min resa” ersätter ett dussin formulär, och bördan flyttas längre mot maskinen än någonsin tidigare.",
+  "När modellen tar hand om allt kan de nödvändiga delarna också försvinna: antagandena, avvägningarna och kantfallen som användaren faktiskt behövde väga. Bevarandet gäller fortfarande, så visa det som spelar roll, med källor, kontroller och en ångra-funktion."
  ],
  ".meta .label": [
   "Myntat av",
@@ -86,7 +86,7 @@
   "Komplexitetens bevarande",
   "Komplexitet flyttas, den försvinner aldrig",
   "Nödvändig för uppgiften",
-  "Självförvållad friktion",
+  "Friktion vi själva lägger till",
   "Ta bort det onödiga först",
   "Billigt att bygga · dyrt att använda",
   "Dyrt att bygga · lätt att använda",
@@ -96,9 +96,9 @@
   "Mer logik bakom kulisserna",
   "Dölja nödvändiga steg",
   "Fel · förvirring · ärenden",
-  "Ta hand om den, begrav den inte",
+  "Ta hand om den, dölj den inte",
   "Visning i lager",
-  "Den vanliga vägen för 80 %",
+  "Den vanliga vägen för 80 %",
   "Avancerade och sällsynta alternativ",
   "Formulär → avsikt",
   "Steg · val · sammanställning",
@@ -111,13 +111,13 @@
   "Teslers lag i AI-eran"
  ],
  ".ai-divider p": [
-  "AI är den mest kraftfulla komplexitetsabsorbenten hittills – och den mest lockande platsen att gömma komplexitet som användaren fortfarande behöver se."
+  "AI tar hand om mer komplexitet än något tidigare verktyg. Det är också den mest lockande platsen att gömma komplexitet som användaren fortfarande behöver se."
  ],
  ".apply-list li": [
   "Ett tomt textfält lanseras snabbt, men varje användare måste själv lista ut vilket format som godtas.",
-  "En förenklingssatsning föreslår att dölja steg som uppgiften verkligen kräver, som datum, platser eller priser.",
-  "En AI-funktion löser en rörig förfrågan från början till slut och avvägningarna den gjorde förblir osynliga.",
-  "Skilj inneboende komplexitet från onödig friktion i specifikationen, ta bort det onödiga och bestäm sedan vem som tar hand om resten.",
+  "Ett projekt för att förenkla flödet föreslår att dölja steg som uppgiften verkligen kräver, som datum, platser eller priser.",
+  "En AI-funktion löser en rörig förfrågan från början till slut, och avvägningarna den gjorde förblir osynliga.",
+  "Skilj inneboende komplexitet från onödig komplexitet i specifikationen. Ta bort den onödiga komplexiteten och bestäm sedan vem som tar hand om resten.",
   "Flytta arbete till systemet med smarta standardval, autofyll och formatigenkänning i stället för att lägga till ännu ett obligatoriskt fält.",
   "Lägg avancerade alternativ i ett lager bakom en Mer-kontroll så att den vanliga vägen förblir enkel utan att djupet går förlorat."
  ]

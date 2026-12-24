@@ -6,14 +6,14 @@
   "Wahrnehmbar · Bedienbar · Verständlich · <em>Robust</em>"
  ],
  "header .subtitle": [
-  "Barrierefreiheit ruht auf vier Prinzipien — Wahrnehmbar, Bedienbar, Verständlich, Robust. Hier ist, was jedes bedeutet, und die Erfolgskriterien, die jedes Team kennen sollte."
+  "Barrierefreiheit ruht auf vier Prinzipien: Wahrnehmbar, Bedienbar, Verständlich und Robust. Hier steht, was jedes bedeutet und welche Erfolgskriterien jedes Team kennen sollte."
  ],
  ".law-origin .body-text": [
-  "Die Web Content Accessibility Guidelines werden von der Web Accessibility Initiative des World Wide Web Consortium erstellt, die 1997 mit <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" target=\"_blank\" rel=\"noopener\">Tim Berners-Lee</a>s Erklärung startete, die Kraft des Web liege in seiner Universalität.",
-  "WCAG 1.0 erschien 1999; 2.0 (2008) ordnete alles unter den vier POUR-Prinzipien neu und wurde ISO-Standard und in weiten Teilen der Welt der rechtliche Maßstab. Nachfolgende Versionen — 2.1, 2.2 — erweiterten die Abdeckung auf Mobilgeräte, eingeschränktes Sehvermögen und kognitive Bedürfnisse."
+  "Die Web Accessibility Initiative des World Wide Web Consortium erstellt die Web Content Accessibility Guidelines (WCAG). Die Initiative startete 1997 mit <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" target=\"_blank\" rel=\"noopener\">Tim Berners-Lee</a>s Erklärung, die Kraft des Web liege in seiner Universalität.",
+  "WCAG 1.0 erschien 1999. WCAG 2.0 (2008) ordnete alles unter den vier POUR-Prinzipien neu. Die Version wurde ISO-Standard und in weiten Teilen der Welt der rechtliche Maßstab. Die Versionen 2.1 und 2.2 erweiterten die Abdeckung auf Mobilgeräte, eingeschränktes Sehvermögen und kognitive Bedürfnisse."
  ],
  ".law-content .law-desc": [
-  "Inhalte müssen wahrnehmbar, bedienbar, verständlich und robust sein. POUR ist der beständige Kern: Jedes einzelne Erfolgskriterium ist eines dieser vier Versprechen, konkret gemacht."
+  "Inhalte müssen wahrnehmbar, bedienbar, verständlich und robust sein. POUR ist der beständige Kern: Jedes Erfolgskriterium macht aus einem dieser vier Prinzipien einen konkreten Test."
  ],
  ".law-meta .label": [
   "Geprägt von",
@@ -54,17 +54,17 @@
   "KI als die neue assistive Schicht"
  ],
  ".card .desc": [
-  "Informationen und UI-Komponenten müssen so präsentiert werden, dass Nutzer sie wahrnehmen können — über Sehen, Hören oder Tasten. Was Nutzer nicht wahrnehmen können, können sie nicht benutzen.",
-  "UI-Komponenten und Navigation müssen bedienbar sein. Erfordert etwas eine Maus mit pixelgenauem Zielen oder eine ruhige Hand, sind große Teile der Nutzer ausgesperrt.",
+  "Informationen und UI-Komponenten müssen so präsentiert werden, dass Nutzer sie über Sehen, Hören oder Tasten wahrnehmen können. Was Nutzer nicht wahrnehmen können, können sie nicht benutzen.",
+  "UI-Komponenten und Navigation müssen bedienbar sein. Erfordert etwas eine Maus mit pixelgenauem Zielen oder eine ruhige Hand, können viele Menschen es nicht benutzen.",
   "Informationen und die Bedienung der Oberfläche müssen verständlich sein. Vorhersagbares Verhalten und einfache Sprache zählen ebenso viel wie visuelles Design.",
-  "Inhalte müssen robust genug sein, um von User Agents zuverlässig interpretiert zu werden — einschließlich assistiver Technologien. Die heute barrierefreie Seite muss auch für die Screenreader und Geräte von morgen barrierefrei bleiben.",
-  "Text muss gegen seinen Hintergrund 4,5:1 für normalen Text oder 3:1 für großen Text (ab 18pt, oder ab 14pt fett) erreichen. Alles darunter macht Texte für sehschwache Nutzer unlesbar.",
-  "Jedes Nicht-Text-Element braucht eine Textalternative, die dieselbe Bedeutung vermittelt. Dekorative Bilder verwenden ein leeres alt; informative Bilder beschreiben den Inhalt.",
-  "Jedes interaktive Element muss per Tastatur erreichbar und bedienbar sein. Keine Nur-Maus-Menüs, kein Drag-and-drop ohne Alternative, kein Nur-Hover-Enthüllen kritischer Informationen.",
-  "Der Tastaturfokus muss immer sichtbar sein. Wer die Standard-Umrandung entfernt, ohne einen klareren Ersatz zu liefern, lässt Tastaturnutzer stranden — sie können buchstäblich nicht sehen, wo sie sind.",
-  "Zeigerziele müssen mindestens 24×24 CSS-Pixel groß sein (AA, WCAG 2.2) — 44×44 für AAA (2.5.5). Winzige Tippziele machen mobile Seiten für alle mit geringer Präzision oder großen Fingern unbrauchbar.",
-  "Jede UI-Komponente muss ihren Namen, ihre Rolle und ihren aktuellen Zustand an assistive Technologie melden. Verwenden Sie das richtige Element für die richtige Aufgabe — <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;button&gt;</code> für Aktionen, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;a href&gt;</code> für Navigation, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;label&gt;</code> für Eingaben. ARIA nur, wenn natives HTML es nicht ausdrücken kann.",
-  "Bild- und Sprachmodelle können Bilder beschreiben und Audio in großem Maßstab transkribieren. Aber die Ausgabe braucht Prüfung — eine selbstsichere, falsche Bildunterschrift ist schlimmer als gar keine.",
+  "Inhalte müssen robust genug sein, damit User Agents, einschließlich assistiver Technologien, sie zuverlässig interpretieren können. Die heute barrierefreie Seite muss auch für die Screenreader und Geräte von morgen barrierefrei bleiben.",
+  "Text muss gegen seinen Hintergrund 4,5:1 für normalen Text oder 3:1 für großen Text (ab 18pt, oder ab 14pt fett) erreichen. Geringerer Kontrast macht Text für viele sehschwache Menschen unlesbar.",
+  "Jedes Nicht-Text-Element braucht eine Textalternative, die dieselbe Bedeutung vermittelt. Dekorative Bilder verwenden einen leeren Alt-Text. Informative Bilder brauchen einen Alt-Text, der den Inhalt beschreibt.",
+  "Menschen müssen jedes interaktive Element per Tastatur erreichen und bedienen können. Vermeiden Sie Menüs, die nur mit der Maus funktionieren, Drag-and-drop ohne Alternative und kritische Informationen, die nur beim Hover erscheinen.",
+  "Der Tastaturfokus muss immer sichtbar sein. Wenn Sie die Standard-Umrandung entfernen, ohne einen klareren Ersatz zu liefern, können Tastaturnutzer nicht sehen, wo sie sind.",
+  "Zeigerziele müssen für AA mindestens 24×24 CSS-Pixel groß sein (WCAG 2.2), für AAA 44×44 (2.5.5). Winzige Tippziele machen mobile Seiten für alle mit geringer Präzision oder großen Fingern unbrauchbar.",
+  "Jede UI-Komponente muss ihren Namen, ihre Rolle und ihren aktuellen Zustand an assistive Technologie melden. Verwenden Sie das richtige Element für jede Aufgabe: <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;button&gt;</code> für Aktionen, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;a href&gt;</code> für Navigation und <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;label&gt;</code> für Eingaben. Verwenden Sie ARIA nur, wenn natives HTML es nicht ausdrücken kann.",
+  "Bild- und Sprachmodelle können Bilder beschreiben und Audio in großem Maßstab transkribieren. Aber Menschen müssen die Ausgabe prüfen, denn eine selbstsichere, falsche Bildunterschrift ist schlimmer als gar keine.",
   "Screenreader, Live-Untertitel und „Erklär mir diese Seite“ werden zu KI-Funktionen. Liefern Sie saubere Semantik aus, damit das Modell mit korrekter Struktur arbeiten kann."
  ],
  ".meta .label": [
@@ -106,13 +106,13 @@
   "Achtung"
  ],
  ".meta .value": [
-  "1.1 – 1.4",
+  "1.1–1.4",
   "Sehen · Hören · Tasten",
   "Nutzer kann Inhalt nicht wahrnehmen",
-  "2.1 – 2.5",
+  "2.1–2.5",
   "Tastatur · Touch · Schalter",
   "Nutzer kann nicht interagieren",
-  "3.1 – 3.3",
+  "3.1–3.3",
   "Sekundarstufe I empfohlen",
   "Nutzer verwirrt oder in die Irre geführt",
   "4.1",
@@ -122,9 +122,9 @@
   "3 : 1 (AA) · 4,5 : 1 (AAA)",
   "WebAIM Contrast Checker",
   "&lt;img&gt; · SVG · Icon-Fonts",
-  "alt=\"\" versteckt vor dem Screenreader",
+  "alt=„“ versteckt vor dem Screenreader",
   "Präfix „Bild von …“",
-  "Maus ausstöpseln",
+  "Maus trennen",
   "div onclick · eigene Widgets",
   "Visuell ≡ DOM ≡ Tab-Reihenfolge",
   "Browserblaue Umrandung · nicht entfernen",
@@ -141,24 +141,24 @@
   "Plausible, aber falsche Ausgabe",
   "KI-gestützte AT",
   "Saubere Rollen und Semantik",
-  "Müll rein → Müll raus"
+  "Schlechter Input → schlechter Output"
  ],
  ".ai-divider h2": [
   "Barrierefreiheit im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "KI wird beides: ein Weg, Barrierefreiheits-Metadaten in großem Maßstab zu erzeugen, und die assistive Schicht selbst — keines von beiden ersetzt die menschliche Prüfung."
+  "KI wird beides: ein Weg, Barrierefreiheits-Metadaten in großem Maßstab zu erzeugen, und die assistive Schicht selbst. Keines von beiden ersetzt die menschliche Prüfung."
  ],
  ".section-heading": [
   "Die vier Prinzipien",
   "Zentrale Erfolgskriterien"
  ],
  ".apply-list li": [
-  "Ihr schreibt Akzeptanzkriterien für eine neue Komponente und müsst die Accessibility-Latte vor der Schätzung festlegen.",
+  "Sie schreiben Akzeptanzkriterien für eine neue Komponente und müssen die Anforderungen an die Barrierefreiheit festlegen, bevor die Entwicklung den Aufwand schätzt.",
   "Ein Redesign entfernt den Fokusrahmen des Browsers, und Tastaturnutzende erkennen nicht mehr, wo sie gerade sind.",
   "Die Rechtsabteilung fragt, ob die App AA erfüllt, und niemand im Team weiß, welche Kriterien geprüft wurden.",
-  "Prüft Fließtext auf 4.5:1 und großen Text auf 3:1, bevor ihr die Farbtokens an die Entwicklung übergebt.",
-  "Zieht die Maus ab und durchlauft den kompletten Flow per Tastatur; visuelle Reihenfolge, DOM und Tab-Reihenfolge müssen übereinstimmen.",
-  "Dimensioniert jedes Zielelement auf mindestens 24 × 24 CSS-Pixel für AA, bei AAA auf 44 × 44."
+  "Prüfen Sie Fließtext auf 4,5:1 und großen Text auf 3:1, bevor Sie die Farbtokens an die Entwicklung übergeben.",
+  "Trennen Sie die Maus und durchlaufen Sie den kompletten Flow per Tastatur. Prüfen Sie, ob die visuelle Reihenfolge mit DOM und Tab-Reihenfolge übereinstimmt.",
+  "Dimensionieren Sie jedes Zielelement auf mindestens 24 × 24 CSS-Pixel für AA, bei AAA auf 44 × 44."
  ]
 }

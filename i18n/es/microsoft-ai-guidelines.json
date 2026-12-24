@@ -6,14 +6,14 @@
   "Una lista de comprobación para las partes de la IA que <em>dan la cara al usuario</em>."
  ],
  "header .subtitle": [
-  "Dieciocho directrices para diseñar productos con IA, agrupadas según cuándo aprietan: lo que prometes de entrada, cómo te comportas durante el uso, qué pasa cuando el sistema se equivoca y cómo cambia con el tiempo. El cuarto grupo es el que casi todos los equipos se saltan."
+  "Dieciocho directrices para diseñar productos con IA, agrupadas según cuándo importan. Cubren lo que prometes de entrada, cómo te comportas durante el uso, qué pasa después de un error y cómo cambia el sistema con el tiempo. El cuarto grupo es el que la mayoría de los equipos se salta."
  ],
  ".law-origin .body-text": [
-  "El conjunto lo publicaron en CHI 2019 trece investigadores y diseñadores: <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a>, <a href=\"people.html#p-jina-suh\">Jina Suh</a>, <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a> y <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Doce de ellos trabajaban en Microsoft, en Redmond; el decimotercero venía de la Paul G. Allen School de la Universidad de Washington. No se inventó desde cero: el equipo reunió más de 150 recomendaciones de dos décadas de investigación y literatura profesional, eliminó los duplicados y sometió lo que quedaba a cuatro rondas de prueba.",
-  "La última ronda es la que conviene conocer. Cuarenta y nueve profesionales del diseño aplicaron las directrices candidatas a veinte productos de IA que usaban a diario, juzgando dónde se cumplía o se rompía cada una. Así sobrevivieron dieciocho, y por eso cada una está escrita como algo que puedes buscar en una pantalla y no como un principio con el que asientes."
+  "Trece investigadores y diseñadores publicaron el conjunto en CHI 2019. Siete de ellos eran <a href=\"people.html#p-saleema-amershi\">Saleema Amershi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a>, <a href=\"people.html#p-mihaela-vorvoreanu\">Mihaela Vorvoreanu</a>, <a href=\"people.html#p-adam-fourney\">Adam Fourney</a>, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-penny-collisson\">Penny Collisson</a> y <a href=\"people.html#p-jina-suh\">Jina Suh</a>. Los otros seis eran <a href=\"people.html#p-shamsi-iqbal\">Shamsi Iqbal</a>, <a href=\"people.html#p-paul-n-bennett\">Paul N. Bennett</a>, <a href=\"people.html#p-kori-inkpen\">Kori Inkpen</a>, <a href=\"people.html#p-jaime-teevan\">Jaime Teevan</a>, <a href=\"people.html#p-ruth-kikin-gil\">Ruth Kikin-Gil</a> y <a href=\"people.html#p-eric-horvitz\">Eric Horvitz</a>. Doce de los 13 trabajaban en Microsoft, en Redmond, y el otro venía de la Paul G. Allen School de la Universidad de Washington. Las directrices se basan en trabajos anteriores. El equipo reunió más de 150 recomendaciones de dos décadas de investigación y literatura profesional. Después fusionó los duplicados y sometió las recomendaciones restantes a cuatro rondas de prueba.",
+  "La última ronda es la que más conviene conocer. En ella, 49 profesionales del diseño aplicaron las directrices candidatas a 20 productos de IA que usaban a diario. Juzgaron dónde se cumplía o se rompía cada una. Así sobrevivieron 18 directrices. También por eso cada una describe algo que puedes buscar en una pantalla, no un principio fácil de aceptar."
  ],
  ".law-content .law-desc": [
-  "Los productos con IA fallan en las costuras, no en el modelo. Las directrices nombran esas costuras y las ordenan según cuándo duelen: la promesa que haces antes del uso, los modales que mantienes durante, la reparación que ofreces cuando te equivocas y la forma en que cambias bajo los pies de alguien con el tiempo."
+  "Los productos con IA fallan en los puntos donde se encuentran con las personas, no en el modelo. Las directrices nombran esos puntos y los ordenan según cuándo causan daño. Primero vienen la promesa que haces antes del uso y tu comportamiento durante el uso. Después vienen la reparación que ofreces cuando te equivocas y la forma en que cambias con el tiempo."
  ],
  ".law-meta .label": [
   "Publicado por",
@@ -26,12 +26,12 @@
   "Audita una función frente a las cuatro fases"
  ],
  ".apply-list li": [
-  "Se está especificando una función que predice, sugiere, ordena o genera, y nadie ha escrito qué debe hacer cuando se equivoque.",
-  "Se está añadiendo un asistente a un producto que ya funciona, y el equipo decide cuánta presencia debe tener.",
+  "Tu equipo está especificando una función que predice, sugiere, ordena o genera, y nadie ha escrito qué debe hacer cuando se equivoque.",
+  "Tu equipo está añadiendo un asistente a un producto que ya funciona y debe decidir cuánta presencia debe tener.",
   "Un modelo va a empezar a aprender del comportamiento, y nadie ha decidido qué puede ver o desactivar el usuario.",
   "Pasa una función por las cuatro fases en orden y escribe una respuesta concreta para cada directriz, en lugar de un veredicto de que está cubierta.",
-  "Da a la fase de error el mismo peso que al camino feliz, porque cinco de las dieciocho tratan de la reparación y son las que la gente recuerda.",
-  "Trata el grupo del largo plazo como un requisito de lanzamiento, porque recordar, aprender y cambiar en silencio solo se notan tras meses de uso."
+  "Da a la fase de error el mismo peso que a las fases en las que todo funciona. Cinco de las 18 directrices tratan de la reparación, y son las que la gente recuerda.",
+  "Trata el grupo del largo plazo como un requisito de lanzamiento, porque los efectos de recordar, aprender y cambiar en silencio solo se notan tras meses de uso."
  ],
  ".card .tag": [
   "Al principio",
@@ -79,25 +79,25 @@
  ],
  ".card .desc": [
   "Antes de que nadie confíe en la función, debería poder decir para qué sirve. Enuncia la capacidad en palabras llanas en el punto de uso, no en una página de ayuda que nadie abre.",
-  "Di con qué frecuencia se equivoca el sistema. Es la directriz que más productos se saltan, porque admitir una tasa de acierto parece confesar un defecto en vez de fijar una expectativa.",
+  "Di con qué frecuencia se equivoca el sistema. Es la directriz que los productos se saltan más a menudo, porque indicar una tasa de acierto parece admitir un defecto en vez de fijar una expectativa.",
   "Actúa o interrumpe según la tarea que la persona tiene delante. Una sugerencia acertada en el momento equivocado es una interrupción, y así se juzga.",
   "Muestra lo que pertenece a la tarea en curso y nada más. La relevancia es un filtro sobre lo que enseñas, no un orden que aplicas después de haberlo enseñado todo.",
-  "Entrega la experiencia como la gente la espera en su contexto social y cultural. El tono, la formalidad y la franqueza se leen al instante y no se recuperan después con una disculpa.",
+  "Entrega la experiencia como la gente la espera en su contexto social y cultural. La gente percibe al instante el tono, la formalidad y la franqueza, y una disculpa posterior no deshace la elección equivocada.",
   "El lenguaje y el comportamiento del sistema no deberían reforzar estereotipos injustos. El autocompletado, el orden y los valores por defecto llevan hasta la interfaz los supuestos de sus datos de entrenamiento.",
-  "Haz que el sistema sea fácil de llamar cuando se le quiere. Una capacidad que solo aparece cuando ella decide aparecer no sirve de apoyo para nada.",
-  "Haz que sea fácil de ignorar o de apartar. Es la directriz contra la que discute la presión comercial, porque una función que nadie puede descartar luce mejor en una gráfica de uso.",
-  "Deja que la gente edite, afine o se recupere cuando el sistema se equivoca. Equivocarse se sobrevive; equivocarse sin vuelta atrás es lo que convierte un fallo en una queja.",
-  "Cuando el sistema no sabe qué se quiso decir, debería preguntar o hacer menos, en lugar de adivinar con aplomo. Tres buenas opciones superan a una respuesta equivocada servida sin un atisbo de duda.",
-  "Deja que la gente llegue a una explicación del comportamiento. No una ficha del modelo: el motivo de esta ruta, este resultado, este orden, en el lugar donde lo están mirando.",
-  "Guarda memoria a corto plazo para que la gente pueda remitirse a ella en vez de repetirse. Sin ella cada intercambio empieza de cero y la carga recae en la persona.",
-  "Personaliza a partir de lo que la gente hace de verdad y no de lo que dijo una vez en una pantalla de ajustes. El comportamiento es la señal más honesta, y se sigue entregando gratis.",
-  "Limita el cambio disruptivo. Un sistema que mejora de la noche a la mañana también ha movido todo lo que la persona había aprendido, y el coste de reaprender se le cobra a ella, no a ti.",
+  "Haz que el sistema sea fácil de llamar cuando se le quiere. La gente no puede apoyarse en una capacidad que solo aparece cuando el sistema la activa.",
+  "Haz que el sistema sea fácil de ignorar o de descartar. La presión comercial va en contra de esta directriz, porque una función que nadie puede descartar luce mejor en una gráfica de uso.",
+  "Deja que la gente edite, afine o se recupere cuando el sistema se equivoca. La gente puede aceptar un error que puede deshacer. Un error sin vuelta atrás se convierte en una queja.",
+  "Cuando no está claro qué quiso decir el usuario, el sistema debería preguntar o hacer menos, en lugar de adivinar con seguridad. Tres buenas opciones son mejores que una respuesta equivocada dada sin ninguna señal de duda.",
+  "Deja que la gente llegue a una explicación del comportamiento. Una ficha del modelo no basta. Da el motivo de esta ruta, este resultado o este orden en el lugar donde lo están mirando.",
+  "Guarda memoria a corto plazo para que la gente pueda remitirse a ella en vez de repetirse. Sin esta memoria, cada intercambio empieza de cero y la persona tiene que hacer el trabajo extra.",
+  "Personaliza a partir de lo que la gente hace de verdad y no de lo que dijo una vez en una pantalla de ajustes. El comportamiento es la señal más honesta, y la gente la sigue dando sin coste.",
+  "Limita el cambio disruptivo. Un sistema que mejora de la noche a la mañana también ha cambiado todo lo que la persona había aprendido. Esa persona paga el coste de reaprender, no tú.",
   "Deja que la gente corrija el sistema de forma pequeña y concreta durante el uso normal. Un pulgar abajo sobre toda una sesión dice mucho menos que una corrección sobre un solo elemento.",
   "Muestra qué va a cambiar una corrección. Un comentario que se desvanece dentro del sistema enseña a la gente que su entrada no importa, y dejan de darla.",
-  "Ofrece un único sitio para ajustar qué observa el sistema y cómo se comporta. Los controles por elemento no sustituyen a poder bajarlo todo de una vez.",
+  "Ofrece un único sitio para ajustar qué observa el sistema y cómo se comporta. Los controles por elemento no sustituyen a un control que baje la intensidad de todo el sistema.",
   "Di cuándo se añaden o cambian capacidades. La gente construye hábitos alrededor de lo que un sistema sabía hacer el mes pasado, y las actualizaciones silenciosas rompen esos hábitos sin explicación.",
-  "Decir qué tan bien funciona el sistema ya era incómodo en un recomendador y es más difícil en un modelo que escribe prosa fluida con cualquier nivel de confianza. La segunda directriz es hoy la peor atendida de las dieciocho.",
-  "El descarte eficiente siempre fue la directriz contra la que discute la presión comercial. Un asistente colocado en cada superficie convierte ignorarlo en la interacción principal, y el coste de equivocarse ahí se acumula."
+  "Decir qué tan bien funciona el sistema ya era incómodo en un recomendador. Es más difícil en un modelo que escribe prosa fluida con cualquier nivel de confianza. De las 18 directrices, la segunda es hoy la que peor atienden los productos.",
+  "La presión comercial siempre ha ido en contra del descarte eficiente. Cuando un asistente aparece en cada superficie, ignorarlo se convierte en la interacción principal. Entonces, el coste de resolver mal el descarte sigue creciendo."
  ],
  ".meta .label": [
   "Ideal para",
@@ -227,7 +227,7 @@
   "Las directrices en la era de la IA"
  ],
  ".ai-divider p": [
-  "Escritas en 2019 para recomendadores y autocompletado, y luego entregadas a una generación de sistemas que responden. La mayoría siguen en pie; unas pocas caen ahora de otra manera."
+  "Las directrices se escribieron en 2019 para recomendadores y autocompletado, y luego se aplicaron a una generación de sistemas que conversan. La mayoría sigue siendo válida, pero unas pocas funcionan ahora de otra manera."
  ],
  ".phase-head h2": [
   "Al principio",
@@ -238,7 +238,7 @@
  ".phase-head .phase-note": [
   "Lo que el producto promete antes de que nadie confíe en él.",
   "Cómo se comporta mientras alguien está en mitad de una tarea.",
-  "Qué ofrece una vez que ya se ha equivocado.",
-  "Cómo cambia bajo los pies de alguien a lo largo de meses de uso."
+  "Qué ofrece después de haberse equivocado.",
+  "Cómo cambia para una persona a lo largo de meses de uso."
  ]
 }

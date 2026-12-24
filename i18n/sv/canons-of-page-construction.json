@@ -6,14 +6,14 @@
   "Marginalerna som <em>skrivarna</em> mätte upp."
  ],
  "header .subtitle": [
-  "De klassiska förhållandena mellan marginaler och textblock bakom läsbara sidlayouter. Ett textblock i sidans egen proportion, en innermarginal smalare än yttermarginalen, en fotmarginal djupare än huvudmarginalen: regler rekonstruerade ur medeltida handskrifter som fortfarande får en läsvy på skärmen att kännas genomarbetad."
+  "De klassiska förhållandena mellan marginaler och textblock bakom läsbara sidlayouter. Textblocket får sidans egen proportion, innermarginalen är smalare än yttermarginalen och fotmarginalen är djupare än huvudmarginalen. Reglerna, som är rekonstruerade ur medeltida handskrifter, får fortfarande en läsvy på skärmen att kännas genomarbetad."
  ],
  ".law-origin .body-text": [
-  "Det äldsta bevarade diagrammet är en skiss av 1200-talsbyggmästaren Villard de Honnecourt som delar in en sida med diagonaler. <a href=\"https://en.wikipedia.org/wiki/Jan_Tschichold\" target=\"_blank\" rel=\"noopener\">Jan Tschichold</a> mätte textblocken i medeltida handskrifter och rekonstruerade i en essä från 1953, senare samlad i The Form of the Book, det han kallade den gyllene kanonen: en sida i 2:3, ett textblock i samma proportion med en höjd lika med sidans bredd, och marginaler i förhållandet 2:3:4:6.",
-  "Andra nådde samma geometri på andra vägar. J. A. van de Graaf publicerade 1946 en diagonalkonstruktion som fungerar för alla sidformat, och Raúl Rosarivo härledde 1947 en version byggd på niondelar ur Gutenbergs bibel. På skärmar finns ingen bindmarginal och ingen motstående sida, men vanan att sätta ett textblock smalare än visningsytan, i en medveten proportion, är samma idé."
+  "Det äldsta bevarade diagrammet är en skiss av 1200-talsbyggmästaren Villard de Honnecourt. Skissen delar in en sida med diagonaler. <a href=\"https://en.wikipedia.org/wiki/Jan_Tschichold\" target=\"_blank\" rel=\"noopener\">Jan Tschichold</a> mätte textblocken i medeltida handskrifter. I en essä från 1953, senare samlad i The Form of the Book, rekonstruerade han det han kallade den gyllene kanonen. Sidan är 2:3. Textblocket har samma proportion, och dess höjd är lika med sidans bredd. Marginalerna står i förhållandet 2:3:4:6.",
+  "Andra nådde samma geometri med andra metoder. J. A. van de Graaf publicerade 1946 en diagonalkonstruktion som fungerar för alla sidformat. Raúl Rosarivo härledde 1947 en version byggd på niondelar ur Gutenbergs bibel. En skärm har ingen bindmarginal och ingen motstående sida. Men idén är densamma: ett textblock som är smalare än visningsytan, satt i en medveten proportion."
  ],
  ".law-content .law-desc": [
-  "Ge textblocket sidans egen proportion och placera det förskjutet från mitten: innermarginalen smalast, sedan huvud, sedan ytter, sedan fot, i förhållandet 2:3:4:6. Blockets höjd är lika med sidans bredd, så text och sida delar samma geometri och ögat uppfattar sidan som komponerad."
+  "Ge textblocket sidans egen proportion och placera det förskjutet från mitten. Marginalerna växer i förhållandet 2:3:4:6, från innermarginalen till huvudet, yttermarginalen och foten. Blockets höjd är lika med sidans bredd, så text och sida delar samma geometri och ögat uppfattar sidan som komponerad."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -50,16 +50,16 @@
   "Genererade layouter som känner sidan"
  ],
  ".card .desc": [
-  "Tschicholds rekonstruktion utgår från en sida som är två enheter bred och tre hög, med ett textblock i samma form, 2:3. När block och sida delar proportion faller marginalerna på plats genom konstruktionen snarare än genom tycke och smak.",
-  "Dra diagonalerna över uppslaget och över varje sida, förbind skärningspunkterna, så framträder textblocket med marginaler på en niondel och två niondelar. Konstruktionen kräver inga siffror, och därför kunde skrivarna använda den.",
-  "Inner, huvud, ytter, fot. Innermarginalen är minst eftersom två av dem möts vid ryggen och läses som en; fotmarginalen är störst eftersom ett block som sitter lågt på sidan ser ut att falla av. Samma instinkt gäller ett kort: mer luft under texten än ovanför.",
-  "Kanonerna förutsätter en enda spalt med 45 till 75 tecken per rad. På skärmen blir textblocket en max-width: ungefär 60 till 70 tecken brödtext, centrerad eller förskjuten, där resten av visningsytan lämnas som marginal i stället för att fyllas.",
-  "En skärm har ingen motstående sida, så innermarginalen förlorar sitt syfte och blocket kan sitta symmetriskt. Behåll den andra asymmetrin: mer luft under texten än ovanför, och en huvudmarginal som växer med visningsytan i stället för att sitta fast i överkanten.",
-  "Kanonerna mäter marginaler i bråkdelar av sidan, men en skärm har ingen fast sida. Mät dem i typografin i stället: en huvudmarginal på två eller tre radhöjder, en fot på fyra, avstånd mellan avsnitt i hela rader. Proportionen består; linjalen byts ut.",
-  "Läsvyer i webbläsare, e-boksappar och dokumentationssajter är kanonerna i modern tappning: en spalt, generösa marginaler, en radlängd som styrs av typografin. Om produkten har ett läsläge, använd kanonerna där och låt resten av gränssnittet vara tätt.",
-  "Dashboards, redigerare, tabeller och kartor är arbetsytor, inte sidor att läsa. Där får kanonerna ge vika för täthet och layouter från kant till kant; en handskriftsmarginal runt ett kalkylark slösar bara bort skärmen.",
+  "Tschicholds rekonstruktion utgår från en sida som är 2 enheter bred och 3 enheter hög, med ett textblock i samma form, 2:3. När block och sida delar proportion är det konstruktionen, inte smaken, som bestämmer marginalerna.",
+  "Dra diagonalerna över uppslaget och över varje sida, och förbind sedan skärningspunkterna. Då framträder textblocket med marginaler på en niondel och två niondelar. Konstruktionen kräver inga siffror, och därför kunde skrivarna använda den.",
+  "Inner, huvud, ytter, fot. Innermarginalen är minst eftersom två innermarginaler möts vid ryggen och läses som en. Fotmarginalen är störst eftersom ett block som sitter lågt på sidan ser ut att falla av. Samma instinkt gäller ett kort: lämna mer utrymme under texten än ovanför.",
+  "Kanonerna förutsätter en enda spalt med 45 till 75 tecken per rad. På skärmen blir textblocket en max-width på ungefär 60 till 70 tecken brödtext, centrerad eller förskjuten. Lämna resten av visningsytan som marginal i stället för att fylla den.",
+  "En skärm har ingen motstående sida, så innermarginalen förlorar sitt syfte och blocket kan sitta symmetriskt. Behåll den andra asymmetrin: mer utrymme under texten än ovanför. Låt huvudmarginalen växa med visningsytan i stället för att sitta fast i överkanten.",
+  "Kanonerna mäter marginaler i bråkdelar av sidan, men en skärm har ingen fast sida. Mät dem i typografin i stället. Använd två eller tre radhöjder för huvudmarginalen, fyra för foten och hela rader för avstånden mellan avsnitt. Proportionen är densamma, men enheten ändras.",
+  "Läsvyer i webbläsare, e-boksappar och dokumentationssajter tillämpar kanonerna i dag: en spalt, generösa marginaler och en radlängd som styrs av typografin. Om produkten har ett läsläge, använd kanonerna där och låt resten av gränssnittet vara tätt.",
+  "Dashboards, redigerare, tabeller och kartor är arbetsytor, inte sidor att läsa. Där ersätts kanonerna av täthet och layouter från kant till kant. En handskriftsmarginal runt ett kalkylark slösar bara bort skärmen.",
   "Långa svar från en modell läses bättre i en avvägd spalt med riktiga marginaler än i en chattbubbla som sträcker sig över hela fönstret. När ett svar blir ett dokument, byt till en läslayout som bygger på kanonerna.",
-  "En modell som gör layouten för en rapport eller en bild kan få kanonerna som villkor: block i sidans proportion, fot djupare än huvud, radlängd på 60 till 70 tecken. Resultatet slutar se ut som text som hällts i en låda."
+  "Du kan ge kanonerna som villkor till en modell som gör layouten för en rapport eller en presentationsbild. Be om ett block i sidans proportion, en fot djupare än huvudet och en radlängd på 60 till 70 tecken. Då slutar resultatet se ut som text som hällts i en låda."
  ],
  ".meta .label": [
   "Bäst för",
@@ -120,7 +120,7 @@
   "Folk läser, de styr inte",
   "Bubbla → sida",
   "Svaren blir långa",
-  "Chattram runt en essä",
+  "Chattgränssnitt runt en essä",
   "Hälld text → komponerad sida",
   "Dokument genereras",
   "Marginaler som struntar i textstorleken"
@@ -133,7 +133,7 @@
  ],
  ".apply-list li": [
   "Du designar en mall för långa artiklar, ett hjälpcenter eller versionsinformation som folk läser i flera minuter snarare än skummar.",
-  "Brödtexten sträcker sig från kant till kant på en bred skärm och testpersoner säger att det är svårt att hitta tillbaka till nästa rad.",
+  "Brödtexten sträcker sig från kant till kant på en bred skärm, och testpersoner säger att det är svårt att hitta tillbaka till nästa rad.",
   "Din assistent börjar ge så långa svar att en chattbubbla över hela fönstret inte längre passar dem.",
   "Begränsa lässpalten till 60 till 70 tecken brödtext och lämna resten av visningsytan som marginal.",
   "Ge blocket mer luft under än ovanför, enligt det klassiska förhållandet 2:3:4:6 mellan inner-, huvud-, ytter- och fotmarginal.",

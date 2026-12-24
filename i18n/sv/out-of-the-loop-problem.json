@@ -6,11 +6,11 @@
   "Ju <em>bättre</em> det går, desto sämre kan du ta över."
  ],
  "header .subtitle": [
-  "Prestationsproblemet utanför loopen: att övervaka automation nöter ner just de färdigheter som krävs för att ta över när den fallerar. Ju längre systemet går bra, desto mindre övning får personen som övervakar det – och överlämningen kommer alltid i det svåraste ögonblicket."
+  "Prestationsproblemet utanför loopen: människor som övervakar automation förlorar just de färdigheter som de behöver för att ta över när den fallerar. Ju längre systemet går bra, desto mindre övning får personen som övervakar det. Och överlämningen kommer oftast i det svåraste ögonblicket."
  ],
  ".law-origin .body-text": [
-  "Lisanne Bainbridge beskrev fenomenet 1983 i Ironies of Automation: automationen tar över de enkla delarna av ett jobb, lämnar åt operatören det som var för svårt att automatisera och förväntar sig sedan att samma operatör, som nu saknar övning, ska kliva in i det ögonblick då maskinen når sin gräns.",
-  "Mica Endsley och Esin Kiris namngav och mätte effekten i Human Factors 1995. De fann att personer som övervakade en automatiserad uppgift återhämtade sig långsammare efter ett fel än personer som själva hade utfört uppgiften. Tre trådar löper genom fenomenet: lägesmedvetenheten bleknar, vaksamheten avtar under ett lugnt pass och den manuella färdigheten nöts ner av att inte användas."
+  "Lisanne Bainbridge beskrev problemet 1983 i Ironies of Automation. Automationen tar över de enkla delarna av ett jobb och lämnar åt operatören det som var för svårt att automatisera. Den förväntar sig sedan att samma operatör, som nu saknar övning, ska kliva in i det ögonblick då maskinen når sin gräns.",
+  "Mica Endsley och Esin Kiris namngav och mätte effekten i Human Factors 1995. De fann att personer som övervakade en automatiserad uppgift återhämtade sig långsammare efter ett fel än personer som själva hade utfört uppgiften. Problemet har tre delar: lägesmedvetenheten bleknar, vaksamheten avtar under ett lugnt pass och den manuella färdigheten försämras av att inte användas."
  ],
  ".law-content .law-desc": [
   "Låt en person övervaka i stället för att utföra, så försämras förmågan att ta över medan systemet går bra. Kostnaden är osynlig fram till överlämningen, som kommer med det svåraste fallet och minst tid."
@@ -29,9 +29,9 @@
   "En automatiserad funktion ersätter arbete som någon gör för hand, och den personen ansvarar fortfarande för resultatet när funktionen fallerar.",
   "En övervakningsskärm är hela någons arbetspass, och händelsen de håller utkik efter inträffar nästan aldrig.",
   "Ett team vill automatisera rutinfallen och lämna undantagen åt den som råkar ha jouren.",
-  "Ge den som övervakar en verklig andel av arbetet i stället för en skärm att titta på, så att loopen hålls varm mellan felen.",
+  "Ge den som övervakar en verklig andel av arbetet i stället för en skärm att titta på, så att personen förblir övad mellan felen.",
   "Lägg in manuell övning i schemat och se övningar i nedsatt läge som en del av jobbet, inte som utbildningskostnad.",
-  "Designa överlämningen som en genomgång: vad som har prövats, vad systemet tror och hur lång tid personen har på sig innan det spelar roll."
+  "Designa överlämningen som en genomgång: vad som har prövats, vad systemet har kommit fram till och hur lång tid personen har på sig innan det spelar roll."
  ],
  ".card .tag": [
   "Medvetenhet",
@@ -59,15 +59,15 @@
  ],
  ".card .desc": [
   "En person som tittar på i stället för att agera slutar bygga en modell av vad systemet gör. När larmet går måste personen bygga upp den bilden från ingenting, under tidspress, innan personen ens kan agera.",
-  "Människor är dåliga på att hålla uppmärksamheten uppe inför sällsynta händelser, och förmågan att upptäcka dem sjunker redan under den första halvtimmen av ett lugnt pass. Den som övervakar utan något att göra är inget skydd.",
-  "Manuell förmåga förtvinar när den inte används. Operatören som ombeds ta över kanske inte har hållit i spakarna på flera månader, och ögonblicket då kontrollen lämnas tillbaka är sällan lugnt.",
-  "Bainbridges poäng på en rad: automationen tar de enkla delarna av ett jobb och lämnar de delar som ingen kunde automatisera, och ber sedan en person som saknar övning att hantera just dem.",
+  "Människor är dåliga på att hålla utkik efter sällsynta händelser under lång tid, och förmågan att upptäcka dem sjunker redan under den första halvtimmen av ett lugnt pass. Den som övervakar utan något att göra är inget skydd.",
+  "Manuell förmåga försämras när den inte används. Operatören som ombeds ta över kanske inte har skött reglagen på flera månader. Ögonblicket för överlämningen är sällan lugnt.",
+  "Bainbridges poäng är enkel. Automationen tar de enkla delarna av ett jobb och lämnar de delar som ingen kunde automatisera. Sedan ber den en person som saknar övning att hantera just de delarna.",
   "Automation ger ofta upp precis när förhållandena blir onormala. Därför kommer överlämningen med det svåraste fallet, minst sammanhang och minst tid att agera på något av dem.",
-  "Håll personen kvar i uppgiften i stället för bredvid den. Låt personen hantera en andel av fallen, bekräfta de beslut som spelar roll eller styra med jämna mellanrum, så att loopen hålls varm.",
+  "Håll personen kvar i uppgiften i stället för bredvid den. Låt personen hantera en andel av fallen, bekräfta de beslut som spelar roll eller styra med jämna mellanrum, så att hen förblir övad.",
   "Någon kan bara stanna kvar i loopen om systemet berättar vad det gör, hur säkert det är och vad det tänker göra härnäst. Tystnad under normal drift garanterar en överraskning när den tar slut.",
   "Schemalägg det manuella fallet i stället för att vänta på det. Övningar, återkommande praktiskt arbete och medvetna nedsatta lägen håller färdigheten vid liv till priset av lite effektivitet.",
   "En person som accepterar genererad kod, text eller analys hela dagen tappar gradvis den vana som gjorde granskningen värd något. Kontrollen nöter ner den som kontrollerar.",
-  "När en agent stannar bör den lämna över vad den har prövat, vad den tror och hur mycket tid som återstår, i stället för att släppa en halvfärdig uppgift i knät på någon som bara har tittat på."
+  "När en agent stannar bör den lämna över vad den har prövat, vad den har kommit fram till och hur mycket tid som återstår. Den bör inte lämna en halvfärdig uppgift till någon som bara har tittat på."
  ],
  ".meta .label": [
   "Bäst för",

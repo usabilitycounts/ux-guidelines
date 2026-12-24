@@ -6,14 +6,14 @@
   "Varje organisation som designar ett system skapar en design som <em>kopierar organisationsschemat</em>."
  ],
  "header .subtitle": [
-  "Melvin Conways iakttagelse om programmering från 1968 – och den mest pålitliga regeln för att förutsäga var en produkt får skarvar. Där teamet måste lämna över arbete gör produkten det också."
+  "Melvin Conway gjorde denna iakttagelse om programmering 1968. Den är också en pålitlig regel för att förutsäga var en produkt får skarvar. Där teamet måste lämna över arbete gör produkten det också."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Melvin_Conway\" target=\"_blank\" rel=\"noopener\">Melvin Conway</a> är en amerikansk datavetare. I sin artikel How Do Committees Invent? från 1968 konstaterade han att organisationer skapar designer som kopierar deras egna kommunikationsstrukturer – en iakttagelse som <a href=\"https://en.wikipedia.org/wiki/Fred_Brooks\" target=\"_blank\" rel=\"noopener\">Fred Brooks</a> senare döpte till Conways lag.",
-  "Conway tog examen i fysik och matematik innan han byggde kompilatorer och operativsystem på 1960-talet. Harvard Business Review refuserade artikeln i brist på belägg. Årtionden av mjukvaruforskning sedan dess – bland annat studier vid Microsoft och Harvard Business School – har bekräftat spegeleffekten empiriskt."
+  "<a href=\"https://en.wikipedia.org/wiki/Melvin_Conway\" target=\"_blank\" rel=\"noopener\">Melvin Conway</a> är en amerikansk datavetare. I sin artikel How Do Committees Invent? från 1968 konstaterade han att organisationer skapar designer som kopierar deras egna kommunikationsstrukturer. <a href=\"https://en.wikipedia.org/wiki/Fred_Brooks\" target=\"_blank\" rel=\"noopener\">Fred Brooks</a> gav senare iakttagelsen namnet Conways lag.",
+  "Conway tog examen i fysik och matematik innan han byggde kompilatorer och operativsystem på 1960-talet. Harvard Business Review refuserade artikeln i brist på belägg. Årtionden av senare mjukvaruforskning, bland annat studier vid Microsoft och Harvard Business School, har funnit belägg för spegeleffekten."
  ],
  ".law-content .law-desc": [
-  "En produkts form följer formen på teamet som byggde den. Splittringar i teamet blir splittringar i arkitekturen. Smidig samordning i organisationen blir rena övergångar i UX. Organisationsschemat är en längre och tystare specifikation än något i kravdokumentet."
+  "En produkts form följer formen på teamet som byggde den. Splittringar i teamet blir splittringar i arkitekturen. Smidig samordning i organisationen blir rena övergångar i UX. Organisationsschemat fungerar som en tyst specifikation, längre än något kravdokument."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -50,16 +50,16 @@
   "Assistenten blir en teammedlem"
  ],
  ".card .desc": [
-  "Skarvarna i din produkt är skarvarna i ditt team. Överlämningarna i teamet är överlämningarna i koden. Modellen håller ett halvsekel efter att Conway formulerade den, eftersom den underliggande mekanismen – människor samordnar sig genom de kanaler organisationen ger dem – inte har förändrats.",
-  "Varför är din monolit svår att dela upp? För att teamet är ett team. Varför är mikrotjänsterna svåra att slå ihop? För att teamen är fyra team. Conways lag syns tydligast i tjänstearkitektur: gränserna du skar ut i koden speglar dem som organisationsschemat ritade för flera år sedan.",
-  "Vill du ha en viss arkitektur? Bygg organisationen som skulle skapa den. Vill du ha en ren monolit med en stark gemensam domänmodell? Ett team. Vill du ha oberoende plattformstjänster? Oberoende team med egen jour. Att designa teamet först är billigare än att slåss mot Conway senare.",
-  "Skelton och Pais bok från 2019 gör regeln användbar i praktiken. Fyra teamtyper – flödesorienterade, möjliggörande, komplexa delsystem och plattform – och tre samarbetssätt. Det är Conway omvandlad till en faktisk spelbok du kan följa.",
-  "Den syns i design också. En inställningssida som ägs av fyra team läses som fyra sidor. En kassa som delas av mobil och webb får subtila beteendeskillnader som ingen specifikation löser. När en granskning blottlägger sådana skarvar, fråga vem som äger skarven. Om ingen gör det är det själva buggen.",
-  "Brooks lag följer av Conway: fler personer i ett försenat projekt gör det ännu mer försenat, eftersom de nya kanterna i kommunikationsgrafen kostar mer än den nya kapaciteten. Conway berättar vilken organisationsform som levererar, Brooks vad det kostar att ändra den mitt i projektet.",
-  "Amazons regel om tvåpizzateam är Conway omvandlad till ett mått: om ett team inte kan mättas av två pizzor är det för stort för att leverera rent. Små team äger smala tjänster, kommunicerar snabbt internt och långsamt utåt – och produkten får exakt den strukturen.",
-  "Conway gäller åt båda hållen. Om du omorganiserar företaget kan du räkna med att produkten glider mot den nya formen – långsamt, ibland tyst, men säkert. En omorganisation är ett förklätt designbeslut. Organisationsschemat är företagets längsta specifikation.",
-  "Modeller kan bära kontext mellan team som människorna inte klarade av. Kodgranskning mellan tjänster, designgranskning mellan ytor, support mellan team – allt blir hanterbart för mindre organisationer. Conways lag är inte upphävd, men kostnaden för en bredare teamgraf sjunker, och produktformer som förr krävde många team blir möjliga för färre.",
-  "Conways lag förutsätter att noderna är människor. Nu är modeller också noder – de genererar kod, skriver specifikationer och kör tester. Den kommunikationsväg assistenten sitter på blir en del av organisationsgrafen, och produktens skarvar formas runt den. Ett team på tre plus en modell är inte samma team som ett team på tre."
+  "Skarvarna i din produkt är skarvarna i ditt team. Överlämningarna i teamet är överlämningarna i koden. Modellen håller fortfarande ett halvsekel efter att Conway formulerade den, eftersom den underliggande mekanismen inte har förändrats. Människor samordnar sig genom de kanaler som organisationen ger dem.",
+  "Varför är din monolit svår att dela upp? För att teamet är ett team. Varför är mikrotjänsterna svåra att slå ihop? För att teamen är fyra team. Conways lag syns tydligast i tjänstearkitektur: gränserna i koden speglar dem som organisationsschemat ritade för flera år sedan.",
+  "Vill du ha en viss arkitektur? Bygg organisationen som skulle skapa den. Vill du ha en ren monolit med en stark gemensam domänmodell? Använd ett team. Vill du ha oberoende plattformstjänster? Använd oberoende team med egen jour. Att designa teamet först är billigare än att kämpa mot Conways lag senare.",
+  "Skelton och Pais bok från 2019 gör regeln användbar i praktiken. Den definierar fyra teamtyper (flödesorienterade, möjliggörande, komplexa delsystem och plattform) och tre samarbetssätt. Boken gör Conways lag till en praktisk vägledning som du kan följa.",
+  "Conways lag syns i design också. En inställningssida som ägs av fyra team läses som fyra sidor. En kassa som delas av mobil och webb får små beteendeskillnader som ingen specifikation löser. När en granskning visar sådana skarvar, fråga vem som äger var och en. Om ingen gör det är den luckan själva buggen.",
+  "Brooks lag följer av Conways lag: fler personer i ett försenat projekt gör det ännu mer försenat. De nya länkarna i kommunikationsgrafen kostar mer än den nya kapaciteten. Conway berättar vilken organisationsform som levererar, och Brooks berättar vad det kostar att ändra den mitt i projektet.",
+  "Amazons regel om tvåpizzateam gör Conways lag till ett mått: om två pizzor inte räcker för att mätta ett team är det för stort för att leverera rent. Små team äger smala tjänster. De kommunicerar snabbt inom teamet och långsamt mellan team, och produkten får exakt det mönstret.",
+  "Conways lag gäller åt båda hållen. Om du omorganiserar företaget kan du räkna med att produkten glider mot den nya formen: långsamt, ibland tyst, men säkert. En omorganisation är ett förklätt designbeslut. Organisationsschemat är företagets längsta specifikation.",
+  "Modeller kan bära kontext mellan team som människor inte klarade av. Kodgranskning mellan tjänster, designgranskning mellan ytor och support mellan team blir alla hanterbara för mindre organisationer. Conways lag är inte upphävd, men en bredare teamgraf kostar mindre. Färre team kan nu bygga produktformer som förr krävde många.",
+  "Conways lag förutsätter att noderna är människor. Nu är modeller också noder: de genererar kod, skriver specifikationer och kör tester. Den kommunikationsväg som assistenten sitter på blir en del av organisationsgrafen, och produktens skarvar formas runt den. Ett team på tre plus en modell är inte samma sak som ett team på tre."
  ],
  ".meta .label": [
   "Myntat av",
@@ -109,13 +109,13 @@
   "Conways lag i AI-eran"
  ],
  ".ai-divider p": [
-  "AI flyttar var kommunikationen sker – och det flyttar i tysthet organisationsschemat, och sedan produkten."
+  "AI flyttar var kommunikationen sker, och den förändringen ändrar i tysthet organisationsschemat och sedan produkten."
  ],
  ".apply-list li": [
   "En inställningssida som ägs av fyra olika team läses som fyra olika sidor, var och en med egna mönster och egen ton.",
-  "En omorganisation delar ett team i mobil och webb, och kassans beteende börjar glida isär inom två releaser.",
+  "En omorganisation delar ett team i mobil och webb, och kassans beteende börjar glida isär inom två lanseringar.",
   "Du planerar att dela upp en monolit i tjänster och de föreslagna gränserna följer förra årets rapportvägar.",
-  "Utse en ägare för varje skarv som dyker upp i designgranskningen, och när ingen äger överlämningen, logga det som buggen.",
+  "Utse en ägare för varje skarv som dyker upp i designgranskningen. När ingen äger överlämningen, logga den luckan som buggen.",
   "Designa teamet före arkitekturen, med den omvända Conway-manövern och de fyra teamtyperna i Team Topologies som plan.",
   "Behandla varje omorganisation som ett designbeslut: skriv ner vilka produktgränser som kommer att flyttas och följ upp förutsägelsen ett kvartal senare."
  ]

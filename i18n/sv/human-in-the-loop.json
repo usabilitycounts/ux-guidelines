@@ -6,14 +6,14 @@
   "Systemet föreslår, en <em>människa</em> bestämmer."
  ],
  "header .subtitle": [
-  "Att hålla en människa kvar i ett automatiserat beslut genom design snarare än av en slump. Mönstret anger var det mänskliga omdömet finns – att godkänna varje handling, övervaka ett flöde av dem eller inte vara med alls – och vad varje val kostar."
+  "Att hålla en människa kvar i ett automatiserat beslut genom design snarare än av en slump. Mönstret anger var det mänskliga omdömet finns och vad varje val kostar. En människa kan godkänna varje handling, övervaka ett flöde av handlingar eller inte vara med alls."
  ],
  ".law-origin .body-text": [
-  "Uttrycket växte fram ur reglerteknik och militär simulering, där man-in-the-loop betecknade ett system vars funktion hänger på en mänsklig operatör: en robot som styrs av en person vid spakarna, eller en flygsimulator vars realism kommer från en riktig pilot som flyger den. Det finns ingen grundläggande artikel. Begreppet spreds som namnet på ett designbeslut snarare än en upptäckt.",
-  "Thomas Sheridan och William Verplank gav idén en ryggrad i en MIT-rapport från 1978, där de graderade automation i tio nivåer – från en dator som inte hjälper till alls till en som agerar på egen hand och inte berättar det för någon. Maskininlärningen lånade uttrycket på 2010-talet för arbetsflöden med märkning och korrigering, och generativa system gjorde det till en produktfråga: vilka handlingar får en modell utföra på egen hand?"
+  "Uttrycket växte fram ur reglerteknik och militär simulering. Där betecknade ”man-in-the-loop” ett system vars funktion hänger på en mänsklig operatör. Ett exempel är en robot som styrs av en person vid spakarna. Ett annat är en flygsimulator vars realism kommer från en riktig pilot som flyger den. Det finns ingen grundläggande artikel. Begreppet spreds som namnet på ett designbeslut snarare än en upptäckt.",
+  "Thomas Sheridan och William Verplank gav idén en struktur i en MIT-rapport från 1978. De graderade automation i 10 nivåer, från en dator som inte hjälper till alls till en som agerar på egen hand och inte berättar det för någon. På 2010-talet lånade maskininlärningen uttrycket för arbetsflöden med märkning och korrigering. Generativa system gjorde det sedan till en produktfråga: vilka handlingar får en modell utföra på egen hand?"
  ],
  ".law-content .law-desc": [
-  "Håll en människa i loopen överallt där en handling är dyr att ångra, svår att kontrollera eller någon måste stå till svars för den. Systemet föreslår och människan bestämmer, och överlämningen mellan dem är utformad, inte antagen."
+  "Håll en människa i loopen överallt där en handling är dyr att ångra, svår att kontrollera eller kräver att någon står till svars för den. Systemet föreslår och människan bestämmer. Överlämningen mellan dem är utformad, inte antagen."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -27,11 +27,11 @@
  ],
  ".apply-list li": [
   "En automatiserad funktion ska precis utföra en handling som kostar pengar, skickar ett meddelande eller inte går att ångra.",
-  "Modellens svar går direkt till en kund och ingen har bestämt vem som kontrollerar det innan det når fram.",
+  "Modellens svar går direkt till en kund, och ingen har bestämt vem som kontrollerar det först.",
   "Granskarna godkänner nästan allt systemet föreslår, och kontrollen har i det tysta blivit en formalitet.",
   "Skriv in hållningen i specifikationen: i loopen, på loopen eller utanför, tillsammans med den konsekvens som motiverar valet.",
-  "Spärra efter konsekvens i stället för säkerhet, så att oåterkalleliga steg pausar för en människa även när modellen är säker.",
-  "Följ godkännandegraden och antalet sekunder per granskning, och när godkännandena närmar sig 100 % byter du till stickprov och mäter felen direkt."
+  "Spärra efter konsekvens i stället för säkerhet, så att oåterkalleliga steg pausar för en människa även när modellen anger hög säkerhet.",
+  "Följ godkännandegraden och antalet sekunder per granskning. När godkännandena närmar sig 100 % byter du till stickprov och mäter felen direkt."
  ],
  ".card .tag": [
   "Hållningar",
@@ -61,13 +61,13 @@
   "Tre hållningar: en människa godkänner varje handling, övervakar ett flöde av dem eller är helt frånvarande. Vilken en funktion använder är ett beslut som ska skrivas ner, inte en egenskap hos modellen.",
   "Modellen gör ett utkast och en människa bestämmer. Utkastet sparar arbetet, beslutet lägger ansvaret hos någon som kan få frågan varför handlingen utfördes.",
   "Skicka de säkra fallen rakt igenom och dirigera resten till en människa. Tröskeln är ett produktbeslut som anpassas efter vad ett felaktigt svar kostar, inte en modellinställning som lämnats på standardvärdet.",
-  "När systemet lämnar över ett fall till en människa måste det lämna över kontexten också: vad det har försökt, vad det är osäkert på och vad som händer om ingen gör något.",
-  "Varje korrigering en granskare gör är ett märkt exempel. Fånga det medvetet, med orsaken bifogad, annars lär loopen inte systemet någonting och samma fall kommer tillbaka nästa vecka.",
-  "En granskare som har godkänt niohundra korrekta förslag godkänner nästa utan att läsa det. Granskning som aldrig säger nej har slutat vara granskning.",
-  "En människa i varje loop sätter taket för genomflödet. Mät sekunder per granskning och köns längd innan du lovar en mänsklig kontroll av allt.",
-  "Logga vad systemet föreslog, vem som godkände det och vad den personen kunde se vid tillfället. Utan det spåret går loopen inte att granska och ingen kan stå till svars för resultatet.",
+  "När systemet lämnar över ett fall till en människa måste det lämna över kontexten också. Människan behöver veta vad systemet har försökt, var dess säkerhet är låg och vad som händer om ingen gör något.",
+  "Varje korrigering en granskare gör är ett märkt exempel. Fånga det medvetet, med orsaken bifogad. Annars lär loopen inte systemet någonting, och samma fall kommer tillbaka nästa vecka.",
+  "En granskare som har godkänt 900 korrekta förslag godkänner nästa utan att läsa det. En granskning som aldrig hittar ett fel har slutat vara en granskning.",
+  "En människa i varje loop begränsar genomflödet. Mät sekunder per granskning och köns längd innan du lovar en mänsklig kontroll av allt.",
+  "Logga vad systemet föreslog, vem som godkände det och vad den personen kunde se vid tillfället. Utan den loggen kan ingen granska loopen eller stå till svars för resultatet.",
   "En agent som kan skicka, köpa, radera eller driftsätta ska stanna vid de stegen och fråga. Spärra efter konsekvensen snarare än modellens säkerhet, och gör varje paus enkel att klara av.",
-  "När volymen växer ifrån granskningen, gå från i loopen till på loopen: ta stickprov ur flödet, bevaka felfrekvensen och dra i tråden så fort den rör sig."
+  "När volymen växer ifrån granskningen, gå från i loopen till på loopen. Ta stickprov ur flödet, bevaka felfrekvensen och undersök så fort den rör sig."
  ],
  ".meta .label": [
   "Bäst för",
@@ -118,7 +118,7 @@
   "Granskarna redan rättar svaren",
   "Korrigeringar inte kan härledas",
   "Granskning av en loop som verkar frisk",
-  "Godkännandegraden närmar sig 100 %",
+  "Godkännandegraden närmar sig 100 %",
   "Stickprov redan fångar felen",
   "Kapacitetsplanering",
   "Volymen växer snabbare än teamet",
@@ -137,6 +137,6 @@
   "Människan i loopen i AI-eran"
  ],
  ".ai-divider p": [
-  "Agenter agerar i sekvenser, så frågan flyttas från att godkänna ett svar till att godkänna ett steg, och från att granska allt till att välja vad som får köras utan tillsyn."
+  "Agenter agerar i sekvenser, så frågan förändras. Den flyttas från att godkänna ett svar till att godkänna ett steg, och från att granska allt till att välja vad som får köras utan tillsyn."
  ]
 }

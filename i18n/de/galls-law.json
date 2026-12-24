@@ -6,14 +6,14 @@
   "Komplexe Systeme, die funktionieren, sind aus einfachen Systemen <em>entstanden</em>, die funktionierten."
  ],
  "header .subtitle": [
-  "John Galls Beobachtung von 1975 aus <em>Systemantics</em>: Man kann kein komplexes System von Grund auf entwerfen und erwarten, dass es funktioniert. Die komplexen sind Nachkommen einfacher Systeme, die ausgeliefert und genutzt wurden. Wer den einfachen Vorfahren überspringt, dessen Nachkomme atmet nie."
+  "John Galls Beobachtung von 1975 aus <em>Systemantics</em>: Man kann kein komplexes System von Grund auf entwerfen und erwarten, dass es funktioniert. Die komplexen Systeme, die funktionieren, sind Nachkommen einfacher Systeme, die ausgeliefert und genutzt wurden. Wer den einfachen Vorfahren überspringt, dessen Nachkomme funktioniert nie."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/John_Gall_(author)\" target=\"_blank\" rel=\"noopener\">John Gall</a> war ein amerikanischer Kinderarzt und Systemtheoretiker. Sein Buch Systemantics von 1975 sammelte trockene Beobachtungen darüber, warum Systeme scheitern; die bekannteste Passage — komplexe Systeme, die funktionieren, entstehen aus einfachen Systemen, die funktionierten — wurde zu Galls Gesetz.",
-  "Gall praktizierte jahrzehntelang Pädiatrie in Ann Arbor, Michigan, und schrieb nebenbei trockene Systemtheorie. Systemantics erlebte drei Auflagen, die dritte umbenannt in The Systems Bible; seine Axiome — etwa „ein von Grund auf entworfenes komplexes System funktioniert nie“ — werden im Software-Engineering weit häufiger zitiert als in der Medizin."
+  "<a href=\"https://en.wikipedia.org/wiki/John_Gall_(author)\" target=\"_blank\" rel=\"noopener\">John Gall</a> war ein amerikanischer Kinderarzt und Systemtheoretiker. Sein Buch Systemantics von 1975 sammelte trockene Beobachtungen darüber, warum Systeme scheitern. Die bekannteste Passage wurde zu Galls Gesetz: Komplexe Systeme, die funktionieren, entstehen aus einfachen Systemen, die funktionierten.",
+  "Gall praktizierte jahrzehntelang Pädiatrie in Ann Arbor, Michigan, und schrieb nebenbei trockene Systemtheorie. Systemantics erlebte drei Auflagen, und die dritte wurde in The Systems Bible umbenannt. Seine Axiome, etwa „ein von Grund auf entworfenes komplexes System funktioniert nie“, werden im Software-Engineering weit häufiger zitiert als in der Medizin."
  ],
  ".law-content .law-desc": [
-  "Große Systeme werden gezüchtet, nicht entworfen. Mit dem kleinsten Ding beginnen, das Ende-zu-Ende funktioniert, es ausliefern, daraus lernen, dann wachsen lassen. Der große Entwurf vom Reißbrett — der, von dem nie eine einfache Version auslieferte — überlebt den Kontakt mit der echten Welt selten."
+  "Große Systeme wachsen, sie werden nicht entworfen. Mit dem kleinsten Ding beginnen, das Ende-zu-Ende funktioniert, es ausliefern, daraus lernen, dann wachsen lassen. Ein großer, von Grund auf neuer Entwurf, von dem nie eine einfache Version ausgeliefert wurde, überlebt in der echten Welt selten."
  ],
  ".law-meta .label": [
   "Geprägt von",
@@ -50,16 +50,16 @@
   "Schneller iterieren, gleich iterieren"
  ],
  ".card .desc": [
-  "Die erste Version sollte das kleinstmögliche Ding Ende-zu-Ende tun. Anmelden, eine Sache posten, sie sehen. Das Walking Skeleton beweist, dass der Pfad existiert; die Muskeln werden auf ein funktionierendes Rückgrat gebaut.",
-  "Die klassische Gall-Verletzung. Zwei Jahre an einem „von Grund auf neuen“ Ersatz, keine funktionierende Version in Sicht, die Deadline rutscht weiter. Bis zur Auslieferung haben sich die Anforderungen geändert, und die Menschen, die sie kannten, sind gegangen. Das System findet nie die Version, in der es tatsächlich funktionierte.",
-  "HTTP begann als ein Protokoll zum Abrufen von Seiten. Das Web von heute — Apps, Video, Zahlungen, KI — ist dasselbe Protokoll mit dreißig Jahren angeschweißter Schichten. Jedes funktionierende komplexe System liest sich so: TCP, Linux, das iPhone-Betriebssystem, Notion, die eigene Codebasis. Keines davon wurde richtig gebaut; sie wurden zuerst gebaut.",
-  "Lean, Agile, Eric Ries — sie alle sind Gall in anderem Vokabular. Das kleinste Ding ausliefern, das die Idee beweist, von echten Nutzern lernen, iterieren. Das MVP ist kein Marketingkonzept; es ist der einzige Weg, auf dem die meisten funktionierenden komplexen Systeme entstehen.",
-  "Material, HIG, das eigene Designsystem — keines davon wurde von oben herab spezifiziert. Sie begannen als ein Button, eine Schriftskala, eine Farbe. Sie wuchsen, weil die einfache Version benutzt wurde. Der Ansatz „erst das ganze System designen“ hat einen Friedhof ungenutzter Tokens und toter Komponenten hervorgebracht.",
-  "Galls andere Warnung: Ein System, das im kleinen Maßstab funktionierte, funktioniert nicht zwingend im größeren — und die Brüche entdeckt man erst, indem man hineinwächst. Nicht extrapolieren; beobachten. Die einfache Version beweist, dass <em>dieser</em> Fall funktionierte, nicht jeder künftige.",
-  "Gall ist nicht universell. Brücken, Flugzeuge, Zahlungssysteme, OP-Roboter — alles, wo Iterieren in Produktion katastrophal ist — brauchen formale Spezifikationen vorab. Die Regel gilt, wo Iteration günstig und umkehrbar ist — was auf die meiste Software die meiste Zeit zutrifft.",
-  "Wenn ein Teamkollege drei Quartale im Voraus die perfekte Architektur vorschlägt, lautet die Gall-Antwort: Was ist die kleinste Version davon, die wir im nächsten Sprint ausliefern können? Den funktionierenden Vorfahren erzwingen. Der große Plan kann diese Frage überleben; kann er es nicht, war er nicht groß, sondern nur dick.",
-  "„Bau mir eine ganze App“ erzeugt Output, der wie ein System aussieht. Aber er hat keinen Vorfahren — keine einfache Version, die je jemand im Ernstfall betrieben hat, keine Narben aus echter Nutzung. Der Code mag kompilieren, aber das Design hat sich das Recht auf Komplexität nicht verdient. KI nutzen, um schnell etwas Einfaches auszuliefern, nicht etwas Komplexes ungetestet.",
-  "Der Vorteil ist real. KI verkürzt den Zyklus zwischen „funktionierender Version 1“ und „funktionierender Version 2“ — Code, Texte, Design, alles schneller generiert. Galls Gesetz ist nicht aufgehoben; es ist beschleunigt. Ein funktionierender Vorfahre ist weiterhin bei jedem Schritt nötig. Man darf nur viel mehr von ihnen bauen."
+  "Die erste Version sollte das kleinstmögliche Ding Ende-zu-Ende tun. Anmelden, eine Sache posten, sie sehen. Das Walking Skeleton zeigt, dass der Pfad existiert. Bauen Sie alles andere auf dieser funktionierenden Version auf.",
+  "Der klassische Verstoß gegen Galls Gesetz: Nach zwei Jahren an einem „von Grund auf neuen“ Ersatz gibt es keine funktionierende Version, und die Deadline verschiebt sich weiter. Bis zur Auslieferung haben sich die Anforderungen geändert, und die Menschen, die sie kannten, sind gegangen. Das System erreicht nie eine Version, die tatsächlich funktioniert.",
+  "HTTP begann als ein Protokoll zum Abrufen einer Seite. Das Web von heute mit seinen Apps, Videos, Zahlungen und KI ist dasselbe Protokoll mit 30 Jahren hinzugefügter Schichten. Jedes funktionierende komplexe System hat eine ähnliche Geschichte: TCP, Linux, das iPhone-Betriebssystem, Notion, die eigene Codebasis. Keines davon wurde richtig gebaut. Sie wurden zuerst gebaut.",
+  "Lean, Agile und Eric Ries drücken alle Galls Gesetz in anderen Worten aus. Liefern Sie das kleinste Ding aus, das die Idee testet, lernen Sie von echten Nutzern, und iterieren Sie. Das Minimum Viable Product (MVP) ist kein Marketingkonzept. Es ist der einzige Weg, auf dem die meisten funktionierenden komplexen Systeme entstehen.",
+  "Material, HIG, das eigene Designsystem: Keines davon wurde von oben herab spezifiziert. Sie begannen als ein Button, eine Schriftskala, eine Farbe. Sie wuchsen, weil Menschen die einfache Version benutzten. Der Ansatz „erst das ganze System designen“ hat viele ungenutzte Tokens und tote Komponenten hinterlassen.",
+  "Galls andere Warnung: Ein System, das im kleinen Maßstab funktionierte, funktioniert nicht zwingend im größeren. Was bricht, entdeckt man erst, wenn man in diesen Maßstab hineinwächst. Nicht extrapolieren; beobachten. Die einfache Version zeigt, dass <em>dieser</em> Fall funktionierte, nicht jeder künftige.",
+  "Galls Gesetz ist nicht universell. Manches braucht formale Spezifikationen vorab, weil Iterieren in Produktion katastrophal ist: Brücken, Flugzeuge, Zahlungssysteme, OP-Roboter. Die Regel gilt, wo Iteration günstig und umkehrbar ist, was auf die meiste Software die meiste Zeit zutrifft.",
+  "Wenn ein Teamkollege die perfekte Architektur vorschlägt, die erst in drei Quartalen steht, stellen Sie Galls Frage. Was ist die kleinste Version dieses Plans, die wir im nächsten Sprint ausliefern können? Bestehen Sie auf dem funktionierenden Vorfahren. Ein großartiger Plan kann diese Frage überleben. Kann er es nicht, war er nicht großartig, sondern nur groß.",
+  "„Bau mir eine ganze App“ erzeugt Output, der wie ein System aussieht. Aber er hat keinen Vorfahren: keine einfache Version, auf die sich jemand verlassen hat, und keine Lehren aus echter Nutzung. Der Code mag kompilieren, aber das Design hat sich das Recht auf Komplexität nicht verdient. Nutzen Sie KI, um schnell etwas Einfaches auszuliefern, nicht etwas Komplexes ungetestet.",
+  "Der Vorteil ist real. KI verkürzt den Zyklus zwischen „funktionierender Version 1“ und „funktionierender Version 2“, weil sie Code, Texte und Design schneller generiert. Galls Gesetz ist nicht aufgehoben; es ist beschleunigt. Ein funktionierender Vorfahre ist weiterhin bei jedem Schritt nötig. Sie können jetzt nur viel mehr davon bauen."
  ],
  ".meta .label": [
   "Test",
@@ -129,13 +129,13 @@
   "Galls Gesetz im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "KI erlaubt, ein „vollständiges“ System an einem Tag zu generieren — und dann etwas auszuliefern, das keinen funktionierenden Vorfahren hat, aus dem es wachsen könnte."
+  "KI erlaubt, ein „vollständiges“ System an einem Tag zu generieren und dann etwas auszuliefern, das keinen funktionierenden Vorfahren hat, aus dem es wachsen könnte."
  ],
  ".apply-list li": [
   "Ein Team schlägt vor, das Billing-System in zwei Jahren neu zu schreiben, ohne bis dahin eine lauffähige Version auszuliefern.",
   "Sie schneiden ein Designsystem zu, und jemand fordert vollständige Token-Abdeckung für Screens, die noch niemand gebaut hat.",
   "Ein Feature, das für 50 Pilotkonten funktionierte, soll auf einen Schlag für alle Kunden ausgerollt werden.",
-  "Liefern Sie ein Walking Skeleton, das eine Sache Ende zu Ende erledigt, und verschieben Sie Politur, Skalierung und Sonderfälle.",
+  "Liefern Sie ein Walking Skeleton, das eine Sache Ende zu Ende erledigt, und lassen Sie Politur, Skalierung und Sonderfälle weg, bis es läuft.",
   "Fragen Sie bei jedem großen Plan im Review, was die kleinste auslieferbare Version im nächsten Sprint wäre.",
   "Bauen Sie nur die Komponente, deren Bedarf Sie zweimal gesehen haben, und lassen Sie die Bibliothek aus ausgelieferten Screens wachsen."
  ]

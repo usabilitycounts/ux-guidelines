@@ -6,14 +6,14 @@
   "About <em>seven</em> things, plus or minus two."
  ],
  "header .subtitle": [
-  "George Miller’s 1956 paper put a number on working memory — about seven chunks. The number itself is fuzzy; the lesson is that memory is small, and the design’s job is to group information so users can hold it without strain."
+  "George Miller’s 1956 paper put a number on working memory: about seven chunks. The number itself is uncertain, but the lesson is that memory is small. The design’s job is to group information so that users can hold it without strain."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/George_Armitage_Miller\" target=\"_blank\" rel=\"noopener\">George A. Miller</a> was an American cognitive psychologist at Harvard and Princeton and a founder of cognitive science. His 1956 paper The Magical Number Seven, Plus or Minus Two examined the limits of short-term memory — and became one of psychology’s most cited works.",
-  "Miller co-founded the Harvard Center for Cognitive Studies with <a href=\"https://en.wikipedia.org/wiki/Jerome_Bruner\" target=\"_blank\" rel=\"noopener\">Jerome Bruner</a> in 1960, helping end behaviorism’s dominance in American psychology. He later created WordNet at Princeton, a lexical database that became foundational to computational linguistics. He was careful to note that ‘seven’ was a rhetorical device — the real lesson is chunking."
+  "<a href=\"https://en.wikipedia.org/wiki/George_Armitage_Miller\" target=\"_blank\" rel=\"noopener\">George A. Miller</a> was an American cognitive psychologist at Harvard and Princeton and a founder of cognitive science. His 1956 paper The Magical Number Seven, Plus or Minus Two examined the limits of short-term memory. The paper became one of psychology’s most cited works.",
+  "Miller co-founded the Harvard Center for Cognitive Studies with <a href=\"https://en.wikipedia.org/wiki/Jerome_Bruner\" target=\"_blank\" rel=\"noopener\">Jerome Bruner</a> in 1960. The center helped end behaviorism’s dominance in American psychology. At Princeton, he later created WordNet, a lexical database that became foundational to computational linguistics. He was careful to say that “seven” was a rhetorical device. The real lesson is chunking."
  ],
  ".law-content .law-desc": [
-  "There’s a small ceiling to how much a person can hold in working memory at one moment. The trick isn’t to shrink interfaces to that ceiling — it’s to group information into chunks the user can fit under it."
+  "There’s a small ceiling to how much a person can hold in working memory at one moment. The goal isn’t to shrink interfaces to that ceiling. It’s to group information into chunks that the user can fit under it."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -34,7 +34,7 @@
   "Pattern",
   "Flow",
   "Myth",
-  "Take-away",
+  "Takeaway",
   "Refinement",
   "✦ AI Era",
   "✦ AI Era"
@@ -46,7 +46,7 @@
   "Format Numbers Into Chunks",
   "Group Information Architecture",
   "<a href=\"progressive-disclosure.html\">Progressive Disclosure</a>",
-  "Multi-step Wizards",
+  "Multistep Wizards",
   "The Common Misuse",
   "Chunk Size, Not Item Count",
   "The Number Got Smaller",
@@ -54,18 +54,18 @@
   "The Risk: Trusting What You Can’t Hold"
  ],
  ".card .desc": [
-  "Miller surveyed studies on pitch perception, taste discrimination, and short-term recall — and the same ceiling kept showing up: about seven items. He never argued this should set menu length; that’s a misreading that became gospel.",
-  "The way around the limit. Group raw items into meaningful chunks and you fit more in memory. A 10-digit phone number is hard; (555) 867-5309 is easy — three chunks instead of ten digits, and the chunks themselves are familiar shapes.",
-  "Even when memory is bounded, recognition is far cheaper than recall. Show the options on screen and let the user point at the right one. Menus, autocomplete, breadcrumbs, recently-used lists, and saved searches are all Miller workarounds dressed as features.",
-  "The textbook example. (555) 867-5309 is three chunks; 5558675309 is one ten-digit blur. The same logic applies to credit cards, IBANs, dates, reference numbers, and OTP codes — format for the eye and the memory, not for the database column.",
-  "Navigation works best when each level has a small, scannable set. Card-sorting research points to whatever grouping users find natural, not to a fixed count. Beyond that, users start to lose the map of where things sit, and back-tracking spikes.",
-  "Show the few choices that matter now, reveal the rest on demand. Settings panels, forms, and onboarding all benefit — keeping any one screen under the working-memory ceiling without hiding what advanced users need a click away.",
-  "Long forms collapse into wizards for Miller-shaped reasons. Each step asks for a chunk small enough to hold while deciding — the alternative is a forty-field page where users lose track of what they’ve already answered halfway down.",
-  "“Menus should have at most seven items” — Miller never said this. His work was about chunks in working memory, not interface element counts. Menus are scanned visually, not held in memory. The 7 ± 2 number is a guide to grouping, not a hard ceiling on what’s on screen.",
-  "The right read: when a user must hold something in mind across a task — a code, a step, a comparison — keep the chunk at five or fewer. When they’re scanning with the screen as memory, the limit doesn’t apply. Distinguish “carry it” from “see it.”",
-  "Decades of follow-on research narrowed the figure — Cowan’s 2001 paper suggests closer to four chunks for genuine working memory. The principle holds, only sharper: memory is small, expensive, and the design’s job is to protect it.",
-  "A model can carry the full set of variables a user can’t. “What was that customer’s plan?” or “remind me which file we last edited” no longer demands the user keep it in head — the assistant remembers across the session and surfaces it on cue.",
-  "When the model handles the chunks the user can’t, the user loses the ability to verify. Surface sources, intermediate steps, and undo so people can re-establish ground truth — don’t let “I can’t hold it all” become “I never had to check.”"
+  "Miller surveyed studies on pitch perception, taste discrimination, and short-term recall. The same ceiling appeared again and again: about seven items. He never argued that this number should set menu length. That idea is a misreading that many people now repeat as a rule.",
+  "Chunking is the way around the limit. Group raw items into meaningful chunks, and you fit more in memory. A 10-digit phone number is hard to remember, but (555) 867-5309 is easy. It has three chunks instead of 10 digits, and the chunks themselves are familiar shapes.",
+  "Even when memory is limited, recognition takes far less effort than recall. Show the options on screen and let the user point at the right one. Menus, autocomplete, breadcrumbs, lists of recently used items, and saved searches are all ways to work around Miller’s limit.",
+  "The textbook example is a phone number. Written as (555) 867-5309, it is three chunks. Written as 5558675309, it is one 10-digit blur. The same logic applies to credit cards, IBANs, dates, reference numbers, and OTP codes. Format them for the eye and the memory, not for the database column.",
+  "Navigation works best when each level has a small, scannable set. Card-sorting research points to whatever grouping users find natural, not to a fixed count. When a level grows beyond that natural grouping, users lose track of where things are, and they backtrack far more often.",
+  "Show the few choices that matter now, and reveal the rest on demand. Settings panels, forms, and onboarding all benefit. Each screen stays under the working-memory ceiling, and what advanced users need is still only a click away.",
+  "Miller’s Law explains why long forms become wizards. Each step asks for a chunk that is small enough to hold while deciding. The alternative is a 40-field page. Halfway down that page, users lose track of what they’ve already answered.",
+  "“Menus should have at most seven items”: Miller never said this. His work was about chunks in working memory, not the number of elements in an interface. People scan menus visually and do not hold them in memory. The 7 ± 2 number is a guide to grouping, not a hard ceiling on what’s on screen.",
+  "Sometimes a user must hold something in mind across a task, such as a code, a step, or a comparison. In that case, keep the chunk at five or fewer. When users scan with the screen as memory, the limit doesn’t apply. Distinguish “carry it” from “see it.”",
+  "Decades of later research narrowed the figure. Cowan’s 2001 paper suggests closer to four chunks for genuine working memory. The principle still holds, and it is stricter: Memory is small and expensive, and the design’s job is to protect it.",
+  "A model can carry the full set of variables that a user can’t. “What was that customer’s plan?” or “remind me which file we last edited” no longer depends on the user’s memory. The assistant keeps the context across the session and surfaces it on request.",
+  "When the model handles the chunks that the user can’t hold, the user loses the ability to verify them. Surface sources, intermediate steps, and undo so that people can check the facts again. Don’t let “I can’t hold it all” become “I never had to check.”"
  ],
  ".meta .label": [
   "Original",
@@ -137,7 +137,7 @@
   "Cowan, 2001 · ~4",
   "Plan around ≈ 4 safe",
   "User → assistant memory",
-  "Long multi-step tasks",
+  "Long multistep tasks",
   "Stale or wrong context",
   "Unverifiable answers",
   "Sources and steps",
@@ -147,14 +147,20 @@
   "Miller’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "The assistant can hold the chunks a user can’t — but the user still has to verify what they couldn’t keep in mind themselves."
+  "The assistant can hold the chunks that a user can’t. But the user still has to verify what they couldn’t keep in mind themselves."
  ],
  ".apply-list li": [
-  "A signup form has forty fields on one page and the team is deciding whether to split it into steps.",
-  "Support tickets show users mistyping a confirmation code they had to carry from an email into another screen.",
-  "An information architecture review puts eighteen items under one navigation level and people keep backtracking to find anything.",
+  "A signup form has 40 fields on one page, and the team is deciding whether to split it into steps.",
+  "Support tickets show users mistyping a confirmation code that they had to carry from an email into another screen.",
+  "An information architecture review puts 18 items under one navigation level, and people keep backtracking to find anything.",
   "Format codes, card numbers, and IBANs into groups so the eye reads chunks instead of one run-on string.",
-  "Plan around four chunks rather than seven, the figure Cowan’s later research supports, whenever the user must carry something across steps.",
-  "Separate carry-it from see-it in the spec, applying the ceiling only where memory is required, not to on-screen item counts."
+  "Plan around four chunks, not seven, whenever the user must carry something across steps. Cowan’s later research supports four.",
+  "In the spec, separate “carry it” from “see it.” Apply the ceiling only where memory is required, not to on-screen item counts."
+ ],
+ ".law-formula-eq": [
+  "Capacity ≈ 7 ± 2 chunks"
+ ],
+ ".law-formula-note": [
+  "the working-memory span Miller observed across tasks."
  ]
 }

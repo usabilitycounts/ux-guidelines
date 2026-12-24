@@ -6,7 +6,7 @@
   "Diagramme, die wirklich <em>kommunizieren</em>"
  ],
  "header .subtitle": [
-  "Sechzehn Diagrammtypen, gruppiert nach der Frage, die sie beantworten — Vergleich, Beziehung, Verteilung und Zusammensetzung. Das Diagramm wählen, das zur Frage passt, nicht das beeindruckendste."
+  "Sechzehn Diagrammtypen, gruppiert nach der Frage, die sie beantworten: Vergleich, Beziehung, Verteilung und Zusammensetzung. Wählen Sie das Diagramm, das zur Frage passt, nicht das, das beeindruckend aussieht."
  ],
  ".card .tag": [
   "Rangfolge",
@@ -50,23 +50,23 @@
  ],
  ".card .desc": [
   "Horizontale Balken glänzen bei Rangfolgen. Lange Kategorienamen lesen sich natürlich von links nach rechts, und Dutzende Einträge stapeln sich ordentlich die Seite hinunter, ohne die Klarheit der Beschriftung zu opfern.",
-  "Das Arbeitspferd des Vergleichs. Vertikale Säulen lassen das Auge Längen entlang einer gemeinsamen Grundlinie beurteilen — eine der genauesten visuellen Kodierungen für kategoriale Daten mit kurzen Beschriftungen.",
-  "Der klarste Weg, Veränderung über eine kontinuierliche Variable zu zeigen — meist die Zeit. Die Steigung verrät die Richtung, die Steilheit die Rate, Kreuzungen verraten, wo eine Serie eine andere überholt.",
-  "Trägt mehrere quantitative Variablen auf Speichen ab, die von einem gemeinsamen Zentrum ausgehen. Am besten, um die grobe „Form“ weniger Elemente über denselben Satz von Metriken zu vergleichen.",
-  "Jeder Punkt ist eine Beobachtung über zwei Variablen. Deckt Korrelationen, Cluster und Ausreißer auf — das Diagramm, das die Struktur der Daten sich selbst zeigen lässt, statt eine aufzuzwingen.",
-  "Ein Streudiagramm mit einer dritten Variable, kodiert als Punktgröße. Zeigt Beziehungen über drei Dimensionen zugleich — x-Position, y-Position und Größenordnung.",
-  "Ein Streudiagramm, dessen Punkte in zeitlicher Reihenfolge verbunden sind. Zeigt, wie sich die Beziehung zwischen zwei Variablen entwickelt — es zeichnet einen Pfad statt einer statischen Wolke.",
-  "Ein Raster, in dem Farbintensität einen dritten Wert über zwei Dimensionen kodiert. Hervorragend, um Dichte und Muster auf einen Blick zu erkennen — Kalendernutzung, Korrelationsmatrizen, geografische Cluster.",
-  "Ein Balkendiagramm für eine einzelne kontinuierliche Variable, in Bereiche gebündelt. Zeigt die Form einer Verteilung — wo die Masse liegt, ob sie schief ist, ob man eine Population betrachtet oder mehrere.",
-  "Eine kompakte Zusammenfassung einer Verteilung: Median, Quartile, Spannweite und Ausreißer — alles in einer Marke. Unverzichtbar beim Vergleich der Streuung vieler Gruppen nebeneinander.",
-  "Ein Boxplot gekreuzt mit einer Dichtekurve — die Breite an jedem Wert zeigt, wo sich die Daten häufen. Deckt mehrgipflige Formen auf, die ein einfacher Boxplot verbergen würde.",
-  "Jede Beobachtung entlang einer Achse abgetragen, leicht gestreut, um Überlappung zu vermeiden. Ehrlich bei Stichprobengröße und Ausreißern — man sieht die echten Datenpunkte, nicht eine Zusammenfassung davon.",
-  "Teile eines Ganzen, ausgedrückt als Winkel. Verlässlich nur bei zwei oder drei Segmenten — darüber hinaus können Augen kleine Winkelunterschiede nicht unterscheiden, und ein Balkendiagramm liest sich klarer.",
-  "Ein Liniendiagramm mit gefüllter Fläche darunter. Fügt visuelles Gewicht hinzu, das Volumen oder kumulierte Größe betont — nützlich, um zu zeigen, wie sich eine Summe ansammelt oder Teile sich stapeln.",
-  "Hierarchische Anteile, in ein Rechteck gepackt. Die Fläche jedes Blocks repräsentiert seinen Wert, und Verschachtelung zeigt Zugehörigkeit — effizient, um Anteil und Struktur in einer einzigen dichten Ansicht zu zeigen.",
-  "Zeigt Flüsse zwischen Zuständen. Die Dicke jedes Bandes repräsentiert die übertragene Menge — das beste Diagramm, um nachzuverfolgen, wie ein Nutzer, ein Euro oder ein Elektron durch ein System wandert.",
+  "Das Standarddiagramm für Vergleiche. Vertikale Säulen lassen das Auge Längen entlang einer gemeinsamen Grundlinie beurteilen. Länge ist eine der genauesten visuellen Kodierungen für kategoriale Daten mit kurzen Beschriftungen.",
+  "Der klarste Weg, Veränderung über eine kontinuierliche Variable zu zeigen, meist die Zeit. Die Steigung verrät die Richtung, die Steilheit die Rate, und Kreuzungen verraten, wo eine Serie eine andere überholt.",
+  "Ein Netzdiagramm trägt mehrere quantitative Variablen auf Speichen ab, die von einem gemeinsamen Zentrum ausgehen. Es eignet sich am besten, um die grobe „Form“ weniger Elemente über denselben Satz von Metriken zu vergleichen.",
+  "Jeder Punkt ist eine Beobachtung über zwei Variablen. Ein Streudiagramm deckt Korrelationen, Cluster und Ausreißer auf. Es lässt die Struktur der Daten sich selbst zeigen, statt eine aufzuzwingen.",
+  "Ein Streudiagramm mit einer dritten Variable, kodiert als Punktgröße. Es zeigt Beziehungen über drei Dimensionen zugleich: x-Position, y-Position und Größenordnung.",
+  "Ein Streudiagramm, dessen Punkte in zeitlicher Reihenfolge verbunden sind. Es zeigt, wie sich die Beziehung zwischen zwei Variablen entwickelt, als Pfad statt als statische Wolke.",
+  "Ein Raster, in dem Farbintensität einen dritten Wert über zwei Dimensionen kodiert. Es eignet sich hervorragend, um Dichte und Muster auf einen Blick zu erkennen, etwa bei Kalendernutzung, Korrelationsmatrizen und geografischen Clustern.",
+  "Ein Balkendiagramm für eine einzelne kontinuierliche Variable, in Bereiche gebündelt. Es zeigt die Form einer Verteilung: wo die Masse liegt, ob sie schief ist und ob man eine Population betrachtet oder mehrere.",
+  "Eine kompakte Zusammenfassung einer Verteilung: Median, Quartile, Spannweite und Ausreißer, alles in einer Marke. Sie ist unverzichtbar, wenn Sie die Streuung vieler Gruppen nebeneinander vergleichen.",
+  "Ein Boxplot, kombiniert mit einer Dichtekurve. Die Breite an jedem Wert zeigt, wo sich die Daten häufen. Ein Violinplot deckt mehrgipflige Formen auf, die ein einfacher Boxplot verbergen würde.",
+  "Jede Beobachtung wird entlang einer Achse abgetragen und leicht gestreut, um Überlappung zu vermeiden. Ein Stripplot ist ehrlich bei Stichprobengröße und Ausreißern, denn man sieht die echten Datenpunkte, nicht eine Zusammenfassung davon.",
+  "Teile eines Ganzen, ausgedrückt als Winkel. Kreis- und Donut-Diagramme sind nur bei zwei oder drei Segmenten verlässlich. Darüber hinaus können Augen kleine Winkelunterschiede nicht unterscheiden, und ein Balkendiagramm ist klarer.",
+  "Ein Liniendiagramm mit gefüllter Fläche darunter. Die Füllung fügt visuelles Gewicht hinzu, das Volumen oder kumulierte Größe betont. Sie ist nützlich, um zu zeigen, wie sich eine Summe ansammelt oder wie sich gestapelte Teile addieren.",
+  "Hierarchische Anteile, in ein Rechteck gepackt. Die Fläche jedes Blocks repräsentiert seinen Wert, und Verschachtelung zeigt Zugehörigkeit. Eine Treemap zeigt Anteil und Struktur effizient in einer einzigen dichten Ansicht.",
+  "Ein Sankey-Diagramm zeigt Flüsse zwischen Zuständen. Die Dicke jedes Bandes repräsentiert die übertragene Menge. Es ist das beste Diagramm, um nachzuverfolgen, wie sich ein Nutzer, ein Euro oder ein Elektron durch ein System bewegt.",
   "Diagramme in natürlicher Sprache: „Zeig den Umsatz nach Region als Balken“ erzeugt das Diagramm. Der Prompt ersetzt die Diagrammtyp-Auswahl und die Achsenmenüs.",
-  "Aus Rohdaten kann ein Modell den passenden Diagrammtyp vorschlagen und die Kernaussage in klarer Sprache darüber erzählen — ein Erstentwurf, den ein Mensch weiterhin redigiert."
+  "Aus Rohdaten kann ein Modell den passenden Diagrammtyp vorschlagen und die Kernaussage in klarer Sprache über das Diagramm schreiben. Das Ergebnis ist ein Erstentwurf, den ein Mensch weiterhin redigiert."
  ],
  ".meta .label": [
   "Am besten für",
@@ -162,7 +162,7 @@
   "Jede Beobachtung zeigen",
   "Tausende Punkte überlappen",
   "Zweiteilige Aufteilungen",
-  "≤ 3 Segmente · Ganzes = 100 %",
+  "≤ 3 Segmente · Ganzes = 100 %",
   "Viele Segmente · Nahe Werte",
   "Volumen und Trend zusammen",
   "Kumulierte oder gestapelte Summen",
@@ -184,7 +184,7 @@
   "Datenvisualisierung im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "Diagramme entstehen zunehmend aus einem Satz — und das Modell kann die Kodierung wählen und die Erkenntnis gleich mit erzählen."
+  "Menschen erzeugen Diagramme zunehmend aus einem Satz. Das Modell kann die Kodierung wählen und die Erkenntnis für Sie formulieren."
  ],
  ".section-heading": [
   "Vergleich",
@@ -196,7 +196,7 @@
   "Ein Dashboard-Review kippt in eine Diskussion, weil das Kreisdiagramm neun Segmente hat, die niemand in eine Reihenfolge bringt.",
   "Sie spezifizieren einen Analytics-Screen und müssen entscheiden, ob die Frage Vergleich, Zusammenhang, Verteilung oder Zusammensetzung betrifft.",
   "Das Team will zeigen, wie Nutzer durch einen Funnel laufen, doch die gestapelten Säulen verdecken den Absprung.",
-  "Schreiben Sie im Spec über jedes Diagramm die Frage, die es beantwortet, und wählen Sie dann die passende Kodierung.",
+  "Schreiben Sie im Spec über jedes Diagramm die Frage, die es beantwortet. Wählen Sie dann die Kodierung, die diese Frage beantwortet.",
   "Begrenzen Sie Torten- und Donut-Diagramme auf 3 Segmente und verlagern Sie alles Größere in ein sortiertes horizontales Balkendiagramm.",
   "Prüfen Sie jedes KI-erzeugte Diagramm gegen die gestellte Frage, denn ein Modell erzählt auch zur falschen Kodierung überzeugend."
  ]

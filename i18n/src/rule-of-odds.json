@@ -6,14 +6,14 @@
   "Three feels <em>settled</em>; four feels sorted."
  ],
  "header .subtitle": [
-  "Groups of three or five feel more natural than even-numbered groups, which matters for feature cards and imagery. An odd count gives the eye a middle to rest on; an even one splits into pairs and asks to be compared."
+  "Groups of three or five feel more natural than even-numbered groups, which matters for feature cards and imagery. An odd count gives the eye a middle to rest on. An even count splits into pairs and asks to be compared."
  ],
  ".law-origin .body-text": [
-  "The rule of odds is a working convention of painters, florists, and photographers rather than a discovery with a single author. Still-life and floral composition manuals have long taught that three or five objects read as one group while two or four split into pairs, and twentieth-century photography guides carried the habit into the viewfinder.",
-  "The perceptual reason is simple: an odd group has a center element, so the eye settles; an even group has a gap in the middle, so the eye alternates. Gestalt research on grouping and studies of preference for asymmetry point the same way, though the rule remains a heuristic, not a law."
+  "The rule of odds is a working convention of painters, florists, and photographers rather than a discovery with a single author. Still-life and floral composition manuals have long taught that three or five objects read as one group, but two or four split into pairs. Photography guides of the 20th century carried the habit over to photographs.",
+  "The perceptual reason is simple. An odd group has a center element, so the eye settles. An even group has a gap in the middle, so the eye alternates. Gestalt research on grouping and studies of preference for asymmetry point the same way, though the rule remains a heuristic, not a law."
  ],
  ".law-content .law-desc": [
-  "When a set of similar items is shown together, an odd count — three, five, seven — reads as one deliberate group with a natural center. An even count reads as pairs, invites comparison, and can look unfinished when one item is missing."
+  "When a set of similar items is shown together, an odd count (three, five, seven) reads as one deliberate group with a natural center. An even count reads as pairs, invites comparison, and can look unfinished when one item is missing."
  ],
  ".law-meta .label": [
   "Origin",
@@ -50,16 +50,16 @@
   "Odd Groups in Generated Imagery"
  ],
  ".card .desc": [
-  "A row of three feature cards has a middle card to anchor it and two wings to balance it. Four splits into two pairs and the row loses its center; if you have four features, show three and link to the rest.",
-  "Pricing tables settle at three tiers for a reason: the middle plan has a natural place to be recommended, and the two beside it frame it as the sensible choice. Two plans force a binary; four hide the middle.",
-  "Onboarding, checkout, and how-it-works sections read best as three or five steps. Three fits in working memory and promises little effort; five still reads as one process. Seven and up become a list, not a story.",
-  "Product shots, hero collages, and illustrations settle with three objects: one dominant, two supporting. Two objects stare at each other; four line up like a catalog. Vary size and spacing so the three do not read as a row.",
-  "Mobile tab bars converge on three or five items because the middle slot becomes the home or primary action. An even count leaves the primary action off center, which is why four-tab bars so often add a fifth.",
-  "An odd group gives you a middle to make bigger, brighter, or bolder. Use it: the recommended plan, the featured testimonial, the lead image. In an even group there is no middle, and emphasis has to fight the symmetry.",
-  "Comparisons, before-and-after pairs, side-by-side layouts, and data grids are even by nature. Two columns of text, four quadrants of a diagram, and a two-up gallery all read as structure, not as an unfinished trio.",
-  "No controlled study shows that three always beats four. What the rule encodes is a preference for a visible center and a dislike of leftover gaps. Test the count with real content; a strong fourth feature beats a weak trio every time.",
-  "When a model drafts a landing page or a slide, specify the count: three features, five steps, one highlighted plan. Left alone it pads to four or six to fill the grid, and the layout loses its center.",
-  "Image models happily render a pair of anything. Prompt for three objects at different sizes, and check that the result has one dominant element rather than three equals in a row."
+  "A row of three feature cards has a middle card to anchor it and one card on each side to balance it. A row of four splits into two pairs and loses its center. If you have four features, show three and link to the rest.",
+  "Pricing tables often use three tiers for a reason. The middle plan has a natural place to be recommended, and the plans beside it make it look like the sensible choice. Two plans force an either-or choice, and four plans hide the middle.",
+  "Onboarding, checkout, and how-it-works sections read best as three or five steps. Three steps fit in working memory and promise little effort. Five still read as one process. Seven or more become a list, not a story.",
+  "Product shots, hero collages, and illustrations look settled with three objects: one dominant and two supporting. Two objects seem to face each other, and four line up like a catalog. Vary size and spacing so that the three do not read as a row.",
+  "Mobile tab bars often have three or five items because the middle slot becomes the home or primary action. An even count leaves the primary action off center, which is why four-tab bars so often add a fifth.",
+  "An odd group gives you a middle item to make bigger, brighter, or bolder. Use it for the recommended plan, the featured testimonial, or the lead image. An even group has no middle, so emphasis has to work against the symmetry.",
+  "Comparisons, before-and-after pairs, side-by-side layouts, and data grids are even by nature. Two columns of text, four quadrants of a diagram, and a two-image gallery all read as structure, not as an unfinished trio.",
+  "No controlled study shows that three always beats four. The rule describes a preference for a visible center and a dislike of leftover gaps. Test the count with real content, because a strong fourth feature is better than a weak trio.",
+  "When a model drafts a landing page or a slide, specify the count: three features, five steps, one highlighted plan. Without a count, it pads to four or six to fill the grid, and the layout loses its center.",
+  "Image models readily produce a pair of anything. Prompt for three objects at different sizes, and check that the result has one dominant element rather than three equals in a row."
  ],
  ".meta .label": [
   "Best for",
@@ -129,12 +129,12 @@
   "Odd Numbers in the Age of AI"
  ],
  ".ai-divider p": [
-  "Generated pages default to whatever count the model saw most; the group size is a decision worth making explicit."
+  "Generated pages default to whatever count the model saw most. The group size is a decision that you should make explicit."
  ],
  ".apply-list li": [
-  "You are laying out a marketing page with four feature blurbs and the row has lost its center.",
-  "A pricing page is being redesigned and the team is arguing whether to ship two tiers or three.",
-  "An onboarding flow has seven screens and stakeholders want it to feel like one short process.",
+  "You are laying out a marketing page with four feature cards, and the row has lost its center.",
+  "A pricing page is being redesigned, and the team is arguing about whether to ship two tiers or three.",
+  "An onboarding flow has seven screens, and stakeholders want it to feel like one short process.",
   "Cut a four-card feature row to three and move the leftover feature to a secondary link or detail page.",
   "Specify the count in the spec and in the generation prompt: three features, five steps, one highlighted plan.",
   "Reserve the middle slot for the option you want chosen, then make it larger or brighter than its neighbors."

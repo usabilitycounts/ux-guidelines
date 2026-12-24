@@ -6,14 +6,14 @@
   "Möjlig att uppfatta · Hanterbar · Begriplig · <em>Robust</em>"
  ],
  "header .subtitle": [
-  "Tillgänglighet vilar på fyra principer – möjlig att uppfatta, hanterbar, begriplig och robust. Här är vad var och en betyder och vilka framgångskriterier varje team bör känna till."
+  "Tillgänglighet vilar på fyra principer: möjlig att uppfatta, hanterbar, begriplig och robust. Här är vad var och en betyder och vilka framgångskriterier varje team bör känna till."
  ],
  ".law-origin .body-text": [
-  "Web Content Accessibility Guidelines tas fram av World Wide Web Consortiums Web Accessibility Initiative, som startade 1997 med <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" target=\"_blank\" rel=\"noopener\">Tim Berners-Lee</a>s förklaring att webbens styrka ligger i dess universalitet.",
-  "WCAG 1.0 kom 1999. Version 2.0 (2008) samlade allt under de fyra POUR-principerna och blev både en ISO-standard och det juridiska riktmärket i stora delar av världen. Senare versioner – 2.1 och 2.2 – utökade täckningen till mobil, nedsatt syn och kognitiva behov."
+  "Web Content Accessibility Guidelines (WCAG) tas fram av World Wide Web Consortiums Web Accessibility Initiative. Initiativet startade 1997 med <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" target=\"_blank\" rel=\"noopener\">Tim Berners-Lee</a>s förklaring att webbens styrka ligger i dess universalitet.",
+  "WCAG 1.0 kom 1999. WCAG 2.0 (2008) samlade allt under de fyra POUR-principerna. Den blev en ISO-standard och det juridiska riktmärket i stora delar av världen. Versionerna 2.1 och 2.2 utökade täckningen till mobil, nedsatt syn och kognitiva behov."
  ],
  ".law-content .law-desc": [
-  "Innehåll måste vara möjligt att uppfatta, hanterbart, begripligt och robust. POUR är den hållbara kärnan: varje enskilt framgångskriterium är ett av dessa fyra löften gjort konkret."
+  "Innehåll måste vara möjligt att uppfatta, hanterbart, begripligt och robust. POUR är den bestående kärnan: varje framgångskriterium gör en av dessa fyra principer till ett specifikt test."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -54,17 +54,17 @@
   "AI som det nya hjälpmedelslagret"
  ],
  ".card .desc": [
-  "Information och komponenter i gränssnittet måste presenteras så att användare kan uppfatta dem – med syn, hörsel eller känsel. Det som inte går att uppfatta går inte att använda.",
-  "Komponenter och navigering i gränssnittet måste gå att hantera. Om något kräver en mus med pixelperfekt sikte eller en stadig hand stängs stora grupper av användare ute.",
+  "Information och komponenter i gränssnittet måste presenteras så att användare kan uppfatta dem med syn, hörsel eller känsel. Det som inte går att uppfatta går inte att använda.",
+  "Komponenter och navigering i gränssnittet måste gå att hantera. Om något kräver en mus med pixelperfekt sikte eller en stadig hand kan många människor inte använda det.",
   "Informationen och hanteringen av gränssnittet måste vara begriplig. Förutsägbart beteende och klarspråk är lika viktigt som den visuella designen.",
-  "Innehåll måste vara robust nog att tolkas tillförlitligt av användaragenter – även hjälpmedel. Dagens tillgängliga sida måste fortfarande vara tillgänglig för morgondagens skärmläsare och enheter.",
-  "Text mot sin bakgrund måste nå 4,5:1 för normal text eller 3:1 för stor text (18 pt+, eller 14 pt+ fetstil). Allt under det gör texten oläslig för användare med nedsatt syn.",
-  "Varje element som inte är text behöver ett textalternativ som förmedlar samma betydelse. Dekorativa bilder får tom alt, informativa bilder beskriver innehållet.",
-  "Varje interaktivt element måste gå att nå och hantera med tangentbord. Inga menyer som bara fungerar med mus, ingen dra och släpp utan alternativ, ingen viktig information som bara visas vid hovring.",
-  "Tangentbordsfokus måste alltid synas. Tar du bort standardramen utan att ersätta den med något tydligare blir tangentbordsanvändare strandsatta – de ser bokstavligen inte var de är.",
-  "Pekytor måste vara minst 24×24 CSS-pixlar (AA, WCAG 2.2) – 44×44 för AAA (2.5.5). Små pekytor gör mobilsajter oanvändbara för alla med låg precision eller stora fingrar.",
-  "Varje komponent i gränssnittet måste exponera sitt namn, sin roll och sitt aktuella läge för hjälpmedel. Använd rätt element för rätt uppgift – <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;button&gt;</code> för åtgärder, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;a href&gt;</code> för navigering, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;label&gt;</code> för fält. ARIA bara när inbyggd HTML inte räcker.",
-  "Modeller för bild och tal kan beskriva bilder och transkribera ljud i stor skala. Men resultatet behöver granskas – en självsäker men felaktig bildtext är värre än ingen alls.",
+  "Innehåll måste vara robust nog att tolkas tillförlitligt av användaragenter, även hjälpmedel. Dagens tillgängliga sida måste fortfarande vara tillgänglig för morgondagens skärmläsare och enheter.",
+  "Text mot sin bakgrund måste nå 4,5:1 för normal text eller 3:1 för stor text (18 pt+, eller 14 pt+ fetstil). Lägre kontrast gör texten oläslig för många med nedsatt syn.",
+  "Varje element som inte är text behöver ett textalternativ som förmedlar samma betydelse. Dekorativa bilder får tom alt-text. Informativa bilder behöver en alt-text som beskriver innehållet.",
+  "Människor måste kunna nå och hantera varje interaktivt element med tangentbord. Undvik menyer som bara fungerar med mus, dra och släpp utan alternativ och viktig information som bara visas vid hovring.",
+  "Tangentbordsfokus måste alltid synas. Om du tar bort standardramen utan att ersätta den med något tydligare kan tangentbordsanvändare inte se var de är.",
+  "Pekytor måste vara minst 24×24 CSS-pixlar för AA (WCAG 2.2) eller 44×44 för AAA (2.5.5). Små pekytor gör mobilsajter oanvändbara för alla med låg precision eller stora fingrar.",
+  "Varje komponent i gränssnittet måste exponera sitt namn, sin roll och sitt aktuella läge för hjälpmedel. Använd rätt element för varje uppgift: <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;button&gt;</code> för åtgärder, <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;a href&gt;</code> för navigering och <code style=\"font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px\">&lt;label&gt;</code> för fält. Använd ARIA bara när inbyggd HTML inte räcker.",
+  "Modeller för bild och tal kan beskriva bilder och transkribera ljud i stor skala. Men människor måste granska resultatet, eftersom en självsäker men felaktig bildtext är värre än ingen alls.",
   "Skärmläsare, liveundertexter och ”förklara den här sidan” håller på att bli AI-funktioner. Leverera ren semantik så att modellen har en korrekt struktur att utgå från."
  ],
  ".meta .label": [
@@ -106,13 +106,13 @@
   "Se upp för"
  ],
  ".meta .value": [
-  "1.1 – 1.4",
+  "1.1–1.4",
   "Syn · Hörsel · Känsel",
   "Användaren kan inte uppfatta innehållet",
-  "2.1 – 2.5",
+  "2.1–2.5",
   "Tangentbord · Pekskärm · Kontaktstyrning",
   "Användaren kan inte interagera",
-  "3.1 – 3.3",
+  "3.1–3.3",
   "Högstadienivå rekommenderas",
   "Användaren blir förvirrad eller vilseledd",
   "4.1",
@@ -141,13 +141,13 @@
   "Trovärdigt men felaktigt resultat",
   "AI-drivna hjälpmedel",
   "Rena roller och ren semantik",
-  "Skräp in → skräp ut"
+  "Dålig indata → dålig utdata"
  ],
  ".ai-divider h2": [
   "Tillgänglighet i AI-eran"
  ],
  ".ai-divider p": [
-  "AI blir både ett sätt att generera tillgänglighetsmetadata i stor skala och själva hjälpmedelslagret – men inget av det ersätter mänsklig granskning."
+  "AI blir både ett sätt att generera tillgänglighetsmetadata i stor skala och själva hjälpmedelslagret. Ingen av rollerna ersätter mänsklig granskning."
  ],
  ".section-heading": [
   "De fyra principerna",
@@ -158,7 +158,7 @@
   "En omdesign tar bort webbläsarens fokusram, och tangentbordsanvändare kan inte längre se var de är.",
   "Juristerna frågar om mobilappen uppfyller AA, och ingen i teamet vet vilka kriterier som har testats.",
   "Kontrollera brödtext mot 4,5:1 och stor text mot 3:1 innan du lämnar över färgtokens till utvecklarna.",
-  "Koppla ur musen och gå igenom hela flödet med tangentbordet, och bekräfta att den visuella ordningen stämmer med DOM och tabbordning.",
+  "Koppla ur musen och gå igenom hela flödet med tangentbordet. Bekräfta att den visuella ordningen stämmer med DOM och tabbordning.",
   "Gör varje pekyta minst 24 × 24 CSS-pixlar för AA, eller 44 × 44 när du siktar på AAA."
  ]
 }

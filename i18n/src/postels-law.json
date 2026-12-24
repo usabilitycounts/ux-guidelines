@@ -6,14 +6,14 @@
   "Be conservative in what you send, be <em>liberal</em> in what you accept."
  ],
  "header .subtitle": [
-  "Jon Postel’s 1980 robustness principle came out of the TCP specification — a rule for letting networks tolerate sloppy peers without becoming sloppy themselves. The same rule maps cleanly onto interfaces: be strict about what you produce, forgiving of what users hand you."
+  "Jon Postel’s 1980 robustness principle came out of the TCP specification. It was a rule for letting networks tolerate careless peers without becoming careless themselves. The same rule applies clearly to interfaces: Be strict about what you produce, and forgiving of what users give you."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> was an American computer scientist who edited the RFC series and stewarded core internet standards for decades. His robustness principle — be conservative in what you send, liberal in what you accept — appeared in his 1980 TCP specification.",
-  "Postel ran IANA — the Internet Assigned Numbers Authority — essentially by himself for more than a quarter of a century, earning the informal title ‘god of the internet.’ The robustness principle remains debated in protocol design: too much liberality in what you accept can ossify bugs into de facto standards."
+  "<a href=\"https://en.wikipedia.org/wiki/Jon_Postel\" target=\"_blank\" rel=\"noopener\">Jon Postel</a> was an American computer scientist who edited the RFC series and looked after core internet standards for decades. His robustness principle appeared in his 1980 TCP specification: Be conservative in what you send, liberal in what you accept.",
+  "Postel ran the Internet Assigned Numbers Authority (IANA) essentially by himself for more than a quarter of a century. He earned the informal title “god of the internet.” The robustness principle remains debated in protocol design, because accepting too much can turn bugs into de facto standards."
  ],
  ".law-content .law-desc": [
-  "A system should send clean, strict output but accept generous, messy input. On the network this kept incompatible TCP implementations talking; on the interface, it keeps humans from being punished for typing things in their own format."
+  "A system should send clean, strict output but accept varied, messy input. On the network, this principle kept incompatible TCP implementations talking. On the interface, it keeps people from being punished for typing things in their own format."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "The Risk: Quiet Commitment"
  ],
  ".card .desc": [
-  "Accept the user’s format, then normalize it yourself. Phone numbers with dots, slashes, or spaces; dates as “tomorrow” or “12/3”; emails with stray whitespace — all reasonable input. Strip, parse, and store the clean version without making the user redo their typing.",
-  "The other half of the law: what you produce should be tight, standards-compliant, and unambiguous. Dates in ISO 8601, IDs in a known shape, JSON with a consistent schema. Liberal inputs only work because outputs hold a contract that the rest of the system can rely on.",
-  "When input is ambiguous, infer the likely intent and confirm — don’t dump the user back to a blank field. “Looks like you meant Dec 3?” beats a red border and a “format invalid” error. Recovery is faster, kinder, and produces more completed flows.",
-  "Be liberal with what older clients, older URLs, and older data send you. Don’t break links when paths change — redirect. Don’t reject saved files in last year’s format — upgrade them silently. The user shouldn’t pay for your refactor.",
-  "Names with hyphens, addresses with apartment numbers, prices with currency symbols — let the parser do the work. The user has a mental shape for what they’re entering; meet them at it rather than imposing a stricter shape that only your database cares about.",
-  "A field with a smart default is accepting “I don’t care” as valid input. Country pre-filled by IP, currency by locale, role by team — every safe assumption is one fewer thing the user has to send. Strict outputs still hold; the system just guessed well.",
-  "Postel’s law has a counter-case: too-tolerant parsers let bad data calcify into the spec, and the system inherits years of “well, we accept that” cruft. The strict half matters — be liberal at the edge, strict in the core, and don’t paper over genuine ambiguity with a guess.",
-  "Postel and Tesler reach the same conclusion from opposite directions. Tesler says complexity has to live somewhere; Postel says when it lives at the boundary, put it on the system side. The forgiving interface is the system absorbing the messiness of the real world.",
-  "“Book me a flight on Friday” used to need a precise form. Now it doesn’t. Models accept hand-waving, typos, mixed-language input, voice and text together — the most Postel-compliant front door we’ve ever shipped. The form fields haven’t gone away; they’ve moved inside the model.",
-  "A liberal parser that silently commits to one interpretation is dangerous. The user said “Friday” — the model picked one. Postel’s contract still applies: show what you understood, let the user fix it, never collapse genuine ambiguity into a confident answer."
+  "Accept the user’s format, then normalize it yourself. Phone numbers with dots, slashes, or spaces, dates such as “tomorrow” or “12/3,” and emails with extra spaces are all reasonable input. Strip, parse, and store the clean version without making users type it again.",
+  "The other half of the law: What you produce should be strict, standards-compliant, and unambiguous. Use ISO 8601 dates, IDs in a known shape, and JSON with a consistent schema. Liberal inputs work only because outputs keep a contract that the rest of the system can rely on.",
+  "When input is ambiguous, infer the likely intent and confirm it. Don’t send the user back to a blank field. “Looks like you meant Dec 3?” is better than a red border and a “format invalid” error. Recovery is faster and kinder, and it produces more completed flows.",
+  "Be liberal with what older clients, older URLs, and older data send you. When paths change, redirect the old links so that they keep working. When a saved file uses last year’s format, upgrade it silently instead of rejecting it. The user shouldn’t pay for your refactor.",
+  "Accept names with hyphens, addresses with apartment numbers, and prices with currency symbols, and let the parser do the work. Users have a mental shape for what they’re entering. Accept that shape rather than imposing a stricter one that only your database cares about.",
+  "A field with a smart default accepts “I don’t care” as valid input. Prefill the country by IP, the currency by locale, and the role by team. Every safe assumption is one fewer thing that the user has to send. Strict outputs still hold; the system simply guessed well.",
+  "Postel’s Law has a counterargument. Parsers that are too tolerant let bad data become part of the spec, and the system inherits years of “well, we accept that” exceptions. The strict half matters: Be liberal at the edge and strict in the core. Don’t hide genuine ambiguity with a guess.",
+  "Postel and Larry Tesler reach the same conclusion from opposite directions. Tesler says that complexity has to live somewhere. Postel says that when it lives at the boundary, the system should handle it. In a forgiving interface, the system absorbs the messiness of the real world.",
+  "“Book me a flight on Friday” used to need a precise form. Now it doesn’t. Models accept vague requests, typos, mixed languages, and voice and text together. No earlier interface has followed the liberal half of Postel’s Law so closely. The form fields haven’t gone away; they’ve moved inside the model.",
+  "A liberal parser that silently commits to one interpretation is dangerous. The user said “Friday,” and the model picked one. Postel’s contract still applies: Show what you understood, let the user fix it, and never turn genuine ambiguity into a confident answer."
  ],
  ".meta .label": [
   "Accept",
@@ -102,7 +102,7 @@
   "Predictable downstream",
   "The likely intent",
   "“Did you mean…?”",
-  "Dump back to blank",
+  "Send back to blank",
   "Old URLs · old data",
   "Redirect · auto-upgrade",
   "Don’t break links",
@@ -112,9 +112,9 @@
   "Anything safe to guess",
   "IP · locale · history",
   "Less to type",
-  "Cruft calcifies into spec",
+  "Bad data becomes the spec",
   "Liberal edge · strict core",
-  "Paper over ambiguity",
+  "Hide ambiguity",
   "<a href=\"teslers-law.html\">Tesler’s Law</a>",
   "System absorbs mess",
   "Effortless feel",
@@ -129,14 +129,14 @@
   "Postel’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "Models are the most liberal input parsers ever built — and the strictest committee about which interpretation they commit to."
+  "Models are the most liberal input parsers ever built, but they still commit to a single interpretation."
  ],
  ".apply-list li": [
-  "A signup form rejects phone numbers with spaces or dots, and support keeps hearing that people cannot get past the field.",
-  "Hundreds of old links, bookmarks, and saved files point at URLs a restructure is about to change.",
-  "An assistant parses a vague request such as booking something on Friday and quietly commits to one reading of it.",
-  "Specify the accepted input formats per field, then normalize to one canonical stored value rather than sending the user back to retype.",
-  "Hold outputs to a strict contract in the API spec, using ISO 8601 dates and a stable schema downstream systems can rely on.",
-  "Replace format-invalid errors with an inferred guess the user confirms, and add redirects so old URLs and saved files keep working."
+  "A signup form rejects phone numbers with spaces or dots, and support keeps hearing that people cannot complete the field.",
+  "Hundreds of old links, bookmarks, and saved files point to URLs that a restructure is about to change.",
+  "An assistant parses a vague request, such as booking something on Friday, and quietly commits to one reading of it.",
+  "Specify the accepted input formats for each field. Then normalize to one canonical stored value rather than sending the user back to retype.",
+  "Hold outputs to a strict contract in the API spec. Use ISO 8601 dates and a stable schema that downstream systems can rely on.",
+  "Replace format-invalid errors with an inferred guess that the user confirms. Add redirects so that old URLs and saved files keep working."
  ]
 }

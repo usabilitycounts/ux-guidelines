@@ -9,11 +9,11 @@
   "Varje person, program och AI-agent ska bara få den åtkomst uppgiften kräver, och bara så länge den behövs. Mindre åtkomst betyder mindre skada när något går fel, och färre skrämmande val för dem som ombeds bevilja den."
  ],
  ".law-origin .body-text": [
-  "<a href=\"people.html#p-jerome-saltzer\">Jerome Saltzer</a> formulerade principen 1974: varje program och varje privilegierad användare i ett system ska arbeta med minsta möjliga behörighet för att utföra uppgiften. 1975 gjorde han och <a href=\"people.html#p-michael-schroeder\">Michael Schroeder</a> den till en av designprinciperna för att skydda information i datorsystem, med stöd i arbeten som <a href=\"people.html#p-roger-needham\">Roger Needham</a>s diskussion från 1972 om att tilldela behörigheter dynamiskt.",
+  "<a href=\"people.html#p-jerome-saltzer\">Jerome Saltzer</a> formulerade principen 1974. Han sa att varje program och varje privilegierad användare i ett system ska arbeta med minsta möjliga behörighet för att utföra uppgiften. 1975 gjorde han och <a href=\"people.html#p-michael-schroeder\">Michael Schroeder</a> den till en av designprinciperna för att skydda information i datorsystem. De byggde på arbeten som <a href=\"people.html#p-roger-needham\">Roger Needham</a>s diskussion från 1972 om att tilldela behörigheter dynamiskt.",
   "Tidiga Unix omsatte den i praktiken: inloggningsprogrammet startade med superanvändarrättigheter och släppte dem i samma stund som de inte längre behövdes. Samma idé går i dag igen i användarkonton, appbehörigheter, OAuth-scopes och de verktyg som AI-agenter får."
  ],
  ".law-content .law-desc": [
-  "Principen om minsta behörighet säger att varje användare, process eller program bara ska kunna komma åt den information och de resurser som behövs för dess legitima syfte. För design betyder det att be om mindre, be i det ögonblick det spelar roll och göra vanlig, begränsad åtkomst till standard."
+  "Principen om minsta behörighet gäller varje användare, process och program. Var och en ska bara kunna komma åt den information och de resurser som behövs för dess legitima syfte. För design betyder det att be om mindre, be i det ögonblick det spelar roll och göra vanlig, begränsad åtkomst till standard."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -60,14 +60,14 @@
  ".card .desc": [
   "Saltzers regel är enkel: varje program och varje privilegierad användare ska arbeta med minsta möjliga behörighet för att slutföra uppgiften. Ett backupkonto kan köra säkerhetskopior; det behöver inte kunna installera programvara.",
   "Inloggningsprogrammet i tidiga Unix startade med superanvändarrättigheter och släppte dem så snart de inte längre behövdes. Ge utökad åtkomst i sista möjliga stund och ta tillbaka den direkt efteråt.",
-  "En studie från 2012 visade att bara 17 % av Android-användarna uppmärksammade behörigheterna vid installationen, och bara 3 % kunde svara rätt på alla förståelsefrågor. Be om åtkomst i sitt sammanhang, när en funktion behöver den, och säg varför.",
+  "En studie från 2012 av Android-användare visade att bara 17 % uppmärksammade behörigheterna vid installationen. Bara 3 % kunde svara rätt på alla förståelsefrågor. Be om åtkomst i sitt sammanhang, när en funktion behöver den, och säg varför.",
   "Logga in med grundläggande åtkomst först och be om mer först när någon når en funktion som behöver det. Stegvis auktorisering håller den första förfrågan liten och lätt att säga ja till.",
-  "I en studie från 2010 av Windowsanvändare arbetade alla 45 deltagare i administratörskonton, och 91 % kände inte till fördelarna med konton med låg behörighet. Gör begränsade konton till standard och utökad behörighet enkel, så att folk inte trycks till att köra som admin.",
-  "Samma studie visade att 69 % av deltagarna inte hanterade Windows behörighetsdialoger korrekt. När dialogerna dyker upp hela tiden godkänner folk dem av vana, så håll dem sällsynta och knutna till handlingar som tydligt får konsekvenser.",
+  "I en studie från 2010 av Windowsanvändare arbetade alla 45 deltagare i administratörskonton, och 91 % kände inte till fördelarna med konton med låg behörighet. Gör begränsade konton till standard och utökad behörighet enkel, så att folk inte trycks till att köra som admin.",
+  "Samma studie visade att 69 % av deltagarna inte hanterade Windows behörighetsdialoger korrekt. När dialogerna dyker upp hela tiden godkänner folk dem av vana. Håll dem sällsynta och knyt dem till handlingar som tydligt får konsekvenser.",
   "Att ge någon läs- och skrivåtkomst när läsåtkomst räcker bryter mot minsta behörighet. Bygg roller som läsare, redaktör och admin kring verkliga uppgifter, och ge nya medlemmar den mest begränsade roll som fungerar som standard.",
   "Att förutsäga exakt vilken åtkomst ett program eller en person kommer att behöva är opraktiskt, så den åtkomst som faktiskt ges överstiger oftast det verkliga minimumet. Ta bort det som tydligt är onödigt, och se sedan över och dra in med tiden.",
   "OWASP listar överdriven handlingsfrihet (excessive agency), alltså för mycket funktionalitet, behörighet eller autonomi, som en topprisk för LLM-applikationer. Ge en agent bara de verktyg och den data uppgiften kräver, med de snävaste behörigheter som fungerar.",
-  "Låt agenter agera på egen hand inom snäva ramar, och pausa för en människa före allt som får konsekvenser eller är svårt att ångra, som betalningar, raderingar eller meddelanden som skickas för någons räkning."
+  "Låt agenter agera på egen hand inom snäva ramar. Låt dem pausa för en människa före allt som får konsekvenser eller är svårt att ångra, som betalningar, raderingar eller meddelanden som skickas för någons räkning."
  ],
  ".meta .label": [
   "Bäst för",

@@ -6,14 +6,14 @@
   "Om maskinen sa det måste det vara rätt."
  ],
  "header .subtitle": [
-  "Mosier och Skitka visade på 1990-talet att människor litar för mycket på automatiska förslag – de följer dem när de är fel och missar det maskinen missar. I AI-eran är det den bias som varje gränssnitt måste designas mot."
+  "Mosier och Skitka visade på 1990-talet att människor litar för mycket på automatiska förslag. Människor följer felaktiga förslag och missar det som maskinen missar. I AI-eran måste varje gränssnitt designas mot denna bias."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> och Kathleen Mosier studerade flygbesättningar som arbetade med automation i cockpit på 1990-talet. När erfarna piloter fick en felaktig automatisk signal följde de den in i misstag de aldrig skulle ha gjort på egen hand – och när automationen var tyst missade de händelser de var tränade att upptäcka.",
-  "Deras arbete gav automationsbias dess namn och delade upp den i två slags fel: handlingsfel – att göra det maskinen felaktigt föreslår – och underlåtenhetsfel – att inte göra det maskinen missade att flagga. Resultaten spred sig från flyget till sjukvård, säkerhetskontroller och varje gränssnitt som erbjuder ett automatiskt svar."
+  "<a href=\"https://en.wikipedia.org/wiki/Linda_Skitka\" target=\"_blank\" rel=\"noopener\">Linda Skitka</a> och Kathleen Mosier studerade flygbesättningar som arbetade med automation i cockpit på 1990-talet. När en automatisk signal var felaktig följde erfarna piloter den och gjorde misstag som de aldrig skulle ha gjort på egen hand. När automationen var tyst missade de händelser som de var tränade att upptäcka.",
+  "Deras arbete gav automationsbias dess namn och delade upp den i två slags fel. Handlingsfel är att göra det som maskinen felaktigt föreslår. Underlåtenhetsfel är att inte göra det som maskinen missade att flagga. Resultaten spred sig från flyget till sjukvård, säkerhetskontroller och varje gränssnitt som erbjuder ett automatiskt svar."
  ],
  ".law-content .law-desc": [
-  "Människor behandlar automatiska förslag som en ersättning för sin egen vaksamhet snarare än som ytterligare en källa. Förtroendet för maskinen växer sig större än dess faktiska tillförlitlighet, uppmärksamheten avtar, och både felaktiga förslag och tysta missar får passera oemotsagda."
+  "Människor behandlar automatiska förslag som en ersättning för sin egen vaksamhet snarare än som ytterligare en källa. Förtroendet för maskinen blir större än dess faktiska tillförlitlighet, uppmärksamheten avtar, och ingen ifrågasätter vare sig felaktiga förslag eller tysta missar."
  ],
  ".law-meta .label": [
   "Myntat av",
@@ -46,13 +46,13 @@
   "Visa skarvarna"
  ],
  ".card .desc": [
-  "Utbildade piloter i simulatorer följde falska automatiska varningar – och stängde av fungerande motorer – och förbisåg fel som automationen aldrig meddelade. Expertisen skyddade dem inte. Att ett automatiskt hjälpmedel fanns ändrade hur noga de tittade.",
-  "Handling: att göra det maskinen felaktigt föreslår. Underlåtenhet: att missa det maskinen inte flaggade. Det andra är tystare och värre – ingenting på skärmen bad någonsin om att bli ifrågasatt.",
-  "Ett förifyllt fält, ett förstarankat resultat, en framhävd rekommendation – det systemet erbjuder först är det de flesta användare skickar in. Automationsbias är skälet till att kvaliteten på standardval är en säkerhetsegenskap, inte en bekvämlighet.",
-  "Målet är inte mindre förtroende – det är korrekt förtroende. Visa säkerhetsnivåer, visa vad systemet kontrollerade och inte kontrollerade, och låt tillförlitligheten märkas. Ett system som erkänner osäkerhet ger bättre beslut än ett som alltid låter säkert.",
-  "Godkänn med ett tryck är rätt för förslag där lite står på spel och fel för de som får konsekvenser. Anpassa ansträngningen efter vad det kostar att ha fel: en medveten bekräftelse, en diff att granska, en andra källa – friktion som funktion, använd sparsamt.",
-  "Ju bättre automationen är, desto mindre kontrollerar människor den – ända fram till felet som spelar roll. Granskningar som alltid stämplas igenom slutar vara granskningar. Om en människa är skyddsnätet måste gränssnittet hålla hen verkligt engagerad.",
-  "Modellens svar kommer flytande, självsäkra och formaterade – varje ytlig signal säger färdigt. Användare godkänner kod de inte läst och text de inte kontrollerat. Gränssnitt som gör granskning enklare än godkännande är motvikten.",
+  "Utbildade piloter i simulatorer följde falska automatiska varningar och stängde av fungerande motorer. De förbisåg också fel som automationen aldrig meddelade. Expertisen skyddade dem inte, eftersom närvaron av ett automatiskt hjälpmedel ändrade hur noga de tittade.",
+  "Handlingsfel är att göra det som maskinen felaktigt föreslår. Underlåtenhetsfel är att missa det som maskinen inte flaggade. Underlåtenhet är tystare och värre, eftersom ingenting på skärmen väcker något tvivel.",
+  "De flesta användare skickar in det som systemet erbjuder först: ett förifyllt fält, det högst rankade resultatet eller en framhävd rekommendation. Automationsbias är skälet till att kvaliteten på standardval är en säkerhetsegenskap, inte en bekvämlighet.",
+  "Målet är inte mindre förtroende, utan korrekt förtroende. Visa säkerhetsnivåer, och visa vad systemet kontrollerade och inte kontrollerade, så att människor kan bedöma dess tillförlitlighet. Människor fattar bättre beslut med ett system som visar osäkerhet än med ett som alltid låter säkert.",
+  "Godkänn med ett tryck är rätt för förslag där lite står på spel och fel för dem som får konsekvenser. Anpassa ansträngningen efter vad det kostar att ha fel. Be om en medveten bekräftelse, en granskning av diffen eller en andra källa. Friktion kan vara en funktion när du använder den sparsamt.",
+  "Ju bättre automationen är, desto mindre kontrollerar människor den, ända fram till felet som spelar roll. Granskningar slutar vara granskningar när människor alltid godkänner utan att kontrollera. Om en människa är skyddsnätet måste gränssnittet hålla den personen verkligt engagerad.",
+  "Modellens svar är flytande, självsäkra och formaterade, så varje ytlig signal säger att de är färdiga. Användare godkänner kod som de inte har läst och text som de inte har kontrollerat. Motvikten är ett gränssnitt som gör granskning enklare än godkännande.",
   "Visa källor, visa vad som kontrollerats, markera de osäkra delarna och gör det till en förstklassig åtgärd att säga emot modellen. Ett AI-gränssnitt som döljer sina skarvar bjuder in till blint förtroende, ett som visar dem bjuder in till omdöme."
  ],
  ".meta .label": [
@@ -85,7 +85,7 @@
   "Skyddade dem inte",
   "Att följa fel råd",
   "Att missa det tysta felet",
-  "Underlåtenhet – inget väcker tvivel",
+  "Underlåtenhet: inget väcker tvivel",
   "Väljs oftast",
   "En säkerhetsegenskap",
   "Vad förväljer vi?",
@@ -107,7 +107,7 @@
   "Automationsbias i AI-eran"
  ],
  ".ai-divider p": [
-  "Mosier och Skitka studerade en cockpit. Nu erbjuder varje skrivverktyg, kodredigerare och sökruta automatiska svar – och godkänn-knappen är alltid ett tryck bort."
+  "Mosier och Skitka studerade en cockpit. Nu erbjuder varje skrivverktyg, kodredigerare och sökruta automatiska svar, och godkänn-knappen är alltid ett tryck bort."
  ],
  ".apply-list li": [
   "Du lägger till ett modellförslag i ett fält som en operatör tidigare fyllde i för hand utifrån sitt eget omdöme.",

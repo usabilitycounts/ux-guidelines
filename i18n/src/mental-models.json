@@ -10,10 +10,10 @@
  ],
  ".law-origin .body-text": [
   "Psychologist <a href=\"people.html#p-kenneth-craik\">Kenneth Craik</a> proposed in 1943 that the mind builds small-scale models of reality and uses them to anticipate events and reason about them. Philip Johnson-Laird developed the idea in the 1980s into a theory of how people reason.",
-  "<a href=\"people.html#p-don-norman\">Don Norman</a> brought it to design. In The Design of Everyday Things (1988) he separated the designer’s conceptual model, the user’s mental model, and the system image that connects them. People never see the designer’s model, only the product, so the product itself has to teach it."
+  "<a href=\"people.html#p-don-norman\">Don Norman</a> brought it to design. In The Design of Everyday Things (1988), he separated the designer’s conceptual model, the user’s mental model, and the system image that connects them. People never see the designer’s model, only the product, so the product itself has to teach it."
  ],
  ".law-content .law-desc": [
-  "People act on an internal model of how a system works, built from experience, from what they can see, and from products they have used before. When the system behaves as that model predicts, it feels intuitive; when it doesn’t, people make errors and often blame themselves."
+  "People act on an internal model of how a system works. They build it from experience, from what they can see, and from products that they have used before. When the system behaves as that model predicts, it feels intuitive. When it doesn’t, people make errors and often blame themselves."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -27,8 +27,8 @@
  ],
  ".apply-list li": [
   "People make the same error repeatedly, or describe the product in terms that don’t match how it works.",
-  "Introducing a new concept, such as sync, versions, or permissions, that people can’t see.",
-  "Redesigning something people have used for years.",
+  "You are introducing a new concept that people can’t see, such as sync, versions, or permissions.",
+  "You are redesigning something that people have used for years.",
   "Learn the models people bring through interviews, card sorting, and watching them explain the product.",
   "Make the system image teach the right model with visible structure, consistent behavior, and clear feedback.",
   "Borrow models from familiar products, and change an established model only when the gain is worth relearning."
@@ -59,15 +59,15 @@
  ],
  ".card .desc": [
   "Norman separated the designer’s model, the user’s model, and the system image. Designers and users never talk directly; the product is the only channel, so everything the user learns has to come through it.",
-  "Many people treat a thermostat like a valve, setting it higher to warm the room faster, when it only sets a target. A wrong model leads to sensible-looking actions that don’t work, and to wasted energy.",
+  "Many people treat a thermostat like a valve. They set it higher to warm the room faster, but it only sets a target. A wrong model leads to actions that look sensible but don’t work, and to wasted energy.",
   "People expect a new product to work like the ones they already know. A cart icon, a swipe to delete, or a logo that goes home all draw on models formed elsewhere.",
-  "Interface metaphors hand people a ready-made model: files go in folders, deleted things go in the trash. They help until the product does something the metaphor can’t explain.",
-  "When people say I thought it would, their model and the system have parted ways. Those moments in testing show exactly where the product needs to explain itself better.",
-  "Card sorting, interviews, and asking people to sketch or explain how something works reveal the model they already hold. Design the structure around it rather than around the org chart.",
+  "Interface metaphors give people a ready-made model: Files go in folders, and deleted things go in the trash. They help until the product does something that the metaphor can’t explain.",
+  "When people say “I thought it would,” their model and the system no longer match. Those moments in testing show exactly where the product needs to explain itself better.",
+  "Card sorting, interviews, and asking people to sketch or explain how something works reveal the model they already hold. Design the structure around it rather than around the organization chart.",
   "Moving a familiar control or changing how something behaves makes experienced users unlearn what they knew. Even a better design is slower at first, so explain changes and give people time.",
-  "The people who build a product know how it really works, so its behavior seems obvious to them. Users only have the surface, and their model is often simpler, and different, from the one in the code.",
+  "The people who build a product know how it really works, so its behavior seems obvious to them. Users see only the surface. Their model is often simpler than the one in the code, and different from it.",
   "A conversational interface invites people to treat the system as a colleague who remembers, understands, and means what it says. Set expectations about what it can and can’t do before that model takes hold.",
-  "People can’t form an accurate model of a system whose context and limits are invisible. Show what the AI used, what it remembers, and where it is unsure, so the model people build is closer to the truth."
+  "People can’t form an accurate model of a system whose context and limits are invisible. Show what the AI used, what it has saved, and where its output is uncertain. The model that people build is then closer to the truth."
  ],
  ".meta .label": [
   "Best for",
@@ -137,6 +137,6 @@
   "Mental Models in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI systems behave probabilistically and change over time, which makes them hard to model. People fill the gap with models borrowed from people and search engines."
+  "AI systems behave probabilistically and change over time, which makes them hard to model. People fill the gap with models borrowed from other people and from search engines."
  ]
 }

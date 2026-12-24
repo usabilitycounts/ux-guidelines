@@ -6,14 +6,14 @@
   "Sous 400 millisecondes, le travail devient une conversation."
  ],
  "header .subtitle": [
-  "La recherche IBM de Walter Doherty et A. J. Thadani (1982) : quand un système répond en moins de 400 millisecondes, la productivité s'envole — l'utilisateur et l'ordinateur restent dans le même fil de pensée. Associée ici aux limites classiques de temps de réponse que toute interface respecte encore."
+  "La recherche IBM de Walter Doherty et A. J. Thadani (1982) a montré que la productivité augmente fortement quand un système répond en moins de 400 millisecondes. L’ordinateur suit alors le fil de pensée de l’utilisateur. Cette page associe ce résultat aux limites classiques de temps de réponse, qui s’appliquent encore à toute interface."
  ],
  ".law-origin .body-text": [
-  "Walter J. Doherty et A. J. Thadani étaient des chercheurs d'IBM qui étudiaient l'économie de l'informatique interactive. Leur article de 1982, The Economic Value of Rapid Response Time, a renversé le postulat de l'époque selon lequel des réponses en deux secondes suffisaient — la productivité montait en flèche dès que les réponses passaient sous les 400 millisecondes.",
-  "Cette découverte a recadré la vitesse des systèmes en argument économique : des machines plus rapides s'amortissaient en attention humaine récupérée. Des décennies plus tard, le même seuil apparaît dans les budgets de performance web, et les limites de temps de réponse de <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> prolongent le cadre."
+  "Walter J. Doherty et A. J. Thadani étaient des chercheurs d’IBM qui étudiaient l’économie de l’informatique interactive. Leur article de 1982, The Economic Value of Rapid Response Time, a renversé le postulat de l’époque selon lequel des réponses en deux secondes suffisaient. La productivité augmentait fortement dès que les réponses passaient sous les 400 millisecondes.",
+  "Cette découverte a recadré la vitesse des systèmes en argument économique : des machines plus rapides s’amortissaient en attention humaine récupérée. Des décennies plus tard, le même seuil apparaît dans les budgets de performance web, et les limites de temps de réponse de <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> prolongent le cadre."
  ],
  ".law-content .law-desc": [
-  "La productivité s'envole quand un ordinateur et ses utilisateurs interagissent à un rythme — sous 400 millisecondes — qui garantit que ni l'un ni l'autre n'attend. Sous le seuil, le travail ressemble à une conversation ; au-dessus, chaque pause brise le fil de pensée de l'utilisateur et les erreurs grimpent."
+  "La productivité augmente fortement quand un ordinateur et ses utilisateurs interagissent à un rythme inférieur à 400 millisecondes, car ni l’un ni l’autre n’attend. Sous le seuil, le travail ressemble à une conversation. Au-dessus, chaque pause brise le fil de pensée de l’utilisateur, et les erreurs augmentent."
  ],
  ".law-meta .label": [
   "Origine",
@@ -32,28 +32,28 @@
   "Modèle",
   "Coût",
   "Pratique",
-  "À l'ère de l'IA",
-  "À l'ère de l'IA"
+  "À l’ère de l’IA",
+  "À l’ère de l’IA"
  ],
  ".card h3": [
   "La ligne des 400 millisecondes",
   "Les limites de temps de réponse",
   "Le feedback bat la vitesse brute",
   "UI optimiste",
-  "La latence s'accumule",
+  "La latence s’accumule",
   "Fixer un budget de performance",
   "Le streaming bat le spinner",
   "Accuser réception, puis réfléchir"
  ],
  ".card .desc": [
-  "Doherty et Thadani ont mesuré les transactions par heure à mesure que le temps de réponse baissait. La courbe n'est pas linéaire — sous 400 ms, les utilisateurs cessent de regrouper leur réflexion autour des pauses de la machine et la productivité bondit.",
-  "Les trois limites de Jakob Nielsen accompagnent le seuil de Doherty : 0,1 seconde semble instantané, 1 seconde préserve le fil de pensée, et 10 secondes marquent la limite extérieure de l'attention — au-delà, les utilisateurs changent de tâche.",
-  "Quand le système ne peut pas répondre en 400 ms, il peut quand même accuser réception en 400 ms. Écrans squelettes, états pressés et écho local instantané font paraître réactive une opération lente — la vitesse perçue est un matériau de design.",
-  "Validez le changement à l'écran avant que le réseau ne le confirme. Le message apparaît dans le fil, l'interrupteur bascule, l'élément se classe tout seul — et le système réconcilie en coulisses. L'utilisateur n'attend jamais un aller-retour.",
-  "Aucun délai isolé ne tue un flux de travail — c'est l'accumulation qui le fait. Une recherche à 700 ms, un filtre à 900 ms, une sauvegarde à 1,2 s : sur une journée de travail, les pauses s'additionnent en concentration brisée et en travail par lots, propice aux erreurs.",
-  "Traitez les 400 ms comme vous traitez une spécification visuelle. Donnez un budget à chaque interaction, mesurez le chemin réel le plus lent — pas la machine de démo — et investissez le temps d'ingénierie là où les utilisateurs attendent vraiment.",
-  "Un modèle qui prend huit secondes viole toutes les limites de cette page — sauf s'il streame. Des tokens qui apparaissent à vitesse de lecture gardent l'utilisateur dans la conversation des 400 ms même quand la réponse complète est à plusieurs secondes.",
-  "Le prompt doit atterrir instantanément — répercuté dans le fil en moins de 100 ms — pendant que le modèle travaille. Le seuil régit l'accusé de réception, pas la réponse. Le silence radio après un envoi est la seule latence d'IA impardonnable."
+  "Doherty et Thadani ont mesuré les transactions par heure à mesure que le temps de réponse baissait. La courbe n’est pas linéaire. Sous 400 ms, les utilisateurs cessent de regrouper leur réflexion autour des pauses de la machine, et la productivité bondit.",
+  "Les trois limites de Jakob Nielsen accompagnent le seuil de Doherty. Une réponse en 0,1 seconde semble instantanée, et une réponse en une seconde préserve le fil de pensée. La limite extérieure de l’attention est de 10 secondes. Au-delà, les utilisateurs changent de tâche.",
+  "Quand le système ne peut pas répondre en 400 ms, il peut quand même accuser réception de l’action en 400 ms. Écrans squelettes, états pressés et écho local instantané font paraître réactive une opération lente. La vitesse perçue est quelque chose que l’on peut concevoir.",
+  "Validez le changement à l’écran avant que le réseau ne le confirme. Le message apparaît dans le fil, l’interrupteur bascule et l’élément se classe tout seul. Le système réconcilie le changement en arrière-plan. L’utilisateur n’attend jamais le réseau.",
+  "Aucun délai isolé ne ruine un flux de travail, mais de nombreux délais cumulés le font. Pensez à une recherche à 700 ms, un filtre à 900 ms et une sauvegarde à 1,2 s. Sur une journée de travail, les pauses s’additionnent en concentration brisée et en travail par lots, propice aux erreurs.",
+  "Traitez les 400 ms comme vous traitez une spécification visuelle. Donnez un budget à chaque interaction, et mesurez le chemin réel le plus lent, pas la machine de démo. Investissez le temps d’ingénierie là où les utilisateurs attendent vraiment.",
+  "Un modèle qui prend huit secondes viole toutes les limites de cette page, sauf s’il affiche sa réponse en streaming. Des tokens qui apparaissent à vitesse de lecture gardent l’utilisateur dans la conversation des 400 ms, même quand la réponse complète est à plusieurs secondes.",
+  "Le prompt doit apparaître instantanément dans le fil, en moins de 100 ms, pendant que le modèle travaille. Le seuil régit l’accusé de réception, pas la réponse. Le silence après un envoi est le seul délai d’IA que les utilisateurs ne pardonnent pas."
  ],
  ".meta .label": [
   "Seuil",
@@ -85,7 +85,7 @@
   "Attention brisée",
   "Semble instantané",
   "Le flow survit",
-  "L'attention est partie",
+  "L’attention est partie",
   "Accuser réception instantanément",
   "Squelettes · états pressés",
   "Clics dans le vide",
@@ -99,25 +99,28 @@
   "Par interaction",
   "Le chemin le plus lent",
   "Streamer, pas faire tourner",
-  "L'attente devient de la lecture",
+  "L’attente devient de la lecture",
   "Répercuter le prompt",
-  "Montrer l'état de réflexion"
+  "Montrer l’état de réflexion"
  ],
  ".ai-divider h2": [
-  "Le seuil de Doherty à l'ère de l'IA"
+  "Le seuil de Doherty à l’ère de l’IA"
  ],
  ".ai-divider p": [
-  "Les modèles prennent des secondes, pas des millisecondes. Le seuil ne plie pas — l'interface doit donc dépenser l'attente honnêtement."
+  "Les modèles prennent des secondes, pas des millisecondes. Le seuil ne change pas : l’interface doit donc utiliser l’attente honnêtement."
  ],
  ".law-formula-note": [
   "le temps de réponse sous lequel attention, flow et productivité se maintiennent."
  ],
  ".apply-list li": [
   "L’équipe technique demande si un filtre à 900 millisecondes est assez rapide pour sortir, et personne n’a de chiffre de référence.",
-  "Vous passez en revue un flux d’enregistrement où le bouton reste inerte une seconde avant que quoi que ce soit apparaisse.",
+  "Vous passez en revue un flux d’enregistrement où le bouton ne montre aucune réponse pendant une seconde avant que quoi que ce soit apparaisse.",
   "Le support signale que les utilisateurs regroupent leurs modifications en une grosse session au lieu de travailler au fil de la journée.",
   "Fixez à chaque interaction un budget inférieur à 400 ms et inscrivez cette cible dans la spécification, à côté des exigences visuelles.",
   "Mesurez le chemin réel le plus lent sur de vrais appareils et de vrais réseaux, pas sur le portable de démo au bureau.",
   "Accusez réception en moins de 100 ms par un squelette, un état pressé ou une mise à jour optimiste quand la réponse tarde."
+ ],
+ ".law-formula-eq": [
+  "Seuil ≈ 400 ms"
  ]
 }

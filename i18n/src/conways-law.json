@@ -6,14 +6,14 @@
   "Any organization that designs a system produces a design that <em>copies the org chart</em>."
  ],
  "header .subtitle": [
-  "Melvin Conway’s 1968 observation about programming — and the most reliable rule for predicting where a product will have seams. Wherever the team has to hand work off, the product does too."
+  "Melvin Conway made this observation about programming in 1968. It is also a reliable rule for predicting where a product will have seams. Wherever the team has to hand work off, the product does too."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Melvin_Conway\" target=\"_blank\" rel=\"noopener\">Melvin Conway</a> is an American computer scientist. In his 1968 paper How Do Committees Invent? he observed that organizations produce designs that copy their own communication structures — an observation <a href=\"https://en.wikipedia.org/wiki/Fred_Brooks\" target=\"_blank\" rel=\"noopener\">Fred Brooks</a> later named Conway’s Law.",
-  "Conway earned degrees in physics and mathematics before building compilers and operating systems in the 1960s. Harvard Business Review rejected the paper for lack of evidence; decades of software research since — including studies at Microsoft and Harvard Business School — have confirmed the mirroring effect empirically."
+  "<a href=\"https://en.wikipedia.org/wiki/Melvin_Conway\" target=\"_blank\" rel=\"noopener\">Melvin Conway</a> is an American computer scientist. In his 1968 paper How Do Committees Invent? he observed that organizations produce designs that copy their own communication structures. <a href=\"https://en.wikipedia.org/wiki/Fred_Brooks\" target=\"_blank\" rel=\"noopener\">Fred Brooks</a> later named this observation Conway’s Law.",
+  "Conway earned degrees in physics and mathematics before building compilers and operating systems in the 1960s. Harvard Business Review rejected the paper for lack of evidence. Decades of later software research, including studies at Microsoft and Harvard Business School, have found evidence of the mirroring effect."
  ],
  ".law-content .law-desc": [
-  "The shape of a product follows the shape of the team that built it. Splits in the team turn into splits in the architecture. Smooth coordination in the org turns into clean transitions in the UX. The org chart is a longer, quieter spec than anything in the PRD."
+  "The shape of a product follows the shape of the team that built it. Splits in the team turn into splits in the architecture. Smooth coordination in the organization turns into clean transitions in the UX. The org chart works as a silent spec, longer than any product requirements document."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -50,16 +50,16 @@
   "The Assistant Becomes a Team Member"
  ],
  ".card .desc": [
-  "The seams in your product are the seams in your team. The hand-offs in your team are the hand-offs in your code. The model still holds half a century after Conway wrote it because the underlying mechanism — humans coordinate through the channels their org gives them — hasn’t changed.",
-  "Why is your monolith hard to split? Because the team is one team. Why are the microservices hard to merge? Because the teams are four teams. Conway’s law shows up most clearly in service architecture: the boundaries you carved in the code mirror the ones the org chart drew years ago.",
-  "Want a particular architecture? Build the org that would produce it. Want a clean monolith with a strong shared domain model? One team. Want independent platform services? Independent teams with independent on-call. Designing the team first is cheaper than fighting Conway later.",
-  "Skelton and Pais’s 2019 book makes the rule operational. Four team types — stream-aligned, enabling, complicated-subsystem, platform — and three interaction modes. It’s Conway turned into an actual playbook you can run.",
-  "It shows up in design too. A settings page owned by four teams reads like four pages. A checkout co-owned by mobile and web has subtle behavior drift no spec will fix. When a review surfaces those seams, ask who owns the seam. If no one does, that is the bug.",
-  "Brooks’s Law follows from Conway: adding people to a late project makes it later because the new edges of the communication graph cost more than the new throughput. Conway tells you the org shape that ships; Brooks tells you the cost of changing it midstream.",
-  "Amazon’s two-pizza team rule is Conway turned into a metric: if a team cannot be fed by two pizzas, it is too big to ship cleanly. Small teams own narrow services, communicate fast inside, slowly across — and the product picks up exactly that grain.",
-  "Conway runs both directions. If you re-organize the company, expect the product to drift toward the new shape — slowly, sometimes silently, but reliably. A re-org is a design decision in disguise. The org chart is the longest spec in the company.",
-  "Models can carry cross-team context the humans could not. Code review across services, design review across surfaces, support across teams — all become tractable for smaller orgs. Conway’s law is not repealed, but the cost of a wider team graph drops, and product shapes that used to require many teams become accessible to fewer.",
-  "Conway’s law assumes the nodes are human. Models are nodes now too — they generate code, write specs, run tests. Whatever communication path the assistant sits on becomes part of the org graph, and product seams form around it. A team of three plus a model is not the same team as a team of three."
+  "The seams in your product are the seams in your team. The handoffs in your team are the handoffs in your code. The model still holds half a century after Conway wrote it, because the underlying mechanism hasn’t changed. Humans coordinate through the channels that their organization gives them.",
+  "Why is your monolith hard to split? Because the team is one team. Why are the microservices hard to merge? Because the teams are four teams. Conway’s Law shows up most clearly in service architecture: The boundaries in the code mirror the ones that the org chart drew years ago.",
+  "Want a particular architecture? Build the organization that would produce it. Want a clean monolith with a strong shared domain model? Use one team. Want independent platform services? Use independent teams with independent on-call duty. Designing the team first is cheaper than fighting Conway’s Law later.",
+  "Skelton and Pais’s 2019 book makes the rule operational. It defines four team types (stream-aligned, enabling, complicated-subsystem, and platform) and three interaction modes. The book turns Conway’s Law into a practical guide that you can follow.",
+  "Conway’s Law shows up in design too. A settings page owned by four teams reads like four pages. A checkout co-owned by mobile and web drifts into small differences in behavior that no spec will fix. When a review reveals those seams, ask who owns each one. If no one does, that gap is the bug.",
+  "Brooks’s Law follows from Conway’s Law: Adding people to a late project makes it later. The new links in the communication graph cost more than the new throughput. Conway tells you which organization shape ships; Brooks tells you the cost of changing it midway.",
+  "Amazon’s two-pizza team rule turns Conway’s Law into a metric: If two pizzas cannot feed a team, it is too big to ship cleanly. Small teams own narrow services. They communicate quickly inside the team and slowly across teams, and the product takes on exactly that pattern.",
+  "Conway’s Law runs in both directions. If you reorganize the company, expect the product to drift toward the new shape: slowly, sometimes silently, but reliably. A reorganization is a design decision in disguise. The org chart is the longest spec in the company.",
+  "Models can carry context across teams that humans could not. Code review across services, design review across surfaces, and support across teams all become manageable for smaller organizations. Conway’s Law is not repealed, but a wider team graph costs less. Fewer teams can now build product shapes that used to require many.",
+  "Conway’s Law assumes that the nodes are human. Models are nodes now too: They generate code, write specs, and run tests. Whatever communication path the assistant sits on becomes part of the organization’s graph, and product seams form around it. A team of three plus a model is not the same as a team of three."
  ],
  ".meta .label": [
   "Coined by",
@@ -109,14 +109,14 @@
   "Conway’s Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "AI shifts where the communication happens — and that quietly shifts the org chart, then the product."
+  "AI shifts where the communication happens, and that shift quietly changes the org chart, then the product."
  ],
  ".apply-list li": [
   "A settings page owned by four different teams reads like four different pages, each with its own patterns and tone.",
-  "A re-org splits one squad into mobile and web, and checkout behavior starts drifting apart within two releases.",
+  "A reorganization splits one squad into mobile and web, and checkout behavior starts drifting apart within two releases.",
   "You are planning to break a monolith into services and the proposed boundaries follow last year’s reporting lines.",
-  "Name an owner for every seam surfaced in design review, and when no one owns the hand-off, log that as the bug.",
+  "Name an owner for every seam surfaced in design review, and when no one owns the handoff, log that gap as the bug.",
   "Design the team before the architecture, using the inverse Conway maneuver and the four team types in Team Topologies as the plan.",
-  "Treat each re-org as a design decision: write down which product boundaries will move, then review that prediction a quarter later."
+  "Treat each reorganization as a design decision: Write down which product boundaries will move, then review that prediction a quarter later."
  ]
 }

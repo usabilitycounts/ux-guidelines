@@ -6,14 +6,14 @@
   "Die kleinste wahrnehmbare Änderung <em>skaliert mit dem Ausgangswert</em>."
  ],
  "header .subtitle": [
-  "Ernst Weber (1834) und Gustav Fechner (1860) formalisierten die Beziehung zwischen physischem Reiz und wahrgenommener Intensität. Die kleinste erkennbare Änderung ist kein fester Betrag — sondern ein fester Anteil des Vorhandenen. Das Gesetz zeigt sich bei Lautstärke, Helligkeit, Preis, Gewicht, Animationstiming und Kontrast."
+  "Ernst Weber (1834) und Gustav Fechner (1860) formalisierten die Beziehung zwischen physischem Reiz und wahrgenommener Intensität. Die kleinste erkennbare Änderung ist kein fester Betrag. Sie ist ein fester Anteil des Vorhandenen. Das Gesetz zeigt sich bei Lautstärke, Helligkeit, Preis, Gewicht, Animationstiming und Kontrast im Design."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, ein deutscher Mediziner, maß in den 1830ern, wie stark sich ein Reiz ändern muss, bevor Menschen es bemerken. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, sein jüngerer Leipziger Kollege, formalisierte die Beziehung 1860 als logarithmisches Gesetz — und begründete damit die Psychophysik.",
-  "Weber etablierte die eben merkliche Differenz durch akribische Gewichtheber-Experimente in Leipzig. Fechner — Physiker, Philosoph und gelegentlicher Satiriker unter dem Pseudonym Dr. Mises — hatte die Eingebung am Morgen des 22. Oktober 1850, ein Datum, das Psychophysiker bis heute als Fechner Day feiern."
+  "<a href=\"https://en.wikipedia.org/wiki/Ernst_Heinrich_Weber\" target=\"_blank\" rel=\"noopener\">Ernst Heinrich Weber</a>, ein deutscher Mediziner, maß in den 1830ern, wie stark sich ein Reiz ändern muss, bevor Menschen es bemerken. <a href=\"https://en.wikipedia.org/wiki/Gustav_Fechner\" target=\"_blank\" rel=\"noopener\">Gustav Fechner</a>, sein jüngerer Leipziger Kollege, formalisierte die Beziehung 1860 als logarithmisches Gesetz. Diese Arbeit begründete die Psychophysik.",
+  "Weber etablierte die eben merkliche Differenz durch akribische Experimente mit dem Heben von Gewichten in Leipzig. Fechner war Physiker, Philosoph und gelegentlicher Satiriker unter dem Pseudonym Dr. Mises. Er hatte die Eingebung am Morgen des 22. Oktober 1850, einem Datum, das Psychophysiker bis heute als Fechner Day feiern."
  ],
  ".law-content .law-desc": [
-  "Die eben merkliche Differenz (JND) eines Reizes ist ein konstanter Bruchteil des Reizes selbst. Von einem 10-Dollar-Latte auf 11 Dollar zu gehen fällt auf; von einem 1.000-Dollar-Laptop auf 1.001 Dollar nicht. Auge, Ohr und Geldbeutel laufen alle auf Verhältnissen, nicht auf Absolutwerten."
+  "Die eben merkliche Differenz (JND) eines Reizes ist ein konstanter Bruchteil des Reizes selbst. Eine Änderung von einem 10-Dollar-Latte auf 11 Dollar fällt auf. Eine Änderung von einem 1.000-Dollar-Laptop auf 1.001 Dollar nicht. Menschen beurteilen Gesehenes, Gehörtes und Preise nach Verhältnissen, nicht nach Absolutwerten."
  ],
  ".law-meta .label": [
   "Geprägt von",
@@ -50,16 +50,16 @@
   "Generierte Variation trifft auf Weber"
  ],
  ".card .desc": [
-  "Heben Sie 200 g an; legen Sie 5 g dazu, und Sie spüren es. Heben Sie 2 000 g an; legen Sie 5 g dazu, und Sie spüren nichts. Die Schwelle liegt nicht bei 5 g — sie ist ein kleiner, fester Bruchteil des Ausgangswerts, beim Gewicht ein paar Prozent. Jeder Sinneskanal hat seinen eigenen Weber-Bruch, und sie sind erstaunlich stabil.",
-  "Marketer haben das längst verinnerlicht. Rabatte werden als Prozente gerahmt, nicht als Beträge; ein Upsell ist „nur 5 Dollar mehr“ bei einem kleinen Kauf und „kaum 5%“ bei einem großen. Die vom Nutzer wahrgenommene Preisänderung ist ein Weber-Bruch des Ankers.",
-  "Modulare Schriftskalen — 1,125, 1,25, 1,333, 1,5, der Goldene Schnitt — existieren, weil absolute Sprünge ungleichmäßig aussehen. Eine Skala, bei der jede Stufe um denselben Prozentsatz größer ist als die vorige, liest sich als proportionale Hierarchie: Jede Ebene ist spürbar größer als die darunter.",
-  "WCAG-Kontrastverhältnisse sind unter der Haube Weber-Fechner — wahrgenommener Kontrast skaliert mit dem Verhältnis der Leuchtdichten, nicht mit der Differenz. Deshalb brauchen Dark Mode und Light Mode unterschiedliche absolute Farben, um gleich lesbar zu wirken, aber dasselbe Mindestverhältnis (4,5:1 für Fließtext).",
-  "Animationsdauer folgt der Wahrnehmung, nicht der Stoppuhr. Fügen Sie einer 100-ms-Transition 100 ms hinzu, und jeder merkt es; fügen Sie dieselben 100 ms einer 1000-ms-Transition hinzu, und fast niemand merkt es. Was zählt, ist das Verhältnis, nicht die Millisekunden. Materials Motion-Richtlinien bauen das ein — Dauern folgen einer Kurve mit Elementgröße und Distanz, nicht mit rohen Pixeln.",
-  "Eine Verbesserung um 5% bei einer Basis von 10% Conversion ist riesig; dieselben 5% bei einer Basis von 80% sind kaum erkennbar. Die meisten Power-Berechnungen für A/B-Tests sind verkappter Weber — Sie müssen das absolute Delta in ein proportionales übersetzen, bevor Sie beurteilen, ob es die Jagd wert ist.",
-  "Die fünfzehnte Benachrichtigung des Morgens bekommt weniger Aufmerksamkeit als die erste — nicht weil sich an dieser einen Benachrichtigung etwas geändert hätte, sondern weil sie jetzt 7% von fünfzehn ist statt 100% von einer. Jeder neue Alarm wird gegen das Grundrauschen beurteilt, zu dem er beigetragen hat.",
-  "Weber-Fechner ist in der Mitte eines Sinnesbereichs am zuverlässigsten. Bei sehr schwachen Reizen (Flüstern, blasse Farben) und sehr intensiven (lauter Lärm, blendendes Licht) driftet das Verhältnis. Für UX-Zwecke sind Sie fast immer im mittleren Bereich, wo das Gesetz sauber funktioniert.",
-  "Vor einem Jahr war eine automatische Zusammenfassung neu. Heute ist sie unsichtbar, weil jedes Produkt eine hat. Die Basislinie des Nutzers wandert stetig nach oben, und dasselbe Feature muss immer besser werden, um sich wie derselbe Sprung anzufühlen. Weber-Fechner in Bewegung: Die drittbeste Zusammenfassung dieses Jahr zu liefern wird sich schlechter anfühlen, als vor zwei Jahren die beste zu liefern.",
-  "Ein Modell, das ein Bild von Nutzer zu Nutzer leicht variiert oder eine Benachrichtigung um ein paar Prozent anpasst, arbeitet womöglich unterhalb der JND. Viel Feintuning, das im Code geschäftig aussieht, ist für Nutzer unsichtbar. Es lohnt sich zu prüfen, ob die Variation bedeutsam ist — oder nur Rauschen, das der Nutzer nicht wahrnehmen kann."
+  "Heben Sie ein Gewicht von 200 g an und legen Sie 5 g dazu, und Sie spüren es. Heben Sie 2.000 g an und legen Sie 5 g dazu, und Sie spüren nichts. Die Schwelle für erkennbare Änderungen liegt nicht bei 5 g. Sie ist ein kleiner, fester Bruchteil des Ausgangsgewichts, beim Gewicht etwa 2 %. Jeder Sinneskanal hat seinen eigenen Weber-Bruch, und diese Brüche sind erstaunlich stabil.",
+  "Marketer haben dieses Prinzip schon vor langer Zeit gelernt. Sie geben Rabatte als Prozente an, nicht als Beträge. Ein Upsell ist „nur 5 Dollar mehr“ bei einem kleinen Kauf und „kaum 5 %“ bei einem großen. Die vom Nutzer wahrgenommene Preisänderung ist ein Weber-Bruch des Ankers.",
+  "Modulare Schriftskalen (1,125, 1,25, 1,333, 1,5, der Goldene Schnitt) existieren, weil absolute Sprünge ungleichmäßig aussehen. In einer proportionalen Skala ist jede Stufe um denselben Prozentsatz größer als die vorige. Das wirkt als klare Hierarchie, weil jede Ebene spürbar größer ist als die darunter.",
+  "WCAG-Kontrastverhältnisse folgen derselben Idee wie Weber-Fechner: Wahrgenommener Kontrast skaliert mit dem Verhältnis der Leuchtdichten, nicht mit der Differenz. Deshalb brauchen Dark Mode und Light Mode unterschiedliche absolute Farben, um gleich lesbar zu wirken, aber dasselbe Mindestverhältnis (4,5:1 für Fließtext).",
+  "Animationsdauer folgt der Wahrnehmung, nicht der Stoppuhr. Fügen Sie einer 100-ms-Transition 100 ms hinzu, und jeder merkt es. Fügen Sie dieselben 100 ms einer 1.000-ms-Transition hinzu, und fast niemand merkt es. Menschen bemerken das Verhältnis, nicht die Millisekunden. Materials Motion-Richtlinien bauen dieses Prinzip ein: Dauern skalieren mit Elementgröße und Distanz, nicht mit rohen Pixeln.",
+  "Eine Verbesserung um 5 Prozentpunkte bei einer Basis von 10 % Conversion ist riesig. Dieselben 5 Punkte bei einer Basis von 80 % sind kaum erkennbar. Die meisten Power-Berechnungen für A/B-Tests wenden Webers Idee an. Sie müssen die absolute Differenz in eine proportionale übersetzen, bevor Sie beurteilen, ob es sich lohnt, sie zu verfolgen.",
+  "Die 15. Benachrichtigung des Morgens bekommt weniger Aufmerksamkeit als die erste. An dieser einen Benachrichtigung hat sich nichts geändert, aber sie ist jetzt 7 % von 15 statt 100 % von einer. Menschen beurteilen jede neue Meldung im Vergleich zu den Benachrichtigungen davor.",
+  "Weber-Fechner ist in der Mitte eines Sinnesbereichs am zuverlässigsten. Bei sehr schwachen Reizen (Flüstern, blasse Farben) und sehr intensiven (lauter Lärm, blendendes Licht) verschiebt sich das Verhältnis. In der UX-Arbeit sind Sie fast immer im mittleren Bereich, wo das Gesetz gut funktioniert.",
+  "Vor einem Jahr war eine automatische Zusammenfassung neu. Heute ist sie unsichtbar, weil jedes Produkt eine hat. Die Basislinie des Nutzers wandert stetig nach oben, und dasselbe Feature muss immer besser werden, um sich wie dieselbe Verbesserung anzufühlen. Diese Verschiebung ist Weber-Fechner in der Praxis. Die drittbeste Zusammenfassung dieses Jahr zu liefern wird sich schlechter anfühlen, als vor zwei Jahren die beste zu liefern.",
+  "Ein Modell, das ein Bild von Nutzer zu Nutzer leicht variiert oder eine Benachrichtigung um ein paar Prozent anpasst, arbeitet womöglich unterhalb der JND. Viel Feintuning, das im Code nach viel Arbeit aussieht, ist für Nutzer unsichtbar. Prüfen Sie, ob die Variation bedeutsam ist oder nur Rauschen, das der Nutzer nicht wahrnehmen kann."
  ],
  ".meta .label": [
   "Regel",
@@ -95,7 +95,7 @@
   "Lang ≠ proportional lang",
   "Distanzskaliertes Timing",
   "Proportional, nicht absolut",
-  "Verkappter Weber",
+  "Weber angewandt",
   "Jedes Δ schrumpft gegen die Basis",
   "Weniger senden · klarer",
   "Reizen im mittleren Bereich",
@@ -109,17 +109,20 @@
   "Weber-Fechner im Zeitalter der KI"
  ],
  ".ai-divider p": [
-  "KI ist der neue Reizstrom — und er kommt in einer Menge, die jede Basislinie schnell neu setzt."
+  "KI ist der neue Reizstrom, und er kommt in einer Menge, die jede Basislinie schnell neu setzt."
  ],
  ".law-formula-note": [
   "die wahrnehmbare Änderung ist ein konstanter Bruchteil des Reizes, also wächst die Empfindung logarithmisch."
  ],
  ".apply-list li": [
-  "Ihr legt einen Rabatt fest und überlegt, ob ihr ihn als Betrag oder als Prozentsatz ausweist.",
-  "Die Entwicklung will 100ms aus einer Transition streichen, und niemand kann sagen, ob Nutzende das merken.",
+  "Sie legen einen Rabatt fest und überlegen, ob Sie ihn als 10 Dollar Rabatt oder als 15 % Rabatt ausweisen.",
+  "Die Entwicklung schlägt vor, 100 ms aus einer Transition zu streichen, und niemand kann sagen, ob Nutzende die Änderung merken.",
   "Eine Typo-Skala wird neu gebaut, weil Überschriften und Fließtext bei den aktuellen absoluten Größen ungleichmäßig wirken.",
-  "Drückt jede vorgeschlagene Änderung als Prozentsatz ihres Ausgangswerts aus, bevor ihr über die Umsetzung entscheidet.",
-  "Baut die Typo-Skala auf einem festen Verhältnis wie 1.25 oder 1.333 auf, damit jede Stufe als Stufe lesbar ist.",
-  "Rechnet A/B-Deltas in Anteile um: fünf Punkte auf einer Basis von 10 Prozent wiegen weit mehr als auf 80."
+  "Drücken Sie jede vorgeschlagene Änderung als Prozentsatz ihres Ausgangswerts aus, bevor Sie über die Umsetzung entscheiden.",
+  "Bauen Sie die Typo-Skala auf einem festen Verhältnis wie 1,25 oder 1,333 auf, damit jede Stufe als Stufe lesbar ist.",
+  "Rechnen Sie A/B-Differenzen in Anteile um, denn 5 Punkte über einer Basis von 10 % bedeuten weit mehr als 5 Punkte über 80 %."
+ ],
+ ".law-formula-eq": [
+  "ΔI / I = k (Weber) und S = k · log(I) (Fechner)"
  ]
 }

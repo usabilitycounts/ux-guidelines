@@ -6,14 +6,14 @@
   "The narrower the path, the slower the steering."
  ],
  "header .subtitle": [
-  "Johnny Accot and Shumin Zhai extended Fitts’s Law to movement along a constrained path: time grows with the tunnel’s length and shrinks with its width. It governs nested menus, sliders, and every drag."
+  "Johnny Accot and Shumin Zhai extended Fitts’s Law to movement along a constrained path. Time grows with the tunnel’s length and shrinks as the tunnel gets wider. The law governs nested menus, sliders, and every drag."
  ],
  ".law-origin .body-text": [
-  "Johnny Accot and <a href=\"https://en.wikipedia.org/wiki/Shumin_Zhai\" target=\"_blank\" rel=\"noopener\">Shumin Zhai</a> derived the steering law in 1997 — Accot then a doctoral student at CENA in Toulouse, Zhai at IBM Almaden. Where Fitts modeled hitting a target, they modeled traveling a path — and found an elegant integral form of the same trade-off.",
-  "Zhai went on to shape modern text input at Google, where his work underlies gesture typing on billions of keyboards. The steering law remains one of the few HCI models precise enough to predict interaction times before a prototype exists."
+  "Johnny Accot and <a href=\"https://en.wikipedia.org/wiki/Shumin_Zhai\" target=\"_blank\" rel=\"noopener\">Shumin Zhai</a> derived the steering law in 1997. Accot was then a doctoral student at CENA in Toulouse, and Zhai was at IBM Almaden. Fitts modeled how people hit a target. Accot and Zhai modeled how people travel along a path, and found an elegant integral form of the same trade-off.",
+  "Zhai later shaped modern text input at Google, where his work underlies gesture typing on billions of keyboards. The steering law remains one of the few models of human-computer interaction that are precise enough to predict interaction times before a prototype exists."
  ],
  ".law-content .law-desc": [
-  "The time to steer a pointer through a constrained path grows with the path’s length and inversely with its width. Halve the tunnel’s width and steering takes roughly twice as long — every narrow corridor in an interface is a tax on the hand."
+  "The time to steer a pointer through a constrained path grows with the path’s length and shrinks as the path gets wider. If you halve the path’s width, steering takes roughly twice as long. Every narrow path in an interface slows the hand."
  ],
  ".law-meta .label": [
   "Coined by",
@@ -22,7 +22,7 @@
  ],
  ".law-meta .value": [
   "<a href=\"people.html#p-johnny-accot\">Accot</a> and <a href=\"people.html#p-shumin-zhai\">Zhai</a> (1997)",
-  "Beyond Fitts’ Law — CHI ’97",
+  "Beyond Fitts’ Law, CHI ’97",
   "Widen the path or shorten it"
  ],
  ".card .tag": [
@@ -46,14 +46,14 @@
   "Gestures Rediscover the Law"
  ],
  ".card .desc": [
-  "Steering a cursor down a corridor is a continuous aim: every pixel of travel re-tests the width. Long and narrow is slow and error-prone; short and wide is effortless. The integral is the whole design brief.",
-  "Cascading submenus are the classic steering trap: move diagonally toward the submenu and you exit the hover corridor, collapsing it. Good menus add a grace triangle or delay so the diagonal path survives.",
+  "Steering a cursor down a corridor is continuous aiming: every pixel of travel tests the width again. A long, narrow corridor is slow and error-prone. A short, wide corridor is effortless. That relationship is the whole design brief.",
+  "Cascading submenus are the classic steering trap. If you move diagonally toward the submenu, you leave the hover corridor, and the submenu collapses. Good menus add a grace triangle or a delay so that the diagonal path works.",
   "The cheapest steering fix is width: taller menu rows, thicker slider tracks, bigger drag handles. Doubling the corridor’s width halves the steering cost for every user, on every visit, forever.",
-  "A slider is a one-dimensional tunnel, and precision demands make it narrow. For exact values, pair the drag with stepper buttons or direct numeric input — steering is for coarse moves, typing is for precise ones.",
-  "Screen edges are infinitely deep walls — a cursor thrown against one stays in the corridor no matter how fast the motion. Scrollbars, docks, and panel handles that hug an edge steer themselves.",
-  "Touch steering is worse than mouse steering: no hover, a fat imprecise contact, and an arm that occludes the path. On touch, replace steering with taps — stepped controls, tap-to-place, and generous snap.",
-  "Saying “set brightness to 70” replaces a steering task with a sentence. Where precision matters and paths are narrow, prompt and voice input aren’t novelties — they’re the wide path the law has been asking for.",
-  "Air gestures, AR pointers, and pen interfaces reintroduce steering with shakier hands and no armrest. The old math still applies: every gesture corridor needs to be wider than the tremor it must survive."
+  "A slider is a one-dimensional tunnel, and the need for precision makes it narrow. For exact values, pair the drag with stepper buttons or direct numeric input. Steering is for coarse moves, and typing is for precise ones.",
+  "Screen edges act as infinitely deep walls. A cursor thrown against one stays in the corridor, no matter how fast the motion. Scrollbars, docks, and panel handles that sit on an edge steer themselves.",
+  "Touch steering is worse than mouse steering. There is no hover, the contact is wide and imprecise, and the arm covers the path. On touch, replace steering with taps: stepped controls, tap-to-place, and generous snapping.",
+  "Saying “set brightness to 70” replaces a steering task with a sentence. Where precision matters and paths are narrow, prompt and voice input aren’t novelties. They are the wide path that the law favors.",
+  "Air gestures, AR pointers, and pen interfaces reintroduce steering with shakier hands and no armrest. The old math still applies: every gesture corridor needs to be wider than the tremor that it must survive."
  ],
  ".meta .label": [
   "Time grows with",
@@ -107,14 +107,20 @@
   "The Steering Law in the Age of AI"
  ],
  ".ai-divider p": [
-  "Language input skips the tunnel entirely — and gesture interfaces rediscover it. The law decides which interactions deserve to survive."
+  "Language input skips the tunnel entirely, but gesture interfaces bring it back. The law helps you decide which interactions deserve to survive."
  ],
  ".apply-list li": [
   "Usability sessions show people losing a cascading submenu when their cursor cuts diagonally toward it.",
-  "A settings panel asks for an exact value through a slider and testers keep overshooting the number.",
+  "A settings panel asks for an exact value through a slider, and testers keep overshooting the number.",
   "A desktop drag interaction is moving to touch, where there is no hover and the finger covers the path.",
   "Widen menu rows, slider tracks, and drag handles; doubling a corridor’s width roughly halves the steering time.",
-  "Add a grace triangle or a short hover delay so a diagonal path to a submenu survives.",
+  "Add a grace triangle or a short hover delay so that a diagonal path to a submenu survives.",
   "Replace drags on touch with taps, stepper buttons, or numeric entry, and add snapping for coarse moves."
+ ],
+ ".law-formula-eq": [
+  "T = a + b · ∫ ds ⁄ W(s)"
+ ],
+ ".law-formula-note": [
+  "steering time integrates path length over path width."
  ]
 }

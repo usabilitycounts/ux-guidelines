@@ -9,11 +9,11 @@
   "Jede Person, jedes Programm und jeder KI-Agent sollte nur den Zugriff erhalten, den die Aufgabe erfordert, und nur so lange wie nötig. Weniger Zugriff bedeutet weniger Schaden, wenn etwas schiefgeht, und weniger beängstigende Entscheidungen für die Menschen, die ihn gewähren sollen."
  ],
  ".law-origin .body-text": [
-  "<a href=\"people.html#p-jerome-saltzer\">Jerome Saltzer</a> formulierte das Prinzip 1974: Jedes Programm und jeder privilegierte Nutzer eines Systems sollte mit den geringsten Rechten arbeiten, die zur Erledigung der Aufgabe nötig sind. 1975 machten er und <a href=\"people.html#p-michael-schroeder\">Michael Schroeder</a> es zu einem der Gestaltungsprinzipien für den Schutz von Informationen in Computersystemen, aufbauend auf Arbeiten wie <a href=\"people.html#p-roger-needham\">Roger Needham</a>s Überlegungen von 1972 zur dynamischen Vergabe von Rechten.",
+  "<a href=\"people.html#p-jerome-saltzer\">Jerome Saltzer</a> formulierte das Prinzip 1974. Jedes Programm und jeder privilegierte Nutzer eines Systems sollte demnach mit den geringsten Rechten arbeiten, die zur Erledigung der Aufgabe nötig sind. 1975 machten er und <a href=\"people.html#p-michael-schroeder\">Michael Schroeder</a> es zu einem der Gestaltungsprinzipien für den Schutz von Informationen in Computersystemen. Sie bauten auf Arbeiten wie <a href=\"people.html#p-roger-needham\">Roger Needham</a>s Überlegungen von 1972 zur dynamischen Vergabe von Rechten auf.",
   "Das frühe Unix setzte es um: Sein Anmeldeprogramm startete mit Superuser-Rechten und gab sie ab, sobald sie nicht mehr gebraucht wurden. Dieselbe Idee prägt heute Benutzerkonten, App-Berechtigungen, OAuth-Scopes und die Werkzeuge, die KI-Agenten erhalten."
  ],
  ".law-content .law-desc": [
-  "Das Prinzip der minimalen Rechte besagt, dass jeder Nutzer, Prozess oder jedes Programm nur auf die Informationen und Ressourcen zugreifen darf, die für seinen legitimen Zweck nötig sind. Für die Gestaltung heißt das: weniger verlangen, im richtigen Moment fragen und gewöhnlichen, begrenzten Zugriff zur Voreinstellung machen."
+  "Das Prinzip der minimalen Rechte gilt für jeden Nutzer, jeden Prozess und jedes Programm. Alle sollten nur auf die Informationen und Ressourcen zugreifen können, die für ihren legitimen Zweck nötig sind. Für die Gestaltung heißt das: weniger verlangen, im richtigen Moment fragen und gewöhnlichen, begrenzten Zugriff zur Voreinstellung machen."
  ],
  ".law-meta .label": [
   "Ursprung",
@@ -60,14 +60,14 @@
  ".card .desc": [
   "Saltzers Regel ist einfach: Jedes Programm und jeder privilegierte Nutzer sollte mit den geringsten Rechten arbeiten, die zur Erledigung der Aufgabe nötig sind. Ein Backup-Konto kann Backups ausführen; es muss keine Software installieren.",
   "Das Anmeldeprogramm des frühen Unix startete mit Superuser-Rechten und gab sie ab, sobald sie nicht mehr gebraucht wurden. Gewähren Sie erhöhte Rechte so spät wie möglich und nehmen Sie sie gleich danach wieder zurück.",
-  "Eine Studie von 2012 ergab, dass nur 17 Prozent der Android-Nutzer bei der Installation auf Berechtigungen achteten und nur 3 Prozent alle Verständnisfragen richtig beantworteten. Fragen Sie im Kontext nach Zugriff, wenn eine Funktion ihn braucht, und sagen Sie warum.",
+  "Eine Studie von 2012 ergab, dass nur 17 % der Android-Nutzer bei der Installation auf Berechtigungen achteten. Nur 3 % konnten alle Verständnisfragen richtig beantworten. Fragen Sie im Kontext nach Zugriff, wenn eine Funktion ihn braucht, und sagen Sie warum.",
   "Melden Sie Menschen zunächst mit Basiszugriff an und fragen Sie erst nach mehr, wenn jemand eine Funktion erreicht, die es braucht. Schrittweise Autorisierung hält die erste Anfrage klein und leicht zuzustimmen.",
-  "In einer Studie von 2010 mit Windows-Nutzern arbeiteten alle 45 Teilnehmenden mit Administratorkonten, und 91 Prozent kannten die Vorteile von Konten mit wenigen Rechten nicht. Machen Sie eingeschränkte Konten zum Standard und Rechteerhöhung einfach, damit niemand gedrängt wird, als Admin zu arbeiten.",
-  "Dieselbe Studie ergab, dass 69 Prozent der Teilnehmenden nicht richtig auf die Rechteabfragen von Windows reagierten. Wenn Abfragen ständig erscheinen, werden sie aus Gewohnheit bestätigt. Halten Sie sie also selten und an klar folgenreiche Aktionen gebunden.",
+  "In einer Studie von 2010 mit Windows-Nutzern arbeiteten alle 45 Teilnehmenden mit Administratorkonten, und 91 % kannten die Vorteile von Konten mit wenigen Rechten nicht. Machen Sie eingeschränkte Konten zum Standard und Rechteerhöhung einfach, damit niemand gedrängt wird, als Admin zu arbeiten.",
+  "Dieselbe Studie ergab, dass 69 % der Teilnehmenden nicht richtig auf die Rechteabfragen von Windows reagierten. Wenn Abfragen ständig erscheinen, bestätigen Menschen sie aus Gewohnheit. Halten Sie Abfragen selten und binden Sie sie an klar folgenreiche Aktionen.",
   "Lese- und Schreibzugriff zu geben, wenn Lesezugriff genügt, verletzt das Prinzip der minimalen Rechte. Bauen Sie Rollen wie Betrachter, Bearbeiter und Admin um echte Aufgaben herum und geben Sie neuen Mitgliedern standardmäßig die eingeschränkteste Rolle, die funktioniert.",
-  "Genau vorherzusagen, welchen Zugriff ein Programm oder eine Person brauchen wird, ist unrealistisch, daher übersteigt der gewährte Zugriff meist das echte Minimum. Entfernen Sie, was eindeutig unnötig ist, und überprüfen und entziehen Sie dann im Lauf der Zeit.",
+  "Genau vorherzusagen, welchen Zugriff ein Programm oder eine Person brauchen wird, ist unrealistisch. Daher übersteigt der gewährte Zugriff meist das echte Minimum. Entfernen Sie, was eindeutig unnötig ist, und überprüfen und entziehen Sie Rechte dann im Lauf der Zeit.",
   "OWASP zählt übermäßige Handlungsfähigkeit, also zu viel Funktionalität, Berechtigung oder Autonomie, zu den größten Risiken von LLM-Anwendungen. Geben Sie einem Agenten nur die Werkzeuge und Daten, die seine Aufgabe erfordert, mit den engsten Berechtigungen, die funktionieren.",
-  "Lassen Sie Agenten innerhalb enger Grenzen selbst handeln, und lassen Sie sie vor allem Folgenreichen oder schwer Umkehrbaren auf einen Menschen warten, etwa Zahlungen, Löschungen oder Nachrichten im Namen anderer."
+  "Lassen Sie Agenten innerhalb enger Grenzen selbst handeln. Bei allem, was folgenreich oder schwer umkehrbar ist, sollten sie vorher auf einen Menschen warten, etwa bei Zahlungen, Löschungen oder Nachrichten im Namen anderer."
  ],
  ".meta .label": [
   "Am besten für",

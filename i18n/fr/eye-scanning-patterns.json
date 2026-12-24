@@ -6,14 +6,14 @@
   "Comment les utilisateurs lisent <em>vraiment</em> votre interface"
  ],
  "header .subtitle": [
-  "Des décennies de recherche en oculométrie montrent que les gens ne lisent pas les interfaces — ils les balaient selon des formes prévisibles. Voici les six schémas et où chacun apparaît."
+  "Des décennies de recherche en oculométrie montrent que les gens ne lisent pas les interfaces. Ils les balaient selon des formes prévisibles. Voici les six schémas et où chacun apparaît."
  ],
  ".law-origin .body-text": [
-  "Les schémas de lecture visuelle viennent pour l'essentiel de deux décennies de recherche en oculométrie menée par Nielsen Norman Group (le schéma en Z est une heuristique de designer plutôt qu'un résultat d'oculométrie), le cabinet fondé par <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> et <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> en 1998. Leur étude de 2006 sur le schéma en F, fondée sur les enregistrements de centaines d'utilisateurs lisant des milliers de pages, est devenue l'un des résultats les plus cités de l'utilisabilité web.",
-  "Les études suivantes ont élargi le tableau : la forme en F est le repli des lecteurs quand une page ne leur offre pas de meilleure structure. Des titres forts, un contenu qui commence par l'essentiel et une hiérarchie visuelle claire remplacent le balayage paresseux par une lecture intentionnelle."
+  "Les schémas de lecture visuelle viennent pour l’essentiel de deux décennies de recherche en oculométrie menée par Nielsen Norman Group. (Le schéma en Z est une heuristique de designer plutôt qu’un résultat d’oculométrie.) <a href=\"https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)\" target=\"_blank\" rel=\"noopener\">Jakob Nielsen</a> et <a href=\"https://en.wikipedia.org/wiki/Don_Norman\" target=\"_blank\" rel=\"noopener\">Don Norman</a> ont fondé ce cabinet en 1998. Son étude de 2006 sur le schéma en F s’appuyait sur les enregistrements de centaines d’utilisateurs lisant des milliers de pages. Elle est devenue l’un des résultats les plus cités de l’utilisabilité web.",
+  "Les études suivantes ont précisé le constat : les lecteurs adoptent la forme en F quand une page ne leur offre pas de meilleure structure. Des titres forts, un contenu qui commence par l’essentiel et une hiérarchie visuelle claire remplacent le balayage paresseux par une lecture intentionnelle."
  ],
  ".law-content .law-desc": [
-  "Les gens lisent rarement les interfaces mot à mot. Ils balaient selon des formes prévisibles — F, Z, gâteau à étages, pointillé — déterminées par la structure de la page et leur objectif. Concevez pour le balayage, pas pour la lecture."
+  "Les gens lisent rarement les interfaces mot à mot. Ils balaient selon des formes prévisibles (F, Z, gâteau à étages, pointillé), qui dépendent de la structure de la page et de leur objectif. Concevez pour le balayage, pas pour la lecture."
  ],
  ".law-meta .label": [
   "Formulé par",
@@ -21,7 +21,7 @@
   "En pratique"
  ],
  ".law-meta .value": [
-  "L'équipe d'oculométrie de Jakob Nielsen",
+  "L’équipe d’oculométrie de Jakob Nielsen",
   "F-Shaped Pattern for Reading Web Content",
   "Commencer par les titres et les mots clés"
  ],
@@ -32,8 +32,8 @@
   "Balayage ciblé",
   "Guidé par la hiérarchie",
   "Contenu répétitif",
-  "✦ Ère de l'IA",
-  "✦ Ère de l'IA"
+  "✦ Ère de l’IA",
+  "✦ Ère de l’IA"
  ],
  ".card h3": [
   "Schéma en F",
@@ -46,14 +46,14 @@
   "Balayer à la recherche des citations"
  ],
  ".card .desc": [
-  "Les utilisateurs lisent le haut de la page en travers, descendent un peu et balaient une partie de la ligne suivante, puis laissent glisser leurs yeux le long du bord gauche — décrivant la forme d'un F. Dominant sur les pages denses en texte à la hiérarchie visuelle faible.",
-  "Les yeux traversent le haut, descendent en diagonale vers le bas-gauche, puis traversent le bas — traçant un Z. Courant sur les pages épurées avec quelques éléments focaux et un appel à l'action clair.",
-  "Le regard du lecteur reste collé à une bande verticale pendant le défilement — typiquement la colonne centrale. Courant sur mobile et lors de la lecture en défilement continu, où le curseur ou le pouce guide l'œil.",
-  "Les utilisateurs sautent de grandes sections de contenu et se posent sur des points visuellement distincts — boutons, prix, chiffres ou gras — comme on trouve des îlots de sens dans une mer de texte.",
-  "Les yeux glissent de titre en titre le long de la page, en sautant entièrement le corps du texte — et ne plongent que lorsqu'un titre promet quelque chose de pertinent. La hiérarchie porte toute l'expérience.",
-  "Quand les lignes partagent des débuts répétés — « Étape 1 : », « Note : », ou le même mot d'ouverture dans chaque rangée d'un tableau — les lecteurs sautent complètement le préfixe et vont droit au contenu unique. C'est le schéma dominant pour balayer les tableaux et les listes d'informations structurées, où l'œil contourne le texte redondant le long de chaque colonne.",
-  "Quand une réponse générée trône au-dessus de la page, les utilisateurs la lisent au lieu de balayer ce qui est dessous. Les schémas en F et en Z s'effondrent en « lire la réponse, peut-être jeter un œil en dessous ».",
-  "Dans une réponse d'IA, la nouvelle cible de fixation est la citation. Les utilisateurs survolent la prose pour trouver — et cliquer — la source qui prouve l'affirmation avant de lui faire confiance."
+  "Les utilisateurs lisent le haut de la page en travers, descendent un peu et balaient une partie de la ligne suivante. Leurs yeux descendent ensuite le long du bord gauche et complètent la forme d’un F. Ce schéma domine sur les pages denses en texte à la hiérarchie visuelle faible.",
+  "Les yeux traversent le haut, descendent en diagonale vers le bas à gauche, puis traversent le bas, et tracent un Z. Ce schéma est courant sur les pages épurées avec quelques éléments focaux et un appel à l’action clair.",
+  "Pendant le défilement, le regard du lecteur reste sur une bande verticale, typiquement la colonne centrale. Ce schéma est courant sur mobile et lors de la lecture en défilement continu, où le curseur ou le pouce guide l’œil.",
+  "Les utilisateurs sautent de grandes sections de contenu et se posent sur des points visuellement distincts, comme des boutons, des prix, des chiffres ou du gras. Ces points sont comme des îlots de sens dans une mer de texte.",
+  "Les yeux passent de titre en titre le long de la page et sautent entièrement le corps du texte. Les gens ne s’arrêtent pour lire que lorsqu’un titre promet quelque chose de pertinent. La hiérarchie porte toute l’expérience.",
+  "Les lignes partagent parfois des débuts répétés, comme « Étape 1 : », « Note : » ou le même premier mot dans chaque rangée d’un tableau. Les lecteurs sautent alors complètement le préfixe et vont droit au contenu unique. C’est le schéma dominant pour balayer les tableaux et les listes d’informations structurées. L’œil contourne le texte redondant le long de chaque colonne.",
+  "Quand une réponse générée se trouve au-dessus de la page, les utilisateurs la lisent au lieu de balayer ce qui est dessous. Les schémas en F et en Z deviennent « lire la réponse, peut-être regarder en dessous ».",
+  "Dans une réponse d’IA, la nouvelle cible de fixation est la citation. Les utilisateurs survolent la prose pour trouver et cliquer la source qui appuie l’affirmation avant de lui faire confiance."
  ],
  ".meta .label": [
   "Audience",
@@ -84,9 +84,9 @@
  ".meta .value": [
   "Lecteurs survolant un texte dense",
   "Articles · résultats de recherche · textes longs",
-  "Commencer par l'essentiel ; intertitres en gras",
+  "Commencer par l’essentiel ; intertitres en gras",
   "Visiteurs cherchant un CTA",
-  "Pages d'atterrissage · accueils marketing",
+  "Pages d’atterrissage · accueils marketing",
   "Placer le CTA aux coins terminaux",
   "Utilisateurs mobiles / en défilement",
   "Articles longs · fils mobiles",
@@ -99,7 +99,7 @@
   "Les titres doivent se décrire eux-mêmes",
   "Lecteurs de contenu procédural",
   "Tableaux · listes · tutoriels · guides pas à pas",
-  "Varier les débuts ; commencer par la partie unique",
+  "Varier les débuts ; commencer par la partie unique",
   "Le balayage cède à la lecture",
   "Réponse fausse, page ignorée",
   "Une réponse fiable et survolable",
@@ -130,9 +130,9 @@
  ".meta-cell .value": [
   "Lecteurs survolant un texte dense",
   "Articles · résultats de recherche · textes longs",
-  "Commencer par l'essentiel ; intertitres en gras",
+  "Commencer par l’essentiel ; intertitres en gras",
   "Visiteurs cherchant un CTA",
-  "Pages d'atterrissage · accueils marketing",
+  "Pages d’atterrissage · accueils marketing",
   "Placer le CTA aux coins terminaux",
   "Utilisateurs mobiles / en défilement",
   "Articles longs · fils mobiles",
@@ -145,13 +145,13 @@
   "Les titres doivent se décrire eux-mêmes",
   "Lecteurs de contenu procédural",
   "Tableaux · listes · tutoriels · guides pas à pas",
-  "Varier les débuts ; commencer par la partie unique"
+  "Varier les débuts ; commencer par la partie unique"
  ],
  ".ai-divider h2": [
-  "La lecture visuelle à l'ère de l'IA"
+  "La lecture visuelle à l’ère de l’IA"
  ],
  ".ai-divider p": [
-  "Quand une réponse d'IA trône en haut de la page, les schémas de balayage classiques cèdent la place à la lecture de la réponse — et à la vérification de ses sources."
+  "Quand une réponse d’IA se trouve en haut de la page, les schémas de balayage classiques cèdent la place à la lecture de la réponse et à la vérification de ses sources."
  ],
  ".apply-list li": [
   "Une page d’article longue perd ses lecteurs à mi-parcours, et ses intertitres se contentent de Vue d’ensemble ou En savoir plus.",

@@ -6,11 +6,11 @@
   "Zeigen Sie <em>warum</em>, nicht nur was."
  ],
  "header .subtitle": [
-  "Erklärbare KI zeigt Menschen, warum ein System ein Ergebnis geliefert hat, damit sie es beurteilen, anfechten und entscheiden können, wie weit sie sich darauf verlassen. Ziel ist nicht mehr Vertrauen, sondern das richtige Maß."
+  "Erklärbare KI zeigt Menschen, warum ein System ein Ergebnis geliefert hat. So können sie es beurteilen, anfechten und entscheiden, wie weit sie sich darauf verlassen. Ziel ist nicht mehr Vertrauen, sondern das richtige Maß."
  ],
  ".law-origin .body-text": [
-  "Erklärungen in der KI sind älter als die Blackbox. Anfang der 1970er-Jahre konnte MYCIN, ein Forschungssystem von <a href=\"people.html#p-edward-shortliffe\">Edward Shortliffe</a> in Stanford zur Diagnose von Blutinfektionen, zeigen, welche seiner von Hand geschriebenen Regeln zu einer Diagnose geführt hatten. Als undurchsichtige Modelle wie tiefe neuronale Netze übernahmen, konnten oft nicht einmal ihre Entwickler sagen, warum ein Modell ein bestimmtes Ergebnis lieferte.",
-  "Erklärbare KI (XAI) wurde in den 2010er-Jahren zu einem eigenen Forschungsfeld, mit Methoden wie LIME und SHAP, dem XAI-Programm der DARPA und dem Recht auf Erklärung in der europäischen DSGVO. <a href=\"people.html#p-cynthia-rudin\">Cynthia Rudin</a> argumentierte, dass folgenreiche Entscheidungen auf von Grund auf interpretierbaren Modellen beruhen sollten, und Forschung von Gagan Bansal, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a> und Kollegen zeigte, dass Erklärungen Menschen falsche Antworten einer KI ebenso bereitwillig annehmen lassen können wie richtige."
+  "Erklärungen in der KI sind älter als die Blackbox. Anfang der 1970er-Jahre konnte MYCIN von <a href=\"people.html#p-edward-shortliffe\">Edward Shortliffe</a> zeigen, welche seiner von Hand geschriebenen Regeln zu einer Diagnose geführt hatten. MYCIN war ein Forschungssystem in Stanford zur Diagnose von Blutinfektionen. Dann setzten sich undurchsichtige Modelle wie tiefe neuronale Netze durch, und oft konnten nicht einmal ihre Entwickler sagen, warum ein Modell ein bestimmtes Ergebnis lieferte.",
+  "Erklärbare KI (XAI) wurde in den 2010er-Jahren zu einem eigenen Forschungsfeld. Dazu gehörten Methoden wie LIME und SHAP, das XAI-Programm der DARPA und das Recht auf Erklärung in der europäischen DSGVO. <a href=\"people.html#p-cynthia-rudin\">Cynthia Rudin</a> argumentierte, dass folgenreiche Entscheidungen auf von Grund auf interpretierbaren Modellen beruhen sollten. Gagan Bansal, <a href=\"people.html#p-besmira-nushi\">Besmira Nushi</a>, <a href=\"people.html#p-dan-weld\">Dan Weld</a> und Kollegen untersuchten, wie Menschen Erklärungen nutzen. Sie fanden, dass Erklärungen Menschen falsche Antworten einer KI ebenso bereitwillig annehmen lassen können wie richtige."
  ],
  ".law-content .law-desc": [
   "Erklärbarkeit beschreibt, wie gut Menschen verstehen können, warum ein KI-System ein bestimmtes Ergebnis geliefert hat. Interpretierbarkeit betrifft, wie ein Modell insgesamt funktioniert; Erklärbarkeit betrifft dieses Ergebnis, für diese Person. Gute Erklärungen ermöglichen es, eine Entscheidung zu prüfen, anzufechten und das eigene Vertrauen in das System richtig einzustellen."
@@ -30,7 +30,7 @@
   "Menschen müssen beurteilen, ob sie sich auf eine Vorhersage verlassen oder sie übergehen.",
   "Entscheidungen unterliegen Prüfungen, Einsprüchen oder Regeln wie dem Recht auf Erklärung der DSGVO.",
   "Erklären Sie das konkrete Ergebnis in einfachen Worten und nennen Sie die wenigen Faktoren, die am meisten zählten.",
-  "Beantworten Sie die Frage, die Menschen tatsächlich stellen: oft, warum dieses Ergebnis und kein anderes.",
+  "Beantworten Sie die Frage, die Menschen tatsächlich stellen. Oft lautet sie, warum sie dieses Ergebnis erhalten haben und kein anderes.",
   "Zielen Sie auf kalibriertes Vertrauen: Zeigen Sie Unsicherheit und Grenzen und testen Sie, ob Erklärungen helfen, Fehler zu erkennen."
  ],
  ".card .tag": [
@@ -65,7 +65,7 @@
   "In einer Studie von 2019 zu einem Zulassungsalgorithmus halfen interaktive Erklärungen den Menschen, seine Entscheidungen zu verstehen, ließen sie ihm aber nicht mehr vertrauen. Sie hielten ihn weiterhin für zu starr im Vergleich zu menschlichen Entscheidern, die Ausnahmen und Einsprüche berücksichtigen können.",
   "Eine Studie von 2021 ergab, dass Erklärungen die Häufigkeit erhöhten, mit der Menschen die Empfehlung einer KI annahmen, egal ob sie richtig oder falsch war. Ziel ist kalibriertes Vertrauen: genug, um das System zu nutzen, aber nicht so viel, dass niemand mehr prüft.",
   "Forscher fanden einen Bildklassifikator, der Pferde an einem Copyright-Hinweis in der Bildecke erkannte, nicht am Pferd. Erklärungen helfen Teams, solche Abkürzungen zu entdecken, bevor Nutzer darauf stoßen.",
-  "Cynthia Rudin argumentiert, dass bei folgenreichen Entscheidungen von Grund auf interpretierbare Modelle besser sind als Blackboxes mit nachträglich angefügten Erklärungen, weil eine separate Erklärung dem beschriebenen Modell nie ganz treu sein kann.",
+  "Cynthia Rudin argumentiert, dass bei folgenreichen Entscheidungen von Grund auf interpretierbare Modelle besser sind als Blackboxes mit nachträglich angefügten Erklärungen. Der Grund: Eine separate Erklärung kann dem beschriebenen Modell nie ganz treu sein.",
   "Die schrittweise Begründung eines Modells liest sich wie eine Erklärung, gibt aber nicht sicher wieder, wie die Antwort tatsächlich entstanden ist. Präsentieren Sie sie nicht als Beweis; verbinden Sie sie mit überprüfbaren Belegen.",
   "Verknüpfen Sie jede Aussage mit ihrer Quelle, damit Menschen sie selbst prüfen können. Eine Quellenangabe lässt Menschen eine Antwort überprüfen; ein selbstsicherer Ton verlangt nur, dass sie glauben."
  ],
@@ -103,7 +103,7 @@
  ],
  ".meta .value": [
   "Die Idee erklären",
-  "Ein Modell entscheidet, ohne zu sagen warum",
+  "Ein Modell liefert ein Ergebnis ohne Begründung",
   "Das Ergebnis ist belanglos und folgenlos",
   "Empfehlungen, Scores und Markierungen",
   "Ein Ergebnis betrifft eine Person",

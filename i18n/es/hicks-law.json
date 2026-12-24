@@ -6,14 +6,14 @@
   "Más opciones, <em>decisiones más largas</em>."
  ],
  "header .subtitle": [
-  "Cuantas más opciones presentas, más tarda cada decisión. La ley de Hick da forma a menús, ajustes y onboarding — junto con las técnicas para sortearla."
+  "Cuantas más opciones presentas, más tarda cada decisión. La ley de Hick da forma a menús, ajustes y onboarding, junto con las técnicas para sortearla."
  ],
  ".law-origin .body-text": [
-  "<a href=\"https://en.wikipedia.org/wiki/William_Edmund_Hick\" target=\"_blank\" rel=\"noopener\">William Edmund Hick</a>, psicólogo británico, y <a href=\"https://en.wikipedia.org/wiki/Ray_Hyman\" target=\"_blank\" rel=\"noopener\">Ray Hyman</a>, psicólogo estadounidense, demostraron a principios de los años 50 — Hick en 1952, Hyman ampliándolo en 1953 — que el tiempo de reacción crece de forma logarítmica con el número de opciones — un trabajo que se convirtió en la ley de Hick-Hyman.",
+  "<a href=\"https://en.wikipedia.org/wiki/William_Edmund_Hick\" target=\"_blank\" rel=\"noopener\">William Edmund Hick</a> fue un psicólogo británico y <a href=\"https://en.wikipedia.org/wiki/Ray_Hyman\" target=\"_blank\" rel=\"noopener\">Ray Hyman</a>, un psicólogo estadounidense. A principios de los años 50 mostraron que el tiempo de reacción crece de forma logarítmica con el número de opciones. Hick lo hizo en 1952 y Hyman amplió el trabajo en 1953. Ese trabajo se convirtió en la ley de Hick-Hyman.",
   "Hick realizó sus experimentos en la Unidad de Psicología Aplicada de Cambridge usando teclas de telégrafo y lámparas; Hyman, en Johns Hopkins, confirmó la relación logarítmica con estímulos distintos un año después. Hyman se convirtió más tarde en un destacado escéptico de la parapsicología y miembro fundador del CSICOP."
  ],
  ".law-content .law-desc": [
-  "El tiempo de reacción crece con el logaritmo del número de opciones igualmente probables. Duplica el número de opciones y el tiempo de decisión sube una cantidad fija — no el doble, porque el cerebro busca en el conjunto, no lo lee de forma lineal."
+  "El tiempo de reacción crece con el logaritmo del número de opciones igualmente probables. Si duplicas el número de opciones, el tiempo de decisión sube una cantidad fija. No se duplica, porque el cerebro busca en el conjunto en lugar de leerlo de forma lineal."
  ],
  ".law-meta .label": [
   "Acuñado por",
@@ -52,17 +52,17 @@
   "La IA reduce a una"
  ],
  ".card .desc": [
-  "La aplicación más clara de la ley: un menú de 4 se navega más rápido que uno de 12 — aunque el de 12 cubra más terreno. Reduce lo que no es esencial y el resto se vuelve más rápido.",
-  "Una lista plana de 16 es una pesadilla para la ley de Hick. Los mismos 16 divididos en 4 grupos de 4 son dos decisiones rápidas seguidas — una elección entre 4 y luego otra entre 4. Los logaritmos suman el mismo total; la ganancia está en que cada elección es un vistazo rápido a cuatro elementos en lugar de una búsqueda entre dieciséis.",
-  "Esconde las opciones avanzadas o poco usadas tras un expansor. La mayoría de los usuarios solo ve las 5 comunes; los usuarios avanzados abren el conjunto completo cuando lo necesitan. Misma UI, dos árboles de decisión distintos.",
-  "Un valor predeterminado bien elegido elimina la decisión por completo. Si el 90 % de los usuarios elige el mismo valor, hazlo el predeterminado — se saltan la elección del todo, y la ley deja de aplicar.",
-  "Con n pequeño, una lista plana es lo más rápido. Pasados ~7 elementos, dividir en una jerarquía de 2 niveles gana al scroll. Pasados ~50, la jerarquía sola no basta — necesitas búsqueda.",
-  "Navegar obliga a cada usuario a recorrer toda la curva de Hick. La búsqueda la colapsa en una sola decisión: escribe lo que quieres. Para catálogos de cientos de elementos, un campo de búsqueda es la mayor mejora de accesibilidad que puedes lanzar.",
-  "La ley de Hick asume opciones igualmente probables. En la práctica, hacer las opciones visualmente distintas (icono, color, tamaño) recorta el espacio de búsqueda — los usuarios descartan las opciones equivocadas antes de leerlas.",
-  "La ley de Hick aplica una vez. La fatiga de decisión es el coste acumulativo — cada elección suma al esfuerzo de la sesión. Un asistente de 12 pasos cortos es más duro de lo que predicen las matemáticas.",
-  "La ley de Hick no dice \"muestra una sola opción\". Muy pocas opciones se sienten arbitrarias o restrictivas. El número correcto es el conjunto más pequeño que aún cubre la intención real del usuario — a menudo de 3 a 7 para acciones principales.",
-  "En lugar de elegir entre N opciones, el usuario describe lo que quiere. La ley de Hick queda esquivada — hay un único campo de texto, no una lista ramificada que escanear.",
-  "Los recomendadores y los agentes colapsan el conjunto de opciones en una única acción sugerida — eliminando la decisión por completo. Potente cuando acierta, frustrante cuando falla."
+  "La aplicación más clara de la ley es un menú corto. Un menú de 4 se navega más rápido que uno de 12, aunque el de 12 cubra más. Quita lo que no es esencial y el resto se vuelve más rápido.",
+  "Una lista plana de 16 es un problema claro según la ley de Hick. Los mismos 16 divididos en cuatro grupos de cuatro son dos decisiones seguidas y más rápidas: una elección entre cuatro y luego otra. Los logaritmos suman el mismo total. La ganancia está en que cada elección es un vistazo rápido a cuatro elementos en lugar de una búsqueda entre 16.",
+  "Esconde las opciones avanzadas o poco usadas tras un expansor. La mayoría de los usuarios ve solo las cinco comunes. Los usuarios avanzados abren el conjunto completo cuando lo necesitan. La interfaz es la misma, pero contiene dos árboles de decisión distintos.",
+  "Un valor predeterminado bien elegido elimina la decisión por completo. Si el 90 % de los usuarios elige el mismo valor, hazlo el predeterminado. Esos usuarios se saltan la elección del todo, y la ley deja de aplicarse.",
+  "Con pocos elementos, una lista plana es lo más rápido. Por encima de unos siete elementos, una jerarquía de dos niveles gana al scroll. Por encima de unos 50, la jerarquía sola no basta y necesitas búsqueda.",
+  "Navegar somete a cada usuario al coste completo de la ley de Hick. La búsqueda reduce ese coste a una sola decisión: qué escribir. Para un catálogo de cientos de elementos, un campo de búsqueda es una de las mayores mejoras de accesibilidad que puedes lanzar.",
+  "La ley de Hick asume opciones igualmente probables. En la práctica, las opciones visualmente distintas (icono, color, tamaño) recortan el espacio de búsqueda, porque los usuarios descartan las opciones equivocadas antes de leerlas.",
+  "La ley de Hick se aplica una vez. La fatiga de decisión es el coste acumulativo: cada elección suma al esfuerzo de la sesión. Un asistente de 12 pasos cortos es más duro de lo que predicen las matemáticas.",
+  "La ley de Hick no dice «muestra una sola opción». Muy pocas opciones pueden sentirse arbitrarias o restrictivas. El número correcto es el conjunto más pequeño que aún cubre la intención real del usuario, a menudo de tres a siete para acciones principales.",
+  "En lugar de elegir entre muchas opciones, el usuario describe lo que quiere. Este enfoque evita la ley de Hick, porque hay un único campo de texto, no una lista ramificada que escanear.",
+  "Los recomendadores y los agentes reducen el conjunto de opciones a una única acción sugerida, lo que elimina la decisión por completo. La sugerencia es potente cuando acierta y frustrante cuando falla."
  ],
  ".meta .label": [
   "Ideal para",
@@ -78,7 +78,7 @@
   "Prueba",
   "Cuidado con",
   "≤ 7 elementos",
-  "7 – 50",
+  "7-50",
   "50+",
   "Ideal para",
   "Añadir",
@@ -105,14 +105,14 @@
   "Combinar funciones muy queridas",
   "Ajustes · Formularios largos · Catálogos",
   "¿Pueden compartir una etiqueta padre?",
-  "Grupos demasiado profundos — 2 niveles máximo",
+  "Grupos demasiado profundos (dos niveles como máximo)",
   "Ajustes · Filtros · Herramientas avanzadas",
   "Más ⇩ · Mostrar avanzado · Expansor",
   "Ocultar la opción que más usan",
   "Formularios · Ajustes · Asistentes",
-  "Regla 90/10 — ¿qué elige la mayoría?",
+  "Regla 90/10: ¿qué elige la mayoría?",
   "Ética de opt-in frente a opt-out",
-  "Lista plana — sin jerarquía",
+  "Lista plana, sin jerarquía",
   "Categorías o filtros",
   "Añade búsqueda",
   "Catálogos · Documentación · Ajustes &gt; 50",
@@ -124,8 +124,8 @@
   "N opciones · N decisiones",
   "Los usuarios se conforman · omiten · abandonan",
   "Guarda el progreso · pide menos · rellena antes",
-  "3 – 5",
-  "5 – 7",
+  "3-5",
+  "5-7",
   "≤ 10 visibles (el resto progresivo)",
   "Menú → prompt",
   "Las opciones son enormes",
@@ -138,7 +138,7 @@
   "La ley de Hick en la era de la IA"
  ],
  ".ai-divider p": [
-  "El prompt y el agente atacan el coste de decisión desde un ángulo nuevo — reemplazando el menú por lenguaje, o eliminando la elección por completo."
+  "El prompt y el agente reducen el coste de una decisión de una forma nueva. El prompt reemplaza el menú por lenguaje, y el agente elimina la elección por completo."
  ],
  ".law-formula-note": [
   "el tiempo de reacción crece con el logaritmo del número de opciones (n)."
@@ -147,8 +147,11 @@
   "Una página de ajustes ha crecido hasta 16 interruptores en lista plana y siguen llegando peticiones sin un sitio razonable donde colocarlas.",
   "El onboarding pide elegir plan, espacio de trabajo y plantilla antes de que aparezca en pantalla algo mínimamente útil.",
   "Un catálogo ha superado los varios cientos de artículos y navegar por categorías ya no lleva a nadie a lo que buscaba.",
-  "Divide una lista plana de 16 elementos en cuatro grupos de cuatro y mantén la jerarquía en 2 niveles para que nada quede enterrado.",
-  "Fija un valor por defecto siempre que el 90 % de los usuarios elija lo mismo, porque así la decisión desaparece en lugar de acelerarse.",
-  "Recorta las acciones principales a 3 o 5 y los menús de navegación a 5 o 7, y manda el resto a una divulgación progresiva."
+  "Divide una lista plana de 16 elementos en cuatro grupos de cuatro y mantén la jerarquía en dos niveles para que nada quede oculto.",
+  "Fija un valor por defecto siempre que el 90 % de los usuarios elija lo mismo, porque así eliminas la decisión en lugar de solo acelerarla.",
+  "Recorta las acciones principales a entre tres y cinco y los menús de navegación a entre cinco y siete. Lleva el resto a una divulgación progresiva."
+ ],
+ ".law-formula-eq": [
+  "RT = a + b · log₂(n + 1)"
  ]
 }
