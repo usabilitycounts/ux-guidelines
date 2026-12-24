@@ -606,7 +606,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   } catch (e) {}
   var goLang = function (code) {
     if (code === cur) return;
-    try { localStorage.setItem('ux-lang', code); } catch (e) {}
+    try { localStorage.setItem('ux-lang', code); localStorage.setItem('ux-language-offer', 'chosen'); } catch (e) {}
     setTimeout(function () {
       if (window.uxLangUrl) location.href = window.uxLangUrl(code);
       else location.reload();

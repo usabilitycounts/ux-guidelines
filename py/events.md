@@ -111,6 +111,12 @@ tab, or group is one row in the reports.
 - **`change_language`** *Language changed.* A new language is chosen.
   - `content_id`: one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`, `ko`
   - `method`: one of `home`, `settings`
+- **`show_language_offer`** *Language offered.* A reader in a country with another of the site’s languages sees the offer to switch. Counted once a visit.
+  - `content_id`: the language offered, one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`, `ko`
+- **`accept_language_offer`** *Language offer accepted.* The offer to read in that language is taken.
+  - `content_id`: the language offered, one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`, `ko`
+- **`reject_language_offer`** *Language offer rejected.* The offer is turned down, and is not made again.
+  - `content_id`: the language offered, one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`, `ko`
 - **`change_font`** *Font size changed.* A new font size is saved.
   - `content_id`: the size in percent, from `85` to `130` in steps of 5
   - `method`: always `settings`

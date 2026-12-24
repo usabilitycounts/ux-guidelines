@@ -472,6 +472,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       });
       localStorage.setItem('ux-theme', staged.theme);
       localStorage.setItem('ux-lang', staged.lang);
+      if (staged.lang !== before.lang) localStorage.setItem('ux-language-offer', 'chosen');   // no need to offer one now
       localStorage.setItem('ux-font', String(staged.font));
       localStorage.setItem('ux-keys', staged.keys);
       const root = document.documentElement;
@@ -844,7 +845,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const FULL = '.menu-panel.open, .settings-sheet.open';
   const sync = el => {
     el.inert = !el.classList.contains('open');
-    if (window.uxScroller) window.uxScroller.inert = !!document.querySelector(FULL);
+    document.querySelectorAll('.page-scroll, .language-offer').forEach(part => { part.inert = !!document.querySelector(FULL); });
   };
   document.addEventListener('keydown', e => {
     if (e.key !== 'Tab') return;
@@ -1987,6 +1988,91 @@ window.uxNewTabs = () => {
   if (!l || l === 'en') window.uxNewTabs();
 })();
 
+// ---- Language offer ----
+// A reader in a country whose language the site has, on a page in another one, is
+// offered theirs in a strip under the page, in that language. The country comes
+// from the device's time zone, so nothing is looked up or sent to find it. Saying
+// no, or choosing a language anywhere on the site, ends the offers for good.
+// Countries with several languages list them all, most common first; one the site
+// does not have (nl) means no offer unless the browser is set to another on the
+// list. Taiwan, Hong Kong, and Macau are left out: they write Traditional Chinese
+// and the site has only Simplified.
+(() => {
+  const COPY = {
+    en: ['UX Guidelines is also available in English.', 'Read in English', 'No thanks'],
+    fr: ['UX Guidelines est aussi disponible en français.', 'Lire en français', 'Non merci'],
+    de: ['UX Guidelines gibt es auch auf Deutsch.', 'Auf Deutsch lesen', 'Nein danke'],
+    sv: ['UX Guidelines finns också på svenska.', 'Läs på svenska', 'Nej tack'],
+    es: ['UX Guidelines también está disponible en español.', 'Leer en español', 'No, gracias'],
+    zh: ['UX Guidelines 也有中文版。', '阅读中文版', '不用了'],
+    ja: ['UX Guidelinesには日本語版もあります。', '日本語で読む', '不要です'],
+    ko: ['UX Guidelines는 한국어로도 볼 수 있습니다.', '한국어로 보기', '괜찮습니다']
+  };
+  const ZONES = {
+    'de': 'Europe/(Berlin|Busingen|Vienna|Vaduz)',
+    'de fr': 'Europe/Zurich',
+    'nl fr de': 'Europe/Brussels',
+    'fr de': 'Europe/Luxembourg',
+    'fr': 'Europe/(Paris|Monaco)|America/(Martinique|Guadeloupe|Cayenne|St_Barthelemy|Marigot|Miquelon|Port-au-Prince)|Indian/(Reunion|Mayotte)|Pacific/(Noumea|Tahiti|Marquesas|Gambier|Wallis)|Africa/(Abidjan|Dakar|Bamako|Ouagadougou|Niamey|Lome|Porto-Novo|Conakry|Libreville|Brazzaville|Kinshasa|Lubumbashi|Douala|Bangui|Ndjamena)',
+    'sv': 'Europe/(Stockholm|Mariehamn)',
+    'fi sv': 'Europe/Helsinki',
+    'es': 'Europe/Madrid|Atlantic/Canary|Africa/(Ceuta|Malabo)|Pacific/(Galapagos|Easter)|America/(Argentina/.+|Buenos_Aires|Catamarca|Cordoba|Jujuy|Mendoza|Rosario|Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Hermosillo|Mazatlan|Bahia_Banderas|Tijuana|Ensenada|Santa_Isabel|Guatemala|El_Salvador|Tegucigalpa|Managua|Costa_Rica|Panama|Havana|Santo_Domingo|Puerto_Rico|Bogota|Caracas|Guayaquil|Lima|La_Paz|Asuncion|Santiago|Punta_Arenas|Coyhaique|Montevideo)',
+    'zh': 'Asia/(Shanghai|Urumqi|Chongqing|Harbin|Kashgar)',
+    'en zh': 'Asia/Singapore',
+    'ja': 'Asia/Tokyo',
+    'ko': 'Asia/Seoul',
+    'en fr': 'America/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Yellowknife|Iqaluit|Dawson|Dawson_Creek|Fort_Nelson|Inuvik|Cambridge_Bay|Rankin_Inlet|Resolute|Swift_Current|Creston|Thunder_Bay|Nipigon|Rainy_River|Pangnirtung|Atikokan|Coral_Harbour|Blanc-Sablon)',
+    'en': 'Europe/(London|Dublin|Belfast|Jersey|Guernsey|Isle_of_Man)|Australia/.+|Pacific/(Auckland|Chatham|Honolulu)|America/(New_York|Detroit|Chicago|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Metlakatla|Yakutat|Nome|Adak|Menominee|Louisville|Indianapolis|(Kentucky|Indiana|North_Dakota)/.+)'
+  };
+  const KEY = 'ux-language-offer';
+  const scroller = window.uxScroller;
+  if (!scroller || window.uxAdmin || document.documentElement.getAttribute('data-page') === '404') return;
+  if (/bot|crawl|spider|slurp/i.test(navigator.userAgent)) return;   // the page itself is what search engines should read
+  let code;
+  try {
+    if (localStorage.getItem(KEY)) return;
+    const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    const native = (Object.keys(ZONES).find(k => new RegExp('^(' + ZONES[k] + ')$').test(zone)) || '').split(' ');
+    const now = (location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(?:\/|$)/) || [0, 'en'])[1];
+    code = (navigator.languages || []).map(l => l.slice(0, 2)).find(l => native.includes(l)) || (native.includes(now) ? now : native[0]);
+    if (code === now || !COPY[code]) return;
+  } catch (e) { return; }
+
+  const [text, yes, no] = COPY[code];
+  const offer = document.createElement('div');
+  offer.className = 'language-offer';
+  offer.lang = code === 'zh' ? 'zh-Hans' : code;
+  offer.setAttribute('role', 'region');
+  offer.setAttribute('aria-labelledby', 'language-offer-text');
+  offer.innerHTML = '<p class="language-offer-text" id="language-offer-text"></p><div class="language-offer-actions"><a class="language-offer-accept"></a><button type="button" class="language-offer-reject"></button></div>';
+  offer.querySelector('p').textContent = text;
+  const accept = offer.querySelector('a'), reject = offer.querySelector('button');
+  accept.textContent = yes;
+  accept.href = window.uxLangUrl(code);
+  reject.textContent = no;
+  const root = document.documentElement;
+  // The strip takes its own row, so it covers nothing; Back to top moves up with it
+  const fit = () => root.style.setProperty('--language-offer-height', offer.offsetHeight + 'px');
+  const answer = value => { try { localStorage.setItem(KEY, value); if (value === 'accepted') localStorage.setItem('ux-lang', code); } catch (e) {} };
+  accept.addEventListener('click', () => answer('accepted'));
+  accept.addEventListener('auxclick', () => answer('accepted'));
+  reject.addEventListener('click', () => {
+    answer('rejected');
+    offer.remove();
+    window.removeEventListener('resize', fit);
+    root.style.removeProperty('--language-offer-height');
+    scroller.focus({ preventScroll: true });
+  });
+  scroller.after(offer);
+  fit();
+  window.addEventListener('resize', fit);
+  try {   // once a visit, not once a page
+    if (sessionStorage.getItem(KEY)) return;
+    sessionStorage.setItem(KEY, code);
+  } catch (e) {}
+  window.uxTrack('show_language_offer', { content_id: code });
+})();
+
 // ---- Events for clicks, panels, and reading ----
 // One listener covers every page, new ones included. It runs before the control
 // itself reacts, so a pressed button still shows the state it is leaving.
@@ -2003,6 +2089,7 @@ window.uxNewTabs = () => {
     if (a.matches('.skip-link')) return track('skip_navigation');
     if (a.matches('.section-pill')) { if (a.getAttribute('aria-selected') !== 'true') track('switch_tab', { content_id: (document.getElementById(a.hash.slice(1)) || a).dataset.name || a.hash.slice(1), method: 'sections' }); return; }
     if (a.matches('.share-item')) return track('share_page', { method: SHARE[a.hostname] || 'email', content_id: here });
+    if (a.matches('.language-offer-accept')) return track('accept_language_offer', { content_id: a.closest('[lang]').lang.slice(0, 2) });
     if (a.matches('.notebook-cta')) return track('open_notebook', { link_url: a.href });
     if (a.host !== location.host) {
       const name = a.closest('.elsewhere, .footer-social, .person-entry .label') ? 'open_profile' : a.closest('footer') ? 'open_site' : 'open_source';
@@ -2033,6 +2120,7 @@ window.uxNewTabs = () => {
     ['.settings-sheet .btn-cancel', () => track('cancel_settings')],
     ['.year-control', b => track(b.dataset.act + '_groups')],
     ['.to-top', () => track('scroll_top')],
+    ['.language-offer-reject', b => track('reject_language_offer', { content_id: b.closest('[lang]').lang.slice(0, 2) })],
     ['summary', b => track(b.parentNode.open ? 'collapse_group' : 'expand_group', { content_id: b.parentNode.dataset.name || b.textContent })]
   ];
   document.addEventListener('click', e => {

@@ -33,6 +33,14 @@ N = lambda en, fr, de, es, ja, zh, sv, ko: {'en': en, 'fr': fr, 'de': de, 'es': 
 
 NOTES = {
     '2026-12-23': [
+        N("A banner offers the site in your country’s language when you are reading in another one, and stays away once you decline.",
+          "Une bannière propose le site dans la langue de votre pays quand vous lisez dans une autre, et ne revient plus si vous refusez.",
+          "Ein Banner bietet die Website in der Sprache Ihres Landes an, wenn Sie in einer anderen lesen, und bleibt nach einer Ablehnung weg.",
+          "Un aviso ofrece el sitio en el idioma de tu país cuando lees en otro, y no vuelve a aparecer si lo rechazas.",
+          "別の言語で読んでいるとき、その国の言語版をバナーで案内。断ると以後は表示されない。",
+          "当您用其他语言阅读时，横幅会提供您所在国家的语言版本；拒绝后不再显示。",
+          "En banner erbjuder webbplatsen på ditt lands språk när du läser på ett annat, och visas inte igen om du tackar nej.",
+          "다른 언어로 읽고 있으면 접속한 나라의 언어로 볼 수 있다고 배너로 안내한다. 거절하면 다시 나타나지 않는다."),
         N("UX Guidelines is now available in Korean, the last entry in the language menus.",
           "UX Guidelines est désormais disponible en coréen, en dernière position dans les menus de langue.",
           "UX Guidelines gibt es jetzt auch auf Koreanisch, als letzter Eintrag in den Sprachmenüs.",
