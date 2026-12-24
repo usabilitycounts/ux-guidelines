@@ -2,7 +2,7 @@
 <html lang="en" data-page="nielsen">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/nielsens-heuristics.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/nielsens-heuristics.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Nielsen’s 10 Heuristics: The Usability Checklist, Explained">
 <meta name="twitter:description" content="Jakob Nielsen&#x27;s ten usability heuristics are still the most widely used checklist for finding interface problems — each one explained with a modern, practical example.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Nielsen’s 10 Heuristics: The Usability Checklist, Explained", "description": "Jakob Nielsen's ten usability heuristics are still the most widely used checklist for finding interface problems — each one explained with a modern, practical example.", "url": "https://www.ux-guidelines.com/nielsens-heuristics.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/nielsens-heuristics.html", "image": "https://www.ux-guidelines.com/og/en/nielsens-heuristics.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Apply Standards"}, {"@type": "ListItem", "position": 3, "name": "Nielsen’s 10 Heuristics: The Usability Checklist, Explained", "item": "https://www.ux-guidelines.com/nielsens-heuristics.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
     --h1: #6b6b6b;   /* visibility */
@@ -97,14 +97,14 @@
   }
 
   /* card 10 spans full row */
-  .card.c10 .browser-two {
+  .card.card-10 .browser-two {
     display: grid;
     grid-template-columns: 1fr;
     gap: 14px;
     height: 100%;
     padding: 14px 18px;
   }
-  .card.c10 .meta { grid-template-columns: 1fr 1fr; }
+  .card.card-10 .meta { grid-template-columns: 1fr 1fr; }
 
   @keyframes progress {
     0% { width: 0%; }
@@ -125,11 +125,11 @@
     75% { transform: translateX(3px); }
   }
 
-  .pulse-dot.d2 { animation-delay: 0.3s; }
-  .pulse-dot.d3 { animation-delay: 0.6s; }
+  .pulse-dot.delay-2 { animation-delay: 0.3s; }
+  .pulse-dot.delay-3 { animation-delay: 0.6s; }
 
   /* ---------- 1. Visibility — progress bar ---------- */
-  .vis-status .live {
+  .status-panel .live {
     display: inline-block;
     width: 8px; height: 8px; border-radius: 50%;
     background: var(--h1);
@@ -232,7 +232,7 @@
     padding: 4px;
     box-shadow: 0 4px 16px rgba(0,0,0,0.06);
   }
-  .opt .swatch {
+  .option .swatch {
     width: 10px; height: 10px; border-radius: 50%;
   }
 
@@ -275,9 +275,9 @@
 
   /* ---------- Mobile ---------- */
   @media (max-width: 600px) {
-    .card.c10 { grid-column: unset; }
-    .card.c10 .browser-two { grid-template-columns: 1fr; }
-    .card.c10 .meta { grid-template-columns: 1fr 1fr; }
+    .card.card-10 { grid-column: unset; }
+    .card.card-10 .browser-two { grid-template-columns: 1fr; }
+    .card.card-10 .meta { grid-template-columns: 1fr 1fr; }
     .iconrow { grid-template-columns: repeat(2, 1fr); }
 
   }
@@ -303,12 +303,12 @@
     min-width: 90px;
   }
   /* Various text-only blocks — collapse and fill as skeleton */
-  .stage .vis-status,
-  .stage .vis-meta,
-  .stage .vis-meta > span,
-  .stage .vis-row,
+  .stage .status-panel,
+  .stage .status-meta,
+  .stage .status-meta > span,
+  .stage .status-row,
   .stage .consistent-btn,
-  .stage .kbd,
+  .stage .key-cap,
   .stage .input-bad,
   .stage .error-title,
   .stage .error-body,
@@ -331,37 +331,37 @@
   }
 
   /* Heuristic illustrations */
-  .hx { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
-  .hx .b { background: var(--skel); opacity: 0.55; border-radius: 4px; display: block; }
-  .hx .b.faint { opacity: 0.32; }
-  .hx .b.dark { background: var(--skel-strong); opacity: 0.75; }
-  .hx .hot { background: var(--il-accent); opacity: 1; border-radius: 4px; }
-  .hx .track { height: 12px; border-radius: 6px; background: var(--skel); opacity: 0.25; overflow: hidden; }
-  .hx .fill { height: 100%; width: 68%; border-radius: 6px; background: var(--il-accent); }
-  .hx .panel { background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
-  .hx .btnrow { display: flex; gap: 8px; align-items: center; }
-  .hx .btn { height: 18px; width: 56px; border-radius: 9px; background: var(--surface); }
-  .hx .btn.hot { border: 0; background: var(--il-accent); }
-  .hx .field { height: 20px; background: var(--surface); border-radius: 5px; }
-  .hx .field.err { border-color: var(--skel-strong); border-width: 2px; }
-  .hx .kbd { width: 16px; height: 16px; background: var(--surface); border-radius: 4px; display: inline-block; }
-  .hx .row { display: flex; align-items: center; gap: 8px; }
-  .hx .circ { border-radius: 50%; display: inline-block; }
-  .hx .toast { border-radius: 8px; background: var(--skel-emphasis); opacity: 0.9; padding: 8px 12px; display: flex; align-items: center; gap: 10px; align-self: center; }
-  .hx .toast i { height: 6px; width: 70px; border-radius: 3px; background: var(--bg); opacity: 0.7; display: block; }
-  .hx .toast .undo { height: 10px; width: 34px; border-radius: 5px; background: var(--il-accent); opacity: 1; }
-  .hx .list-open { background: var(--surface); border-radius: 6px; overflow: hidden; }
-  .hx .list-open .opt { height: 18px; display: flex; align-items: center; padding: 0 10px; }
-  .hx .list-open .opt i { height: 5px; width: 40%; border-radius: 2px; background: var(--skel); opacity: 0.6; display: block; }
-  .hx .list-open .opt.sel { background: var(--il-accent); }
-  .hx .list-open .opt.sel i { background: var(--bg); opacity: 0.9; }
-  .hx .think { display: flex; gap: 5px; padding: 4px 0; }
-  .hx .think b { width: 7px; height: 7px; border-radius: 50%; background: var(--skel); opacity: 0.6; animation: dot-think 1.2s ease-in-out infinite; }
-  .hx .think b:nth-child(2) { animation-delay: 0.2s; }
-  .hx .think b:nth-child(3) { animation-delay: 0.4s; }
+  .heuristics-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+  .heuristics-drawing .block { background: var(--skel); opacity: 0.55; border-radius: 4px; display: block; }
+  .heuristics-drawing .block.faint { opacity: 0.32; }
+  .heuristics-drawing .block.dark { background: var(--skel-strong); opacity: 0.75; }
+  .heuristics-drawing .is-highlighted { background: var(--il-accent); opacity: 1; border-radius: 4px; }
+  .heuristics-drawing .track { height: 12px; border-radius: 6px; background: var(--skel); opacity: 0.25; overflow: hidden; }
+  .heuristics-drawing .fill { height: 100%; width: 68%; border-radius: 6px; background: var(--il-accent); }
+  .heuristics-drawing .panel { background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .heuristics-drawing .btnrow { display: flex; gap: 8px; align-items: center; }
+  .heuristics-drawing .btn { height: 18px; width: 56px; border-radius: 9px; background: var(--surface); }
+  .heuristics-drawing .btn.is-highlighted { border: 0; background: var(--il-accent); }
+  .heuristics-drawing .field { height: 20px; background: var(--surface); border-radius: 5px; }
+  .heuristics-drawing .field.is-error { border-color: var(--skel-strong); border-width: 2px; }
+  .heuristics-drawing .key-cap { width: 16px; height: 16px; background: var(--surface); border-radius: 4px; display: inline-block; }
+  .heuristics-drawing .row { display: flex; align-items: center; gap: 8px; }
+  .heuristics-drawing .circle { border-radius: 50%; display: inline-block; }
+  .heuristics-drawing .toast { border-radius: 8px; background: var(--skel-emphasis); opacity: 0.9; padding: 8px 12px; display: flex; align-items: center; gap: 10px; align-self: center; }
+  .heuristics-drawing .toast i { height: 6px; width: 70px; border-radius: 3px; background: var(--bg); opacity: 0.7; display: block; }
+  .heuristics-drawing .toast .undo { height: 10px; width: 34px; border-radius: 5px; background: var(--il-accent); opacity: 1; }
+  .heuristics-drawing .list-open { background: var(--surface); border-radius: 6px; overflow: hidden; }
+  .heuristics-drawing .list-open .option { height: 18px; display: flex; align-items: center; padding: 0 10px; }
+  .heuristics-drawing .list-open .option i { height: 5px; width: 40%; border-radius: 2px; background: var(--skel); opacity: 0.6; display: block; }
+  .heuristics-drawing .list-open .option.is-selected { background: var(--il-accent); }
+  .heuristics-drawing .list-open .option.is-selected i { background: var(--bg); opacity: 0.9; }
+  .heuristics-drawing .typing-dots { display: flex; gap: 5px; padding: 4px 0; }
+  .heuristics-drawing .typing-dots b { width: 7px; height: 7px; border-radius: 50%; background: var(--skel); opacity: 0.6; animation: dot-think 1.2s ease-in-out infinite; }
+  .heuristics-drawing .typing-dots b:nth-child(2) { animation-delay: 0.2s; }
+  .heuristics-drawing .typing-dots b:nth-child(3) { animation-delay: 0.4s; }
   @keyframes dot-think { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -561,19 +561,19 @@
 <h2 class="visually-hidden examples-head">Examples</h2>
 
   <!-- ========== 1. Visibility of system status ========== -->
-  <article class="card c1">
+  <article class="card card-1">
     <div class="card-header">
       <span class="tag">Feedback</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>Visibility of System Status</h3>
       <p class="desc">The system should always keep users informed about what is going on, through appropriate feedback within reasonable time.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="A partly filled progress bar with labels and a status dot shows how far things are." class="hx">
-      <span class="b dark" style="height:8px;width:38%"></span>
+    <div class="demo"><div role="img" aria-label="A partly filled progress bar with labels and a status dot shows how far things are." class="heuristics-drawing">
+      <span class="block dark" style="height:8px;width:38%"></span>
       <div class="track"><div class="fill"></div></div>
-      <div class="row"><span class="b faint" style="height:6px;width:26%"></span><span class="flex-1"></span><span class="b" style="height:6px;width:12%"></span></div>
-      <div class="row" style="margin-top:8px"><span class="circ hot" style="width:10px;height:10px"></span><span class="b faint" style="height:6px;width:44%"></span></div>
+      <div class="row"><span class="block faint" style="height:6px;width:26%"></span><span class="flex-1"></span><span class="block" style="height:6px;width:12%"></span></div>
+      <div class="row" style="margin-top:8px"><span class="circle is-highlighted" style="width:10px;height:10px"></span><span class="block faint" style="height:6px;width:44%"></span></div>
     </div></div>
 
     <div class="meta">
@@ -584,18 +584,18 @@
   </article>
 
   <!-- ========== 2. Match real world ========== -->
-  <article class="card c2">
+  <article class="card card-2">
     <div class="card-header">
       <span class="tag">Familiarity</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Match Between System and the Real World</h3>
       <p class="desc">Speak the user’s language. Use words, phrases, and concepts familiar to them, not system-oriented terms. Follow real-world conventions.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Three cards in a row, each with a different simple shape like a familiar object." class="hx" style="flex-direction:row;gap:14px;align-items:center">
-      <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="b dark" style="width:34px;height:26px;border-radius:4px 10px 4px 4px"></span><span class="b faint" style="height:5px;width:60%"></span></div>
-      <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="b dark" style="width:30px;height:26px;border-radius:6px"></span><span class="b faint" style="height:5px;width:55%"></span></div>
-      <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="circ b dark" style="width:26px;height:26px"></span><span class="b faint" style="height:5px;width:50%"></span></div>
+    <div class="demo"><div role="img" aria-label="Three cards in a row, each with a different simple shape like a familiar object." class="heuristics-drawing" style="flex-direction:row;gap:14px;align-items:center">
+      <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="block dark" style="width:34px;height:26px;border-radius:4px 10px 4px 4px"></span><span class="block faint" style="height:5px;width:60%"></span></div>
+      <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="block dark" style="width:30px;height:26px;border-radius:6px"></span><span class="block faint" style="height:5px;width:55%"></span></div>
+      <div class="panel" style="flex:1;align-items:center;padding:16px 12px"><span class="circle block dark" style="width:26px;height:26px"></span><span class="block faint" style="height:5px;width:50%"></span></div>
     </div></div>
 
     <div class="meta">
@@ -606,18 +606,18 @@
   </article>
 
   <!-- ========== 3. User control & freedom ========== -->
-  <article class="card c3">
+  <article class="card card-3">
     <div class="card-header">
       <span class="tag">Reversibility</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>User Control and Freedom</h3>
       <p class="desc">Users often choose system functions by mistake and need a clearly marked “emergency exit” to leave the unwanted state — support undo and redo.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="A closable panel sits above a dark message bar offering a highlighted button to undo." class="hx">
+    <div class="demo"><div role="img" aria-label="A closable panel sits above a dark message bar offering a highlighted button to undo." class="heuristics-drawing">
       <div class="panel" style="width:80%;align-self:center">
-        <div class="row"><span class="b dark" style="height:8px;width:40%"></span><span class="flex-1"></span><span class="b" style="width:10px;height:10px"></span></div>
-        <span class="b faint" style="height:6px;width:90%"></span><span class="b faint" style="height:6px;width:70%"></span>
+        <div class="row"><span class="block dark" style="height:8px;width:40%"></span><span class="flex-1"></span><span class="block" style="width:10px;height:10px"></span></div>
+        <span class="block faint" style="height:6px;width:90%"></span><span class="block faint" style="height:6px;width:70%"></span>
       </div>
       <div class="toast"><i></i><span class="undo"></span></div>
     </div></div>
@@ -630,17 +630,17 @@
   </article>
 
   <!-- ========== 4. Consistency & standards ========== -->
-  <article class="card c4">
+  <article class="card card-4">
     <div class="card-header">
       <span class="tag">Predictability</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Consistency and Standards</h3>
       <p class="desc">Users should not have to wonder whether different words, situations, or actions mean the same thing. Follow platform and industry conventions.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Two side-by-side cards share the same layout, with their buttons in identical places." class="hx" style="flex-direction:row;gap:14px">
-      <div class="panel flex-1"><span class="b" style="height:7px;width:60%"></span><span class="b faint" style="height:6px;width:85%"></span><div class="btnrow" style="margin-top:auto"><span class="btn hot"></span><span class="btn"></span></div></div>
-      <div class="panel flex-1"><span class="b" style="height:7px;width:50%"></span><span class="b faint" style="height:6px;width:80%"></span><div class="btnrow" style="margin-top:auto"><span class="btn hot"></span><span class="btn"></span></div></div>
+    <div class="demo"><div role="img" aria-label="Two side-by-side cards share the same layout, with their buttons in identical places." class="heuristics-drawing" style="flex-direction:row;gap:14px">
+      <div class="panel flex-1"><span class="block" style="height:7px;width:60%"></span><span class="block faint" style="height:6px;width:85%"></span><div class="btnrow" style="margin-top:auto"><span class="btn is-highlighted"></span><span class="btn"></span></div></div>
+      <div class="panel flex-1"><span class="block" style="height:7px;width:50%"></span><span class="block faint" style="height:6px;width:80%"></span><div class="btnrow" style="margin-top:auto"><span class="btn is-highlighted"></span><span class="btn"></span></div></div>
     </div></div>
 
     <div class="meta">
@@ -651,22 +651,22 @@
   </article>
 
   <!-- ========== 5. Error prevention ========== -->
-  <article class="card c5">
+  <article class="card card-5">
     <div class="card-header">
       <span class="tag">Guard rails</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Error Prevention</h3>
       <p class="desc">Better than good error messages is a careful design that prevents the problem from occurring in the first place — guard rails over guides.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="A form field with a notice below it, placed before the buttons that confirm the action." class="hx">
-      <span class="b faint" style="height:6px;width:24%"></span>
-      <span class="field w-100"></span>
+    <div class="demo"><div role="img" aria-label="A form field with a notice below it, placed before the buttons that confirm the action." class="heuristics-drawing">
+      <span class="block faint" style="height:6px;width:24%"></span>
+      <span class="field width-100"></span>
       <div class="panel" style="flex-direction:row;align-items:center;gap:10px">
-        <span class="circ b dark" style="width:12px;height:12px;flex:none"></span>
-        <span class="b faint" style="height:6px;flex:1"></span>
+        <span class="circle block dark" style="width:12px;height:12px;flex:none"></span>
+        <span class="block faint" style="height:6px;flex:1"></span>
       </div>
-      <div class="btnrow"><span class="btn hot" style="width:70px"></span><span class="btn" style="width:70px"></span></div>
+      <div class="btnrow"><span class="btn is-highlighted" style="width:70px"></span><span class="btn" style="width:70px"></span></div>
     </div></div>
 
     <div class="meta">
@@ -677,21 +677,21 @@
   </article>
 
   <!-- ========== 6. Recognition over recall ========== -->
-  <article class="card c6">
+  <article class="card card-6">
     <div class="card-header">
       <span class="tag">Memory load</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>Recognition Rather Than Recall</h3>
       <p class="desc">Minimize memory load by making objects, actions, and options visible. Users should not have to remember information from one part of the interface to another.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="An open dropdown lists four options, with the second one highlighted." class="hx">
+    <div class="demo"><div role="img" aria-label="An open dropdown lists four options, with the second one highlighted." class="heuristics-drawing">
       <span class="field" style="width:100%;border-radius:6px 6px 0 0;border-bottom:0"></span>
       <div class="list-open" style="margin-top:-10px;border-radius:0 0 6px 6px">
-        <div class="opt"><i></i></div>
-        <div class="opt sel"><i class="w-52"></i></div>
-        <div class="opt"><i class="w-34"></i></div>
-        <div class="opt"><i class="w-44"></i></div>
+        <div class="option"><i></i></div>
+        <div class="option is-selected"><i class="width-52"></i></div>
+        <div class="option"><i class="width-34"></i></div>
+        <div class="option"><i class="width-44"></i></div>
       </div>
     </div></div>
 
@@ -704,19 +704,19 @@
   </article>
 
   <!-- ========== 7. Flexibility & efficiency ========== -->
-  <article class="card c7">
+  <article class="card card-7">
     <div class="card-header">
       <span class="tag">Accelerators</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Flexibility and Efficiency of Use</h3>
       <p class="desc">Accelerators — unseen by novices — may speed up interaction for experts so the system serves both. Let users tailor frequent actions.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Four rows of items, each with faint shortcut buttons tucked at the right edge." class="hx gap-12">
-      <div class="row"><span class="b" style="height:7px;width:38%"></span><span class="flex-1"></span><span class="kbd"></span><span class="kbd"></span></div>
-      <div class="row"><span class="b" style="height:7px;width:30%"></span><span class="flex-1"></span><span class="kbd"></span><span class="kbd"></span></div>
-      <div class="row"><span class="b" style="height:7px;width:44%"></span><span class="flex-1"></span><span class="kbd"></span><span class="kbd"></span><span class="kbd"></span></div>
-      <div class="row"><span class="b" style="height:7px;width:26%"></span><span class="flex-1"></span><span class="kbd"></span><span class="kbd"></span></div>
+    <div class="demo"><div role="img" aria-label="Four rows of items, each with faint shortcut buttons tucked at the right edge." class="heuristics-drawing gap-12">
+      <div class="row"><span class="block" style="height:7px;width:38%"></span><span class="flex-1"></span><span class="key-cap"></span><span class="key-cap"></span></div>
+      <div class="row"><span class="block" style="height:7px;width:30%"></span><span class="flex-1"></span><span class="key-cap"></span><span class="key-cap"></span></div>
+      <div class="row"><span class="block" style="height:7px;width:44%"></span><span class="flex-1"></span><span class="key-cap"></span><span class="key-cap"></span><span class="key-cap"></span></div>
+      <div class="row"><span class="block" style="height:7px;width:26%"></span><span class="flex-1"></span><span class="key-cap"></span><span class="key-cap"></span></div>
     </div></div>
 
     <div class="meta">
@@ -727,18 +727,18 @@
   </article>
 
   <!-- ========== 8. Aesthetic & minimalist ========== -->
-  <article class="card c8">
+  <article class="card card-8">
     <div class="card-header">
       <span class="tag">Signal-to-noise</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>Aesthetic and Minimalist Design</h3>
       <p class="desc">Interfaces should not contain information that is irrelevant or rarely needed. Every extra unit of information competes with the relevant units and diminishes their visibility.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Only a headline, one line of text and a highlighted button, surrounded by empty space." class="hx" style="align-items:center;gap:14px">
-      <span class="b dark" style="height:12px;width:46%"></span>
-      <span class="b faint" style="height:6px;width:60%"></span>
-      <span class="hot" style="height:18px;width:64px;border-radius:9px;margin-top:6px"></span>
+    <div class="demo"><div role="img" aria-label="Only a headline, one line of text and a highlighted button, surrounded by empty space." class="heuristics-drawing" style="align-items:center;gap:14px">
+      <span class="block dark" style="height:12px;width:46%"></span>
+      <span class="block faint" style="height:6px;width:60%"></span>
+      <span class="is-highlighted" style="height:18px;width:64px;border-radius:9px;margin-top:6px"></span>
     </div></div>
 
     <div class="meta">
@@ -749,21 +749,21 @@
   </article>
 
   <!-- ========== 9. Error recovery ========== -->
-  <article class="card c9">
+  <article class="card card-9">
     <div class="card-header">
       <span class="tag">Plain language</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Help Recognize, Diagnose and Recover</h3>
       <p class="desc">Error messages should be expressed in plain language, precisely indicate the problem, and constructively suggest a solution. Tell the user what’s wrong and how to fix it.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="An outlined problem field sits above a message with a highlighted button to fix it." class="hx">
-      <span class="b faint" style="height:6px;width:22%"></span>
-      <span class="field err w-100"></span>
+    <div class="demo"><div role="img" aria-label="An outlined problem field sits above a message with a highlighted button to fix it." class="heuristics-drawing">
+      <span class="block faint" style="height:6px;width:22%"></span>
+      <span class="field is-error width-100"></span>
       <div class="panel" style="flex-direction:row;align-items:center;gap:10px;border-color:var(--skel-strong)">
-        <span class="circ b dark" style="width:12px;height:12px;flex:none"></span>
-        <div style="flex:1;display:flex;flex-direction:column;gap:5px"><span class="b" style="height:6px;width:70%"></span><span class="b faint" style="height:5px;width:90%"></span></div>
-        <span class="hot" style="height:14px;width:40px;border-radius:7px;flex:none"></span>
+        <span class="circle block dark" style="width:12px;height:12px;flex:none"></span>
+        <div style="flex:1;display:flex;flex-direction:column;gap:5px"><span class="block" style="height:6px;width:70%"></span><span class="block faint" style="height:5px;width:90%"></span></div>
+        <span class="is-highlighted" style="height:14px;width:40px;border-radius:7px;flex:none"></span>
       </div>
     </div></div>
 
@@ -775,20 +775,20 @@
   </article>
 
   <!-- ========== 10. Help & documentation ========== -->
-  <article class="card c10">
+  <article class="card card-10">
     <div class="card-header">
       <span class="tag">Just-in-time</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Help and Documentation</h3>
       <p class="desc">Even though it’s better if the system can be used without documentation, it may be necessary to provide help. Any such information should be easy to search and focused on the user’s task.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="A search box with a highlighted button sits above four lines of help text." class="hx">
+    <div class="demo"><div role="img" aria-label="A search box with a highlighted button sits above four lines of help text." class="heuristics-drawing">
       <div class="chat-input"><span class="box"></span><span class="send"></span></div>
-      <div class="row"><span class="b" style="height:6px;width:64%"></span></div>
-      <div class="row"><span class="b" style="height:6px;width:52%"></span></div>
-      <div class="row"><span class="b" style="height:6px;width:70%"></span></div>
-      <div class="row"><span class="b faint" style="height:6px;width:40%"></span></div>
+      <div class="row"><span class="block" style="height:6px;width:64%"></span></div>
+      <div class="row"><span class="block" style="height:6px;width:52%"></span></div>
+      <div class="row"><span class="block" style="height:6px;width:70%"></span></div>
+      <div class="row"><span class="block faint" style="height:6px;width:40%"></span></div>
     </div></div>
 
     <div class="meta">
@@ -805,14 +805,14 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="A reply bubble with typing dots and faint lines shows the answer still being produced." class="hx">
-      <div class="panel w-80">
-        <div class="think"><b></b><b></b><b></b></div>
-        <span class="b faint" style="height:5px;width:80%"></span>
-        <span class="b faint" style="height:5px;width:65%"></span>
-        <span class="b faint" style="height:5px;width:74%"></span>
+    <div class="demo"><div role="img" aria-label="A reply bubble with typing dots and faint lines shows the answer still being produced." class="heuristics-drawing">
+      <div class="panel width-80">
+        <div class="typing-dots"><b></b><b></b><b></b></div>
+        <span class="block faint" style="height:5px;width:80%"></span>
+        <span class="block faint" style="height:5px;width:65%"></span>
+        <span class="block faint" style="height:5px;width:74%"></span>
       </div>
-      <div class="row" style="width:60%"><span class="circ hot" style="width:9px;height:9px;flex:none"></span><span class="b" style="height:5px;width:60%"></span></div>
+      <div class="row" style="width:60%"><span class="circle is-highlighted" style="width:9px;height:9px;flex:none"></span><span class="block" style="height:5px;width:60%"></span></div>
     </div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
@@ -825,11 +825,11 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Below a few lines of answer sit two buttons, an outlined one and a highlighted one." class="hx">
-      <span class="b" style="height:6px;width:92%"></span>
-      <span class="b" style="height:6px;width:85%"></span>
-      <span class="b faint" style="height:6px;width:52%"></span>
-      <div class="btnrow" style="margin-top:10px;justify-content:center"><span class="btn" style="width:64px"></span><span class="btn hot" style="width:84px"></span></div>
+    <div class="demo"><div role="img" aria-label="Below a few lines of answer sit two buttons, an outlined one and a highlighted one." class="heuristics-drawing">
+      <span class="block" style="height:6px;width:92%"></span>
+      <span class="block" style="height:6px;width:85%"></span>
+      <span class="block faint" style="height:6px;width:52%"></span>
+      <div class="btnrow" style="margin-top:10px;justify-content:center"><span class="btn" style="width:64px"></span><span class="btn is-highlighted" style="width:84px"></span></div>
     </div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
@@ -843,28 +843,28 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Nielsen Norman Group</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Nielsen Norman Group</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener"><span class="title">10 Usability Heuristics for User Interface Design</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/" target="_blank" rel="noopener"><span class="title">How to Conduct a Heuristic Evaluation</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.nngroup.com/articles/error-message-guidelines/" target="_blank" rel="noopener"><span class="title">Error Message Guidelines</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Heuristic_evaluation" target="_blank" rel="noopener"><span class="title">Heuristic Evaluation</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Jakob_Nielsen_(usability_consultant)" target="_blank" rel="noopener"><span class="title">Jakob Nielsen (usability consultant)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Usability" target="_blank" rel="noopener"><span class="title">Usability</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/ISO_9241" target="_blank" rel="noopener"><span class="title">ISO 9241 — Ergonomics of human-system interaction</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Interaction Design Foundation</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Interaction Design Foundation</h3>
+      <ul class="reference-list">
         <li><a href="https://www.interaction-design.org/literature/topics/heuristic-evaluation" target="_blank" rel="noopener"><span class="title">Heuristic Evaluation Topic</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>

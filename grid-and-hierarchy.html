@@ -2,7 +2,7 @@
 <html lang="en" data-page="grid">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/grid-and-hierarchy.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/grid-and-hierarchy.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Grid and Hierarchy: The Scaffolding of Interface Design">
 <meta name="twitter:description" content="Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it&#x27;s right.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Grid and Hierarchy: The Scaffolding of Interface Design", "description": "Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it's right.", "url": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "image": "https://www.ux-guidelines.com/og/en/grid-and-hierarchy.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Compose Pages"}, {"@type": "ListItem", "position": 3, "name": "Grid and Hierarchy: The Scaffolding of Interface Design", "item": "https://www.ux-guidelines.com/grid-and-hierarchy.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
     --grid-l: #d8d1c0;
@@ -66,35 +66,35 @@
   /* Tags use one neutral muted scheme — no per-card color */
 
   /* card 10 spans full row */
-  .card.g10 .demo { max-width: 720px; }
-  .card.g10 .meta { grid-template-columns: 1fr 1fr; }
+  .card.card-10 .demo { max-width: 720px; }
+  .card.card-10 .meta { grid-template-columns: 1fr 1fr; }
 
   /* ---------- Demo-specific styles ---------- */
 
   /* Block primitives for grid demos */
-  .blk { fill: currentColor; opacity: 0.85; }
-  .blk.faded { opacity: 0.30; }
+  .shape-block { fill: currentColor; opacity: 0.85; }
+  .shape-block.faded { opacity: 0.30; }
 
   /* Hierarchy demo type */
   .type-row { display: flex; flex-direction: column; gap: 6px; }
 
   @keyframes grow {   from { transform: scaleY(0); } to { transform: scaleY(1); } }
 
-  .fi-6 { animation-delay: 0.85s; }
-  .fi-7 { animation-delay: 1.0s; }
-  .fi-8 { animation-delay: 1.15s; }
+  .fade-in-6 { animation-delay: 0.85s; }
+  .fade-in-7 { animation-delay: 1.0s; }
+  .fade-in-8 { animation-delay: 1.15s; }
   .pulse { animation: pulse 1.8s ease-in-out infinite; }
 
   /* ---------- Mobile ---------- */
   @media (max-width: 600px) {
-    .card.g10 { grid-column: unset; }
-    .card.g10 .meta { grid-template-columns: 1fr 1fr; }
+    .card.card-10 { grid-column: unset; }
+    .card.card-10 .meta { grid-template-columns: 1fr 1fr; }
 
   }
   /* category sections */
-  .cat-label { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 40px 32px 8px; line-height: var(--lh-base); }
-  @media (max-width: 600px) { .cat-label { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 28px 20px 8px; line-height: var(--lh-base); } }
-  .bf-body { flex: 1 1 auto; min-height: 0; padding: 28px 32px 22px; background: transparent; display: flex; }
+  .section-heading { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 40px 32px 8px; line-height: var(--lh-base); }
+  @media (max-width: 600px) { .section-heading { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 28px 20px 8px; line-height: var(--lh-base); } }
+  .browser-frame-body { flex: 1 1 auto; min-height: 0; padding: 28px 32px 22px; background: transparent; display: flex; }
 
   /* 12-column grid illustration */
   .colgrid { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 22px; display: flex; gap: 8px; }
@@ -111,122 +111,122 @@
     background-position: 0 -1px;
   }
   .baseline-rows span { background: var(--skel); opacity: 0.35; border-radius: 8px; }
-  .bl-a { grid-row: span 4; }
-  .bl-b { grid-row: span 5; }
-  .bl-c { grid-row: span 3; }
+  .baseline-block-1 { grid-row: span 4; }
+  .baseline-block-2 { grid-row: span 5; }
+  .baseline-block-3 { grid-row: span 3; }
 
   /* Shared layer for grid/hierarchy illustrations */
-  .glay { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 22px; }
-  .gb { background: var(--skel); opacity: 0.5; border-radius: 8px; }
-  .gb.hot { background: var(--il-accent); opacity: 1; }
-  .gb.mid { opacity: 0.55; }
-  .gb.dark { background: var(--skel-strong); opacity: 0.6; }
+  .layout-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 22px; }
+  .grid-block { background: var(--skel); opacity: 0.5; border-radius: 8px; }
+  .grid-block.is-highlighted { background: var(--il-accent); opacity: 1; }
+  .grid-block.middle { opacity: 0.55; }
+  .grid-block.dark { background: var(--skel-strong); opacity: 0.6; }
   .gline { position: absolute; background: var(--il-accent); }
-  .gdot { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: var(--il-accent); transform: translate(-50%,-50%); }
+  .grid-dot { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: var(--il-accent); transform: translate(-50%,-50%); }
 
   /* Modular grid */
-  .g-modular { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); gap: 10px; height: 100%; }
+  .grid-modular { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); gap: 10px; height: 100%; }
   /* Golden ratio */
-  .g-golden { display: flex; gap: 10px; height: 100%; }
-  .g-golden .maj { flex: 1.618; }
-  .g-golden .minr { flex: 1; display: flex; flex-direction: column; gap: 10px; }
-  .g-golden .minr .top { flex: 1.618; }
-  .g-golden .minr .bot { flex: 1; display: flex; gap: 10px; }
-  .g-golden .minr .bot .l { flex: 1; }
-  .g-golden .minr .bot .r { flex: 1.618; }
+  .grid-golden { display: flex; gap: 10px; height: 100%; }
+  .grid-golden .major-part { flex: 1.618; }
+  .grid-golden .minor-part { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .grid-golden .minor-part .top { flex: 1.618; }
+  .grid-golden .minor-part .bottom { flex: 1; display: flex; gap: 10px; }
+  .grid-golden .minor-part .bottom .left { flex: 1; }
+  .grid-golden .minor-part .bottom .right { flex: 1.618; }
   /* Rule of thirds */
-  .g-thirds { position: relative; height: 100%; }
-  .g-thirds .gb { position: absolute; inset: 0; border-radius: 8px; }
+  .grid-thirds { position: relative; height: 100%; }
+  .grid-thirds .grid-block { position: absolute; inset: 0; border-radius: 8px; }
   /* Hierarchy by scale */
-  .g-scale { display: flex; flex-direction: column; justify-content: center; gap: 14px; height: 100%; }
-  .g-scale .h1 { height: 22px; width: 62%; }
-  .g-scale .h2 { height: 13px; width: 44%; }
-  .g-scale .h3l { height: 7px; width: 82%; }
-  .g-scale .h3s { height: 7px; width: 70%; }
+  .grid-scale { display: flex; flex-direction: column; justify-content: center; gap: 14px; height: 100%; }
+  .grid-scale .heading-large { height: 22px; width: 62%; }
+  .grid-scale .heading-medium { height: 13px; width: 44%; }
+  .grid-scale .heading-line-long { height: 7px; width: 82%; }
+  .grid-scale .heading-line-short { height: 7px; width: 70%; }
   /* Hierarchy by weight */
-  .g-weight { display: flex; flex-direction: column; justify-content: center; gap: 16px; height: 100%; }
-  .g-weight span { height: 12px; width: 70%; border-radius: 6px; display: block; }
+  .grid-weight { display: flex; flex-direction: column; justify-content: center; gap: 16px; height: 100%; }
+  .grid-weight span { height: 12px; width: 70%; border-radius: 6px; display: block; }
   /* Color and contrast */
-  .g-contrast { display: flex; flex-direction: column; justify-content: center; gap: 12px; height: 100%; }
-  .g-contrast span { height: 8px; width: 78%; border-radius: 4px; display: block; }
-  .g-contrast .cta { height: 20px; width: 92px; border-radius: 10px; margin-top: 6px; }
+  .grid-contrast { display: flex; flex-direction: column; justify-content: center; gap: 12px; height: 100%; }
+  .grid-contrast span { height: 8px; width: 78%; border-radius: 4px; display: block; }
+  .grid-contrast .cta { height: 20px; width: 92px; border-radius: 10px; margin-top: 6px; }
   /* Whitespace */
-  .g-space { display: grid; grid-template-columns: 1fr 1fr; height: 100%; }
-  .g-space .side { padding: 12px 16px; display: flex; flex-direction: column; }
-  .g-space .side.cramped { gap: 5px; background: var(--surface); border-radius: 8px; margin-right: 8px; }
-  .g-space .side.airy { gap: 18px; justify-content: center; }
-  .g-space span { height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.5; display: block; }
+  .grid-space { display: grid; grid-template-columns: 1fr 1fr; height: 100%; }
+  .grid-space .side { padding: 12px 16px; display: flex; flex-direction: column; }
+  .grid-space .side.cramped { gap: 5px; background: var(--surface); border-radius: 8px; margin-right: 8px; }
+  .grid-space .side.airy { gap: 18px; justify-content: center; }
+  .grid-space span { height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.5; display: block; }
   /* Alignment */
-  .g-align { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 13px; padding-left: 18px; }
-  .g-align .rule { position: absolute; left: 6px; top: 0; bottom: 0; width: 4px; border-radius: 2px; background: var(--il-accent); }
-  .g-align span { height: 8px; border-radius: 4px; background: var(--skel); opacity: 0.45; display: block; }
+  .grid-align { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 13px; padding-left: 18px; }
+  .grid-align .rule { position: absolute; left: 6px; top: 0; bottom: 0; width: 4px; border-radius: 2px; background: var(--il-accent); }
+  .grid-align span { height: 8px; border-radius: 4px; background: var(--skel); opacity: 0.45; display: block; }
   /* Generative layouts (AI) */
-  .g-gen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; height: 100%; }
-  .g-gen .thumb { border-radius: 8px; background: var(--surface); padding: 10px; display: flex; flex-direction: column; gap: 5px; }
-  .g-gen .thumb.hot { background: rgba(56,189,248,0.15); }
-  .g-gen .thumb i { display: block; background: var(--skel); opacity: 0.4; border-radius: 3px; flex: 1; }
-  .g-gen .thumb i.bar { flex: 0 0 8px; }
+  .grid-generated { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; height: 100%; }
+  .grid-generated .thumb { border-radius: 8px; background: var(--surface); padding: 10px; display: flex; flex-direction: column; gap: 5px; }
+  .grid-generated .thumb.is-highlighted { background: rgba(56,189,248,0.15); }
+  .grid-generated .thumb i { display: block; background: var(--skel); opacity: 0.4; border-radius: 3px; flex: 1; }
+  .grid-generated .thumb i.bar { flex: 0 0 8px; }
 
   /* Complex hierarchy examples */
-  .vh { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; }
-  .vh .b { background: var(--skel); opacity: 0.555; border-radius: 4px; display: block; }
-  .vh .b.strong { background: var(--skel-strong); opacity: 0.8; }
-  .vh .b.ink { background: var(--skel-emphasis); opacity: 1; }
-  .vh .b.faint { opacity: 0.28; }
+  .hierarchy-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; }
+  .hierarchy-drawing .block { background: var(--skel); opacity: 0.555; border-radius: 4px; display: block; }
+  .hierarchy-drawing .block.strong { background: var(--skel-strong); opacity: 0.8; }
+  .hierarchy-drawing .block.is-ink { background: var(--skel-emphasis); opacity: 1; }
+  .hierarchy-drawing .block.faint { opacity: 0.28; }
   /* scale: article */
-  .vh-scale { gap: 8px; }
-  .vh-scale .head { height: 18px; width: 78%; }
-  .vh-scale .head2 { height: 18px; width: 46%; margin-bottom: 4px; }
-  .vh-scale .sub { height: 10px; width: 58%; margin: 6px 0 2px; }
-  .vh-scale .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; flex: 1; align-content: start; margin-top: 6px; }
-  .vh-scale .cols .b { height: 5px; }
+  .hierarchy-scale { gap: 8px; }
+  .hierarchy-scale .head { height: 18px; width: 78%; }
+  .hierarchy-scale .head2 { height: 18px; width: 46%; margin-bottom: 4px; }
+  .hierarchy-scale .subheading { height: 10px; width: 58%; margin: 6px 0 2px; }
+  .hierarchy-scale .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; flex: 1; align-content: start; margin-top: 6px; }
+  .hierarchy-scale .cols .block { height: 5px; }
   /* weight: list rows */
-  .vh-weight { gap: 0; justify-content: center; }
-  .vh-weight .row { display: flex; align-items: center; gap: 14px; padding: 9px 10px; border-radius: 6px; }
-  .vh-weight .row:nth-child(odd) { background: var(--surface); }
+  .hierarchy-weight { gap: 0; justify-content: center; }
+  .hierarchy-weight .row { display: flex; align-items: center; gap: 14px; padding: 9px 10px; border-radius: 6px; }
+  .hierarchy-weight .row:nth-child(odd) { background: var(--surface); }
   
-  .vh-weight .lab { height: 9px; border-radius: 4px; flex: 0 0 32%; }
-  .vh-weight .val { height: 9px; border-radius: 4px; flex: 1; max-width: 45%; }
+  .hierarchy-weight .label-bar { height: 9px; border-radius: 4px; flex: 0 0 32%; }
+  .hierarchy-weight .value-bar { height: 9px; border-radius: 4px; flex: 1; max-width: 45%; }
   /* contrast: form */
-  .vh-contrast { gap: 12px; justify-content: space-evenly; }
-  .vh-contrast .field { height: 24px; background: var(--surface); border-radius: 5px; width: 100%; }
-  .vh-contrast .lab { height: 6px; width: 24%; }
-  .vh-contrast .btns { display: flex; gap: 10px; align-items: center; width: 100%; }
-  .vh-contrast .btn-g { height: 24px; flex: 1; border-radius: 12px; background: var(--surface); }
-  .vh-contrast .btn-b { height: 24px; flex: 1.4; border-radius: 12px; background: var(--il-accent); }
+  .hierarchy-contrast { gap: 12px; justify-content: space-evenly; }
+  .hierarchy-contrast .field { height: 24px; background: var(--surface); border-radius: 5px; width: 100%; }
+  .hierarchy-contrast .label-bar { height: 6px; width: 24%; }
+  .hierarchy-contrast .button-row { display: flex; gap: 10px; align-items: center; width: 100%; }
+  .hierarchy-contrast .btn-g { height: 24px; flex: 1; border-radius: 12px; background: var(--surface); }
+  .hierarchy-contrast .btn-b { height: 24px; flex: 1.4; border-radius: 12px; background: var(--il-accent); }
   /* whitespace: two mini pages */
-  .vh-space { flex-direction: row; gap: 16px; }
-  .vh-space .mini { flex: 1; background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; }
-  .vh-space .mini.dense { gap: 4px; }
-  .vh-space .mini.airy { gap: 14px; justify-content: center; align-items: flex-start; }
-  .vh-space .mini .b { height: 5px; }
-  .vh-space .mini .bar { height: 10px; margin-bottom: 2px; }
-  .vh-space .mini .blk { height: 22px; border-radius: 4px; margin: 2px 0; }
-  .vh-space .mini .cta { height: 14px; width: 46px; border-radius: 7px; }
+  .hierarchy-space { flex-direction: row; gap: 16px; }
+  .hierarchy-space .mini { flex: 1; background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; }
+  .hierarchy-space .mini.dense { gap: 4px; }
+  .hierarchy-space .mini.airy { gap: 14px; justify-content: center; align-items: flex-start; }
+  .hierarchy-space .mini .block { height: 5px; }
+  .hierarchy-space .mini .bar { height: 10px; margin-bottom: 2px; }
+  .hierarchy-space .mini .shape-block { height: 22px; border-radius: 4px; margin: 2px 0; }
+  .hierarchy-space .mini .cta { height: 14px; width: 46px; border-radius: 7px; }
   /* alignment: form on rules */
-  .vh-align { position: relative; justify-content: center; gap: 12px; padding-left: 36px; padding-right: 36px; }
-  .vh-align .rule-l { position: absolute; left: 22px; top: 12px; bottom: 12px; width: 3px; border-radius: 2px; background: var(--il-accent); }
-  .vh-align .rule-r { position: absolute; right: 22px; top: 12px; bottom: 12px; width: 3px; border-radius: 2px; background: var(--il-accent); opacity: 0.45; }
-  .vh-align .grp { display: flex; flex-direction: column; gap: 5px; }
-  .vh-align .grp .lab { height: 6px; width: 22%; }
-  .vh-align .grp .field { height: 16px; background: var(--surface); border-radius: 4px; width: 100%; }
-  .vh-align .foot { display: flex; justify-content: flex-end; margin-top: 4px; }
-  .vh-align .foot .b { height: 16px; width: 64px; border-radius: 8px; }
+  .hierarchy-align { position: relative; justify-content: center; gap: 12px; padding-left: 36px; padding-right: 36px; }
+  .hierarchy-align .rule-l { position: absolute; left: 22px; top: 12px; bottom: 12px; width: 3px; border-radius: 2px; background: var(--il-accent); }
+  .hierarchy-align .rule-r { position: absolute; right: 22px; top: 12px; bottom: 12px; width: 3px; border-radius: 2px; background: var(--il-accent); opacity: 0.45; }
+  .hierarchy-align .option-group { display: flex; flex-direction: column; gap: 5px; }
+  .hierarchy-align .option-group .label-bar { height: 6px; width: 22%; }
+  .hierarchy-align .option-group .field { height: 16px; background: var(--surface); border-radius: 4px; width: 100%; }
+  .hierarchy-align .foot { display: flex; justify-content: flex-end; margin-top: 4px; }
+  .hierarchy-align .foot .block { height: 16px; width: 64px; border-radius: 8px; }
 
-  .g-thirds3 { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 10px; height: 100%; }
-  .g-thirds3 span.cell { background: var(--skel); opacity: 0.35; border-radius: 8px; }
+  .grid-thirds-cells { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 10px; height: 100%; }
+  .grid-thirds-cells span.cell { background: var(--skel); opacity: 0.35; border-radius: 8px; }
 
   /* weight: document where bold carries the structure */
-  .vh-weight2 { gap: 7px; justify-content: center; }
-  .vh-weight2 .seg { display: flex; gap: 6px; }
-  .vh-weight2 .seg i { height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.35; display: block; }
-  .vh-weight2 .seg i.bold { background: var(--skel-emphasis); opacity: 1; }
-  .vh-weight2 .seg i.semi { background: var(--skel-strong); opacity: 0.8; }
-  .vh-weight2 .title { height: 12px; width: 44%; border-radius: 4px; background: var(--skel-emphasis); margin-bottom: 6px; }
-  .vh-weight2 .subhead { height: 8px; width: 30%; border-radius: 4px; background: var(--skel-strong); opacity: 0.85; margin: 8px 0 2px; }
-  .vh-weight2 .cap { height: 5px; width: 22%; border-radius: 3px; background: var(--skel); opacity: 0.25; margin-top: 2px; }
+  .hierarchy-weights { gap: 7px; justify-content: center; }
+  .hierarchy-weights .segment { display: flex; gap: 6px; }
+  .hierarchy-weights .segment i { height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.35; display: block; }
+  .hierarchy-weights .segment i.bold { background: var(--skel-emphasis); opacity: 1; }
+  .hierarchy-weights .segment i.semi { background: var(--skel-strong); opacity: 0.8; }
+  .hierarchy-weights .title { height: 12px; width: 44%; border-radius: 4px; background: var(--skel-emphasis); margin-bottom: 6px; }
+  .hierarchy-weights .subhead { height: 8px; width: 30%; border-radius: 4px; background: var(--skel-strong); opacity: 0.85; margin: 8px 0 2px; }
+  .hierarchy-weights .caption-line { height: 5px; width: 22%; border-radius: 3px; background: var(--skel); opacity: 0.25; margin-top: 2px; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -406,14 +406,14 @@
 <div>
 
   <section class="cat">
-    <h2 class="cat-label">Grid Systems</h2>
+    <h2 class="section-heading">Grid Systems</h2>
     <div class="grid">
 
   <!-- ========== 1. 12-Column Grid ========== -->
-  <article class="card g1">
+  <article class="card card-1">
     <div class="card-header">
       <span class="tag">Foundation</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>12-Column Grid</h3>
       <p class="desc">The workhorse of web layout. Twelve divides evenly into 2, 3, 4, and 6 — letting a single grid host nearly any composition without breaking rhythm.</p>
     </div>
@@ -429,15 +429,15 @@
   </article>
 
   <!-- ========== 2. Modular Grid ========== -->
-  <article class="card g2">
+  <article class="card card-2">
     <div class="card-header">
       <span class="tag">Card layouts</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Modular Grid</h3>
       <p class="desc">Equal cells in both axes form a chessboard of modules. Content sits in one cell or spans many — perfect for card-based UIs, dashboards, and image-heavy layouts.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Twelve equal blocks form a grid of four columns and three rows." class="glay"><div class="g-modular"><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span><span class="gb"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Twelve equal blocks form a grid of four columns and three rows." class="layout-drawing"><div class="grid-modular"><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span><span class="grid-block"></span></div></div></div>
 
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Dashboards · Galleries</div></div>
@@ -447,22 +447,22 @@
   </article>
 
   <!-- ========== 3. Baseline Grid ========== -->
-  <article class="card g3">
+  <article class="card card-3">
     <div class="card-header">
       <span class="tag">Rhythm</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Baseline Grid</h3>
       <p class="desc">Horizontal lines on which every line of text sits — vertical rhythm borrowed from print. When baselines align across columns, the whole page feels calmly composed.</p>
     </div>
 
     <div class="demo"><div role="img" aria-label="Evenly spaced horizontal lines run across blocks of different heights in three columns." class="baseline"><div class="baseline-rows">
-        <span class="bl-a" style="grid-column:1"></span>
-        <span class="bl-c" style="grid-column:2"></span>
-        <span class="bl-a" style="grid-column:3"></span>
-        <span class="bl-b" style="grid-column:1"></span>
-        <span class="bl-c" style="grid-column:2"></span>
-        <span class="bl-c" style="grid-column:2"></span>
-        <span class="bl-b" style="grid-column:3"></span>
+        <span class="baseline-block-1" style="grid-column:1"></span>
+        <span class="baseline-block-3" style="grid-column:2"></span>
+        <span class="baseline-block-1" style="grid-column:3"></span>
+        <span class="baseline-block-2" style="grid-column:1"></span>
+        <span class="baseline-block-3" style="grid-column:2"></span>
+        <span class="baseline-block-3" style="grid-column:2"></span>
+        <span class="baseline-block-2" style="grid-column:3"></span>
       </div></div></div>
 
     <div class="meta">
@@ -473,17 +473,17 @@
   </article>
 
   <!-- ========== 4. Golden Ratio ========== -->
-  <article class="card g4">
+  <article class="card card-4">
     <div class="card-header">
       <span class="tag">Proportion</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Golden Ratio</h3>
       <p class="desc">A proportion (≈1.618) long favored in design and often, if loosely, claimed for nature. Divide your canvas in this ratio and the parts feel inherently balanced — useful for hero blocks, sidebars, and image crops.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="A large block sits beside a narrower column split into progressively smaller blocks." class="glay"><div class="g-golden">
-      <span class="gb maj"></span>
-      <div class="minr"><span class="gb top"></span><div class="bot"><span class="gb l"></span><span class="gb r"></span></div></div>
+    <div class="demo"><div role="img" aria-label="A large block sits beside a narrower column split into progressively smaller blocks." class="layout-drawing"><div class="grid-golden">
+      <span class="grid-block major-part"></span>
+      <div class="minor-part"><span class="grid-block top"></span><div class="bottom"><span class="grid-block left"></span><span class="grid-block right"></span></div></div>
     </div></div></div>
 
     <div class="meta">
@@ -495,15 +495,15 @@
   </article>
 
   <!-- ========== 5. Rule of Thirds ========== -->
-  <article class="card g5">
+  <article class="card card-5">
     <div class="card-header">
       <span class="tag">Focal anchor</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Rule of Thirds</h3>
       <p class="desc">Divide the canvas into three columns and three rows. Place focal elements at the four intersections — they read as natural anchors for the eye, not as the dead center.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Nine blocks in three columns and three rows divide the page into thirds." class="glay"><div class="g-thirds3">
+    <div class="demo"><div role="img" aria-label="Nine blocks in three columns and three rows divide the page into thirds." class="layout-drawing"><div class="grid-thirds-cells">
       <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span>
     </div></div></div>
 
@@ -519,26 +519,26 @@
   </section>
 
   <section class="cat">
-    <h2 class="cat-label">Visual Hierarchy</h2>
+    <h2 class="section-heading">Visual Hierarchy</h2>
     <div class="grid">
 
   <!-- ========== 6. Scale Hierarchy ========== -->
-  <article class="card g6">
+  <article class="card card-6">
     <div class="card-header">
       <span class="tag">Typography</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>Hierarchy by Scale</h3>
       <p class="desc">Size signals importance before anything else. A clear 3-step scale — heading, subhead, body — tells readers what to look at first, second, and last, with no other formatting needed.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Two thick dark bars sit above a thinner grey one and two columns of fine lines." class="vh vh-scale">
-      <span class="b ink head"></span><span class="b ink head2"></span>
-      <span class="b strong sub"></span>
+    <div class="demo"><div role="img" aria-label="Two thick dark bars sit above a thinner grey one and two columns of fine lines." class="hierarchy-drawing hierarchy-scale">
+      <span class="block is-ink head"></span><span class="block is-ink head2"></span>
+      <span class="block strong subheading"></span>
       <div class="cols">
-        <span class="b w-95"></span><span class="b w-92"></span>
-        <span class="b w-88"></span><span class="b w-96"></span>
-        <span class="b w-93"></span><span class="b w-85"></span>
-        <span class="b w-90"></span><span class="b w-70"></span>
+        <span class="block width-95"></span><span class="block width-92"></span>
+        <span class="block width-88"></span><span class="block width-96"></span>
+        <span class="block width-93"></span><span class="block width-85"></span>
+        <span class="block width-90"></span><span class="block width-70"></span>
       </div>
     </div></div>
 
@@ -550,25 +550,25 @@
   </article>
 
   <!-- ========== 7. Weight Hierarchy ========== -->
-  <article class="card g7">
+  <article class="card card-7">
     <div class="card-header">
       <span class="tag">Type weight</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Hierarchy by Weight</h3>
       <p class="desc">Same size, different weight. A bold word inside a paragraph pulls focus instantly — and lets you create hierarchy without resorting to a second font size or color.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Darker, heavier segments stand out as headings and key words among pale lines of text." class="vh vh-weight2">
+    <div class="demo"><div role="img" aria-label="Darker, heavier segments stand out as headings and key words among pale lines of text." class="hierarchy-drawing hierarchy-weights">
       <span class="title"></span>
-      <div class="seg"><i class="w-24"></i><i class="bold w-18"></i><i class="w-34"></i></div>
-      <div class="seg"><i class="w-40"></i><i class="w-28"></i></div>
+      <div class="segment"><i class="width-24"></i><i class="bold width-18"></i><i class="width-34"></i></div>
+      <div class="segment"><i class="width-40"></i><i class="width-28"></i></div>
       <span class="subhead"></span>
-      <div class="seg"><i class="w-52"></i><i class="semi w-14"></i><i class="w-20"></i></div>
-      <div class="seg"><i class="w-30"></i><i class="w-44"></i></div>
-      <span class="cap"></span>
-      <span class="subhead w-36"></span>
-      <div class="seg"><i class="semi w-20"></i><i class="w-46"></i><i class="w-16"></i></div>
-      <div class="seg"><i class="w-58"></i></div>
+      <div class="segment"><i class="width-52"></i><i class="semi width-14"></i><i class="width-20"></i></div>
+      <div class="segment"><i class="width-30"></i><i class="width-44"></i></div>
+      <span class="caption-line"></span>
+      <span class="subhead width-36"></span>
+      <div class="segment"><i class="semi width-20"></i><i class="width-46"></i><i class="width-16"></i></div>
+      <div class="segment"><i class="width-58"></i></div>
     </div></div>
 
     <div class="meta">
@@ -579,18 +579,18 @@
   </article>
 
   <!-- ========== 8. Color Hierarchy ========== -->
-  <article class="card g8">
+  <article class="card card-8">
     <div class="card-header">
       <span class="tag">Accent</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>Hierarchy by Color and Contrast</h3>
       <p class="desc">High contrast pulls attention; muted tones recede. Use this sparingly — one accent against many neutrals reads loud and clear. Two competing accents read like noise.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="In a faded form, one highlighted button stands out beside two pale ones." class="vh vh-contrast">
-      <span class="b lab"></span><span class="field"></span>
-      <span class="b lab w-30"></span><span class="field"></span>
-      <div class="btns"><span class="btn-b"></span><span class="btn-g"></span><span class="btn-g"></span></div>
+    <div class="demo"><div role="img" aria-label="In a faded form, one highlighted button stands out beside two pale ones." class="hierarchy-drawing hierarchy-contrast">
+      <span class="block label-bar"></span><span class="field"></span>
+      <span class="block label-bar width-30"></span><span class="field"></span>
+      <div class="button-row"><span class="btn-b"></span><span class="btn-g"></span><span class="btn-g"></span></div>
     </div></div>
 
     <div class="meta">
@@ -601,27 +601,27 @@
   </article>
 
   <!-- ========== 9. Whitespace ========== -->
-  <article class="card g9">
+  <article class="card card-9">
     <div class="card-header">
       <span class="tag">Breathing room</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Whitespace</h3>
       <p class="desc">Negative space isn’t empty — it’s the breathing room that makes content feel premium and helps the eye separate one group from the next. The fastest design upgrade is usually more space.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="A crowded panel of text sits beside a roomy one with just a heading, line and button." class="vh vh-space">
+    <div class="demo"><div role="img" aria-label="A crowded panel of text sits beside a roomy one with just a heading, line and button." class="hierarchy-drawing hierarchy-space">
       <div class="mini dense">
-        <span class="b strong bar w-60"></span>
-        <span class="b w-95"></span><span class="b w-90"></span><span class="b w-92"></span>
-        <span class="b blk w-100"></span>
-        <span class="b w-88"></span><span class="b w-94"></span><span class="b w-85"></span>
-        <span class="b blk w-100"></span>
-        <span class="b w-90"></span><span class="b w-78"></span>
+        <span class="block strong bar width-60"></span>
+        <span class="block width-95"></span><span class="block width-90"></span><span class="block width-92"></span>
+        <span class="block shape-block width-100"></span>
+        <span class="block width-88"></span><span class="block width-94"></span><span class="block width-85"></span>
+        <span class="block shape-block width-100"></span>
+        <span class="block width-90"></span><span class="block width-78"></span>
       </div>
       <div class="mini airy">
-        <span class="b strong bar w-64"></span>
-        <span class="b w-82"></span>
-        <span class="b ink cta"></span>
+        <span class="block strong bar width-64"></span>
+        <span class="block width-82"></span>
+        <span class="block is-ink cta"></span>
       </div>
     </div></div>
 
@@ -634,19 +634,19 @@
   </article>
 
   <!-- ========== 10. Alignment ========== -->
-  <article class="card g10">
+  <article class="card card-10">
     <div class="card-header">
       <span class="tag">Invisible structure</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Alignment</h3>
       <p class="desc">Every element should align with something else — there’s no element placed arbitrarily. When edges line up, the eye perceives a hidden vertical (or horizontal) line, and the whole layout feels intentional even before content is read.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Labels, fields and a button line up between two vertical guide lines." class="vh vh-align">
+    <div class="demo"><div role="img" aria-label="Labels, fields and a button line up between two vertical guide lines." class="hierarchy-drawing hierarchy-align">
       <span class="rule-l"></span><span class="rule-r"></span>
-      <div class="grp"><span class="b lab"></span><span class="field"></span></div>
-      <div class="grp"><span class="b lab w-28"></span><span class="field"></span></div>
-      <div class="foot"><span class="b ink"></span></div>
+      <div class="option-group"><span class="block label-bar"></span><span class="field"></span></div>
+      <div class="option-group"><span class="block label-bar width-28"></span><span class="field"></span></div>
+      <div class="foot"><span class="block is-ink"></span></div>
     </div></div>
 
     <div class="meta">
@@ -667,9 +667,9 @@
 
   <div class="grid">
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Three panels arrange the same kinds of blocks in different orders, with the middle one highlighted." class="glay"><div class="g-gen">
+    <div class="demo"><div role="img" aria-label="Three panels arrange the same kinds of blocks in different orders, with the middle one highlighted." class="layout-drawing"><div class="grid-generated">
       <div class="thumb"><i class="bar"></i><i></i><i class="bar"></i></div>
-      <div class="thumb hot"><i class="bar"></i><i class="bar"></i><i></i></div>
+      <div class="thumb is-highlighted"><i class="bar"></i><i class="bar"></i><i></i></div>
       <div class="thumb"><i></i><i class="bar"></i><i class="bar"></i></div>
     </div></div></div>
     <div class="card-header">
@@ -683,7 +683,7 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Three matching columns each highlight a different part, at the top, middle and bottom." class="glay"><div class="g-gen">
+    <div class="demo"><div role="img" aria-label="Three matching columns each highlight a different part, at the top, middle and bottom." class="layout-drawing"><div class="grid-generated">
       <div class="thumb"><i class="bar fill-accent"></i><i></i><i class="bar"></i></div>
       <div class="thumb"><i class="bar"></i><i class="fill-accent"></i><i class="bar"></i></div>
       <div class="thumb"><i class="bar"></i><i></i><i class="bar fill-accent"></i></div>
@@ -701,11 +701,11 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Grid_(graphic_design)" target="_blank" rel="noopener"><span class="title">Grid (Graphic Design)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Golden_ratio" target="_blank" rel="noopener"><span class="title">Golden Ratio</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Rule_of_thirds" target="_blank" rel="noopener"><span class="title">Rule of Thirds</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
@@ -715,21 +715,21 @@
         <li><a href="https://en.wikipedia.org/wiki/White_space_(visual_arts)" target="_blank" rel="noopener"><span class="title">White Space (Visual Arts)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Nielsen Norman Group</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Nielsen Norman Group</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/" target="_blank" rel="noopener"><span class="title">Visual Hierarchy in UX</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Material Design</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Material Design</h3>
+      <ul class="reference-list">
         <li><a href="https://m3.material.io/foundations/layout/layout-overview/overview" target="_blank" rel="noopener"><span class="title">Layout Overview</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Smashing Magazine</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Smashing Magazine</h3>
+      <ul class="reference-list">
         <li><a href="https://www.smashingmagazine.com/2007/04/designing-with-grid-based-approach/" target="_blank" rel="noopener"><span class="title">Designing With Grid-Based Approach</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>

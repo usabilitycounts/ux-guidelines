@@ -25,82 +25,82 @@ COLORS = [
         ('--skel-strong', 'Headings and filled buttons'), ('--skel-emphasis', 'The main action')]),
 ]
 
-CSS = '''  .ds > section > h3 { font-size: var(--fs-body); font-weight: 600; margin: 32px 0 4px; }
-  .ds > section > h2 + p + h3 { margin-top: 20px; }
-  .ds > section > h3 + p { margin: 0 0 14px; }
-  .ds > section > h3 + ul { margin-top: 12px; }
-  .ds code { font-family: var(--font-mono); font-size: 0.86em; color: var(--text-primary); background: var(--surface-2); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
-  .ds pre { margin: 12px 0 0; padding: 16px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow-x: auto; }
-  .ds pre code { background: none; padding: 0; font-size: 0.8125rem; line-height: 1.6; overflow-wrap: normal; }
-  .ds-box { padding: 24px; border: 1px solid var(--border); border-radius: 12px; }
-  .ds-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-  .ds-spec { font-size: var(--fs-tag); color: var(--text-secondary); }
+CSS = '''  .design-system > section > h3 { font-size: var(--fs-body); font-weight: 600; margin: 32px 0 4px; }
+  .design-system > section > h2 + p + h3 { margin-top: 20px; }
+  .design-system > section > h3 + p { margin: 0 0 14px; }
+  .design-system > section > h3 + ul { margin-top: 12px; }
+  .design-system code { font-family: var(--font-mono); font-size: 0.86em; color: var(--text-primary); background: var(--surface-2); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .design-system pre { margin: 12px 0 0; padding: 16px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow-x: auto; }
+  .design-system pre code { background: none; padding: 0; font-size: 0.8125rem; line-height: 1.6; overflow-wrap: normal; }
+  .design-box { padding: 24px; border: 1px solid var(--border); border-radius: 12px; }
+  .design-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+  .design-spec { font-size: var(--fs-tag); color: var(--text-secondary); }
   /* colors: a name, its use, and one block for each theme */
-  .ds-colors { list-style: none; margin: 0; padding: 0; }
-  .ds-colors li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 8px 32px; align-items: center; padding: 14px 0; border-top: 1px solid var(--border); }
-  .ds-colors li > span { color: var(--text-secondary); }
-  .ds-colors li > span code { display: table; margin-bottom: 4px; }
-  .ds-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-  .ds-chips i { display: flex; align-items: flex-end; height: 64px; padding: 6px 8px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(128, 128, 128, 0.35); font-style: normal; font-size: var(--fs-tag); line-height: 1.3; }
+  .design-colors { list-style: none; margin: 0; padding: 0; }
+  .design-colors li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 8px 32px; align-items: center; padding: 14px 0; border-top: 1px solid var(--border); }
+  .design-colors li > span { color: var(--text-secondary); }
+  .design-colors li > span code { display: table; margin-bottom: 4px; }
+  .design-swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .design-swatches i { display: flex; align-items: flex-end; height: 64px; padding: 6px 8px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(128, 128, 128, 0.35); font-style: normal; font-size: var(--fs-tag); line-height: 1.3; }
   /* type: the style itself, then what sets it */
-  .ds-type { list-style: none; margin: 0; padding: 0; }
-  .ds-type li { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 6px 32px; align-items: baseline; padding: 18px 0; border-top: 1px solid var(--border); }
-  .ds-type li > span:last-child { color: var(--text-secondary); }
-  .ds-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 20px 24px; }
-  .ds-grid .demo, .ds-one .demo { margin: 0 0 8px; }
-  .ds-grid .demo { padding: 46px 20px 18px; justify-content: center; }
-  .ds-grid .demo > * { flex: 0 0 auto; }
-  .ds-one { max-width: 420px; }
-  .ds .grid { padding: 0; grid-template-columns: minmax(0, 420px); }
-  .ds-steps { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 14px 20px; align-items: center; }
-  .ds-steps > span { color: var(--text-secondary); }
-  .ds-steps i { display: block; border-radius: 2px; }
-  .ds-icons span { display: inline-flex; align-items: center; gap: 8px; color: var(--text-secondary); }
-  .ds-icons svg { width: 22px; height: 22px; color: var(--text-primary); }
-  .ds-moves i { display: block; width: 28px; height: 28px; border-radius: 6px; background: var(--il-accent); }
-  .ds-moves svg { display: block; width: 120px; height: 28px; }
-  .ds-moves p { margin: 14px 0 0; }
+  .design-type { list-style: none; margin: 0; padding: 0; }
+  .design-type li { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 6px 32px; align-items: baseline; padding: 18px 0; border-top: 1px solid var(--border); }
+  .design-type li > span:last-child { color: var(--text-secondary); }
+  .design-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 20px 24px; }
+  .design-grid .demo, .design-single .demo { margin: 0 0 8px; }
+  .design-grid .demo { padding: 46px 20px 18px; justify-content: center; }
+  .design-grid .demo > * { flex: 0 0 auto; }
+  .design-single { max-width: 420px; }
+  .design-system .grid { padding: 0; grid-template-columns: minmax(0, 420px); }
+  .design-steps { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 14px 20px; align-items: center; }
+  .design-steps > span { color: var(--text-secondary); }
+  .design-steps i { display: block; border-radius: 2px; }
+  .design-icons span { display: inline-flex; align-items: center; gap: 8px; color: var(--text-secondary); }
+  .design-icons svg { width: 22px; height: 22px; color: var(--text-primary); }
+  .design-motion i { display: block; width: 28px; height: 28px; border-radius: 6px; background: var(--il-accent); }
+  .design-motion svg { display: block; width: 120px; height: 28px; }
+  .design-motion p { margin: 14px 0 0; }
   @media (prefers-reduced-motion: no-preference) {
-    .ds-moves .m-fade { animation: fade-in 0.6s ease infinite alternate; }
-    .ds-moves .m-pulse { animation: pulse 1.6s ease-in-out infinite; }
-    .ds-moves .m-dash { stroke-dasharray: 160; stroke-dashoffset: 160; animation: dash 2s ease infinite; }
+    .design-motion .motion-fade { animation: fade-in 0.6s ease infinite alternate; }
+    .design-motion .motion-pulse { animation: pulse 1.6s ease-in-out infinite; }
+    .design-motion .motion-dash { stroke-dasharray: 160; stroke-dashoffset: 160; animation: dash 2s ease infinite; }
   }
   @media (max-width: 600px) {
-    .ds-colors li, .ds-type li { grid-template-columns: minmax(0, 1fr); }
-    .ds-box { padding: 20px 16px; }
-    .ds-steps { grid-template-columns: minmax(0, 1fr); gap: 6px; }
-    .ds-steps > div { margin-bottom: 12px; }
+    .design-colors li, .design-type li { grid-template-columns: minmax(0, 1fr); }
+    .design-box { padding: 20px 16px; }
+    .design-steps { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+    .design-steps > div { margin-bottom: 12px; }
   }
   /* skeleton kit: drawn on this page only */
-  .ds-kit i { display: block; font-style: normal; flex: none; }
-  .ds-kit .bar { height: 6px; border-radius: 2px; background: var(--skel); }
-  .ds-kit .flex { display: flex; align-items: center; gap: 10px; }
-  .ds-kit .stack { display: flex; flex-direction: column; gap: 8px; }
-  .ds-kit .grow { flex: 1; min-width: 0; }
-  .ds-kit .dot4 { width: 4px; height: 4px; border-radius: 50%; background: var(--skel); }
-  .ds-kit .button { width: 64px; height: 22px; border-radius: 4px; background: var(--skel); }
-  .ds-kit .button.main { background: var(--skel-emphasis); }
-  .ds-kit .input { height: 24px; border: 1.5px solid var(--skel); border-radius: 4px; }
-  .ds-kit .check, .ds-kit .radio { width: 14px; height: 14px; border: 1.5px solid var(--skel); border-radius: 3px; }
-  .ds-kit .radio { border-radius: 50%; }
-  .ds-kit .toggle { width: 26px; height: 14px; border-radius: 7px; background: var(--skel); padding: 2px; }
-  .ds-kit .toggle::after { content: ''; display: block; width: 10px; height: 10px; margin-left: auto; border-radius: 50%; background: var(--bg); }
-  .ds-kit .tabs { display: flex; gap: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--skel); }
-  .ds-kit .avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--skel); }
-  .ds-kit .icon { width: 16px; height: 16px; border-radius: 3px; background: var(--skel); }
-  .ds-kit .thumb { width: 56px; height: 56px; border-radius: 4px; background: var(--skel); }
-  .ds-kit .pill { width: 48px; height: 14px; border-radius: 7px; background: var(--skel-fill-strong); }
-  .ds-kit .badge { width: 14px; height: 14px; border-radius: 50%; background: var(--skel-emphasis); }
-  .ds-kit .panel { padding: 10px; border-radius: 4px; background: var(--skel-fill-med); }
-  .ds-kit .side { width: 44px; align-self: stretch; border-radius: 4px; background: var(--skel-fill-med); }
-  .ds-kit .cells { display: grid; grid-template-columns: 1.4fr 1fr 1fr 0.6fr; gap: 10px; }
-  .ds-kit .bars { display: flex; align-items: flex-end; gap: 6px; height: 56px; }
-  .ds-kit .bars i { flex: 1; border-radius: 2px 2px 0 0; background: var(--skel); }
-  .ds-kit .bars i.hot { background: var(--il-accent); }
+  .design-kit i { display: block; font-style: normal; flex: none; }
+  .design-kit .bar { height: 6px; border-radius: 2px; background: var(--skel); }
+  .design-kit .flex { display: flex; align-items: center; gap: 10px; }
+  .design-kit .stack { display: flex; flex-direction: column; gap: 8px; }
+  .design-kit .grow { flex: 1; min-width: 0; }
+  .design-kit .dot4 { width: 4px; height: 4px; border-radius: 50%; background: var(--skel); }
+  .design-kit .button { width: 64px; height: 22px; border-radius: 4px; background: var(--skel); }
+  .design-kit .button.main { background: var(--skel-emphasis); }
+  .design-kit .input { height: 24px; border: 1.5px solid var(--skel); border-radius: 4px; }
+  .design-kit .check, .design-kit .radio { width: 14px; height: 14px; border: 1.5px solid var(--skel); border-radius: 3px; }
+  .design-kit .radio { border-radius: 50%; }
+  .design-kit .toggle { width: 26px; height: 14px; border-radius: 7px; background: var(--skel); padding: 2px; }
+  .design-kit .toggle::after { content: ''; display: block; width: 10px; height: 10px; margin-left: auto; border-radius: 50%; background: var(--bg); }
+  .design-kit .tabs { display: flex; gap: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--skel); }
+  .design-kit .avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--skel); }
+  .design-kit .icon { width: 16px; height: 16px; border-radius: 3px; background: var(--skel); }
+  .design-kit .thumb { width: 56px; height: 56px; border-radius: 4px; background: var(--skel); }
+  .design-kit .pill { width: 48px; height: 14px; border-radius: 7px; background: var(--skel-fill-strong); }
+  .design-kit .badge { width: 14px; height: 14px; border-radius: 50%; background: var(--skel-emphasis); }
+  .design-kit .panel { padding: 10px; border-radius: 4px; background: var(--skel-fill-med); }
+  .design-kit .side { width: 44px; align-self: stretch; border-radius: 4px; background: var(--skel-fill-med); }
+  .design-kit .cells { display: grid; grid-template-columns: 1.4fr 1fr 1fr 0.6fr; gap: 10px; }
+  .design-kit .bars { display: flex; align-items: flex-end; gap: 6px; height: 56px; }
+  .design-kit .bars i { flex: 1; border-radius: 2px 2px 0 0; background: var(--skel); }
+  .design-kit .bars i.is-highlighted { background: var(--il-accent); }
   @media (max-width: 600px) {
-    .ds-grid.ds-kit { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
-    .ds-grid.ds-kit .demo { padding: 40px 12px 12px; }
-    .ds-kit .flex { gap: 6px; }
+    .design-grid.design-kit { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+    .design-grid.design-kit .demo { padding: 40px 12px 12px; }
+    .design-kit .flex { gap: 6px; }
   }
 '''
 
@@ -140,11 +140,11 @@ def icon(name, paths):
 
 
 def bullets(items):
-    return '<ul class="ad-list">\n' + ''.join(f'    <li><strong>{h}.</strong> {b}</li>\n' for h, b in items) + '  </ul>'
+    return '<ul class="admin-list">\n' + ''.join(f'    <li><strong>{h}.</strong> {b}</li>\n' for h, b in items) + '  </ul>'
 
 
 def bars(*heights, hot=None):
-    return '<div class="bars">' + ''.join(f'<i{" class=hot" if i == hot else ""} style="height:{h}%"></i>' for i, h in enumerate(heights)) + '</div>'
+    return '<div class="bars">' + ''.join(f'<i{" class=is-highlighted" if i == hot else ""} style="height:{h}%"></i>' for i, h in enumerate(heights)) + '</div>'
 
 
 def bar(w, extra=''):
@@ -169,15 +169,15 @@ def sections():
 
     colors = '<p>Every color is a token with a value for each theme, so a component that uses tokens works in all four.</p>'
     for group, rows in COLORS:
-        colors += f'\n  <h3>{group}</h3>\n  <ul class="ds-colors">\n'
+        colors += f'\n  <h3>{group}</h3>\n  <ul class="design-colors">\n'
         for var, use in rows:
             chips = ''.join(f'<i style="background:{T[t][var]};color:{on(T[t][var])}">{t}<br>{T[t][var]}</i>' for t in THEMES)
-            colors += f'    <li><span><code>{var}</code>{use}</span><span class="ds-chips">{chips}</span></li>\n'
+            colors += f'    <li><span><code>{var}</code>{use}</span><span class="design-swatches">{chips}</span></li>\n'
         colors += '  </ul>'
 
     def style(sample, css, what, spec):
         look = f' style="{css}"' if css else ''
-        return f'    <li><span{look}>{sample}</span><span>{what}<br><span class="ds-spec">{spec}</span></span></li>\n'
+        return f'    <li><span{look}>{sample}</span><span>{what}<br><span class="design-spec">{spec}</span></span></li>\n'
     tight = 'letter-spacing:-1px;color:var(--text-primary)'
     kinds = (
         style('Page title', f'font-size:var(--fs-h1);font-weight:700;line-height:var(--lh-tight);{tight}', 'The h1 on every page', f'<code>--fs-h1</code> {px(L["--fs-h1"])}, bold')
@@ -188,7 +188,7 @@ def sections():
         + style('Body copy, labels, links, and controls all share one size. Weight and color tell them apart.', 'font-size:var(--fs-body);color:var(--text-secondary)', 'Everything else', f'<code>--fs-body</code> {px(L["--fs-body"])}, regular')
         + style('Tags and captions', 'font-size:var(--fs-tag);font-weight:500;color:var(--text-secondary)', 'Tags, related links, and result details', f'<code>--fs-tag</code> {px(L["--fs-tag"])}, medium'))
     kind = f'''<p>Helvetica Neue throughout, in sentence case for text and title case for names. Headings are set 1px tighter.</p>
-  <ul class="ds-type" style="margin-top:20px">
+  <ul class="design-type" style="margin-top:20px">
 {kinds}  </ul>
   <h3>Line height</h3>
   <p><code>--lh-tight</code> is {L["--lh-tight"]}, for page titles. <code>--lh-base</code> is {L["--lh-base"]}, for the rest.</p>'''
@@ -199,7 +199,7 @@ def sections():
   <div class="grid">
   <article class="card">
     <div class="card-header"><span class="tag">Reduce</span><h3>Fewer Options, Faster Choice</h3><p class="desc">A menu of 4 is faster to use than a menu of 12, even though the 12 might cover more ground.</p></div>
-    <div class="demo ds-kit" aria-hidden="true"><div class="stack">{bar("60%")}{bar("85%")}{bar("70%")}{bar("45%")}</div></div>
+    <div class="demo design-kit" aria-hidden="true"><div class="stack">{bar("60%")}{bar("85%")}{bar("70%")}{bar("45%")}</div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Toolbars · Nav menus · Forms</div></div>
       <div><div class="label">Test</div><div class="value">Can two items be combined?</div></div>
@@ -210,28 +210,28 @@ def sections():
   </div>
   <h3>Tags</h3>
   <p><code>.tag</code> names what a card is about, in one or two words. Always grey.</p>
-  <div class="ds-box ds-row"><span class="tag">Reduce</span><span class="tag">Chunking</span><span class="tag">Defaults</span></div>
+  <div class="design-box design-row"><span class="tag">Reduce</span><span class="tag">Chunking</span><span class="tag">Defaults</span></div>
   <h3>Buttons</h3>
-  <p>One filled button to a view. <code>.btn-save</code> and <code>.btn-cancel</code> are in Settings, and <code>.nb-cta</code> is the square one on the NotebookLM banner.</p>
-  <div class="ds-box ds-row"><button type="button" class="btn-save">Save</button><button type="button" class="btn-cancel">Cancel</button><span class="nb-cta">Open in NotebookLM</span></div>
+  <p>One filled button to a view. <code>.btn-save</code> and <code>.btn-cancel</code> are in Settings, and <code>.notebook-cta</code> is the square one on the NotebookLM banner.</p>
+  <div class="design-box design-row"><button type="button" class="btn-save">Save</button><button type="button" class="btn-cancel">Cancel</button><span class="notebook-cta">Open in NotebookLM</span></div>
   <h3>Corners</h3>
   <p>Small parts are 3px, controls and cards 8px, fields 10px, and frames 14px.</p>'''
 
     frames = f'''<p>Illustrations sit in a browser frame, with one accent color on the thing being explained.</p>
   <h3>Frame</h3>
   <p>One div is a whole frame. The bar, dots, and address field are drawn with <code>::before</code> and <code>::after</code>, and it keeps a 16 to 10 shape at any width.</p>
-  <div class="ds-one"><div class="demo" aria-hidden="true"></div></div>
+  <div class="design-single"><div class="demo" aria-hidden="true"></div></div>
   {code('<div class="demo"></div>')}
   <h3>Frame as an SVG</h3>
   <p>The same frame for slides, documents, and design tools.</p>
-  <div class="ds-row"><button type="button" class="btn-save" id="copy-frame">Copy SVG code</button><span class="ds-spec" id="copy-frame-status" role="status"></span></div>
+  <div class="design-row"><button type="button" class="btn-save" id="copy-frame">Copy SVG code</button><span class="design-spec" id="copy-frame-status" role="status"></span></div>
   <pre id="frame-code"><code>{html.escape(FRAME_SVG, quote=False)}</code></pre>'''
 
     def step(token, width, what, tone='--skel', n=1):
         rows = ''.join(f'<i style="height:var({token});width:{w};background:var({tone});margin-top:{6 if k else 0}px"></i>' for k, w in enumerate(width if isinstance(width, tuple) else (width,)))
         return f'<span><code>{token}</code> {L[token]}, {what}</span><div>{rows}</div>'
     def piece(name, body):
-        return f'    <div><div class="demo" aria-hidden="true">{body}</div><span class="ds-spec">{name}</span></div>\n'
+        return f'    <div><div class="demo" aria-hidden="true">{body}</div><span class="design-spec">{name}</span></div>\n'
     kit = (
         piece('Navigation', f'<div class="flex">{bar("36px")}{bar("28px")}{bar("32px")}{bar("24px", ";margin-left:auto")}</div>')
         + piece('Breadcrumb', f'<div class="flex">{bar("32px")}<i class="dot4"></i>{bar("42px")}<i class="dot4"></i>{bar("36px")}</div>')
@@ -248,7 +248,7 @@ def sections():
         + piece('Table', '<div class="stack">' + ''.join(f'<div class="cells">{"".join(bar(w, ";opacity:.55" if k == 0 else "") for w in ws)}</div>' for k, ws in enumerate([('60%', '50%', '70%', '40%'), ('80%', '60%', '90%', '50%'), ('70%', '70%', '60%', '50%')])) + '</div>')
         + piece('Bar chart', bars(30, 55, 40, 90, 65, 50, hot=3))
         + piece('Line chart', '<svg viewBox="0 0 200 48" fill="none" stroke="var(--skel)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="height:56px"><path d="M2 38 30 30 60 34 90 16 120 24 150 8 198 12"/></svg>'))
-    screen = f'''<div class="demo ds-kit" aria-hidden="true" style="aspect-ratio:auto;padding:30px 0 0;margin:0"><div style="display:flex;min-height:300px">
+    screen = f'''<div class="demo design-kit" aria-hidden="true" style="aspect-ratio:auto;padding:30px 0 0;margin:0"><div style="display:flex;min-height:300px">
     <div class="stack" style="width:44px;padding:16px 14px;gap:14px;background:var(--surface-2)"><i class="icon"></i><i class="icon"></i><i class="icon"></i></div>
     <div class="stack grow" style="padding:18px 22px;gap:16px">
       <div class="flex">{bar("32px")}<i class="dot4"></i>{bar("42px")}<i class="button main" style="margin-left:auto"></i><i class="avatar"></i></div>
@@ -261,7 +261,7 @@ def sections():
     skeletons = f'''<p>Grey shapes stand in for interface text and controls, so the accent is what people notice.</p>
   <h3>Heights</h3>
   <p>Five heights follow the type scale. The stronger the tone, the more important the text.</p>
-  <div class="ds-box ds-steps">
+  <div class="design-box design-steps">
     {step("--skel-h-head", "45%", "headline", "--skel-strong")}
     {step("--skel-h-sub", "35%", "subheading", "--skel-strong")}
     {step("--skel-h-nav", "22%", "navigation and chips")}
@@ -270,7 +270,7 @@ def sections():
   </div>
   <h3>Pieces</h3>
   <p>Shapes to draw a screen from, all in the skeleton colors.</p>
-  <div class="ds-grid ds-kit">
+  <div class="design-grid design-kit">
 {kit}  </div>
   <h3>A whole screen</h3>
   <p>A dashboard made from the pieces above.</p>
@@ -302,16 +302,16 @@ def sections():
   <p>The side margin is 32px, and 20px on phones. Layouts change at 600px for phones, 800px for side by side columns, and 980px for left navigation.</p>'''
 
     motion = f'''<p>Movement explains a drawing or shows where something came from. It is off for anyone who asks their device for less motion.</p>
-  <div class="ds-grid ds-moves" style="margin-top:20px">
-    <div class="ds-box"><i class="m-fade"></i><p class="ds-spec"><code>fade-in</code> Something arrives.</p></div>
-    <div class="ds-box"><svg viewBox="0 0 120 28" fill="none" stroke="var(--il-accent)" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path class="m-dash" d="M4 22C30 -6 50 34 76 12S108 8 116 6"/></svg><p class="ds-spec"><code>dash</code> A path draws itself.</p></div>
-    <div class="ds-box"><i class="m-pulse" style="border-radius:50%"></i><p class="ds-spec"><code>pulse</code> Look here.</p></div>
+  <div class="design-grid design-motion" style="margin-top:20px">
+    <div class="design-box"><i class="motion-fade"></i><p class="design-spec"><code>fade-in</code> Something arrives.</p></div>
+    <div class="design-box"><svg viewBox="0 0 120 28" fill="none" stroke="var(--il-accent)" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path class="motion-dash" d="M4 22C30 -6 50 34 76 12S108 8 116 6"/></svg><p class="design-spec"><code>dash</code> A path draws itself.</p></div>
+    <div class="design-box"><i class="motion-pulse" style="border-radius:50%"></i><p class="design-spec"><code>pulse</code> Look here.</p></div>
   </div>
   <h3>Speed</h3>
   <p>Hover changes take 0.15 seconds. Panels slide down in 0.28 seconds.</p>'''
 
     icons = f'''<p>Every interface icon is an inline Lucide SVG with a 2px line in the current text color. Brand marks are the only exception.</p>
-  <div class="ds-box ds-row ds-icons" style="margin-top:20px">
+  <div class="design-box design-row design-icons" style="margin-top:20px">
     {icon("menu", '<path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/>')}
     {icon("search", '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>')}
     {icon("x", '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>')}

@@ -2,7 +2,7 @@
 <html lang="en" data-page="by-year">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/by-year.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/by-year.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -43,34 +43,34 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="By Year: A Timeline of UX Laws and Principles">
 <meta name="twitter:description" content="Every law and reference on UX Guidelines in chronological order — from Weber in 1834 to the Hook Model in 2014, with the year each was established.">
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
-  .yr-wrap { max-width: 1440px; margin: 0; padding: 8px 32px 72px; }
-  .yr-centuries { display: grid; grid-template-columns: repeat(4, minmax(220px, 320px)); justify-content: start; gap: 12px 64px; align-items: start; }
-  details.yr-group:not([open]) > .yr-list { display: none; }
-  .yr-controls { display: flex; gap: 6px; padding: 4px 0 6px; }
-  .yr-note { font-size: var(--fs-ui); color: var(--text-faint); margin: 0 0 16px; }
-  .yr-ctl { border: 0; background: var(--surface); color: var(--text-secondary); font-family: var(--font-sans); font-size: var(--fs-tag); padding: 6px 14px; border-radius: 12px; cursor: pointer; }
-  .yr-ctl:hover { color: var(--text-primary); background: var(--surface-2); }
-  .yr-century h2 { font-size: calc(var(--fs-h2) + 4px); font-weight: 700; letter-spacing: -1px; margin: 0 0 6px; }
-  .yr-group { padding: 12px 0 6px; }
-  .yr-group h3 { font-size: var(--fs-h3); font-weight: 600; letter-spacing: -1px; margin: 0; color: var(--text-secondary); }
-  .yr-sum { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 2px 0 6px; }
-  .yr-sum::-webkit-details-marker { display: none; }
-  .yr-sum::before { content: ''; width: 7px; height: 7px; border-right: 2px solid var(--text-faint); border-bottom: 2px solid var(--text-faint); transform: rotate(-45deg); transition: transform 0.15s ease; flex: 0 0 auto; }
-  .yr-group[open] .yr-sum::before { transform: rotate(45deg); }
-  .yr-sum:hover h3 { color: var(--text-primary); }
-  @media (max-width: 980px) { .yr-centuries { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 40px; } }
-  @media (max-width: 600px) { .yr-centuries { grid-template-columns: 1fr; } }
-  .yr-list { list-style: none; margin: 0; padding: 0; }
-  .yr-item { display: flex; align-items: baseline; gap: 16px; padding: 7px 0; }
-  .yr { flex: 0 0 52px; font-size: var(--fs-ui); color: var(--text-faint); }
-  .yr-item a { font-size: var(--fs-body); color: var(--text-primary); text-decoration: none; }
-  .yr-item a:hover { text-decoration: underline; }
-  .yr-by { display: none; }
-  @media (max-width: 600px) { .yr-wrap { padding: 8px 20px 48px; } }
+  .year-page { max-width: 1440px; margin: 0; padding: 8px 32px 72px; }
+  .year-centuries { display: grid; grid-template-columns: repeat(4, minmax(220px, 320px)); justify-content: start; gap: 12px 64px; align-items: start; }
+  details.year-group:not([open]) > .year-list { display: none; }
+  .year-controls { display: flex; gap: 6px; padding: 4px 0 6px; }
+  .year-note { font-size: var(--fs-ui); color: var(--text-faint); margin: 0 0 16px; }
+  .year-control { border: 0; background: var(--surface); color: var(--text-secondary); font-family: var(--font-sans); font-size: var(--fs-tag); padding: 6px 14px; border-radius: 12px; cursor: pointer; }
+  .year-control:hover { color: var(--text-primary); background: var(--surface-2); }
+  .year-century h2 { font-size: calc(var(--fs-h2) + 4px); font-weight: 700; letter-spacing: -1px; margin: 0 0 6px; }
+  .year-group { padding: 12px 0 6px; }
+  .year-group h3 { font-size: var(--fs-h3); font-weight: 600; letter-spacing: -1px; margin: 0; color: var(--text-secondary); }
+  .year-summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 2px 0 6px; }
+  .year-summary::-webkit-details-marker { display: none; }
+  .year-summary::before { content: ''; width: 7px; height: 7px; border-right: 2px solid var(--text-faint); border-bottom: 2px solid var(--text-faint); transform: rotate(-45deg); transition: transform 0.15s ease; flex: 0 0 auto; }
+  .year-group[open] .year-summary::before { transform: rotate(45deg); }
+  .year-summary:hover h3 { color: var(--text-primary); }
+  @media (max-width: 980px) { .year-centuries { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 40px; } }
+  @media (max-width: 600px) { .year-centuries { grid-template-columns: 1fr; } }
+  .year-list { list-style: none; margin: 0; padding: 0; }
+  .year-item { display: flex; align-items: baseline; gap: 16px; padding: 7px 0; }
+  .year { flex: 0 0 52px; font-size: var(--fs-ui); color: var(--text-faint); }
+  .year-item a { font-size: var(--fs-body); color: var(--text-primary); text-decoration: none; }
+  .year-item a:hover { text-decoration: underline; }
+  .year-byline { display: none; }
+  @media (max-width: 600px) { .year-page { padding: 8px 20px 48px; } }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -227,207 +227,207 @@
   <p class="subtitle">Every reference in the library in chronological order — from Weber’s ratios in 1834 to the Hook Model in 2014 — with the year each was established.</p>
 </header>
 
-<main class="yr-wrap">
-  <div class="yr-controls">
-    <button type="button" class="yr-ctl" data-act="expand">Expand all</button>
-    <button type="button" class="yr-ctl" data-act="collapse">Collapse all</button>
+<main class="year-page">
+  <div class="year-controls">
+    <button type="button" class="year-control" data-act="expand">Expand all</button>
+    <button type="button" class="year-control" data-act="collapse">Collapse all</button>
   </div>
-  <p class="yr-note">Guide pages are dated to the work that established the practice.</p>
-  <div class="yr-centuries">
-    <section class="yr-century">
+  <p class="year-note">Guide pages are dated to the work that established the practice.</p>
+  <div class="year-centuries">
+    <section class="year-century">
       <h2>1700s</h2>
-      <details class="yr-group" data-name="1790s" open>
-        <summary class="yr-sum"><h3>1790s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1797</span><a href="rule-of-thirds.html">Rule of Thirds</a></li>
+      <details class="year-group" data-name="1790s" open>
+        <summary class="year-summary"><h3>1790s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1797</span><a href="rule-of-thirds.html">Rule of Thirds</a></li>
         </ul>
       </details>
     </section>
-    <section class="yr-century">
+    <section class="year-century">
       <h2>1800s</h2>
-      <details class="yr-group" data-name="1830s" open>
-        <summary class="yr-sum"><h3>1830s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1834</span><a href="weber-fechner-law.html">Weber-Fechner Law</a></li>
-        <li class="yr-item"><span class="yr">1835</span><a href="golden-ratio.html">Golden Ratio</a></li>
+      <details class="year-group" data-name="1830s" open>
+        <summary class="year-summary"><h3>1830s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1834</span><a href="weber-fechner-law.html">Weber-Fechner Law</a></li>
+        <li class="year-item"><span class="year">1835</span><a href="golden-ratio.html">Golden Ratio</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1880s" open>
-        <summary class="yr-sum"><h3>1880s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1885</span><a href="serial-position-effect.html">Serial Position Effect</a></li>
-        <li class="yr-item"><span class="yr">1889</span><a href="muller-lyer-illusion.html">Müller-Lyer Illusion</a></li>
+      <details class="year-group" data-name="1880s" open>
+        <summary class="year-summary"><h3>1880s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1885</span><a href="serial-position-effect.html">Serial Position Effect</a></li>
+        <li class="year-item"><span class="year">1889</span><a href="muller-lyer-illusion.html">Müller-Lyer Illusion</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1890s" open>
-        <summary class="yr-sum"><h3>1890s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1892</span><a href="aspect-ratio.html">Aspect Ratio</a></li>
-        <li class="yr-item"><span class="yr">1896</span><a href="pareto-principle.html">Pareto Principle</a></li>
+      <details class="year-group" data-name="1890s" open>
+        <summary class="year-summary"><h3>1890s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1892</span><a href="aspect-ratio.html">Aspect Ratio</a></li>
+        <li class="year-item"><span class="year">1896</span><a href="pareto-principle.html">Pareto Principle</a></li>
         </ul>
       </details>
     </section>
-    <section class="yr-century">
+    <section class="year-century">
       <h2>1900s</h2>
-      <details class="yr-group" data-name="1900s" open>
-        <summary class="yr-sum"><h3>1900s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1901</span><a href="ebbinghaus-illusion.html">Ebbinghaus Illusion</a></li>
-        <li class="yr-item"><span class="yr">1908</span><a href="yerkes-dodson-law.html">Yerkes-Dodson Law</a></li>
+      <details class="year-group" data-name="1900s" open>
+        <summary class="year-summary"><h3>1900s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1901</span><a href="ebbinghaus-illusion.html">Ebbinghaus Illusion</a></li>
+        <li class="year-item"><span class="year">1908</span><a href="yerkes-dodson-law.html">Yerkes-Dodson Law</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1910s" open>
-        <summary class="yr-sum"><h3>1910s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1912</span><a href="gestalt-principles.html">Gestalt Principles</a></li>
+      <details class="year-group" data-name="1910s" open>
+        <summary class="year-summary"><h3>1910s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1912</span><a href="gestalt-principles.html">Gestalt Principles</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1920s" open>
-        <summary class="yr-sum"><h3>1920s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1927</span><a href="zeigarnik-effect.html">Zeigarnik Effect</a></li>
-        <li class="yr-item"><span class="yr">1929</span><a href="chestertons-fence.html">Chesterton’s Fence</a></li>
-        <li class="yr-item"><span class="yr">1929</span><a href="line-length.html">Line Length</a></li>
+      <details class="year-group" data-name="1920s" open>
+        <summary class="year-summary"><h3>1920s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1927</span><a href="zeigarnik-effect.html">Zeigarnik Effect</a></li>
+        <li class="year-item"><span class="year">1929</span><a href="chestertons-fence.html">Chesterton’s Fence</a></li>
+        <li class="year-item"><span class="year">1929</span><a href="line-length.html">Line Length</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1930s" open>
-        <summary class="yr-sum"><h3>1930s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1933</span><a href="von-restorff-effect.html">Von Restorff Effect</a></li>
-        <li class="yr-item"><span class="yr">1935</span><a href="stroop-effect.html">Stroop Effect</a></li>
+      <details class="year-group" data-name="1930s" open>
+        <summary class="year-summary"><h3>1930s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1933</span><a href="von-restorff-effect.html">Von Restorff Effect</a></li>
+        <li class="year-item"><span class="year">1935</span><a href="stroop-effect.html">Stroop Effect</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1940s" open>
-        <summary class="yr-sum"><h3>1940s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1943</span><a href="mental-models.html">Mental Models</a></li>
-        <li class="yr-item"><span class="yr">1943</span><a href="survivorship-bias.html">Survivorship Bias</a></li>
-        <li class="yr-item"><span class="yr">1949</span><a href="zipfs-law.html">Zipf’s Law</a></li>
+      <details class="year-group" data-name="1940s" open>
+        <summary class="year-summary"><h3>1940s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1943</span><a href="mental-models.html">Mental Models</a></li>
+        <li class="year-item"><span class="year">1943</span><a href="survivorship-bias.html">Survivorship Bias</a></li>
+        <li class="year-item"><span class="year">1949</span><a href="zipfs-law.html">Zipf’s Law</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1950s" open>
-        <summary class="yr-sum"><h3>1950s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1952</span><a href="hicks-law.html">Hick’s Law</a></li>
-        <li class="yr-item"><span class="yr">1953</span><a href="canons-of-page-construction.html">Canons of Page Construction</a></li>
-        <li class="yr-item"><span class="yr">1954</span><a href="fitts-law.html">Fitts’s Law</a></li>
-        <li class="yr-item"><span class="yr">1956</span><a href="gutenberg-principle.html">Gutenberg Principle</a></li>
-        <li class="yr-item"><span class="yr">1956</span><a href="millers-law.html">Miller’s Law</a></li>
-        <li class="yr-item"><span class="yr">1956</span><a href="satisficing.html">Satisficing</a></li>
-        <li class="yr-item"><span class="yr">1957</span><a href="variable-rewards.html">Variable Rewards</a></li>
+      <details class="year-group" data-name="1950s" open>
+        <summary class="year-summary"><h3>1950s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1952</span><a href="hicks-law.html">Hick’s Law</a></li>
+        <li class="year-item"><span class="year">1953</span><a href="canons-of-page-construction.html">Canons of Page Construction</a></li>
+        <li class="year-item"><span class="year">1954</span><a href="fitts-law.html">Fitts’s Law</a></li>
+        <li class="year-item"><span class="year">1956</span><a href="gutenberg-principle.html">Gutenberg Principle</a></li>
+        <li class="year-item"><span class="year">1956</span><a href="millers-law.html">Miller’s Law</a></li>
+        <li class="year-item"><span class="year">1956</span><a href="satisficing.html">Satisficing</a></li>
+        <li class="year-item"><span class="year">1957</span><a href="variable-rewards.html">Variable Rewards</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1960s" open>
-        <summary class="yr-sum"><h3>1960s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1961</span><a href="ambiguity-effect.html">Ambiguity Effect</a></li>
-        <li class="yr-item"><span class="yr">1964</span><a href="lindy-effect.html">Lindy Effect</a></li>
-        <li class="yr-item"><span class="yr">1966</span><a href="psychological-reactance.html">Psychological Reactance</a></li>
-        <li class="yr-item"><span class="yr">1967</span><a href="picture-superiority-effect.html">Picture Superiority Effect</a></li>
-        <li class="yr-item"><span class="yr">1967</span><a href="principle-of-least-astonishment.html">Principle of Least Astonishment</a></li>
-        <li class="yr-item"><span class="yr">1968</span><a href="conways-law.html">Conway’s Law</a></li>
-        <li class="yr-item"><span class="yr">1968</span><a href="mere-exposure-effect.html">Mere-Exposure Effect</a></li>
+      <details class="year-group" data-name="1960s" open>
+        <summary class="year-summary"><h3>1960s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1961</span><a href="ambiguity-effect.html">Ambiguity Effect</a></li>
+        <li class="year-item"><span class="year">1964</span><a href="lindy-effect.html">Lindy Effect</a></li>
+        <li class="year-item"><span class="year">1966</span><a href="psychological-reactance.html">Psychological Reactance</a></li>
+        <li class="year-item"><span class="year">1967</span><a href="picture-superiority-effect.html">Picture Superiority Effect</a></li>
+        <li class="year-item"><span class="year">1967</span><a href="principle-of-least-astonishment.html">Principle of Least Astonishment</a></li>
+        <li class="year-item"><span class="year">1968</span><a href="conways-law.html">Conway’s Law</a></li>
+        <li class="year-item"><span class="year">1968</span><a href="mere-exposure-effect.html">Mere-Exposure Effect</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1970s" open>
-        <summary class="yr-sum"><h3>1970s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1970</span><a href="uncanny-valley.html">Uncanny Valley</a></li>
-        <li class="yr-item"><span class="yr">1972</span><a href="curb-cut-effect.html">Curb Cut Effect</a></li>
-        <li class="yr-item"><span class="yr">1974</span><a href="anchoring-effect.html">Anchoring Effect</a></li>
-        <li class="yr-item"><span class="yr">1974</span><a href="principle-of-least-privilege.html">Principle of Least Privilege</a></li>
-        <li class="yr-item"><span class="yr">1975</span><a href="galls-law.html">Gall’s Law</a></li>
-        <li class="yr-item"><span class="yr">1975</span><a href="goodharts-law.html">Goodhart’s Law</a></li>
-        <li class="yr-item"><span class="yr">1975</span><a href="hyperbolic-discounting.html">Hyperbolic Discounting</a></li>
-        <li class="yr-item"><span class="yr">1975</span><a href="scarcity-effect.html">Scarcity Effect</a></li>
-        <li class="yr-item"><span class="yr">1976</span><a href="rams-principles.html">Dieter Rams’ 10 Principles</a></li>
-        <li class="yr-item"><span class="yr">1978</span><a href="human-in-the-loop.html">Human-in-the-Loop</a></li>
-        <li class="yr-item"><span class="yr">1979</span><a href="hofstadters-law.html">Hofstadter’s Law</a></li>
+      <details class="year-group" data-name="1970s" open>
+        <summary class="year-summary"><h3>1970s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1970</span><a href="uncanny-valley.html">Uncanny Valley</a></li>
+        <li class="year-item"><span class="year">1972</span><a href="curb-cut-effect.html">Curb Cut Effect</a></li>
+        <li class="year-item"><span class="year">1974</span><a href="anchoring-effect.html">Anchoring Effect</a></li>
+        <li class="year-item"><span class="year">1974</span><a href="principle-of-least-privilege.html">Principle of Least Privilege</a></li>
+        <li class="year-item"><span class="year">1975</span><a href="galls-law.html">Gall’s Law</a></li>
+        <li class="year-item"><span class="year">1975</span><a href="goodharts-law.html">Goodhart’s Law</a></li>
+        <li class="year-item"><span class="year">1975</span><a href="hyperbolic-discounting.html">Hyperbolic Discounting</a></li>
+        <li class="year-item"><span class="year">1975</span><a href="scarcity-effect.html">Scarcity Effect</a></li>
+        <li class="year-item"><span class="year">1976</span><a href="rams-principles.html">Dieter Rams’ 10 Principles</a></li>
+        <li class="year-item"><span class="year">1978</span><a href="human-in-the-loop.html">Human-in-the-Loop</a></li>
+        <li class="year-item"><span class="year">1979</span><a href="hofstadters-law.html">Hofstadter’s Law</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1980s" open>
-        <summary class="yr-sum"><h3>1980s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1980</span><a href="postels-law.html">Postel’s Law</a></li>
-        <li class="yr-item"><span class="yr">1980</span><a href="visual-search.html">Visual Search</a></li>
-        <li class="yr-item"><span class="yr">1981</span><a href="framing-effect.html">Framing Effect</a></li>
-        <li class="yr-item"><span class="yr">1981</span><a href="grid-and-hierarchy.html">Grid and Hierarchy</a></li>
-        <li class="yr-item"><span class="yr">1981</span><a href="power-law-of-practice.html">Power Law of Practice</a></li>
-        <li class="yr-item"><span class="yr">1981</span><a href="processing-fluency.html">Processing Fluency</a></li>
-        <li class="yr-item"><span class="yr">1981</span><a href="universal-icons.html">Universal Icons</a></li>
-        <li class="yr-item"><span class="yr">1982</span><a href="decoy-effect.html">Decoy Effect</a></li>
-        <li class="yr-item"><span class="yr">1982</span><a href="doherty-threshold.html">Doherty Threshold</a></li>
-        <li class="yr-item"><span class="yr">1983</span><a href="chartjunk.html">Chartjunk</a></li>
-        <li class="yr-item"><span class="yr">1983</span><a href="data-visualization.html">Data Visualization</a></li>
-        <li class="yr-item"><span class="yr">1984</span><a href="progressive-disclosure.html">Progressive Disclosure</a></li>
-        <li class="yr-item"><span class="yr">1984</span><a href="social-proof.html">Social Proof</a></li>
-        <li class="yr-item"><span class="yr">1984</span><a href="teslers-law.html">Tesler’s Law</a></li>
-        <li class="yr-item"><span class="yr">1987</span><a href="shneiderman-eight-golden-rules.html">Shneiderman’s Eight Golden Rules</a></li>
-        <li class="yr-item"><span class="yr">1988</span><a href="cognitive-load-theory.html">Cognitive Load Theory</a></li>
-        <li class="yr-item"><span class="yr">1988</span><a href="normans-principles.html">Norman’s Principles</a></li>
-        <li class="yr-item"><span class="yr">1989</span><a href="cognitive-models-of-information-retrieval.html">Cognitive Models of Information Retrieval</a></li>
-        <li class="yr-item"><span class="yr">1989</span><a href="curse-of-knowledge.html">Curse of Knowledge</a></li>
+      <details class="year-group" data-name="1980s" open>
+        <summary class="year-summary"><h3>1980s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1980</span><a href="postels-law.html">Postel’s Law</a></li>
+        <li class="year-item"><span class="year">1980</span><a href="visual-search.html">Visual Search</a></li>
+        <li class="year-item"><span class="year">1981</span><a href="framing-effect.html">Framing Effect</a></li>
+        <li class="year-item"><span class="year">1981</span><a href="grid-and-hierarchy.html">Grid and Hierarchy</a></li>
+        <li class="year-item"><span class="year">1981</span><a href="power-law-of-practice.html">Power Law of Practice</a></li>
+        <li class="year-item"><span class="year">1981</span><a href="processing-fluency.html">Processing Fluency</a></li>
+        <li class="year-item"><span class="year">1981</span><a href="universal-icons.html">Universal Icons</a></li>
+        <li class="year-item"><span class="year">1982</span><a href="decoy-effect.html">Decoy Effect</a></li>
+        <li class="year-item"><span class="year">1982</span><a href="doherty-threshold.html">Doherty Threshold</a></li>
+        <li class="year-item"><span class="year">1983</span><a href="chartjunk.html">Chartjunk</a></li>
+        <li class="year-item"><span class="year">1983</span><a href="data-visualization.html">Data Visualization</a></li>
+        <li class="year-item"><span class="year">1984</span><a href="progressive-disclosure.html">Progressive Disclosure</a></li>
+        <li class="year-item"><span class="year">1984</span><a href="social-proof.html">Social Proof</a></li>
+        <li class="year-item"><span class="year">1984</span><a href="teslers-law.html">Tesler’s Law</a></li>
+        <li class="year-item"><span class="year">1987</span><a href="shneiderman-eight-golden-rules.html">Shneiderman’s Eight Golden Rules</a></li>
+        <li class="year-item"><span class="year">1988</span><a href="cognitive-load-theory.html">Cognitive Load Theory</a></li>
+        <li class="year-item"><span class="year">1988</span><a href="normans-principles.html">Norman’s Principles</a></li>
+        <li class="year-item"><span class="year">1989</span><a href="cognitive-models-of-information-retrieval.html">Cognitive Models of Information Retrieval</a></li>
+        <li class="year-item"><span class="year">1989</span><a href="curse-of-knowledge.html">Curse of Knowledge</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="1990s" open>
-        <summary class="yr-sum"><h3>1990s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">1993</span><a href="peak-end-rule.html">Peak-End Rule</a></li>
-        <li class="yr-item"><span class="yr">1994</span><a href="nielsens-heuristics.html">Nielsen’s 10 Heuristics</a></li>
-        <li class="yr-item"><span class="yr">1994</span><a href="recognition-over-recall.html">Recognition Over Recall</a></li>
-        <li class="yr-item"><span class="yr">1995</span><a href="aesthetic-usability-effect.html">Aesthetic-Usability Effect</a></li>
-        <li class="yr-item"><span class="yr">1995</span><a href="out-of-the-loop-problem.html">Out-of-the-Loop Problem</a></li>
-        <li class="yr-item"><span class="yr">1996</span><a href="automation-bias.html">Automation Bias</a></li>
-        <li class="yr-item"><span class="yr">1997</span><a href="change-blindness.html">Change Blindness</a></li>
-        <li class="yr-item"><span class="yr">1997</span><a href="steering-law.html">Steering Law</a></li>
-        <li class="yr-item"><span class="yr">1998</span><a href="banner-blindness.html">Banner Blindness</a></li>
-        <li class="yr-item"><span class="yr">1998</span><a href="inattentional-blindness.html">Inattentional Blindness</a></li>
-        <li class="yr-item"><span class="yr">1998</span><a href="navigation-patterns.html">Navigation Patterns</a></li>
-        <li class="yr-item"><span class="yr">1999</span><a href="information-foraging-theory.html">Information Foraging Theory</a></li>
-        <li class="yr-item"><span class="yr">1999</span><a href="wcag-pour.html">WCAG and POUR</a></li>
+      <details class="year-group" data-name="1990s" open>
+        <summary class="year-summary"><h3>1990s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">1993</span><a href="peak-end-rule.html">Peak-End Rule</a></li>
+        <li class="year-item"><span class="year">1994</span><a href="nielsens-heuristics.html">Nielsen’s 10 Heuristics</a></li>
+        <li class="year-item"><span class="year">1994</span><a href="recognition-over-recall.html">Recognition Over Recall</a></li>
+        <li class="year-item"><span class="year">1995</span><a href="aesthetic-usability-effect.html">Aesthetic-Usability Effect</a></li>
+        <li class="year-item"><span class="year">1995</span><a href="out-of-the-loop-problem.html">Out-of-the-Loop Problem</a></li>
+        <li class="year-item"><span class="year">1996</span><a href="automation-bias.html">Automation Bias</a></li>
+        <li class="year-item"><span class="year">1997</span><a href="change-blindness.html">Change Blindness</a></li>
+        <li class="year-item"><span class="year">1997</span><a href="steering-law.html">Steering Law</a></li>
+        <li class="year-item"><span class="year">1998</span><a href="banner-blindness.html">Banner Blindness</a></li>
+        <li class="year-item"><span class="year">1998</span><a href="inattentional-blindness.html">Inattentional Blindness</a></li>
+        <li class="year-item"><span class="year">1998</span><a href="navigation-patterns.html">Navigation Patterns</a></li>
+        <li class="year-item"><span class="year">1999</span><a href="information-foraging-theory.html">Information Foraging Theory</a></li>
+        <li class="year-item"><span class="year">1999</span><a href="wcag-pour.html">WCAG and POUR</a></li>
         </ul>
       </details>
     </section>
-    <section class="yr-century">
+    <section class="year-century">
       <h2>2000s</h2>
-      <details class="yr-group" data-name="2000s" open>
-        <summary class="yr-sum"><h3>2000s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">2000</span><a href="jakobs-law.html">Jakob’s Law</a></li>
-        <li class="yr-item"><span class="yr">2003</span><a href="default-effect.html">Default Effect</a></li>
-        <li class="yr-item"><span class="yr">2003</span><a href="tognazzinis-first-principles.html">Tognazzini’s First Principles</a></li>
-        <li class="yr-item"><span class="yr">2004</span><a href="paradox-of-choice.html">Paradox of Choice</a></li>
-        <li class="yr-item"><span class="yr">2004</span><a href="trust-calibration.html">Trust Calibration</a></li>
-        <li class="yr-item"><span class="yr">2006</span><a href="contour-bias.html">Contour Bias</a></li>
-        <li class="yr-item"><span class="yr">2006</span><a href="endowed-progress-effect.html">Endowed Progress Effect</a></li>
-        <li class="yr-item"><span class="yr">2006</span><a href="eye-scanning-patterns.html">Eye Scanning Patterns</a></li>
-        <li class="yr-item"><span class="yr">2008</span><a href="choice-architecture.html">Choice Architecture</a></li>
-        <li class="yr-item"><span class="yr">2008</span><a href="decision-fatigue.html">Decision Fatigue</a></li>
-        <li class="yr-item"><span class="yr">2008</span><a href="nudge-theory.html">Nudge Theory</a></li>
-        <li class="yr-item"><span class="yr">2009</span><a href="denomination-effect.html">Denomination Effect</a></li>
-        <li class="yr-item"><span class="yr">2009</span><a href="fogg-behavior-model.html">Fogg Behavior Model</a></li>
+      <details class="year-group" data-name="2000s" open>
+        <summary class="year-summary"><h3>2000s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">2000</span><a href="jakobs-law.html">Jakob’s Law</a></li>
+        <li class="year-item"><span class="year">2003</span><a href="default-effect.html">Default Effect</a></li>
+        <li class="year-item"><span class="year">2003</span><a href="tognazzinis-first-principles.html">Tognazzini’s First Principles</a></li>
+        <li class="year-item"><span class="year">2004</span><a href="paradox-of-choice.html">Paradox of Choice</a></li>
+        <li class="year-item"><span class="year">2004</span><a href="trust-calibration.html">Trust Calibration</a></li>
+        <li class="year-item"><span class="year">2006</span><a href="contour-bias.html">Contour Bias</a></li>
+        <li class="year-item"><span class="year">2006</span><a href="endowed-progress-effect.html">Endowed Progress Effect</a></li>
+        <li class="year-item"><span class="year">2006</span><a href="eye-scanning-patterns.html">Eye Scanning Patterns</a></li>
+        <li class="year-item"><span class="year">2008</span><a href="choice-architecture.html">Choice Architecture</a></li>
+        <li class="year-item"><span class="year">2008</span><a href="decision-fatigue.html">Decision Fatigue</a></li>
+        <li class="year-item"><span class="year">2008</span><a href="nudge-theory.html">Nudge Theory</a></li>
+        <li class="year-item"><span class="year">2009</span><a href="denomination-effect.html">Denomination Effect</a></li>
+        <li class="year-item"><span class="year">2009</span><a href="fogg-behavior-model.html">Fogg Behavior Model</a></li>
         </ul>
       </details>
-      <details class="yr-group" data-name="2010s" open>
-        <summary class="yr-sum"><h3>2010s</h3></summary>
-        <ul class="yr-list">
-        <li class="yr-item"><span class="yr">2010</span><a href="dark-patterns.html">Dark Patterns</a></li>
-        <li class="yr-item"><span class="yr">2011</span><a href="labor-illusion.html">Labor Illusion</a></li>
-        <li class="yr-item"><span class="yr">2012</span><a href="ikea-effect.html">IKEA Effect</a></li>
-        <li class="yr-item"><span class="yr">2014</span><a href="hook-model.html">Hook Model</a></li>
-        <li class="yr-item"><span class="yr">2015</span><a href="algorithm-aversion.html">Algorithm Aversion</a></li>
-        <li class="yr-item"><span class="yr">2016</span><a href="explainability.html">Explainability</a></li>
-        <li class="yr-item"><span class="yr">2019</span><a href="microsoft-ai-guidelines.html">Microsoft’s 18 AI Guidelines</a></li>
+      <details class="year-group" data-name="2010s" open>
+        <summary class="year-summary"><h3>2010s</h3></summary>
+        <ul class="year-list">
+        <li class="year-item"><span class="year">2010</span><a href="dark-patterns.html">Dark Patterns</a></li>
+        <li class="year-item"><span class="year">2011</span><a href="labor-illusion.html">Labor Illusion</a></li>
+        <li class="year-item"><span class="year">2012</span><a href="ikea-effect.html">IKEA Effect</a></li>
+        <li class="year-item"><span class="year">2014</span><a href="hook-model.html">Hook Model</a></li>
+        <li class="year-item"><span class="year">2015</span><a href="algorithm-aversion.html">Algorithm Aversion</a></li>
+        <li class="year-item"><span class="year">2016</span><a href="explainability.html">Explainability</a></li>
+        <li class="year-item"><span class="year">2019</span><a href="microsoft-ai-guidelines.html">Microsoft’s 18 AI Guidelines</a></li>
         </ul>
       </details>
     </section>
   </div>
 </main>
 <script>
-document.querySelectorAll('.yr-ctl').forEach(function (b) {
+document.querySelectorAll('.year-control').forEach(function (b) {
   b.addEventListener('click', function () {
     var open = b.dataset.act === 'expand';
-    document.querySelectorAll('details.yr-group').forEach(function (d) { d.open = open; });
+    document.querySelectorAll('details.year-group').forEach(function (d) { d.open = open; });
   });
 });
 </script>

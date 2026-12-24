@@ -101,7 +101,7 @@ def check_related_bidirectional():
 
 
 def check_people_anchors():
-    people = set(re.findall(r'<div class="pp-term" id="p-([a-z-]+)"',
+    people = set(re.findall(r'<div class="person-entry" id="p-([a-z-]+)"',
                             open(f'{SITE}/people.html').read()))
     for f in pages():
         s = open(f).read()

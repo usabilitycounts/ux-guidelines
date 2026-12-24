@@ -32,7 +32,7 @@ for f in sorted(glob.glob('*.html')):
     for slug, nb in AFTER.items():
         if f'<a href="{slug}.html" class="menu-link' in s:
             continue
-        m = re.search(rf'^([ \t]*)<a href="{nb}\.html" class="menu-link(?: active)?">[^<]*</a>\n', s, re.M)
+        margin-line = re.search(rf'^([ \t]*)<a href="{nb}\.html" class="menu-link(?: active)?">[^<]*</a>\n', s, re.M)
         if not m:
             continue
         s = s[:m.end()] + f'{m.group(1)}<a href="{slug}.html" class="menu-link">{TITLE[slug]}</a>\n' + s[m.end():]
@@ -54,9 +54,9 @@ def card_html(i, c, ai=False):
         rel = '\n      <div class="related"><span class="related-label">Related</span>' + ''.join(
             f'<a href="{r}.html">{TITLE.get(r) or title_of(r)}</a>' for r in c['rel']) + '</div>'
     meta = ''.join(f'\n      <div><div class="label">{k}</div><div class="value">{v}</div></div>' for k, v in c['meta'])
-    demo = f'    <div class="demo"><div class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">{c["svg"]}</svg></div></div>\n'
+    demo = f'    <div class="demo"><div class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">{c["svg"]}</svg></div></div>\n'
     tag = '<span class="tag ai-tag">✦ AI Era</span>' if ai else f'<span class="tag">{c["tag"]}</span>'
-    header = (f'    <div class="card-header">\n      {tag}\n      <span class="num">{num}</span>\n'
+    header = (f'    <div class="card-header">\n      {tag}\n      <span class="card-number">{num}</span>\n'
               f'      <h3>{c["h"]}</h3>\n      <p class="desc">{c["desc"]}</p>\n    </div>\n')
     body = (demo + header) if ai else (header + demo)
     return (f'  <!-- {i}. {strip(c["h"])} -->\n  <article class="card">\n{body}'
@@ -139,9 +139,9 @@ def page_html(p):
 '''
     for i, c in enumerate(p['ai_cards'], 9):
         body += card_html(i, c, ai=True)
-    body += '</div>\n\n<section class="references">\n  <h2 class="ref-label">Further Reading</h2>\n  <div class="ref-groups">\n'
+    body += '</div>\n\n<section class="references">\n  <h2 class="references-heading">Further Reading</h2>\n  <div class="reference-groups">\n'
     for label, items in p['refs']:
-        body += f'    <div class="ref-group">\n      <h3 class="label ref-source-label">{label}</h3>\n      <ul class="ref-list">\n'
+        body += f'    <div class="reference-group">\n      <h3 class="label reference-source">{label}</h3>\n      <ul class="reference-list">\n'
         for url, t in items:
             body += f'        <li><a href="{url}" target="_blank" rel="noopener"><span class="title">{t}</span>{ARROW_REF}</a></li>\n'
         body += '      </ul>\n    </div>\n'
@@ -161,7 +161,7 @@ for p in PAGES:
         continue
     m = re.search(rf'      <a class="card" href="{AFTER[slug]}\.html">.*?\n      </a>\n', idx, re.S)
     card = (f'      <a class="card" href="{slug}.html">\n        <h3>{p["title"]}</h3>\n'
-            f'        <p class="desc">{strip(p["tagline"])}</p>\n        <div class="card-foot">\n'
+            f'        <p class="desc">{strip(p["tagline"])}</p>\n        <div class="card-footer">\n'
             f'          <span class="tag">{HOME_TAG[slug]}</span>\n'
             f'          <span class="arrow">Read {ARROW_CARD}</span>\n        </div>\n      </a>\n')
     idx = idx[:m.end()] + card + idx[m.end():]
@@ -214,10 +214,10 @@ YEAR = {'trust-calibration': 2004, 'algorithm-aversion': 2015, 'psychological-re
 for slug, y in YEAR.items():
     if f'<a href="{slug}.html">' in by:
         continue
-    items = list(re.finditer(r'^([ \t]*)<li class="yr-item"><span class="yr">(\d+)</span><a href="[^"]+">([^<]+)</a></li>\n', by, re.M))
+    items = list(re.finditer(r'^([ \t]*)<li class="year-item"><span class="year">(\d+)</span><a href="[^"]+">([^<]+)</a></li>\n', by, re.M))
     # insert after the last item that sorts before (year, title)
     prev = [it for it in items if (int(it.group(2)), it.group(3)) < (y, TITLE[slug])]
-    line_of = lambda ind: f'{ind}<li class="yr-item"><span class="yr">{y}</span><a href="{slug}.html">{TITLE[slug]}</a></li>\n'
+    line_of = lambda ind: f'{ind}<li class="year-item"><span class="year">{y}</span><a href="{slug}.html">{TITLE[slug]}</a></li>\n'
     it = prev[-1]
     if int(it.group(2)) // 10 == y // 10:
         by = by[:it.end()] + line_of(it.group(1)) + by[it.end():]
@@ -242,10 +242,10 @@ for term, slug, d in GL:
     letter = term[0].lower()
     sec_start = gl.index(f'id="gl-{letter}"')
     sec_end = gl.index('</section>', sec_start)
-    items = [m for m in re.finditer(r'^([ \t]*)<div class="gl-term"><div class="label">(?:<a href="[^"]+">)?([^<]+)(?:</a>)?</div>.*\n', gl[sec_start:sec_end], re.M)]
+    items = [m for m in re.finditer(r'^([ \t]*)<div class="glossary-term"><div class="label">(?:<a href="[^"]+">)?([^<]+)(?:</a>)?</div>.*\n', gl[sec_start:sec_end], re.M)]
     prev = [m for m in items if m.group(2).lower() < term.lower()]
     ind = items[0].group(1)
-    line = f'{ind}<div class="gl-term"><div class="label"><a href="{slug}.html">{term}</a></div><p>{d}</p></div>\n'
+    line = f'{ind}<div class="glossary-term"><div class="label"><a href="{slug}.html">{term}</a></div><p>{d}</p></div>\n'
     pos = sec_start + (prev[-1].end() if prev else items[0].start())
     gl = gl[:pos] + line + gl[pos:]
     # JSON-LD
@@ -285,19 +285,19 @@ for pid, name, sur, url, bio, where in NEW_PEOPLE:
     letter = sur[0]
     sec_start = pp.index(f'id="pp-{letter}"')
     sec_end = pp.index('</section>', sec_start)
-    items = list(re.finditer(r'^([ \t]*)<div class="pp-term" id="p-([a-z-]+)"><div class="label"><a [^>]*>([^<]+)</a>.*\n', pp[sec_start:sec_end], re.M))
+    items = list(re.finditer(r'^([ \t]*)<div class="person-entry" id="p-([a-z-]+)"><div class="label"><a [^>]*>([^<]+)</a>.*\n', pp[sec_start:sec_end], re.M))
     import unicodedata
     surname = lambda full: unicodedata.normalize('NFKD', full.split()[-1].lower()).encode('ascii', 'ignore').decode()
     prev = [m for m in items if surname(m.group(3)) < sur]
     ind = items[0].group(1)
     w = ' · '.join(f'<a href="{s}.html">{TITLE[s]}</a>' for s in where)
-    line = (f'{ind}<div class="pp-term" id="p-{pid}"><div class="label"><a href="{url}" target="_blank" rel="noopener">{name}</a></div>'
+    line = (f'{ind}<div class="person-entry" id="p-{pid}"><div class="label"><a href="{url}" target="_blank" rel="noopener">{name}</a></div>'
             f'<p>{bio}</p><p class="where">Appears in {w}</p></div>\n')
     pos = sec_start + (prev[-1].end() if prev else items[0].start())
     pp = pp[:pos] + line + pp[pos:]
 ADD_WHERE = {'robert-cialdini': 'scarcity-effect', 'richard-thaler': 'hyperbolic-discounting', 'nir-eyal': 'variable-rewards'}
 for pid, slug in ADD_WHERE.items():
-    m = re.search(rf'(<div class="pp-term" id="p-{pid}">.*?<p class="where">Appears in .*?)(</p></div>)', pp)
+    m = re.search(rf'(<div class="person-entry" id="p-{pid}">.*?<p class="where">Appears in .*?)(</p></div>)', pp)
     if f'href="{slug}.html"' in m.group(1):
         continue
     pp = pp[:m.end(1)] + f' · <a href="{slug}.html">{TITLE[slug]}</a>' + pp[m.end(1):]

@@ -2,7 +2,7 @@
 <html lang="en" data-page="human-in-the-loop">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/human-in-the-loop.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/human-in-the-loop.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,34 +44,34 @@
 <meta name="twitter:title" content="Human-in-the-Loop: Human Judgment in Automated Systems">
 <meta name="twitter:description" content="Keeping a person inside an automated decision by design rather than by accident. The pattern names where human judgment sits — approving every action, supervising a stream of them, or absent altogether — and what each choice costs.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Human-in-the-Loop: Human Judgment in Automated Systems", "description": "Keeping a person inside an automated decision by design rather than by accident. The pattern names where human judgment sits — approving every action, supervising a stream of them, or absent altogether — and what each choice costs.", "url": "https://www.ux-guidelines.com/human-in-the-loop.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/human-in-the-loop.html", "image": "https://www.ux-guidelines.com/og/en/human-in-the-loop.png", "datePublished": "2026-09-16", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems"}, {"@type": "ListItem", "position": 3, "name": "Human-in-the-Loop: Human Judgment in Automated Systems", "item": "https://www.ux-guidelines.com/human-in-the-loop.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   
 
-  .hl { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
-  .hl .row { display: flex; align-items: center; gap: 10px; }
-  .hl .box { flex: 1; height: 30px; border-radius: 8px; background: var(--surface); display: flex; align-items: center; padding: 0 12px; gap: 8px; }
-  .hl .box i { display: block; height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; flex: 1; }
-  .hl .box.b { background: rgba(56,189,248,0.15); box-shadow: inset 0 0 0 2px var(--il-accent); }
-  .hl .box.b i { background: var(--il-accent); opacity: 1; }
-  .hl .person { width: 34px; height: 34px; border-radius: 50%; background: var(--il-accent); flex: none; }
-  .hl .person.g { background: var(--skel-strong); opacity: 0.45; }
-  .hl .arrow { flex: none; width: 22px; height: 3px; border-radius: 2px; background: var(--skel-strong); opacity: 0.5; }
-  .hl .gate { flex: none; width: 4px; align-self: stretch; border-radius: 2px; background: var(--il-accent); }
-  .hl .col { flex: 1; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
-  .hl .ln { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
-  .hl .ln.b { background: var(--il-accent); opacity: 1; }
-  .hl .stack { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: center; }
-  .hl .chip { height: 20px; border-radius: 10px; background: var(--surface); display: flex; align-items: center; padding: 0 10px; flex: none; }
-  .hl .chip i { height: 5px; width: 30px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
-  .hl .chip.b { background: rgba(56,189,248,0.18); } .hl .chip.b i { background: var(--il-accent); opacity: 1; }
-  .hl .meter { height: 12px; border-radius: 6px; background: var(--surface); overflow: hidden; flex: none; }
-  .hl .meter i { display: block; height: 100%; border-radius: 6px; background: var(--il-accent); }
-  .hl .grid3 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; flex: 1; min-height: 0; }
-  .hl .grid3 span { border-radius: 6px; background: var(--skel); opacity: 0.3; }
-  .hl .grid3 span.b { background: var(--il-accent); opacity: 1; }
+  .oversight-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+  .oversight-drawing .row { display: flex; align-items: center; gap: 10px; }
+  .oversight-drawing .box { flex: 1; height: 30px; border-radius: 8px; background: var(--surface); display: flex; align-items: center; padding: 0 12px; gap: 8px; }
+  .oversight-drawing .box i { display: block; height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; flex: 1; }
+  .oversight-drawing .box.is-accent { background: rgba(56,189,248,0.15); box-shadow: inset 0 0 0 2px var(--il-accent); }
+  .oversight-drawing .box.is-accent i { background: var(--il-accent); opacity: 1; }
+  .oversight-drawing .person { width: 34px; height: 34px; border-radius: 50%; background: var(--il-accent); flex: none; }
+  .oversight-drawing .person.is-muted { background: var(--skel-strong); opacity: 0.45; }
+  .oversight-drawing .arrow { flex: none; width: 22px; height: 3px; border-radius: 2px; background: var(--skel-strong); opacity: 0.5; }
+  .oversight-drawing .gate { flex: none; width: 4px; align-self: stretch; border-radius: 2px; background: var(--il-accent); }
+  .oversight-drawing .column { flex: 1; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+  .oversight-drawing .text-line { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
+  .oversight-drawing .text-line.is-accent { background: var(--il-accent); opacity: 1; }
+  .oversight-drawing .stack { display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: center; }
+  .oversight-drawing .chip { height: 20px; border-radius: 10px; background: var(--surface); display: flex; align-items: center; padding: 0 10px; flex: none; }
+  .oversight-drawing .chip i { height: 5px; width: 30px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
+  .oversight-drawing .chip.is-accent { background: rgba(56,189,248,0.18); } .oversight-drawing .chip.is-accent i { background: var(--il-accent); opacity: 1; }
+  .oversight-drawing .meter { height: 12px; border-radius: 6px; background: var(--surface); overflow: hidden; flex: none; }
+  .oversight-drawing .meter i { display: block; height: 100%; border-radius: 6px; background: var(--il-accent); }
+  .oversight-drawing .task-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; flex: 1; min-height: 0; }
+  .oversight-drawing .task-grid span { border-radius: 6px; background: var(--skel); opacity: 0.3; }
+  .oversight-drawing .task-grid span.block { background: var(--il-accent); opacity: 1; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -271,11 +271,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Postures</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>In, On, or Out of the Loop</h3>
       <p class="desc">Three postures: a person approves every action, supervises a stream of them, or is absent entirely. Which one a feature uses is a decision to write down, not a property of the model.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three rows show a person highlighted beside an action, a greyed one, then none." class="hl"><div class="row"><span class="person"></span><span class="arrow"></span><div class="box b"><i></i></div></div><div class="row"><span class="person g"></span><span class="arrow"></span><div class="box"><i></i></div></div><div class="row"><span class="arrow" style="opacity:0.2"></span><div class="box"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three rows show a person highlighted beside an action, a greyed one, then none." class="oversight-drawing"><div class="row"><span class="person"></span><span class="arrow"></span><div class="box is-accent"><i></i></div></div><div class="row"><span class="person is-muted"></span><span class="arrow"></span><div class="box"><i></i></div></div><div class="row"><span class="arrow" style="opacity:0.2"></span><div class="box"><i></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Scoping an automated feature</div></div>
       <div><div class="label">Use when</div><div class="value">Autonomy is being decided</div></div>
@@ -287,11 +287,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Approval</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Propose, Then Commit</h3>
       <p class="desc">The model drafts and a person commits. The draft saves the work; the commit keeps the accountability with someone who can be asked why the action was taken.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A grey draft turns into highlighted text, with a person at the dividing point." class="hl"><div class="row"><div class="col"><span class="ln"></span><span class="ln" style="width:80%"></span></div><span class="gate"></span><div class="col"><span class="ln b"></span><span class="ln b" style="width:70%"></span></div></div><div class="row" style="justify-content:center"><span class="person"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A grey draft turns into highlighted text, with a person at the dividing point." class="oversight-drawing"><div class="row"><div class="column"><span class="text-line"></span><span class="text-line" style="width:80%"></span></div><span class="gate"></span><div class="column"><span class="text-line is-accent"></span><span class="text-line is-accent" style="width:70%"></span></div></div><div class="row" style="justify-content:center"><span class="person"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Irreversible actions</div></div>
       <div><div class="label">Use when</div><div class="value">A mistake costs money or trust</div></div>
@@ -302,11 +302,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Routing</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Confidence Thresholds</h3>
       <p class="desc">Send the confident cases straight through and route the rest to a person. The threshold is a product decision tuned to the cost of a wrong answer, not a model setting left at its default.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two rows pass highlighted and one stays grey, above a bar marking the threshold." class="hl"><div class="stack"><div class="chip b"><i></i></div><div class="chip b"><i></i></div><div class="chip"><i></i></div></div><div class="meter"><i style="width:72%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Two rows pass highlighted and one stays grey, above a bar marking the threshold." class="oversight-drawing"><div class="stack"><div class="chip is-accent"><i></i></div><div class="chip is-accent"><i></i></div><div class="chip"><i></i></div></div><div class="meter"><i style="width:72%"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Classification at volume</div></div>
       <div><div class="label">Use when</div><div class="value">Confidence scores are calibrated</div></div>
@@ -317,11 +317,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Handoff</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Escalation with Context</h3>
       <p class="desc">When the system hands a case to a person it must hand over the context too: what it tried, what it is unsure about, and what happens if nobody acts on it.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A case reaches a highlighted person, followed by lines of context, the last one emphasised." class="hl"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="col"><span class="ln" style="width:92%"></span><span class="ln" style="width:76%"></span><span class="ln b" style="width:58%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A case reaches a highlighted person, followed by lines of context, the last one emphasised." class="oversight-drawing"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="column"><span class="text-line" style="width:92%"></span><span class="text-line" style="width:76%"></span><span class="text-line is-accent" style="width:58%"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Support and moderation queues</div></div>
       <div><div class="label">Use when</div><div class="value">Cases arrive mid-flow</div></div>
@@ -332,11 +332,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Learning</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Corrections as Training Data</h3>
       <p class="desc">Every correction a reviewer makes is a labeled example. Capture it deliberately, with the reason attached, or the loop teaches the system nothing and the same case returns next week.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="An item goes to a reviewer, and a highlighted correction comes back from another dot." class="hl"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="row"><span class="person g"></span><span class="arrow"></span><div class="box b"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="An item goes to a reviewer, and a highlighted correction comes back from another dot." class="oversight-drawing"><div class="row"><div class="box"><i></i></div><span class="arrow"></span><span class="person"></span></div><div class="row"><span class="person is-muted"></span><span class="arrow"></span><div class="box is-accent"><i></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Models that keep learning</div></div>
       <div><div class="label">Use when</div><div class="value">Reviewers already fix output</div></div>
@@ -347,11 +347,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Failure mode</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>The Rubber Stamp</h3>
       <p class="desc">A reviewer who approves nine hundred correct suggestions will approve the next one without reading it. Review that is never wrong has stopped being review.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Ten tiles in two rows, nine approved in highlight and only the last still grey." class="hl"><div class="grid3"><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Ten tiles in two rows, nine approved in highlight and only the last still grey." class="oversight-drawing"><div class="task-grid"><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Auditing a loop that looks healthy</div></div>
       <div><div class="label">Use when</div><div class="value">Approval rates approach 100 percent</div></div>
@@ -363,11 +363,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Cost</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Review Does Not Scale</h3>
       <p class="desc">A person in every loop sets the ceiling on throughput. Measure seconds per review and queue depth before promising a human check on everything.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Four items wait in a queue while one reviewer’s progress bar is barely started." class="hl"><div class="stack"><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div></div><div class="row"><span class="person"></span><div class="meter" style="flex:1"><i style="width:28%"></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Four items wait in a queue while one reviewer’s progress bar is barely started." class="oversight-drawing"><div class="stack"><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div><div class="chip"><i></i></div></div><div class="row"><span class="person"></span><div class="meter" style="flex:1"><i style="width:28%"></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Capacity planning</div></div>
       <div><div class="label">Use when</div><div class="value">Volume grows faster than the team</div></div>
@@ -379,11 +379,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Accountability</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>Someone Owns the Outcome</h3>
       <p class="desc">Log what the system proposed, who approved it, and what they could see at the time. Without that trail the loop cannot be audited and nobody can answer for the result.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Far below a short text, one highlighted person sits beside a record of the decision." class="hl"><div class="col"><span class="ln" style="width:88%"></span><span class="ln" style="width:64%"></span></div><div class="row"><span class="person"></span><div class="box"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Far below a short text, one highlighted person sits beside a record of the decision." class="oversight-drawing"><div class="column"><span class="text-line" style="width:88%"></span><span class="text-line" style="width:64%"></span></div><div class="row"><span class="person"></span><div class="box"><i></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Regulated workflows</div></div>
       <div><div class="label">Use when</div><div class="value">Decisions affect people</div></div>
@@ -398,10 +398,10 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="A bar blocks an action until a person approves, above two linked follow-up steps." class="hl"><div class="row"><div class="box"><i></i></div><span class="gate"></span><span class="person"></span></div><div class="row"><div class="box b"><i></i></div><span class="arrow"></span><div class="box"><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A bar blocks an action until a person approves, above two linked follow-up steps." class="oversight-drawing"><div class="row"><div class="box"><i></i></div><span class="gate"></span><span class="person"></span></div><div class="row"><div class="box is-accent"><i></i></div><span class="arrow"></span><div class="box"><i></i></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Approval Gates for Agents</h3>
       <p class="desc">An agent that can send, buy, delete, or deploy should stop at those steps and ask. Gate on the consequence rather than the model's confidence, and make each pause cheap to clear.</p>
     </div>
@@ -413,10 +413,10 @@
     </div>
   </article>
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Ten tiles with just two picked out in highlight, above a short progress bar." class="hl"><div class="grid3"><span></span><span class="b"></span><span></span><span></span><span></span><span></span><span></span><span class="b"></span><span></span><span></span></div><div class="meter"><i style="width:18%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Ten tiles with just two picked out in highlight, above a short progress bar." class="oversight-drawing"><div class="task-grid"><span></span><span class="block"></span><span></span><span></span><span></span><span></span><span></span><span class="block"></span><span></span><span></span></div><div class="meter"><i style="width:18%"></i></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Supervising by Sample</h3>
       <p class="desc">When volume outgrows review, move from in the loop to on the loop: sample the stream, watch the error rate, and pull the thread the moment it moves.</p>
     </div>
@@ -430,26 +430,26 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Original</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Original</h3>
+      <ul class="reference-list">
         <li><a href="https://apps.dtic.mil/sti/citations/ADA057655" target="_blank" rel="noopener"><span class="title">Human and Computer Control of Undersea Teleoperators — Sheridan and Verplank, 1978</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Human-in-the-loop" target="_blank" rel="noopener"><span class="title">Human-in-the-Loop</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Thomas_B._Sheridan" target="_blank" rel="noopener"><span class="title">Thomas B. Sheridan</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Active_learning_(machine_learning)" target="_blank" rel="noopener"><span class="title">Active Learning (Machine Learning)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Automation" target="_blank" rel="noopener"><span class="title">Automation</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Reference</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Reference</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener"><span class="title">NIST AI Risk Management Framework</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://pair.withgoogle.com/guidebook/" target="_blank" rel="noopener"><span class="title">People + AI Guidebook — Google</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>

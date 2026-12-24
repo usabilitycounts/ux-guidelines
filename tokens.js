@@ -153,7 +153,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   };
   // Never steal the arrow keys from an open panel, sheet or menu.
   const busy = () => !!document.querySelector(
-    '.menu-panel.open, .search-sheet.open, .settings-sheet.open, .bm-sheet.open, .share-menu.open');
+    '.menu-panel.open, .search-sheet.open, .settings-sheet.open, .bookmarks-sheet.open, .share-menu.open');
   document.addEventListener('keydown', e => {
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
     if (e.defaultPrevented || !window.uxKeysOn()) return;   // a tab row or list used the key
@@ -287,10 +287,10 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   }
   // Menu glyph swaps to an X while open (Lucide menu / x), as on ux-icons.com
   const menuSvg = hamburger.querySelector('svg');
-  if (menuSvg && !hamburger.querySelector('.ico-close')) {
-    menuSvg.classList.add('ico-menu');
+  if (menuSvg && !hamburger.querySelector('.icon-close')) {
+    menuSvg.classList.add('icon-menu');
     const closeSvg = menuSvg.cloneNode(false);
-    closeSvg.setAttribute('class', 'ico-close');
+    closeSvg.setAttribute('class', 'icon-close');
     closeSvg.innerHTML = '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>';
     hamburger.appendChild(closeSvg);
   }
@@ -366,7 +366,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       h.textContent = T(label);
       sec.appendChild(h);
       const group = document.createElement('div');
-      group.className = 'sheet-opts';
+      group.className = 'sheet-options';
       group.setAttribute('role', 'radiogroup');
       group.setAttribute('aria-label', T(label));
       const named = name => (key === 'lang' ? name : T(name));
@@ -384,7 +384,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       items.forEach(([code, name]) => {
         const b = document.createElement('button');
         b.type = 'button';
-        b.className = 'sheet-opt';
+        b.className = 'sheet-option';
         b.setAttribute('role', 'radio');
         b.dataset.code = code;
         if (key === 'lang') b.lang = code === 'zh' ? 'zh-Hans' : code;
@@ -430,7 +430,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     const frow = document.createElement('div');
     frow.className = 'sheet-font';
     const fval = document.createElement('span');
-    fval.className = 'sheet-font-val';
+    fval.className = 'sheet-font-value';
     fval.textContent = staged.font + '%';
     const range = document.createElement('input');
     range.type = 'range';
@@ -453,7 +453,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     sheet.appendChild(body);
 
     const foot = document.createElement('div');
-    foot.className = 'sheet-foot';
+    foot.className = 'sheet-footer';
     const save = document.createElement('button');
     save.className = 'btn-save';
     save.textContent = T('Save');
@@ -536,21 +536,21 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     ['Bookmarks', 'The bookmark button beside a page title keeps the page in this browser only. Open your list from the bookmark icon in the top bar, where you can revisit or remove pages.'],
     ['Settings', 'Choose a theme, language, and font size, or turn keyboard shortcuts off. Changes apply when you save; a new language opens the same page at its translated address.']
   ];
-  const isByYear = !!document.querySelector('.yr-ctl');
+  const isByYear = !!document.querySelector('.year-control');
   const clickIf = sel => { const el = document.querySelector(sel); if (el) el.click(); };
   const SHORTCUTS = [
     { keys: ['/'], label: 'Focus search', run: () => { const s = document.querySelector('.search-input'); if (s) { closeAll(); s.focus(); s.select(); } } },
     { keys: ['?'], label: 'Show keyboard shortcuts', run: () => (isOpen() ? close() : open('keys')) },
     { keys: ['m'], label: 'Open or close the menu', run: () => clickIf('.hamburger') },
-    { keys: ['b'], label: 'Open or close bookmarks', run: () => clickIf('.bm-nav-btn') },
-    { keys: ['s'], label: 'Open or close settings', run: () => clickIf('.settings-wrap:not(.help-wrap) .settings-btn:not(.bm-nav-btn)') },
+    { keys: ['b'], label: 'Open or close bookmarks', run: () => clickIf('.bookmarks-btn') },
+    { keys: ['s'], label: 'Open or close settings', run: () => clickIf('.settings-wrap:not(.help-wrap) .settings-btn:not(.bookmarks-btn)') },
     { keys: ['g', 'h'], label: 'Go to the home page', run: () => { location.href = (window.uxLocalHref ? window.uxLocalHref('index.html') : 'index.html'); } },
     { keys: ['g', 'p'], label: 'Go to People', run: () => { location.href = (window.uxLocalHref ? window.uxLocalHref('people.html') : 'people.html'); } },
     { keys: ['g', 'y'], label: 'Go to By Year', run: () => { location.href = (window.uxLocalHref ? window.uxLocalHref('by-year.html') : 'by-year.html'); } },
     { keys: ['→'], label: 'Next page', run: null },
     { keys: ['←'], label: 'Previous page', run: null },
-    { keys: ['e'], label: 'Expand all sections', page: true, run: () => clickIf('.yr-ctl[data-act="expand"]') },
-    { keys: ['c'], label: 'Collapse all sections', page: true, run: () => clickIf('.yr-ctl[data-act="collapse"]') },
+    { keys: ['e'], label: 'Expand all sections', page: true, run: () => clickIf('.year-control[data-act="expand"]') },
+    { keys: ['c'], label: 'Collapse all sections', page: true, run: () => clickIf('.year-control[data-act="collapse"]') },
     { keys: ['Esc'], label: 'Close menus, panels, and search', run: null }
   ];
 
@@ -631,11 +631,11 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
 
   const isOpen = () => sheet.classList.contains('open');
   function closeAll() {
-    const gear = document.querySelector('.settings-wrap:not(.help-wrap) .settings-btn:not(.bm-nav-btn)[aria-expanded="true"]');
+    const gear = document.querySelector('.settings-wrap:not(.help-wrap) .settings-btn:not(.bookmarks-btn)[aria-expanded="true"]');
     if (gear) gear.click();
     const menu = document.querySelector('.hamburger[aria-expanded="true"]');
     if (menu) menu.click();
-    const bm = document.querySelector('.bm-nav-btn[aria-expanded="true"]');
+    const bm = document.querySelector('.bookmarks-btn[aria-expanded="true"]');
     if (bm) bm.click();
   }
   function open(view) {
@@ -758,7 +758,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const lang = localStorage.getItem('ux-lang');
   if (!lang || lang === 'en' || window.uxAdmin) return;
   const s = document.createElement('script');
-  s.src = '/i18n.js?v=97';
+  s.src = '/i18n.js?v=98';
   document.head.appendChild(s);
 })();
 
@@ -774,7 +774,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const bar = document.createElement('div');
   bar.className = 'sticky-title';
   const text = document.createElement('span');
-  text.className = 'st-text';
+  text.className = 'sticky-title-text';
   text.setAttribute('aria-hidden', 'true');   // the real h1 is still in the page
   bar.appendChild(text);
   // Read the live h1 so a translation applied after load carries through.
@@ -831,7 +831,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
 // the panels track it against their own open class instead of every open and
 // close function having to remember.
 (() => {
-  const SEL = '.menu-panel, .settings-sheet, .bm-sheet, .share-menu';
+  const SEL = '.menu-panel, .settings-sheet, .bookmarks-sheet, .share-menu';
   // These cover the whole page under the bar, so while one is open the page
   // behind it is out of reach too. Search keeps focus in its field, in the bar.
   const FULL = '.menu-panel.open, .settings-sheet.open';
@@ -943,13 +943,13 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   // NotebookLM banner: the whole library is loaded into a public notebook, so
   // people can ask it questions in plain language instead of searching titles.
   const nb = document.createElement('div');
-  nb.className = 'nb-banner';
+  nb.className = 'notebook-banner';
   nb.innerHTML =
-    '<div class="nb-body"><p class="nb-title"></p><p class="nb-text"></p></div>' +
-    '<a class="nb-cta" target="_blank" rel="noopener" href="https://notebook.google.com/notebook/895f447f-d3a2-4a5a-b48c-315217f3def2"><span class="nb-cta-label"></span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>';
-  nb.querySelector('.nb-title').textContent = 'Search UX Guidelines with NotebookLM';
-  nb.querySelector('.nb-text').textContent = 'Ask questions in plain language and get answers from the guidelines, with sources.';
-  nb.querySelector('.nb-cta-label').textContent = 'Open in NotebookLM';
+    '<div class="notebook-body"><p class="notebook-title"></p><p class="notebook-text"></p></div>' +
+    '<a class="notebook-cta" target="_blank" rel="noopener" href="https://notebook.google.com/notebook/895f447f-d3a2-4a5a-b48c-315217f3def2"><span class="notebook-cta-label"></span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>';
+  nb.querySelector('.notebook-title').textContent = 'Search UX Guidelines with NotebookLM';
+  nb.querySelector('.notebook-text').textContent = 'Ask questions in plain language and get answers from the guidelines, with sources.';
+  nb.querySelector('.notebook-cta-label').textContent = 'Open in NotebookLM';
   footer.insertBefore(nb, footer.firstChild);
 
   const bottom = document.createElement('div');
@@ -987,7 +987,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   wrap.className = 'search-wrap';
   wrap.id = 'search-wrap';
   wrap.setAttribute('role', 'search');
-  wrap.innerHTML = '<svg aria-hidden="true" class="search-ico" ' + LUCIDE + '>' + SEARCH_ICO + '</svg>' +
+  wrap.innerHTML = '<svg aria-hidden="true" class="search-icon" ' + LUCIDE + '>' + SEARCH_ICO + '</svg>' +
     '<input class="search-input" type="search" placeholder="Search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Search the site" role="combobox" aria-expanded="false" aria-controls="search-listbox" aria-autocomplete="list">' +
     '<button class="search-clear" type="button" aria-label="Clear search"><svg aria-hidden="true" ' + LUCIDE + '>' + CLOSE_ICO + '</svg></button>';
   const input = wrap.querySelector('.search-input');
@@ -1000,8 +1000,8 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   searchBtn.setAttribute('aria-label', 'Search');
   searchBtn.setAttribute('aria-expanded', 'false');
   searchBtn.setAttribute('aria-controls', 'search-wrap');
-  searchBtn.innerHTML = '<svg aria-hidden="true" class="ico-search" ' + LUCIDE + '>' + SEARCH_ICO + '</svg><svg aria-hidden="true" class="ico-close" ' + LUCIDE + '>' + CLOSE_ICO + '</svg>';
-  topnav.insertBefore(searchBtn, document.querySelector('.topnav .bm-wrap') || anchor);
+  searchBtn.innerHTML = '<svg aria-hidden="true" class="icon-search" ' + LUCIDE + '>' + SEARCH_ICO + '</svg><svg aria-hidden="true" class="icon-close" ' + LUCIDE + '>' + CLOSE_ICO + '</svg>';
+  topnav.insertBefore(searchBtn, document.querySelector('.topnav .bookmarks-wrap') || anchor);
   // The results sheet lives in <body>, at the navigation panel's level under the bar
   const sheet = document.createElement('div');
   sheet.className = 'settings-sheet search-sheet';
@@ -1108,7 +1108,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const firstSentence = s => { const m = String(s || '').match(/^.*?[.!?](\s|$)/); return (m ? m[0] : s || '').trim(); };
 
   // ---- Rendering: the navigation panel's shell ----
-  const items = () => Array.from(sheet.querySelectorAll('.ta-item'));
+  const items = () => Array.from(sheet.querySelectorAll('.search-result'));
   // The highlight moves while focus stays in the input, so the only way a screen
   // reader learns which result is current is aria-activedescendant plus
   // aria-selected. Passing -1 clears the highlight and hands the input back.
@@ -1138,8 +1138,8 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     : '';
   let optId = 0;
   const item = (href, name, desc, type) =>
-    '<a class="ta-item" data-type="' + type + '" data-id="' + esc(href.replace('.html', '')) + '" role="option" id="ta-opt-' + (optId++) + '" aria-selected="false" href="' + esc(local(href)) + '"><span class="ta-item-name">' + esc(name) + '</span>' +
-    (desc ? '<span class="ta-item-desc">' + esc(desc) + '</span>' : '') + '</a>';
+    '<a class="search-result" data-type="' + type + '" data-id="' + esc(href.replace('.html', '')) + '" role="option" id="search-option-' + (optId++) + '" aria-selected="false" href="' + esc(local(href)) + '"><span class="search-result-name">' + esc(name) + '</span>' +
+    (desc ? '<span class="search-result-desc">' + esc(desc) + '</span>' : '') + '</a>';
 
   const renderRecent = () => {
     highlight(-1);   // a rebuilt list starts with nothing chosen
@@ -1188,7 +1188,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       group(T('Glossary'), glossary.map(e => item(e.u, e.t, firstSentence(e.b), 'term')))
     ].filter(Boolean);
     const count = pages.length + sections.length + people.length + glossary.length;
-    const body = groups.length ? groups.join('') : '<div class="ta-no-results">' + esc(T('No results found')) + '</div>';
+    const body = groups.length ? groups.join('') : '<div class="search-no-results">' + esc(T('No results found')) + '</div>';
     sheet.innerHTML = shell(esc(T('Results for “{q}”').replace('{q}', q)), body);
     openPanel();
     live.textContent = count ? count + ' results' : T('No results found');
@@ -1247,7 +1247,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   });
   sheet.addEventListener('click', e => {
     if (e.target.closest('[data-ta-close]')) { closePanel(); input.blur(); if (mqMobile.matches) closeBar(); return; }
-    const hit = e.target.closest('.ta-item');
+    const hit = e.target.closest('.search-result');
     if (hit) {
       sendKeyword();
       window.uxTrack('select_result', { search_term: keyword(), content_type: hit.dataset.type, content_id: hit.dataset.id, result_position: items().indexOf(hit) + 1 });
@@ -1282,8 +1282,8 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   }
   // The drawing carries its description (role="img", from py/alts); anything else
   // in the box is hidden, except the copy buttons in its corner.
-  document.querySelectorAll('.demo > *, .chart > *').forEach(el => { if (el.getAttribute('role') !== 'img' && !el.classList.contains('il-copy')) el.setAttribute('aria-hidden', 'true'); });
-  document.querySelectorAll('.hamburger svg, .menu-close svg, .settings-btn svg, .footer-social svg, .elsewhere svg, .search-ico, .search-clear svg, .ref-list svg, .arrow svg, .pp-term .li svg').forEach(el => {
+  document.querySelectorAll('.demo > *, .chart > *').forEach(el => { if (el.getAttribute('role') !== 'img' && !el.classList.contains('drawing-copy')) el.setAttribute('aria-hidden', 'true'); });
+  document.querySelectorAll('.hamburger svg, .menu-close svg, .settings-btn svg, .footer-social svg, .elsewhere svg, .search-icon, .search-clear svg, .reference-list svg, .arrow svg, .person-entry .li svg').forEach(el => {
     el.setAttribute('aria-hidden', 'true');
     el.setAttribute('focusable', 'false');
   });
@@ -1333,7 +1333,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     row.appendChild(actions);
 
     const bm = document.createElement('button');
-    bm.className = 'title-act bookmark-btn';
+    bm.className = 'title-action bookmark-btn';
     bm.setAttribute('aria-label', 'Bookmark this page');
     const bmSvg = filled => '<svg viewBox="0 0 24 24" width="22" height="22" fill="' + (filled ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>';
     const isBM = () => getBM().some(b => b.u === page);
@@ -1351,7 +1351,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     const shareWrap = document.createElement('div');
     shareWrap.className = 'share-wrap';
     const sh = document.createElement('button');
-    sh.className = 'title-act share-btn';
+    sh.className = 'title-action share-btn';
     sh.setAttribute('aria-label', 'Share this page');
     sh.setAttribute('aria-haspopup', 'true');
     sh.setAttribute('aria-expanded', 'false');
@@ -1447,7 +1447,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       const cw = document.createElement('div');
       cw.className = 'share-wrap';
       const cb = document.createElement('button');
-      cb.className = 'title-act copy-list-btn';
+      cb.className = 'title-action copy-list-btn';
       cb.setAttribute('aria-label', T('Copy page list'));
       cb.title = T('Copy page list');
       cb.setAttribute('aria-haspopup', 'true');
@@ -1471,7 +1471,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       };
       const buildList = code => fetch('/sitemap.html', { cache: 'no-cache' }).then(r => r.text()).then(html => {
         const doc = new DOMParser().parseFromString(html, 'text/html');
-        const urls = [...doc.querySelectorAll('.map-list a')].map(a => addressFor(a.getAttribute('href'), code)).filter(Boolean);
+        const urls = [...doc.querySelectorAll('.sitemap-list a')].map(a => addressFor(a.getAttribute('href'), code)).filter(Boolean);
         return [...new Set(urls)].join('\n') + '\n';
       });
       const closeCopy = () => { const was = cm.classList.contains('open'); cm.classList.remove('open'); cb.setAttribute('aria-expanded', 'false'); if (was && cm.contains(document.activeElement)) cb.focus(); };
@@ -1528,22 +1528,22 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const settingsWrap = document.querySelector('.settings-wrap');
   if (topnav && settingsWrap) {
     const wrap = document.createElement('div');
-    wrap.className = 'bm-wrap';
+    wrap.className = 'bookmarks-wrap';
     const btn = document.createElement('button');
-    btn.className = 'settings-btn bm-nav-btn';
+    btn.className = 'settings-btn bookmarks-btn';
     btn.type = 'button';
     btn.setAttribute('aria-label', 'Bookmarks');
     btn.setAttribute('aria-expanded', 'false');
     btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>';
     const count = document.createElement('span');
-    count.className = 'bm-count';
+    count.className = 'bookmarks-count';
     count.hidden = true;
     btn.appendChild(count);
     wrap.appendChild(btn);
     topnav.insertBefore(wrap, settingsWrap);
 
     const sheet = document.createElement('div');
-    sheet.className = 'settings-sheet bm-sheet';
+    sheet.className = 'settings-sheet bookmarks-sheet';
     sheet.setAttribute('role', 'dialog');
     sheet.setAttribute('aria-modal', 'true');
     sheet.setAttribute('aria-label', 'Bookmarks');
@@ -1559,13 +1559,13 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     x.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
     head.appendChild(title); head.appendChild(x); sheet.appendChild(head);
     const body = document.createElement('div');
-    body.className = 'bm-body';
+    body.className = 'bookmarks-body';
     sheet.appendChild(body);
     const foot = document.createElement('div');
-    foot.className = 'sheet-foot bm-foot';
+    foot.className = 'sheet-footer bookmarks-footer';
     const clear = document.createElement('button');
     clear.type = 'button';
-    clear.className = 'btn-cancel bm-clear';
+    clear.className = 'btn-cancel bookmarks-clear';
     clear.textContent = 'Clear all';
     foot.appendChild(clear);
     sheet.appendChild(foot);
@@ -1590,28 +1590,28 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       foot.hidden = !list.length;
       if (!list.length) {
         const e = document.createElement('p');
-        e.className = 'bm-empty';
+        e.className = 'bookmarks-empty';
         e.textContent = 'No bookmarks yet. Use the bookmark button beside any page title to save it here.';
         body.appendChild(e);
         return;
       }
       const table = document.createElement('table');
-      table.className = 'bm-table';
+      table.className = 'bookmarks-table';
       const thead = document.createElement('thead');
-      thead.innerHTML = '<tr><th class="bm-col">Page</th><th class="bm-col">Section</th><th></th></tr>';
+      thead.innerHTML = '<tr><th class="bookmarks-column">Page</th><th class="bookmarks-column">Section</th><th></th></tr>';
       const tbody = document.createElement('tbody');
       list.forEach(b => {
         const tr = document.createElement('tr');
         const td1 = document.createElement('td');
         const a = document.createElement('a');
-        a.href = b.u; a.className = 'bm-item'; a.textContent = b.t;
+        a.href = b.u; a.className = 'bookmark-item'; a.textContent = b.t;
         td1.appendChild(a);
         const td2 = document.createElement('td');
-        td2.className = 'bm-section'; td2.textContent = sectionOf(b.u);
+        td2.className = 'bookmark-section'; td2.textContent = sectionOf(b.u);
         const td3 = document.createElement('td');
-        td3.className = 'bm-actions';
+        td3.className = 'bookmark-actions';
         const rm = document.createElement('button');
-        rm.type = 'button'; rm.className = 'bm-remove';
+        rm.type = 'button'; rm.className = 'bookmark-remove';
         rm.setAttribute('aria-label', 'Remove bookmark'); rm.title = 'Remove bookmark';
         rm.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
         rm.addEventListener('click', () => {
@@ -1632,7 +1632,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     });
     const isOpen = () => sheet.classList.contains('open');
     const open = () => {
-      const gear = document.querySelector('.settings-wrap:not(.help-wrap) .settings-btn:not(.bm-nav-btn)[aria-expanded="true"]');
+      const gear = document.querySelector('.settings-wrap:not(.help-wrap) .settings-btn:not(.bookmarks-btn)[aria-expanded="true"]');
       if (gear) gear.click();
       const help = document.querySelector('.help-btn[aria-expanded="true"]');
       if (help) help.click();
@@ -1770,7 +1770,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
       if (skip && skip.contains(el)) continue;
-      if (el.classList && el.classList.contains('il-copy')) { skip = el; continue; }
+      if (el.classList && el.classList.contains('drawing-copy')) { skip = el; continue; }
       var cs = getComputedStyle(el);
       if (!vis(cs)) { skip = el; continue; }
       var rect, transformed = cs.transform && cs.transform !== 'none';
@@ -1837,7 +1837,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     var h3 = card ? card.querySelector('h3') : null;
     var btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'il-copy';
+    btn.className = 'drawing-copy';
     btn.setAttribute('aria-label', 'Copy SVG' + (h3 ? ': ' + h3.textContent.trim() : ''));
     btn.title = 'Copy SVG';
     btn.innerHTML = COPY_ICON;
@@ -1870,7 +1870,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     });
     var png = document.createElement('button');
     png.type = 'button';
-    png.className = 'il-copy il-png';
+    png.className = 'drawing-copy drawing-png';
     png.setAttribute('aria-label', 'Copy PNG' + (h3 ? ': ' + h3.textContent.trim() : ''));
     png.title = 'Copy PNG';
     png.innerHTML = IMAGE_ICON;
@@ -1966,11 +1966,11 @@ window.uxNewTabs = () => {
     return s;
   };
   document.querySelectorAll('a[target="_blank"]').forEach(a => {
-    if (a.querySelector('.nt-note')) return;
+    if (a.querySelector('.new-tab-note')) return;
     // an aria-label replaces the link's text, so spell the name out instead
     const name = a.getAttribute('aria-label');
-    if (name) { a.removeAttribute('aria-label'); a.appendChild(hidden(name, 'nt-name')); }
-    a.appendChild(hidden(' ' + note, 'nt-note'));
+    if (name) { a.removeAttribute('aria-label'); a.appendChild(hidden(name, 'link-name')); }
+    a.appendChild(hidden(' ' + note, 'new-tab-note'));
   });
 };
 // English pages never load i18n.js, so nothing else would call it for them.
@@ -1988,7 +1988,7 @@ window.uxNewTabs = () => {
   const here = document.documentElement.getAttribute('data-page') === '404' ? '404' : id(location.pathname);
   const SHARE = { 'twitter.com': 'x', 'www.linkedin.com': 'linkedin', 'www.facebook.com': 'facebook', 'bsky.app': 'bluesky' };
   // Where on the page a link was, first match wins
-  const PLACES = [['.menu-panel', 'menu'], ['.brand', 'brand'], ['.bm-sheet', 'bookmarks'], ['footer', 'footer'], ['.related', 'related'], ['a.card, a.tcard', 'card'], ['.ref-list', 'reading']];
+  const PLACES = [['.menu-panel', 'menu'], ['.brand', 'brand'], ['.bookmarks-sheet', 'bookmarks'], ['footer', 'footer'], ['.related', 'related'], ['a.card, a.task-card', 'card'], ['.reference-list', 'reading']];
   const place = a => (PLACES.find(([sel]) => a.closest(sel)) || [0, { people: 'people', glossary: 'glossary', 'by-year': 'by_year', sitemap: 'site_map', 'release-log': 'release_log', 'privacy-policy': 'privacy_policy', 404: 'missing_page' }[here] || 'text'])[1];
 
   const link = a => {
@@ -1996,9 +1996,9 @@ window.uxNewTabs = () => {
     if (a.matches('.skip-link')) return track('skip_navigation');
     if (a.matches('.section-pill')) { if (a.getAttribute('aria-selected') !== 'true') track('switch_tab', { content_id: (document.getElementById(a.hash.slice(1)) || a).dataset.name || a.hash.slice(1), method: 'sections' }); return; }
     if (a.matches('.share-item')) return track('share_page', { method: SHARE[a.hostname] || 'email', content_id: here });
-    if (a.matches('.nb-cta')) return track('open_notebook', { link_url: a.href });
+    if (a.matches('.notebook-cta')) return track('open_notebook', { link_url: a.href });
     if (a.host !== location.host) {
-      const name = a.closest('.elsewhere, .footer-social, .pp-term .label') ? 'open_profile' : a.closest('footer') ? 'open_site' : 'open_source';
+      const name = a.closest('.elsewhere, .footer-social, .person-entry .label') ? 'open_profile' : a.closest('footer') ? 'open_site' : 'open_source';
       return track(name, { link_url: a.href });
     }
     const page = id(a.pathname);
@@ -2016,15 +2016,15 @@ window.uxNewTabs = () => {
     ['.theme-tab', b => off(b) && track('change_theme', { content_id: b.dataset.theme, method: 'home' })],
     ['.lang-tab[data-lang]', b => off(b) && track('change_language', { content_id: b.dataset.lang, method: 'home' })],
     ['.sheet-tab', b => b.getAttribute('aria-selected') !== 'true' && track('switch_tab', { content_id: b.dataset.view, method: 'help' })],
-    ['.il-png', b => track('copy_png', { content_id: drawing(b) })],
-    ['.il-copy', b => track('copy_svg', { content_id: drawing(b) })],
+    ['.drawing-png', b => track('copy_png', { content_id: drawing(b) })],
+    ['.drawing-copy', b => track('copy_svg', { content_id: drawing(b) })],
     ['.bookmark-btn', b => track(off(b) ? 'add_bookmark' : 'remove_bookmark', { content_id: here, method: 'page' })],
-    ['.bm-remove', b => track('remove_bookmark', { content_id: id(b.closest('tr').querySelector('a').pathname), method: 'bookmarks' })],
-    ['.bm-clear', () => track('clear_bookmarks')],
+    ['.bookmark-remove', b => track('remove_bookmark', { content_id: id(b.closest('tr').querySelector('a').pathname), method: 'bookmarks' })],
+    ['.bookmarks-clear', () => track('clear_bookmarks')],
     ['.copy-list-menu .share-item', b => track('copy_list', { content_id: b.lang })],
     ['.share-item', () => track('copy_link', { content_id: here })],
     ['.settings-sheet .btn-cancel', () => track('cancel_settings')],
-    ['.yr-ctl', b => track(b.dataset.act + '_groups')],
+    ['.year-control', b => track(b.dataset.act + '_groups')],
     ['.to-top', () => track('scroll_top')],
     ['summary', b => track(b.parentNode.open ? 'collapse_group' : 'expand_group', { content_id: b.parentNode.dataset.name || b.textContent })]
   ];
@@ -2040,8 +2040,8 @@ window.uxNewTabs = () => {
 
   // Panels open and close by button, shortcut, Escape, or a press outside, so
   // watch the panel rather than each way in and out.
-  [['.menu-panel', 'menu'], ['.settings-sheet:not(.help-sheet):not(.bm-sheet):not(.search-sheet)', 'settings'], ['.help-sheet', 'help'],
-    ['.bm-sheet', 'bookmarks'], ['.share-menu:not(.copy-list-menu)', 'share'], ['.copy-list-menu', 'list']].forEach(([sel, name]) => {
+  [['.menu-panel', 'menu'], ['.settings-sheet:not(.help-sheet):not(.bookmarks-sheet):not(.search-sheet)', 'settings'], ['.help-sheet', 'help'],
+    ['.bookmarks-sheet', 'bookmarks'], ['.share-menu:not(.copy-list-menu)', 'share'], ['.copy-list-menu', 'list']].forEach(([sel, name]) => {
     const el = document.querySelector(sel);
     if (!el) return;
     let was = el.classList.contains('open');

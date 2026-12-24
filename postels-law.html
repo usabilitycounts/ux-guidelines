@@ -2,7 +2,7 @@
 <html lang="en" data-page="postel">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/postels-law.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/postels-law.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Postel’s Law: The Robustness Principle in Interface Design">
 <meta name="twitter:description" content="Jon Postel&#x27;s 1980 robustness principle came out of the TCP specification — a rule for letting networks tolerate sloppy peers without becoming sloppy themselves. The same rule maps cleanly onto interfaces: be strict about what you produce, forgiving of what users hand you.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Postel’s Law: The Robustness Principle in Interface Design", "description": "Jon Postel's 1980 robustness principle came out of the TCP specification — a rule for letting networks tolerate sloppy peers without becoming sloppy themselves. The same rule maps cleanly onto interfaces: be strict about what you produce, forgiving of what users hand you.", "url": "https://www.ux-guidelines.com/postels-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/postels-law.html", "image": "https://www.ux-guidelines.com/og/en/postels-law.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems"}, {"@type": "ListItem", "position": 3, "name": "Postel’s Law: The Robustness Principle in Interface Design", "item": "https://www.ux-guidelines.com/postels-law.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
     --p1: #6b6b6b; --p2: #6b6b6b; --p3: #6b6b6b; --p4: #6b6b6b; --p5: #6b6b6b;
@@ -59,29 +59,29 @@
   
 
   /* Postel illustrations */
-  .px { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
-  .px .b { background: var(--skel); opacity: 0.55; border-radius: 6px; display: block; }
-  .px .b.faint { opacity: 0.32; }
-  .px .b.dark { background: var(--skel-strong); opacity: 0.7; }
-  .px .hot { background: var(--il-accent); opacity: 1; border-radius: 6px; }
-  .px .roww { display: flex; gap: 10px; align-items: center; }
-  .px .field { height: 26px; background: var(--surface); border-radius: 7px; flex: 1; display: flex; align-items: center; padding: 0 12px; gap: 8px; }
-  .px .field.ok { box-shadow: inset 0 0 0 2px var(--il-accent); background: rgba(56,189,248,0.07); }
-  .px .chk { width: 12px; height: 12px; border-radius: 50%; background: var(--il-accent); flex: none; margin-left: auto; }
-  .px .messy { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.6; }
-  .px .clean { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.7; }
-  .px .funnel { stroke: var(--il-accent); stroke-width: 4; stroke-linecap: round; fill: none; }
-  .px .tile { background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 7px; flex: 1; justify-content: center; }
+  .tolerance-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+  .tolerance-drawing .block { background: var(--skel); opacity: 0.55; border-radius: 6px; display: block; }
+  .tolerance-drawing .block.faint { opacity: 0.32; }
+  .tolerance-drawing .block.dark { background: var(--skel-strong); opacity: 0.7; }
+  .tolerance-drawing .is-highlighted { background: var(--il-accent); opacity: 1; border-radius: 6px; }
+  .tolerance-drawing .control-row { display: flex; gap: 10px; align-items: center; }
+  .tolerance-drawing .field { height: 26px; background: var(--surface); border-radius: 7px; flex: 1; display: flex; align-items: center; padding: 0 12px; gap: 8px; }
+  .tolerance-drawing .field.is-valid { box-shadow: inset 0 0 0 2px var(--il-accent); background: rgba(56,189,248,0.07); }
+  .tolerance-drawing .check-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--il-accent); flex: none; margin-left: auto; }
+  .tolerance-drawing .messy { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.6; }
+  .tolerance-drawing .clean { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.7; }
+  .tolerance-drawing .funnel { stroke: var(--il-accent); stroke-width: 4; stroke-linecap: round; fill: none; }
+  .tolerance-drawing .tile { background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 7px; flex: 1; justify-content: center; }
 
-  .px .lab { height: 5px; width: 24%; border-radius: 3px; background: var(--skel-strong); opacity: 0.45; display: block; }
-  .px .cellrow { display: flex; gap: 8px; align-items: center; }
-  .px .cell { height: 8px; border-radius: 4px; background: var(--skel-strong); opacity: 0.6; }
-  .px .out { background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 7px; }
-  .px .bub { border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 5px; background: var(--surface); align-self: flex-start; max-width: 70%; border-bottom-left-radius: 3px; }
-  .px .bub i { height: 5px; border-radius: 2px; background: var(--skel-strong); opacity: 0.6; display: block; }
-  .px .chip { display: inline-block; height: 8px; border-radius: 4px; background: rgba(56,189,248,0.45); }
+  .tolerance-drawing .label-bar { height: 5px; width: 24%; border-radius: 3px; background: var(--skel-strong); opacity: 0.45; display: block; }
+  .tolerance-drawing .cellrow { display: flex; gap: 8px; align-items: center; }
+  .tolerance-drawing .cell { height: 8px; border-radius: 4px; background: var(--skel-strong); opacity: 0.6; }
+  .tolerance-drawing .output { background: var(--surface); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 7px; }
+  .tolerance-drawing .bubble { border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 5px; background: var(--surface); align-self: flex-start; max-width: 70%; border-bottom-left-radius: 3px; }
+  .tolerance-drawing .bubble i { height: 5px; border-radius: 2px; background: var(--skel-strong); opacity: 0.6; display: block; }
+  .tolerance-drawing .chip { display: inline-block; height: 8px; border-radius: 4px; background: rgba(56,189,248,0.45); }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -280,20 +280,20 @@
 <div class="grid">
 <h2 class="visually-hidden examples-head">Examples</h2>
 
-  <article class="card p1">
+  <article class="card card-1">
     <div class="card-header">
       <span class="tag">Inputs</span>
       <h3>Forgiving Form Fields</h3>
       <p class="desc">Accept the user’s format, then normalize it yourself. Phone numbers with dots, slashes, or spaces; dates as “tomorrow” or “12/3”; emails with stray whitespace — all reasonable input. Strip, parse, and store the clean version without making the user redo their typing.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three filled fields are all highlighted as accepted, above a single button." class="px gap-7">
-      <span class="lab"></span>
-      <div class="field ok"><span class="messy w-38"></span><span class="chk"></span></div>
-      <span class="lab w-18"></span>
-      <div class="field ok"><span class="messy w-52"></span><span class="chk"></span></div>
-      <span class="lab w-28"></span>
-      <div class="field ok"><span class="messy w-30"></span><span class="chk"></span></div>
-      <div class="roww" style="margin-top:4px"><span class="hot" style="height:16px;width:60px;border-radius:8px"></span></div>
+    <div class="demo"><div role="img" aria-label="Three filled fields are all highlighted as accepted, above a single button." class="tolerance-drawing gap-7">
+      <span class="label-bar"></span>
+      <div class="field is-valid"><span class="messy width-38"></span><span class="check-dot"></span></div>
+      <span class="label-bar width-18"></span>
+      <div class="field is-valid"><span class="messy width-52"></span><span class="check-dot"></span></div>
+      <span class="label-bar width-28"></span>
+      <div class="field is-valid"><span class="messy width-30"></span><span class="check-dot"></span></div>
+      <div class="control-row" style="margin-top:4px"><span class="is-highlighted" style="height:16px;width:60px;border-radius:8px"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Accept</div><div class="value">Any reasonable format</div></div>
@@ -303,19 +303,19 @@
     </div>
   </article>
 
-  <article class="card p2">
+  <article class="card card-2">
     <div class="card-header">
       <span class="tag">Outputs</span>
       <h3>Strict, Predictable Outputs</h3>
       <p class="desc">The other half of the law: what you produce should be tight, standards-compliant, and unambiguous. Dates in ISO 8601, IDs in a known shape, JSON with a consistent schema. Liberal inputs only work because outputs hold a contract that the rest of the system can rely on.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A neat table lines up three columns under dark headers with four identical rows." class="px">
-      <div class="out">
+    <div class="demo"><div role="img" aria-label="A neat table lines up three columns under dark headers with four identical rows." class="tolerance-drawing">
+      <div class="output">
         <div class="cellrow" style="padding-bottom:7px;margin-bottom:2px"><span class="cell" style="width:30%;opacity:0.9;background:var(--skel-emphasis)"></span><span class="cell" style="width:20%;opacity:0.9;background:var(--skel-emphasis)"></span><span class="cell" style="width:24%;opacity:0.9;background:var(--skel-emphasis)"></span></div>
-        <div class="cellrow"><span class="cell w-30"></span><span class="cell w-20"></span><span class="cell w-24"></span></div>
-        <div class="cellrow"><span class="cell w-30"></span><span class="cell w-20"></span><span class="cell w-24"></span></div>
-        <div class="cellrow"><span class="cell w-30"></span><span class="cell w-20"></span><span class="cell w-24"></span></div>
-        <div class="cellrow"><span class="cell w-30"></span><span class="cell w-20"></span><span class="cell w-24"></span></div>
+        <div class="cellrow"><span class="cell width-30"></span><span class="cell width-20"></span><span class="cell width-24"></span></div>
+        <div class="cellrow"><span class="cell width-30"></span><span class="cell width-20"></span><span class="cell width-24"></span></div>
+        <div class="cellrow"><span class="cell width-30"></span><span class="cell width-20"></span><span class="cell width-24"></span></div>
+        <div class="cellrow"><span class="cell width-30"></span><span class="cell width-20"></span><span class="cell width-24"></span></div>
       </div>
     </div></div>
     <div class="meta">
@@ -326,19 +326,19 @@
         </div>
   </article>
 
-  <article class="card p3">
+  <article class="card card-3">
     <div class="card-header">
       <span class="tag">Errors</span>
       <h3>Recover, Don’t Reject</h3>
       <p class="desc">When input is ambiguous, infer the likely intent and confirm — don’t dump the user back to a blank field. “Looks like you meant Dec 3?” beats a red border and a “format invalid” error. Recovery is faster, kinder, and produces more completed flows.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A highlighted field sits above a suggestion with buttons to accept or dismiss it." class="px gap-7">
-      <span class="lab"></span>
-      <div class="field ok"><span class="messy" style="width:34%;transform:none"></span><span class="chk"></span></div>
-      <span class="lab w-20"></span>
-      <div class="field"><span class="messy w-46"></span></div>
-      <div class="roww" style="padding-left:12px"><span class="hot" style="width:10px;height:10px;border-radius:50%;flex:none"></span><span class="b dark" style="height:6px;width:46%"></span></div>
-      <div class="roww"><span class="hot" style="height:16px;width:58px;border-radius:8px"></span><span class="b faint" style="height:16px;width:58px;border-radius:8px;background:var(--surface)"></span></div>
+    <div class="demo"><div role="img" aria-label="A highlighted field sits above a suggestion with buttons to accept or dismiss it." class="tolerance-drawing gap-7">
+      <span class="label-bar"></span>
+      <div class="field is-valid"><span class="messy" style="width:34%;transform:none"></span><span class="check-dot"></span></div>
+      <span class="label-bar width-20"></span>
+      <div class="field"><span class="messy width-46"></span></div>
+      <div class="control-row" style="padding-left:12px"><span class="is-highlighted" style="width:10px;height:10px;border-radius:50%;flex:none"></span><span class="block dark" style="height:6px;width:46%"></span></div>
+      <div class="control-row"><span class="is-highlighted" style="height:16px;width:58px;border-radius:8px"></span><span class="block faint" style="height:16px;width:58px;border-radius:8px;background:var(--surface)"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Infer</div><div class="value">The likely intent</div></div>
@@ -347,16 +347,16 @@
     </div>
   </article>
 
-  <article class="card p4">
+  <article class="card card-4">
     <div class="card-header">
       <span class="tag">Compatibility</span>
       <h3>Stay Backwards-Compatible</h3>
       <p class="desc">Be liberal with what older clients, older URLs, and older data send you. Don’t break links when paths change — redirect. Don’t reject saved files in last year’s format — upgrade them silently. The user shouldn’t pay for your refactor.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two older records merge through an arrow into one highlighted record." class="px" style="flex-direction:row;align-items:center;gap:12px">
+    <div class="demo"><div role="img" aria-label="Two older records merge through an arrow into one highlighted record." class="tolerance-drawing" style="flex-direction:row;align-items:center;gap:12px">
       <div style="display:flex;flex-direction:column;gap:10px;flex:1;min-width:0">
-        <div class="tile" style="padding:10px 11px;gap:6px;flex:none"><span class="lab"></span><span class="messy w-70"></span></div>
-        <div class="tile" style="padding:10px 11px;gap:6px;flex:none"><span class="lab"></span><span class="clean w-88"></span></div>
+        <div class="tile" style="padding:10px 11px;gap:6px;flex:none"><span class="label-bar"></span><span class="messy width-70"></span></div>
+        <div class="tile" style="padding:10px 11px;gap:6px;flex:none"><span class="label-bar"></span><span class="clean width-88"></span></div>
       </div>
       <svg viewBox="0 0 48 62" style="width:46px;flex:none;overflow:visible" aria-hidden="true" focusable="false">
         <path class="funnel" d="M2 13 L26 29" style="stroke:var(--skel);opacity:0.75"></path>
@@ -365,7 +365,7 @@
         <path class="funnel" d="M38 25 L44 31 L38 37"></path>
       </svg>
       <div class="tile" style="box-shadow:inset 0 0 0 2px var(--il-accent);background:rgba(56,189,248,0.07)">
-        <span class="lab"></span><span class="clean w-88"></span><span class="clean w-70"></span>
+        <span class="label-bar"></span><span class="clean width-88"></span><span class="clean width-70"></span>
       </div>
     </div></div>
     <div class="meta">
@@ -375,20 +375,20 @@
     </div>
   </article>
 
-  <article class="card p5">
+  <article class="card card-5">
     <div class="card-header">
       <span class="tag">Smart parsing</span>
       <h3>Parse the Way Humans Type</h3>
       <p class="desc">Names with hyphens, addresses with apartment numbers, prices with currency symbols — let the parser do the work. The user has a mental shape for what they’re entering; meet them at it rather than imposing a stricter shape that only your database cares about.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="An arrow turns three ragged lines of input into a tidy block." class="px" style="flex-direction:row;align-items:center;gap:14px">
+    <div class="demo"><div role="img" aria-label="An arrow turns three ragged lines of input into a tidy block." class="tolerance-drawing" style="flex-direction:row;align-items:center;gap:14px">
       <div style="flex:1;display:flex;flex-direction:column;gap:10px">
-        <div class="field"><span class="messy w-56"></span></div>
-        <div class="field"><span class="messy w-40"></span></div>
-        <div class="field"><span class="messy w-66"></span></div>
+        <div class="field"><span class="messy width-56"></span></div>
+        <div class="field"><span class="messy width-40"></span></div>
+        <div class="field"><span class="messy width-66"></span></div>
       </div>
       <svg viewBox="0 0 40 40" style="width:30px;flex:none;overflow:visible"><path class="funnel" d="M4 20 L30 20"/><path class="funnel" d="M24 13 L32 20 L24 27"/></svg>
-      <div class="out flex-1"><span class="clean w-85"></span><span class="clean w-85"></span><span class="clean w-60"></span></div>
+      <div class="output flex-1"><span class="clean width-85"></span><span class="clean width-85"></span><span class="clean width-60"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Accept</div><div class="value">Human shapes</div></div>
@@ -397,20 +397,20 @@
     </div>
   </article>
 
-  <article class="card p6">
+  <article class="card card-6">
     <div class="card-header">
       <span class="tag">Defaults</span>
       <h3>Defaults Are Liberal Input</h3>
       <p class="desc">A field with a smart default is accepting “I don’t care” as valid input. Country pre-filled by IP, currency by locale, role by team — every safe assumption is one fewer thing the user has to send. Strict outputs still hold; the system just guessed well.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three form fields, the middle one highlighted and already filled, above a button." class="px gap-7">
-      <span class="lab"></span>
-      <div class="field"><span class="b faint" style="height:6px;width:34%"></span></div>
-      <span class="lab w-20"></span>
-      <div class="field ok" style="background:rgba(56,189,248,0.08)"><span class="hot" style="height:6px;width:42%;border-radius:3px"></span><span class="chk"></span></div>
-      <span class="lab w-26"></span>
-      <div class="field"><span class="b faint" style="height:6px;width:28%"></span></div>
-      <div class="roww" style="margin-top:4px"><span class="hot" style="height:16px;width:60px;border-radius:8px"></span></div>
+    <div class="demo"><div role="img" aria-label="Three form fields, the middle one highlighted and already filled, above a button." class="tolerance-drawing gap-7">
+      <span class="label-bar"></span>
+      <div class="field"><span class="block faint" style="height:6px;width:34%"></span></div>
+      <span class="label-bar width-20"></span>
+      <div class="field is-valid" style="background:rgba(56,189,248,0.08)"><span class="is-highlighted" style="height:6px;width:42%;border-radius:3px"></span><span class="check-dot"></span></div>
+      <span class="label-bar width-26"></span>
+      <div class="field"><span class="block faint" style="height:6px;width:28%"></span></div>
+      <div class="control-row" style="margin-top:4px"><span class="is-highlighted" style="height:16px;width:60px;border-radius:8px"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Pre-fill</div><div class="value">Anything safe to guess</div></div>
@@ -419,18 +419,18 @@
     </div>
   </article>
 
-  <article class="card p7">
+  <article class="card card-7">
     <div class="card-header">
       <span class="tag">Critique</span>
       <h3>The Limits of Robustness</h3>
       <p class="desc">Postel’s law has a counter-case: too-tolerant parsers let bad data calcify into the spec, and the system inherits years of “well, we accept that” cruft. The strict half matters — be liberal at the edge, strict in the core, and don’t paper over genuine ambiguity with a guess.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two highlighted entries pass, while a third is outlined in grey with a note below." class="px gap-7">
-      <div class="field ok"><span class="messy w-40"></span><span class="chk"></span></div>
-      <div class="field ok"><span class="messy w-52"></span><span class="chk"></span></div>
-      <div class="field" style="box-shadow:inset 0 0 0 2px var(--skel-strong)"><span class="messy" style="width:64%;opacity:0.8"></span><span class="b dark" style="width:12px;height:12px;border-radius:50%;flex:none;margin-left:auto"></span></div>
-      <div class="roww" style="padding-left:12px"><span class="b dark" style="height:6px;width:44%"></span></div>
-      <div class="roww" style="padding-left:12px"><span class="b faint" style="height:5px;width:60%"></span></div>
+    <div class="demo"><div role="img" aria-label="Two highlighted entries pass, while a third is outlined in grey with a note below." class="tolerance-drawing gap-7">
+      <div class="field is-valid"><span class="messy width-40"></span><span class="check-dot"></span></div>
+      <div class="field is-valid"><span class="messy width-52"></span><span class="check-dot"></span></div>
+      <div class="field" style="box-shadow:inset 0 0 0 2px var(--skel-strong)"><span class="messy" style="width:64%;opacity:0.8"></span><span class="block dark" style="width:12px;height:12px;border-radius:50%;flex:none;margin-left:auto"></span></div>
+      <div class="control-row" style="padding-left:12px"><span class="block dark" style="height:6px;width:44%"></span></div>
+      <div class="control-row" style="padding-left:12px"><span class="block faint" style="height:5px;width:60%"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Risk</div><div class="value">Cruft calcifies into spec</div></div>
@@ -439,14 +439,14 @@
     </div>
   </article>
 
-  <article class="card p8">
+  <article class="card card-8">
     <div class="card-header">
       <span class="tag">Pairs with</span>
       <h3>Closes the Tesler Loop</h3>
       <p class="desc">Postel and Tesler reach the same conclusion from opposite directions. Tesler says complexity has to live somewhere; Postel says when it lives at the boundary, put it on the system side. The forgiving interface is the system absorbing the messiness of the real world.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Arrows from two text boxes, left and right, meet at one highlighted point." class="px" style="flex-direction:row;align-items:center;gap:14px">
-      <div class="tile"><span class="lab w-40"></span><span class="messy w-88"></span><span class="messy w-70"></span></div>
+    <div class="demo"><div role="img" aria-label="Arrows from two text boxes, left and right, meet at one highlighted point." class="tolerance-drawing" style="flex-direction:row;align-items:center;gap:14px">
+      <div class="tile"><span class="label-bar width-40"></span><span class="messy width-88"></span><span class="messy width-70"></span></div>
       <svg viewBox="0 0 60 26" style="width:74px;flex:none;overflow:visible" aria-hidden="true" focusable="false">
         <path class="funnel" d="M2 13 H21" style="stroke:var(--skel);opacity:0.75"></path>
         <path class="funnel" d="M15.5 7.5 L21 13 L15.5 18.5" style="stroke:var(--skel);opacity:0.75"></path>
@@ -454,7 +454,7 @@
         <path class="funnel" d="M44.5 7.5 L39 13 L44.5 18.5" style="stroke:var(--skel);opacity:0.75"></path>
         <circle cx="30" cy="13" r="5.5" fill="var(--il-accent)"></circle>
       </svg>
-      <div class="tile"><span class="lab w-40"></span><span class="clean w-88"></span><span class="clean w-70"></span></div>
+      <div class="tile"><span class="label-bar width-40"></span><span class="clean width-88"></span><span class="clean width-70"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Pairs with</div><div class="value"><a href="teslers-law.html">Tesler’s Law</a></div></div>
@@ -469,17 +469,17 @@
     <p>Models are the most liberal input parsers ever built — and the strictest committee about which interpretation they commit to.</p>
   </div>
 
-  <article class="card p9">
+  <article class="card card-9">
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>AI as the Ultimate Liberal Parser</h3>
       <p class="desc">“Book me a flight on Friday” used to need a precise form. Now it doesn’t. Models accept hand-waving, typos, mixed-language input, voice and text together — the most Postel-compliant front door we’ve ever shipped. The form fields haven’t gone away; they’ve moved inside the model.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Loose fragments of words sit above a chat input, its send button and a reply." class="px gap-8">
-      <div class="roww"><span class="messy w-24"></span><span class="messy w-34"></span><span class="messy w-18"></span></div>
-      <div class="roww"><span class="messy w-40"></span><span class="messy w-26"></span></div>
+    <div class="demo"><div role="img" aria-label="Loose fragments of words sit above a chat input, its send button and a reply." class="tolerance-drawing gap-8">
+      <div class="control-row"><span class="messy width-24"></span><span class="messy width-34"></span><span class="messy width-18"></span></div>
+      <div class="control-row"><span class="messy width-40"></span><span class="messy width-26"></span></div>
       <div class="chat-input" style="margin-top:6px"><span class="box"></span><span class="send"></span></div>
-      <div class="bub"><i style="width:120px"></i><i style="width:90px"></i></div>
+      <div class="bubble"><i style="width:120px"></i><i style="width:90px"></i></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Shift</div><div class="value">Form → language</div></div>
@@ -488,16 +488,16 @@
     </div>
   </article>
 
-  <article class="card p10">
+  <article class="card card-10">
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>The Risk: Quiet Commitment</h3>
       <p class="desc">A liberal parser that silently commits to one interpretation is dangerous. The user said “Friday” — the model picked one. Postel’s contract still applies: show what you understood, let the user fix it, never collapse genuine ambiguity into a confident answer.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A reply highlights one interpreted word, with a note and buttons to confirm or not." class="px gap-8">
-      <div class="bub" style="max-width:85%"><i style="width:150px"></i><i style="width:120px"></i><span class="cellrow" style="margin-top:2px"><i style="width:40px"></i><span class="chip" style="width:64px"></span><i style="width:52px"></i></span></div>
-      <div class="roww" style="padding-left:4px"><span class="hot" style="width:10px;height:10px;border-radius:50%;flex:none"></span><span class="b dark" style="height:6px;width:40%"></span></div>
-      <div class="roww"><span class="hot" style="height:16px;width:64px;border-radius:8px"></span><span class="b" style="height:16px;width:64px;border-radius:8px;background:var(--surface)"></span></div>
+    <div class="demo"><div role="img" aria-label="A reply highlights one interpreted word, with a note and buttons to confirm or not." class="tolerance-drawing gap-8">
+      <div class="bubble" style="max-width:85%"><i style="width:150px"></i><i style="width:120px"></i><span class="cellrow" style="margin-top:2px"><i style="width:40px"></i><span class="chip" style="width:64px"></span><i style="width:52px"></i></span></div>
+      <div class="control-row" style="padding-left:4px"><span class="is-highlighted" style="width:10px;height:10px;border-radius:50%;flex:none"></span><span class="block dark" style="height:6px;width:40%"></span></div>
+      <div class="control-row"><span class="is-highlighted" style="height:16px;width:64px;border-radius:8px"></span><span class="block" style="height:16px;width:64px;border-radius:8px;background:var(--surface)"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Risk</div><div class="value">Silent interpretation</div></div>
@@ -510,25 +510,25 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Original Source</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Original Source</h3>
+      <ul class="reference-list">
         <li><a href="https://datatracker.ietf.org/doc/html/rfc761" target="_blank" rel="noopener"><span class="title">RFC 761 — Postel’s original TCP spec</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://datatracker.ietf.org/doc/html/rfc1122" target="_blank" rel="noopener"><span class="title">RFC 1122 — Robustness Principle formalized</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Reference</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Reference</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Robustness_principle" target="_blank" rel="noopener"><span class="title">Robustness Principle — Wikipedia</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Jon_Postel" target="_blank" rel="noopener"><span class="title">Jon Postel — Wikipedia</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Critique</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Critique</h3>
+      <ul class="reference-list">
         <li><a href="https://datatracker.ietf.org/doc/html/rfc9413" target="_blank" rel="noopener"><span class="title">RFC 9413 — Maintaining Robust Protocols</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>

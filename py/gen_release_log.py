@@ -67,7 +67,7 @@ def main():
     days = sorted(set(pages) | {date.fromisoformat(d) for d in NOTES}, reverse=True)
 
     curl = lambda s: s.replace("'", '’')
-    o = {lang: {'.rl-nav a': [], '.rl-month h2': [], '.rl-date': [], '.rl-kind': [], '.rl-pages a': [], '.rl-notes li': []} for lang in ['en'] + LANGS}
+    o = {lang: {'.side-nav a': [], '.release-month h2': [], '.release-date': [], '.release-kind': [], '.release-pages a': [], '.release-notes li': []} for lang in ['en'] + LANGS}
     out, month, nav = [], None, []
     for d in days:
         if (d.year, d.month) != month:
@@ -75,41 +75,41 @@ def main():
                 out.append('  </section>')
             month = (d.year, d.month)
             mid = f'm-{d.year}-{d.month:02d}'
-            out += [f'  <section class="rl-month" id="{mid}">', f'    <h2>{month_label(d, "en")}</h2>']
+            out += [f'  <section class="release-month" id="{mid}">', f'    <h2>{month_label(d, "en")}</h2>']
             nav.append(f'      <li><a href="#{mid}">{month_label(d, "en")}</a></li>')
             for lang in o:
-                o[lang]['.rl-month h2'].append(month_label(d, lang))
-                o[lang]['.rl-nav a'].append(month_label(d, lang))
+                o[lang]['.release-month h2'].append(month_label(d, lang))
+                o[lang]['.side-nav a'].append(month_label(d, lang))
         iso = d.isoformat()
-        out += [f'    <article class="rl-day" id="r-{iso}">', f'      <time class="rl-date" datetime="{iso}">{day_label(d, "en")}</time>', '      <div class="rl-body">']
+        out += [f'    <article class="release-day" id="r-{iso}">', f'      <time class="release-date" datetime="{iso}">{day_label(d, "en")}</time>', '      <div class="release-body">']
         for lang in o:
-            o[lang]['.rl-date'].append(day_label(d, lang))
+            o[lang]['.release-date'].append(day_label(d, lang))
         new = sorted(pages.get(d, []), key=lambda p: p[1].lower())
         if new:
-            out.append(f'        <h3 class="rl-head"><span class="rl-kind">{LABELS["pages"]["en"]}</span><span class="rl-n">{len(new)}</span></h3>')
-            out.append('        <ul class="rl-pages">' + ''.join(f'<li><a href="{s}.html">{t}</a></li>' for s, t in new) + '</ul>')
+            out.append(f'        <h3 class="release-heading"><span class="release-kind">{LABELS["pages"]["en"]}</span><span class="release-count">{len(new)}</span></h3>')
+            out.append('        <ul class="release-pages">' + ''.join(f'<li><a href="{s}.html">{t}</a></li>' for s, t in new) + '</ul>')
             for lang in o:
-                o[lang]['.rl-kind'].append(LABELS['pages'][lang])
+                o[lang]['.release-kind'].append(LABELS['pages'][lang])
                 for s, t in new:
                     row = tit.get(t.replace('’', "'"))
-                    o[lang]['.rl-pages a'].append(t if lang == 'en' or not row else row[LANGS.index(lang)])
+                    o[lang]['.release-pages a'].append(t if lang == 'en' or not row else row[LANGS.index(lang)])
         notes = NOTES.get(iso, [])
         if notes:
-            out.append(f'        <h3 class="rl-head"><span class="rl-kind">{LABELS["notes"]["en"]}</span></h3>')
-            out.append('        <ul class="rl-notes">' + ''.join(f'<li>{curl(n["en"])}</li>' for n in notes) + '</ul>')
+            out.append(f'        <h3 class="release-heading"><span class="release-kind">{LABELS["notes"]["en"]}</span></h3>')
+            out.append('        <ul class="release-notes">' + ''.join(f'<li>{curl(n["en"])}</li>' for n in notes) + '</ul>')
             for lang in o:
-                o[lang]['.rl-kind'].append(LABELS['notes'][lang])
-                o[lang]['.rl-notes li'] += [curl(n['en']) if lang == 'en' else n[lang] for n in notes]
+                o[lang]['.release-kind'].append(LABELS['notes'][lang])
+                o[lang]['.release-notes li'] += [curl(n['en']) if lang == 'en' else n[lang] for n in notes]
         out += ['      </div>', '    </article>']
     out += ['  </section>']
     # left navigation, month by month, beside the log
-    out = (['<main class="rl-wrap">', '<div class="rl-layout">', '<nav class="rl-nav" aria-label="Months">',
-            '  <div class="rl-nav-sticky">', '    <ul>'] + nav + ['    </ul>', '  </div>', '</nav>', '<div class="rl-content">']
+    out = (['<main class="side-nav-page">', '<div class="side-nav-layout">', '<nav class="side-nav" aria-label="Months">',
+            '  <div class="side-nav-sticky">', '    <ul>'] + nav + ['    </ul>', '  </div>', '</nav>', '<div class="side-nav-content">']
            + out + ['</div>', '</div>', '</main>'])
 
     path = f'{SITE}/{PAGE}.html'
     s = open(path).read()
-    s = re.sub(r'<main class="rl-wrap">.*?</main>', lambda _: '\n'.join(out), s, flags=re.S)
+    s = re.sub(r'<main class="side-nav-page">.*?</main>', lambda _: '\n'.join(out), s, flags=re.S)
     open(path, 'w').write(s)
     for lang in o:
         h1, tag, sub = HEADER[lang]

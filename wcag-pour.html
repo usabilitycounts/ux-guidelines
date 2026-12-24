@@ -2,7 +2,7 @@
 <html lang="en" data-page="wcag">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/wcag-pour.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/wcag-pour.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="WCAG and POUR: Web Accessibility Principles, Explained">
 <meta name="twitter:description" content="Accessibility rests on four principles — Perceivable, Operable, Understandable, Robust. Here&#x27;s what each means and the success criteria every team should know.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "WCAG and POUR: Web Accessibility Principles, Explained", "description": "Accessibility rests on four principles — Perceivable, Operable, Understandable, Robust. Here's what each means and the success criteria every team should know.", "url": "https://www.ux-guidelines.com/wcag-pour.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/wcag-pour.html", "image": "https://www.ux-guidelines.com/og/en/wcag-pour.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Apply Standards"}, {"@type": "ListItem", "position": 3, "name": "WCAG and POUR: Web Accessibility Principles, Explained", "item": "https://www.ux-guidelines.com/wcag-pour.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
     --w1: #6b6b6b;  /* perceivable */
@@ -60,7 +60,7 @@
   }
 
   /* Card 10 full row */
-  .card.w10 .meta { grid-template-columns: 1fr 1fr; }
+  .card.card-10 .meta { grid-template-columns: 1fr 1fr; }
   @media (min-width: 901px) {
     .grid { grid-template-columns: repeat(3, 1fr); }
     .grid-principles { grid-template-columns: repeat(2, 1fr); }
@@ -72,8 +72,8 @@
   .alt-pic { width: 80px; height: 60px; background: linear-gradient(135deg, #9a9a9a 0%, #9a9a9a 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 
   @media (max-width: 600px) {
-    .card.w10 { grid-column: unset; }
-    .card.w10 .meta { grid-template-columns: 1fr 1fr; }
+    .card.card-10 { grid-column: unset; }
+    .card.card-10 .meta { grid-template-columns: 1fr 1fr; }
     
     
   }
@@ -81,38 +81,38 @@
   .card .tag { background: rgba(107, 107, 107,.12) !important; color: var(--text-secondary) !important; }
 
   /* category sections */
-  .cat-label { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 40px 32px 8px; line-height: var(--lh-base); }
-  @media (max-width: 600px) { .cat-label { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 28px 20px 8px; line-height: var(--lh-base); } }
+  .section-heading { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 40px 32px 8px; line-height: var(--lh-base); }
+  @media (max-width: 600px) { .section-heading { font-size: var(--fs-h2); font-weight: 600; color: var(--text-primary); margin: 28px 20px 8px; line-height: var(--lh-base); } }
 
   /* WCAG illustrations */
-  .wx { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
-  .wx .ln { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
-  .wx .ln.faint { opacity: 0.25; }
-  .wx .media { border-radius: 10px; background: var(--surface); position: relative; overflow: hidden; }
-  .wx .media svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .wx .btn { height: 22px; border-radius: 8px; background: var(--surface); flex: 1; }
-  .wx .btn.focus { box-shadow: 0 0 0 3px var(--il-accent); background: var(--surface); }
-  .wx .btn.b { background: var(--il-accent); }
-  .wx .btnrow { display: flex; gap: 14px; padding: 4px; }
-  .wx .swpair { flex: 1; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
-  .wx .swpair i { display: block; width: 56%; height: 8px; border-radius: 4px; }
-  .wx .split { display: flex; gap: 14px; flex: 1; min-height: 0; align-items: stretch; }
-  .wx .col { flex: 1; display: flex; flex-direction: column; gap: 8px; justify-content: center; }
-  .wx .key { width: 26px; height: 26px; border-radius: 6px; background: var(--surface); flex: none; }
-  .wx .key.wide { width: 46px; }
-  .wx .key.b { background: rgba(56,189,248,0.25); }
-  .wx .keys { display: flex; gap: 7px; justify-content: center; }
-  .wx .target { position: relative; display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; background: rgba(56,189,248,0.15); }
-  .wx .target .c { width: 14px; height: 14px; border-radius: 50%; background: var(--il-accent); }
-  .wx .tiny { width: 14px; height: 14px; border-radius: 50%; background: var(--skel); opacity: 0.45; }
-  .wx .toggle { width: 40px; height: 22px; border-radius: 11px; background: var(--il-accent); position: relative; flex: none; }
-  .wx .toggle::after { content: ""; position: absolute; top: 3px; right: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; }
-  .wx .chip { height: 18px; border-radius: 9px; background: rgba(56,189,248,0.18); padding: 0 12px; display: flex; align-items: center; flex: none; }
-  .wx .chip i { height: 5px; width: 22px; border-radius: 2.5px; background: var(--il-accent); display: block; }
-  .wx .check { width: 14px; height: 14px; border-radius: 50%; background: var(--il-accent); flex: none; }
-  .wx .panel { background: var(--surface); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 6px; }
+  .access-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+  .access-drawing .text-line { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
+  .access-drawing .text-line.faint { opacity: 0.25; }
+  .access-drawing .media { border-radius: 10px; background: var(--surface); position: relative; overflow: hidden; }
+  .access-drawing .media svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .access-drawing .btn { height: 22px; border-radius: 8px; background: var(--surface); flex: 1; }
+  .access-drawing .btn.focus { box-shadow: 0 0 0 3px var(--il-accent); background: var(--surface); }
+  .access-drawing .btn.is-accent { background: var(--il-accent); }
+  .access-drawing .btnrow { display: flex; gap: 14px; padding: 4px; }
+  .access-drawing .swpair { flex: 1; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+  .access-drawing .swpair i { display: block; width: 56%; height: 8px; border-radius: 4px; }
+  .access-drawing .split { display: flex; gap: 14px; flex: 1; min-height: 0; align-items: stretch; }
+  .access-drawing .column { flex: 1; display: flex; flex-direction: column; gap: 8px; justify-content: center; }
+  .access-drawing .key { width: 26px; height: 26px; border-radius: 6px; background: var(--surface); flex: none; }
+  .access-drawing .key.wide { width: 46px; }
+  .access-drawing .key.is-accent { background: rgba(56,189,248,0.25); }
+  .access-drawing .keys { display: flex; gap: 7px; justify-content: center; }
+  .access-drawing .target { position: relative; display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; background: rgba(56,189,248,0.15); }
+  .access-drawing .target .target-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--il-accent); }
+  .access-drawing .tiny { width: 14px; height: 14px; border-radius: 50%; background: var(--skel); opacity: 0.45; }
+  .access-drawing .toggle { width: 40px; height: 22px; border-radius: 11px; background: var(--il-accent); position: relative; flex: none; }
+  .access-drawing .toggle::after { content: ""; position: absolute; top: 3px; right: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; }
+  .access-drawing .chip { height: 18px; border-radius: 9px; background: rgba(56,189,248,0.18); padding: 0 12px; display: flex; align-items: center; flex: none; }
+  .access-drawing .chip i { height: 5px; width: 22px; border-radius: 2.5px; background: var(--il-accent); display: block; }
+  .access-drawing .check { width: 14px; height: 14px; border-radius: 50%; background: var(--il-accent); flex: none; }
+  .access-drawing .panel { background: var(--surface); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 6px; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -308,18 +308,18 @@
 <div>
 
   <section class="cat">
-    <h2 class="cat-label">The Four Principles</h2>
+    <h2 class="section-heading">The Four Principles</h2>
     <div class="grid grid-principles">
 
   <!-- 1. Perceivable -->
-  <article class="card w1">
+  <article class="card card-1">
     <div class="card-header">
       <span class="tag">Principle 1</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>Perceivable</h3>
       <p class="desc">Information and UI components must be presented in ways users can perceive — through sight, sound, or touch. If users can’t sense it, they can’t use it.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A picture carries a dark caption box, with lines of text underneath." class="wx gap-10"><div class="media" style="flex:1;position:relative"><svg viewBox="0 0 200 110" preserveAspectRatio="xMidYMid slice"><circle cx="52" cy="34" r="12" fill="#9a9a9a" opacity="0.4"/><path d="M0,110 L64,52 L104,84 L138,60 L200,96 L200,110 Z" fill="#9a9a9a" opacity="0.3"/></svg><span style="position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:rgba(17,17,17,0.35);display:block"></span><div style="position:absolute;left:50%;bottom:9px;transform:translateX(-50%);background:rgba(17,17,17,0.78);border-radius:6px;padding:6px 12px;display:flex;flex-direction:column;gap:4px;width:56%"><span style="display:block;height:5px;width:92%;border-radius:2.5px;background:var(--il-accent)"></span><span style="display:block;height:5px;width:64%;border-radius:2.5px;background:#fff;opacity:0.8"></span></div></div><span class="ln w-64"></span><span class="ln faint w-46"></span></div></div>
+    <div class="demo"><div role="img" aria-label="A picture carries a dark caption box, with lines of text underneath." class="access-drawing gap-10"><div class="media" style="flex:1;position:relative"><svg viewBox="0 0 200 110" preserveAspectRatio="xMidYMid slice"><circle cx="52" cy="34" r="12" fill="#9a9a9a" opacity="0.4"/><path d="M0,110 L64,52 L104,84 L138,60 L200,96 L200,110 Z" fill="#9a9a9a" opacity="0.3"/></svg><span style="position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:rgba(17,17,17,0.35);display:block"></span><div style="position:absolute;left:50%;bottom:9px;transform:translateX(-50%);background:rgba(17,17,17,0.78);border-radius:6px;padding:6px 12px;display:flex;flex-direction:column;gap:4px;width:56%"><span style="display:block;height:5px;width:92%;border-radius:2.5px;background:var(--il-accent)"></span><span style="display:block;height:5px;width:64%;border-radius:2.5px;background:#fff;opacity:0.8"></span></div></div><span class="text-line width-64"></span><span class="text-line faint width-46"></span></div></div>
     <div class="meta">
       <div><div class="label">Guidelines</div><div class="value">1.1 – 1.4</div></div>
       <div><div class="label">Sense covered</div><div class="value">Sight · Hearing · Touch</div></div>
@@ -328,14 +328,14 @@
   </article>
 
   <!-- 2. Operable -->
-  <article class="card w2">
+  <article class="card card-2">
     <div class="card-header">
       <span class="tag">Principle 2</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Operable</h3>
       <p class="desc">UI components and navigation must be operable. If something requires a mouse with pixel-perfect aim or a steady hand, large portions of users are locked out.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A large highlighted button sits beside a pale one, above two lines of text." class="wx gap-12"><div class="btnrow"><span class="btn b"></span><span class="btn"></span></div><span class="ln faint w-84"></span><span class="ln faint w-66"></span></div></div>
+    <div class="demo"><div role="img" aria-label="A large highlighted button sits beside a pale one, above two lines of text." class="access-drawing gap-12"><div class="btnrow"><span class="btn is-accent"></span><span class="btn"></span></div><span class="text-line faint width-84"></span><span class="text-line faint width-66"></span></div></div>
     <div class="meta">
       <div><div class="label">Guidelines</div><div class="value">2.1 – 2.5</div></div>
       <div><div class="label">Input methods</div><div class="value">Keyboard · Touch · Switch</div></div>
@@ -344,14 +344,14 @@
   </article>
 
   <!-- 3. Understandable -->
-  <article class="card w3">
+  <article class="card card-3">
     <div class="card-header">
       <span class="tag">Principle 3</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Understandable</h3>
       <p class="desc">Information and the operation of the UI must be understandable. Predictable behavior and plain language matter as much as visual design.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two outlined input fields are stacked, each with its own label above." class="wx gap-6"><span class="ln" style="width:26%;opacity:0.55"></span><div style="height:26px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,0.14)"></div><span class="ln" style="width:32%;opacity:0.55;margin-top:6px"></span><div style="height:26px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,0.14)"></div></div></div>
+    <div class="demo"><div role="img" aria-label="Two outlined input fields are stacked, each with its own label above." class="access-drawing gap-6"><span class="text-line" style="width:26%;opacity:0.55"></span><div style="height:26px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,0.14)"></div><span class="text-line" style="width:32%;opacity:0.55;margin-top:6px"></span><div style="height:26px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,0.14)"></div></div></div>
     <div class="meta">
       <div><div class="label">Guidelines</div><div class="value">3.1 – 3.3</div></div>
       <div><div class="label">Reading level</div><div class="value">Lower-secondary recommended</div></div>
@@ -360,14 +360,14 @@
   </article>
 
   <!-- 4. Robust -->
-  <article class="card w4">
+  <article class="card card-4">
     <div class="card-header">
       <span class="tag">Principle 4</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Robust</h3>
       <p class="desc">Content must be robust enough to be reliably interpreted by user agents — including assistive technologies. Today’s accessible page must still be accessible to tomorrow’s screen readers and devices.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A heading and text lines sit above a shaded box with a highlighted title." class="wx split"><div class="col"><span class="ln" style="width:60%;opacity:0.55"></span><span class="ln faint"></span><span class="ln faint w-80"></span><span class="ln faint w-88"></span></div><div class="col"><div class="panel"><span class="ln" style="width:44%;background:var(--il-accent);opacity:1;height:5px"></span><span class="ln faint hpx-5"></span><span class="ln faint" style="height:5px;width:76%"></span><span class="ln faint" style="height:5px;width:84%"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A heading and text lines sit above a shaded box with a highlighted title." class="access-drawing split"><div class="column"><span class="text-line" style="width:60%;opacity:0.55"></span><span class="text-line faint"></span><span class="text-line faint width-80"></span><span class="text-line faint width-88"></span></div><div class="column"><div class="panel"><span class="text-line" style="width:44%;background:var(--il-accent);opacity:1;height:5px"></span><span class="text-line faint height-5"></span><span class="text-line faint" style="height:5px;width:76%"></span><span class="text-line faint" style="height:5px;width:84%"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Guideline</div><div class="value">4.1</div></div>
       <div><div class="label">Targets</div><div class="value">Screen readers · Voice · Future</div></div>
@@ -380,16 +380,16 @@
   </section>
 
   <section class="cat">
-    <h2 class="cat-label">Key Success Criteria</h2>
+    <h2 class="section-heading">Key Success Criteria</h2>
     <div class="grid">
-  <article class="card w5">
+  <article class="card card-5">
     <div class="card-header">
       <span class="tag">SC 1.4.3</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Color Contrast (1.4.3)</h3>
       <p class="desc">Text against its background must reach 4.5:1 for normal text or 3:1 for large text (18pt+, or 14pt+ bold). Anything below makes copy unreadable for low-vision users.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A white line on a dark panel reads clearly, while a grey line on pale nearly vanishes." class="wx split flex-1"><div class="swpair" style="background:#3a3a3a"><i style="background:#fff"></i></div><div class="swpair" style="background:var(--surface)"><i style="background:#d9d9d9"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="A white line on a dark panel reads clearly, while a grey line on pale nearly vanishes." class="access-drawing split flex-1"><div class="swpair" style="background:#3a3a3a"><i style="background:#fff"></i></div><div class="swpair" style="background:var(--surface)"><i style="background:#d9d9d9"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Ratio · Normal</div><div class="value">4.5 : 1 (AA) · 7 : 1 (AAA)</div></div>
       <div><div class="label">Ratio · Large</div><div class="value">3 : 1 (AA) · 4.5 : 1 (AAA)</div></div>
@@ -398,14 +398,14 @@
   </article>
 
   <!-- 6. Alt text -->
-  <article class="card w6">
+  <article class="card card-6">
     <div class="card-header">
       <span class="tag">SC 1.1.1</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>Non-text Content (1.1.1)</h3>
       <p class="desc">Every non-text element needs a text alternative that conveys the same meaning. Decorative images use empty alt; informative images describe the content.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A picture sits beside a highlighted line and two grey ones that describe it." class="wx" style="flex-direction:row;gap:14px;align-items:center"><div class="media" style="flex:0 0 44%;align-self:stretch"><svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice"><circle cx="84" cy="36" r="14" fill="#9a9a9a" opacity="0.5"/><path d="M0,120 L70,58 L118,96 L152,66 L200,104 L200,120 Z" fill="#9a9a9a" opacity="0.4"/></svg></div><div class="col"><span class="ln" style="width:90%;background:var(--il-accent);opacity:1"></span><span class="ln faint"></span><span class="ln faint w-70"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A picture sits beside a highlighted line and two grey ones that describe it." class="access-drawing" style="flex-direction:row;gap:14px;align-items:center"><div class="media" style="flex:0 0 44%;align-self:stretch"><svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice"><circle cx="84" cy="36" r="14" fill="#9a9a9a" opacity="0.5"/><path d="M0,120 L70,58 L118,96 L152,66 L200,104 L200,120 Z" fill="#9a9a9a" opacity="0.4"/></svg></div><div class="column"><span class="text-line" style="width:90%;background:var(--il-accent);opacity:1"></span><span class="text-line faint"></span><span class="text-line faint width-70"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Required on</div><div class="value">&lt;img&gt; · SVG · icon fonts</div></div>
       <div><div class="label">Decorative</div><div class="value">alt=“” hides from screen reader</div></div>
@@ -414,14 +414,14 @@
   </article>
 
   <!-- 7. Keyboard nav -->
-  <article class="card w7">
+  <article class="card card-7">
     <div class="card-header">
       <span class="tag">SC 2.1.1</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Keyboard Accessible (2.1.1)</h3>
       <p class="desc">Every interactive element must be reachable and operable using a keyboard. No mouse-only menus, no drag-and-drop without a fallback, no hover-only reveal of critical info.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A row of small keys sits above three buttons, the first ringed by a focus outline." class="wx gap-14"><div class="keys"><span class="key b wide"></span><span class="key"></span><span class="key"></span><span class="key"></span><span class="key"></span></div><div class="btnrow" style="padding:0 24px"><span class="btn focus"></span><span class="btn"></span><span class="btn"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A row of small keys sits above three buttons, the first ringed by a focus outline." class="access-drawing gap-14"><div class="keys"><span class="key is-accent wide"></span><span class="key"></span><span class="key"></span><span class="key"></span><span class="key"></span></div><div class="btnrow" style="padding:0 24px"><span class="btn focus"></span><span class="btn"></span><span class="btn"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Test method</div><div class="value">Unplug your mouse</div></div>
       <div><div class="label">Watch for</div><div class="value">div onclick · custom widgets</div></div>
@@ -430,14 +430,14 @@
   </article>
 
   <!-- 8. Focus visible -->
-  <article class="card w8">
+  <article class="card card-8">
     <div class="card-header">
       <span class="tag">SC 2.4.7</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>Focus Visible (2.4.7)</h3>
       <p class="desc">Keyboard focus must always be visible. Removing the default outline without providing a clearer replacement strands keyboard users — they literally cannot see where they are.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three buttons stand in a row, and a clear outline marks the middle one." class="wx" style="gap:14px;padding:18px 30px"><div class="btnrow"><span class="btn"></span><span class="btn focus"></span><span class="btn"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three buttons stand in a row, and a clear outline marks the middle one." class="access-drawing" style="gap:14px;padding:18px 30px"><div class="btnrow"><span class="btn"></span><span class="btn focus"></span><span class="btn"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Default</div><div class="value">Browser-blue outline · do not strip</div></div>
       <div><div class="label">Custom ring</div><div class="value">3 px · 2 px offset · ≥3:1 contrast</div></div>
@@ -446,14 +446,14 @@
   </article>
 
   <!-- 9. Touch target -->
-  <article class="card w9">
+  <article class="card card-9">
     <div class="card-header">
       <span class="tag">SC 2.5.8</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Touch Target Size (2.5.8)</h3>
       <p class="desc">Pointer targets must be at least 24×24 CSS pixels (AA, WCAG 2.2) — 44×44 for AAA (2.5.5). Tiny tap targets make mobile sites useless for anyone with low precision or large fingers.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A dot with a wide highlighted tap area sits beside a tiny grey dot." class="wx" style="flex-direction:row;gap:48px;align-items:center;justify-content:center"><div class="target"><span class="c"></span></div><span class="tiny"></span></div></div>
+    <div class="demo"><div role="img" aria-label="A dot with a wide highlighted tap area sits beside a tiny grey dot." class="access-drawing" style="flex-direction:row;gap:48px;align-items:center;justify-content:center"><div class="target"><span class="target-dot"></span></div><span class="tiny"></span></div></div>
     <div class="meta">
       <div><div class="label">AA</div><div class="value">24 × 24 CSS px</div></div>
       <div><div class="label">AAA</div><div class="value">44 × 44 CSS px</div></div>
@@ -462,14 +462,14 @@
   </article>
 
   <!-- 10. Semantic markup (full row) -->
-  <article class="card w10">
+  <article class="card card-10">
     <div class="card-header">
       <span class="tag">SC 4.1.2</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Name, Role, Value (4.1.2)</h3>
       <p class="desc">Every UI component must expose its name, role, and current state to assistive technology. Use the right element for the right job — <code style="font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px">&lt;button&gt;</code> for actions, <code style="font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px">&lt;a href&gt;</code> for navigation, <code style="font-family:'JetBrains Mono',monospace;font-size:0.9em;background:rgba(71,85,105,.10);padding:2px 6px;border-radius:3px">&lt;label&gt;</code> for inputs. ARIA only when native HTML can’t express it.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two switches, one on and one off, each have a label and a matching status tag." class="wx gap-12"><div style="display:flex;align-items:center;gap:12px"><span class="toggle"></span><span class="ln" style="width:34%;opacity:0.55"></span><span class="chip" style="margin-left:auto"><i></i></span></div><div style="display:flex;align-items:center;gap:12px"><span class="toggle" style="background:var(--skel);opacity:0.4"></span><span class="ln" style="width:28%;opacity:0.55"></span><span class="chip" style="margin-left:auto;background:var(--surface)"><i style="background:var(--skel-strong);opacity:0.5"></i></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Two switches, one on and one off, each have a label and a matching status tag." class="access-drawing gap-12"><div style="display:flex;align-items:center;gap:12px"><span class="toggle"></span><span class="text-line" style="width:34%;opacity:0.55"></span><span class="chip" style="margin-left:auto"><i></i></span></div><div style="display:flex;align-items:center;gap:12px"><span class="toggle" style="background:var(--skel);opacity:0.4"></span><span class="text-line" style="width:28%;opacity:0.55"></span><span class="chip" style="margin-left:auto;background:var(--surface)"><i style="background:var(--skel-strong);opacity:0.5"></i></span></div></div></div>
     <div class="meta">
       <div><div class="label">Name</div><div class="value">Accessible text label</div></div>
       <div><div class="label">Role</div><div class="value">What kind of element</div></div>
@@ -488,7 +488,7 @@
 
   <div class="grid">
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Beside a picture, a highlighted caption, two more lines and a dotted tag describe it." class="wx" style="flex-direction:row;gap:14px;align-items:center"><div class="media" style="flex:0 0 40%;align-self:stretch"><svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice"><circle cx="84" cy="36" r="14" fill="#9a9a9a" opacity="0.5"/><path d="M0,120 L70,58 L118,96 L152,66 L200,104 L200,120 Z" fill="#9a9a9a" opacity="0.4"/></svg></div><div class="col"><span class="ln" style="width:88%;background:var(--il-accent);opacity:1"></span><span class="ln faint"></span><span class="ln faint w-72"></span><div style="display:flex;align-items:center;gap:8px;margin-top:4px"><span class="check"></span><span class="ln" style="width:36%;opacity:0.5"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Beside a picture, a highlighted caption, two more lines and a dotted tag describe it." class="access-drawing" style="flex-direction:row;gap:14px;align-items:center"><div class="media" style="flex:0 0 40%;align-self:stretch"><svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice"><circle cx="84" cy="36" r="14" fill="#9a9a9a" opacity="0.5"/><path d="M0,120 L70,58 L118,96 L152,66 L200,104 L200,120 Z" fill="#9a9a9a" opacity="0.4"/></svg></div><div class="column"><span class="text-line" style="width:88%;background:var(--il-accent);opacity:1"></span><span class="text-line faint"></span><span class="text-line faint width-72"></span><div style="display:flex;align-items:center;gap:8px;margin-top:4px"><span class="check"></span><span class="text-line" style="width:36%;opacity:0.5"></span></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>AI-Generated Alt Text & Captions</h3>
@@ -500,7 +500,7 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Below a page of grey text, a highlighted panel offers a shorter version in three lines." class="wx split"><div class="col" style="flex:1.4"><span class="ln" style="width:56%;opacity:0.55"></span><span class="ln faint"></span><span class="ln faint w-84"></span><span class="ln faint w-90"></span><span class="ln faint w-62"></span></div><div class="col"><div class="panel" style="background:rgba(56,189,248,0.12);flex:1;justify-content:center"><span class="ln" style="width:80%;background:var(--il-accent);opacity:1;height:5px"></span><span class="ln" style="width:60%;background:var(--il-accent);opacity:0.6;height:5px"></span><span class="ln" style="width:70%;background:var(--il-accent);opacity:0.6;height:5px"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Below a page of grey text, a highlighted panel offers a shorter version in three lines." class="access-drawing split"><div class="column" style="flex:1.4"><span class="text-line" style="width:56%;opacity:0.55"></span><span class="text-line faint"></span><span class="text-line faint width-84"></span><span class="text-line faint width-90"></span><span class="text-line faint width-62"></span></div><div class="column"><div class="panel" style="background:rgba(56,189,248,0.12);flex:1;justify-content:center"><span class="text-line" style="width:80%;background:var(--il-accent);opacity:1;height:5px"></span><span class="text-line" style="width:60%;background:var(--il-accent);opacity:0.6;height:5px"></span><span class="text-line" style="width:70%;background:var(--il-accent);opacity:0.6;height:5px"></span></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>AI as the New Assistive Layer</h3>
@@ -515,35 +515,35 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">W3C</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">W3C</h3>
+      <ul class="reference-list">
         <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener"><span class="title">WCAG Overview</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener"><span class="title">WCAG 2.2 Specification</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.w3.org/WAI/WCAG22/quickref/" target="_blank" rel="noopener"><span class="title">How to Meet WCAG (Quick Reference)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.w3.org/WAI/fundamentals/accessibility-principles/" target="_blank" rel="noopener"><span class="title">Accessibility Principles (POUR)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines" target="_blank" rel="noopener"><span class="title">Web Content Accessibility Guidelines</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Web_accessibility" target="_blank" rel="noopener"><span class="title">Web Accessibility</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/WAI-ARIA" target="_blank" rel="noopener"><span class="title">WAI-ARIA</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">WebAIM</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">WebAIM</h3>
+      <ul class="reference-list">
         <li><a href="https://webaim.org/resources/contrastchecker/" target="_blank" rel="noopener"><span class="title">Contrast Checker</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://webaim.org/projects/million/" target="_blank" rel="noopener"><span class="title">The WebAIM Million — annual a11y census</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">MDN</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">MDN</h3>
+      <ul class="reference-list">
         <li><a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility" target="_blank" rel="noopener"><span class="title">Accessibility on MDN</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA" target="_blank" rel="noopener"><span class="title">ARIA Reference</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>

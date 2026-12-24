@@ -2,7 +2,7 @@
 <html lang="en" data-page="eye-scanning-patterns">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/eye-scanning-patterns.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/eye-scanning-patterns.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Eye Scanning Patterns: F-Pattern, Z-Pattern, and Layer-Cake">
 <meta name="twitter:description" content="Decades of eye-tracking research show people don&#x27;t read interfaces — they scan them in predictable shapes. Here are the six patterns and where each one shows up.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Eye Scanning Patterns: F-Pattern, Z-Pattern, and Layer-Cake", "description": "Decades of eye-tracking research show people don't read interfaces — they scan them in predictable shapes. Here are the six patterns and where each one shows up.", "url": "https://www.ux-guidelines.com/eye-scanning-patterns.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/eye-scanning-patterns.html", "image": "https://www.ux-guidelines.com/og/en/eye-scanning-patterns.png", "datePublished": "2026-08-23", "dateModified": "2026-12-17", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Compose Pages"}, {"@type": "ListItem", "position": 3, "name": "Eye Scanning Patterns: F-Pattern, Z-Pattern, and Layer-Cake", "item": "https://www.ux-guidelines.com/eye-scanning-patterns.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
     --f: #d4380d;
@@ -103,25 +103,25 @@
     opacity: 0.45;
   }
   /* Homepage skeleton — shared by all six pattern frames */
-  .hp { display: flex; flex-direction: column; gap: 10px; height: 100%; }
-  .hp-nav { display: flex; align-items: center; gap: 8px; flex: none; }
-  .hp-logo { width: 10px; height: 10px; border-radius: 50%; background: var(--skel-strong); }
-  .hp-links { margin-left: auto; display: flex; gap: 8px; }
-  .hp-links span { width: 26px; height: 6px; border-radius: 2px; background: var(--skel); }
-  .hp-hero { display: flex; gap: 12px; flex: 1.1; min-height: 0; align-items: center; }
-  .hp-hero-text { flex: 1.2; display: flex; flex-direction: column; gap: 7px; }
-  .hp-headline { height: 14px; width: 85%; border-radius: 2px; background: var(--skel-strong); }
-  .hp-sub { height: 6px; width: 92%; border-radius: 2px; background: var(--skel); }
-  .hp-sub.short { width: 70%; }
-  .hp-cta { height: 18px; width: 64px; border-radius: 3px; background: var(--skel-emphasis); margin-top: 4px; }
-  .hp-hero-img { flex: 1; align-self: stretch; border-radius: 3px; background: var(--skel); opacity: 0.35; }
-  .hp-cards { display: flex; gap: 10px; flex: 1; min-height: 0; }
-  .hp-card { flex: 1; display: flex; flex-direction: column; gap: 6px; }
-  .hp-card-img { flex: 1; min-height: 0; border-radius: 3px; background: var(--skel); opacity: 0.35; }
-  .hp-card-line { height: 6px; border-radius: 2px; background: var(--skel); }
-  .hp-card-line.head { background: var(--skel-strong); width: 70%; }
-  .hp-footer { display: flex; gap: 10px; flex: none; padding-top: 4px; }
-  .hp-footer span { width: 34px; height: 4px; border-radius: 2px; background: var(--skel); opacity: 0.7; }
+  .homepage { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+  .homepage-nav { display: flex; align-items: center; gap: 8px; flex: none; }
+  .homepage-logo { width: 10px; height: 10px; border-radius: 50%; background: var(--skel-strong); }
+  .homepage-links { margin-left: auto; display: flex; gap: 8px; }
+  .homepage-links span { width: 26px; height: 6px; border-radius: 2px; background: var(--skel); }
+  .homepage-hero { display: flex; gap: 12px; flex: 1.1; min-height: 0; align-items: center; }
+  .homepage-hero-text { flex: 1.2; display: flex; flex-direction: column; gap: 7px; }
+  .homepage-headline { height: 14px; width: 85%; border-radius: 2px; background: var(--skel-strong); }
+  .homepage-subhead { height: 6px; width: 92%; border-radius: 2px; background: var(--skel); }
+  .homepage-subhead.short { width: 70%; }
+  .homepage-cta { height: 18px; width: 64px; border-radius: 3px; background: var(--skel-emphasis); margin-top: 4px; }
+  .homepage-hero-image { flex: 1; align-self: stretch; border-radius: 3px; background: var(--skel); opacity: 0.35; }
+  .homepage-cards { display: flex; gap: 10px; flex: 1; min-height: 0; }
+  .homepage-card { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+  .homepage-card-image { flex: 1; min-height: 0; border-radius: 3px; background: var(--skel); opacity: 0.35; }
+  .homepage-card-line { height: 6px; border-radius: 2px; background: var(--skel); }
+  .homepage-card-line.head { background: var(--skel-strong); width: 70%; }
+  .homepage-footer { display: flex; gap: 10px; flex: none; padding-top: 4px; }
+  .homepage-footer span { width: 34px; height: 4px; border-radius: 2px; background: var(--skel); opacity: 0.7; }
 
   /* Content block primitives — all skeleton text uses one light beige */
   .nav {
@@ -160,13 +160,13 @@
   }
 
   /* ---------- SVG path styles ---------- */
-  .pulse-dot.d2 { animation-delay: 0.3s; }
-  .pulse-dot.d3 { animation-delay: 0.6s; }
-  .pulse-dot.d4 { animation-delay: 0.9s; }
-  .pulse-dot.d5 { animation-delay: 1.2s; }
-  .pulse-dot.d6 { animation-delay: 0.15s; }
-  .pulse-dot.d7 { animation-delay: 0.45s; }
-  .pulse-dot.d8 { animation-delay: 0.75s; }
+  .pulse-dot.delay-2 { animation-delay: 0.3s; }
+  .pulse-dot.delay-3 { animation-delay: 0.6s; }
+  .pulse-dot.delay-4 { animation-delay: 0.9s; }
+  .pulse-dot.delay-5 { animation-delay: 1.2s; }
+  .pulse-dot.delay-6 { animation-delay: 0.15s; }
+  .pulse-dot.delay-7 { animation-delay: 0.45s; }
+  .pulse-dot.delay-8 { animation-delay: 0.75s; }
 
   @keyframes fadein {
     from { opacity: 0; transform: translateY(4px); }
@@ -185,10 +185,10 @@
     stroke-dashoffset: 600;
     animation: dash 2.5s ease forwards;
   }
-  .draw.delay1 { animation-delay: 0.3s; }
-  .draw.delay2 { animation-delay: 1.4s; }
-  .draw.delay3 { animation-delay: 2.4s; }
-  .draw.delay4 { animation-delay: 3.2s; }
+  .draw.draw-delay-1 { animation-delay: 0.3s; }
+  .draw.draw-delay-2 { animation-delay: 1.4s; }
+  .draw.draw-delay-3 { animation-delay: 2.4s; }
+  .draw.draw-delay-4 { animation-delay: 3.2s; }
 
   .legend {
     display: flex;
@@ -209,7 +209,7 @@
   .browser > .toolbar { height: 30px; background: #ececec; border-bottom: 1.5px solid var(--border); display: flex; align-items: center; gap: 8px; padding: 0 14px; flex: none; }
   /* Homepage skeleton (reference layout) inside the single-div frames */
   .demo { padding: 30px 0 0; }
-  .hp2 { display: flex; flex-direction: column; height: 100%; }
+  .homepage-drawing { display: flex; flex-direction: column; height: 100%; }
   .hp2-nav { display: flex; align-items: center; gap: 8px; padding: 10px 14px; flex: none; }
   .hp2-logo { width: 9px; height: 9px; border-radius: 50%; background: var(--skel); }
   .hp2-logo-line { width: 30px; height: 5px; border-radius: 2px; background: var(--skel); opacity: 0.7; }
@@ -227,14 +227,14 @@
 
   /* Scan-path overlays */
   .demo { position: relative; }
-  .hp2 { opacity: 0.32; }
+  .homepage-drawing { opacity: 0.32; }
   /* simplified screens: lighter and less detailed, but the skeleton fills the frame */
   .hp2-hero-img { display: none; }
   .hp2-nav-links span:nth-child(n+3) { display: none; }
   .hp2-body { align-content: space-evenly; }
   .scan-path { fill: none; stroke: var(--il-accent); stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round; }
   .scan-dots { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; pointer-events: none; z-index: 6; flex: none !important; }
-  .scan-dots .dot-el {
+  .scan-dots .scan-dot-mark {
     position: absolute;
     width: 14px; height: 14px;
     border-radius: 50%;
@@ -243,47 +243,47 @@
     animation: dot-pulse 1.6s ease-in-out infinite;
   }
   @keyframes dot-pulse { 0%,100% { transform: translate(-50%,-50%) scale(1); } 50% { transform: translate(-50%,-50%) scale(1.15); } }
-  .scan-dots .dot-el.d2 { animation-delay: 0.3s; } .scan-dots .dot-el.d3 { animation-delay: 0.6s; }
-  .scan-dots .dot-el.d4 { animation-delay: 0.9s; } .scan-dots .dot-el.d5 { animation-delay: 1.2s; }
-  .scan-dots .dot-el.d6 { animation-delay: 1.5s; }
+  .scan-dots .scan-dot-mark.delay-2 { animation-delay: 0.3s; } .scan-dots .scan-dot-mark.delay-3 { animation-delay: 0.6s; }
+  .scan-dots .scan-dot-mark.delay-4 { animation-delay: 0.9s; } .scan-dots .scan-dot-mark.delay-5 { animation-delay: 1.2s; }
+  .scan-dots .scan-dot-mark.delay-6 { animation-delay: 1.5s; }
   @keyframes pulse-scale { 0%,100% { transform: scale(1); } 50% { transform: scale(1.12); } }
   .scan-dot.pulse-dot { animation-name: pulse-scale; opacity: 1; }
 
   /* Article skeleton (F pattern) — drop cap + long text column */
-  .by { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; }
-  .by-start { fill: var(--skel); opacity: 0.55; }
-  .by-line { fill: var(--skel); opacity: 0.28; }
-  .art { opacity: 0.32; height: 100%; padding: 18px 0; display: flex; justify-content: center; }
-  .art-col { width: 68%; display: flex; flex-direction: column; gap: 7px; }
-  .art-head { display: flex; gap: 10px; margin-bottom: 4px; }
-  .art-cap { width: 30px; height: 34px; background: var(--skel-strong); flex: none; }
-  .art-head-lines { flex: 1; display: flex; flex-direction: column; gap: 7px; justify-content: center; }
-  .art-head-lines span { height: 6px; border-radius: 2px; background: var(--skel); display: block; }
-  .art-col > span { height: 6px; border-radius: 2px; background: var(--skel); opacity: 0.8; display: block; }
+  .bypass-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; }
+  .bypass-start { fill: var(--skel); opacity: 0.55; }
+  .bypass-line { fill: var(--skel); opacity: 0.28; }
+  .article { opacity: 0.32; height: 100%; padding: 18px 0; display: flex; justify-content: center; }
+  .article-column { width: 68%; display: flex; flex-direction: column; gap: 7px; }
+  .article-heading { display: flex; gap: 10px; margin-bottom: 4px; }
+  .article-cap { width: 30px; height: 34px; background: var(--skel-strong); flex: none; }
+  .article-heading-lines { flex: 1; display: flex; flex-direction: column; gap: 7px; justify-content: center; }
+  .article-heading-lines span { height: 6px; border-radius: 2px; background: var(--skel); display: block; }
+  .article-column > span { height: 6px; border-radius: 2px; background: var(--skel); opacity: 0.8; display: block; }
 
   /* Pricing-page skeleton (Spotted pattern) */
   .pricing { opacity: 0.5; height: 100%; padding: 16px 40px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
-  .pr-eyebrow { width: 80px; height: 5px; border-radius: 2px; background: var(--skel); opacity: 0.7; }
-  .pr-headline { width: 170px; height: 12px; background: var(--skel-strong); }
-  .pr-table { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; flex: 1; min-height: 0; grid-template-rows: 26px 1fr; margin-top: 4px; }
-  .pr-cell { background: var(--skel); opacity: 0.35; }
-  .pr-cell.hot { background: var(--skel-emphasis); opacity: 1; }
-  .pr-ctas { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; flex: none; }
-  .pr-cta { height: 16px; border-radius: 8px; background: var(--skel); opacity: 0.45; margin: 0 12px; position: relative; }
-  .pr-cta.hot { background: var(--skel-emphasis); opacity: 1; }
-  .pr-cta::after { content: ''; position: absolute; inset: 6px 25%; background: var(--bg); opacity: 0.7; border-radius: 2px; }
+  .pricing-eyebrow { width: 80px; height: 5px; border-radius: 2px; background: var(--skel); opacity: 0.7; }
+  .pricing-headline { width: 170px; height: 12px; background: var(--skel-strong); }
+  .pricing-table { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; flex: 1; min-height: 0; grid-template-rows: 26px 1fr; margin-top: 4px; }
+  .pricing-cell { background: var(--skel); opacity: 0.35; }
+  .pricing-cell.is-highlighted { background: var(--skel-emphasis); opacity: 1; }
+  .pricing-ctas { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; flex: none; }
+  .pricing-cta { height: 16px; border-radius: 8px; background: var(--skel); opacity: 0.45; margin: 0 12px; position: relative; }
+  .pricing-cta.is-highlighted { background: var(--skel-emphasis); opacity: 1; }
+  .pricing-cta::after { content: ''; position: absolute; inset: 6px 25%; background: var(--bg); opacity: 0.7; border-radius: 2px; }
 
   .demo svg.scan-svg, svg.scan-svg { position: absolute; top: 30px; left: 0; width: 100%; height: calc(100% - 30px) !important; pointer-events: none; z-index: 5; overflow: visible; }
 
   /* AI-card illustrations */
-  .aix { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
-  .aix .ans { border-radius: 10px; background: rgba(56,189,248,0.12); padding: 12px; display: flex; flex-direction: column; gap: 6px; }
-  .aix .ans .l { height: 5px; border-radius: 2.5px; background: var(--il-accent); opacity: 0.8; display: block; }
-  .aix .ln { display: block; height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.25; }
-  .aix .cite { height: 16px; border-radius: 8px; background: rgba(56,189,248,0.2); padding: 0 10px; display: flex; align-items: center; flex: none; }
-  .aix .cite i { height: 4px; width: 18px; border-radius: 2px; background: var(--il-accent); display: block; }
+  .ai-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+  .ai-drawing .answer { border-radius: 10px; background: rgba(56,189,248,0.12); padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .ai-drawing .answer .text-bar { height: 5px; border-radius: 2.5px; background: var(--il-accent); opacity: 0.8; display: block; }
+  .ai-drawing .text-line { display: block; height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.25; }
+  .ai-drawing .citation { height: 16px; border-radius: 8px; background: rgba(56,189,248,0.2); padding: 0 10px; display: flex; align-items: center; flex: none; }
+  .ai-drawing .citation i { height: 4px; width: 18px; border-radius: 2px; background: var(--il-accent); display: block; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -488,15 +488,15 @@
       <p class="desc">Users read the top of a page across, drop down a bit and scan part of the next line, then trail their eyes down the left edge — describing the shape of an F. Dominant on text-heavy pages with weak visual hierarchy.</p>
     </div>
 
-    <div class="demo"><div role="img" aria-label="Sweeps across the top lines shorten going down, plus one stroke down the left edge." class="art"><div class="art-col">
-        <div class="art-head">
-          <div class="art-cap"></div>
-          <div class="art-head-lines"><span class="w-96"></span><span class="w-88"></span><span class="w-92"></span></div>
+    <div class="demo"><div role="img" aria-label="Sweeps across the top lines shorten going down, plus one stroke down the left edge." class="article"><div class="article-column">
+        <div class="article-heading">
+          <div class="article-cap"></div>
+          <div class="article-heading-lines"><span class="width-96"></span><span class="width-88"></span><span class="width-92"></span></div>
         </div>
-        <span class="w-100"></span><span class="w-97"></span><span class="w-99"></span>
-        <span class="w-95"></span><span class="w-100"></span><span class="w-96"></span>
-        <span class="w-98"></span><span class="w-94"></span><span class="w-100"></span>
-        <span class="w-97"></span><span class="w-92"></span><span class="w-60"></span>
+        <span class="width-100"></span><span class="width-97"></span><span class="width-99"></span>
+        <span class="width-95"></span><span class="width-100"></span><span class="width-96"></span>
+        <span class="width-98"></span><span class="width-94"></span><span class="width-100"></span>
+        <span class="width-97"></span><span class="width-92"></span><span class="width-60"></span>
       </div></div><svg class="scan-svg" viewBox="0 0 380 240" preserveAspectRatio="none">
    <path class="scan-path" d="M62 38 L318 38" style="stroke-dasharray:256;stroke-dashoffset:256;animation:dash 1.2s 0.3s ease forwards"/>
    <path class="scan-path" d="M62 88 L318 88" style="stroke-dasharray:256;stroke-dashoffset:256;animation:dash 1.1s 1.4s ease forwards"/>
@@ -510,25 +510,25 @@
     <div class="related"><span class="related-label">Related</span><a href="gutenberg-principle.html">Gutenberg Principle</a><a href="change-blindness.html">Change Blindness</a><a href="aspect-ratio.html">Aspect Ratio</a><a href="line-length.html">Line Length</a><a href="banner-blindness.html">Banner Blindness</a></div></div>
   </article>
 
-  <article class="card z">
+  <article class="card trivial-share">
     <div class="card-header">
       <span class="tag">Sparse layouts</span>
       <span class="pattern-num">02 / 06</span>
       <h3>Z Pattern</h3>
       <p class="desc">Eyes travel across the top, diagonally down to the lower-left, then across the bottom — tracing a Z. Common on sparse pages with a few focal elements and a clear call-to-action.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A path runs across the top, diagonally down to the left, then across the bottom." class="hp2">
+    <div class="demo"><div role="img" aria-label="A path runs across the top, diagonally down to the left, then across the bottom." class="homepage-drawing">
         <div class="hp2-nav"><span class="hp2-logo"></span><span class="hp2-logo-line"></span><div class="hp2-nav-links"><span></span><span></span><span></span></div></div>
         <div class="hp2-hero">
           <div class="hp2-hero-text"><div class="hp2-headline"></div><div class="hp2-line"></div><div class="hp2-line short"></div><div class="hp2-cta"></div></div>
           <div class="hp2-hero-img"></div>
         </div>
         <div class="hp2-body">
-          <span class="w-92"></span><span class="w-90"></span>
-          <span class="w-96"></span><span class="w-86"></span>
-          <span class="w-88"></span><span class="w-94"></span>
-          <span class="w-95"></span><span class="w-90"></span>
-          <span class="w-90"></span><span class="w-84"></span>
+          <span class="width-92"></span><span class="width-90"></span>
+          <span class="width-96"></span><span class="width-86"></span>
+          <span class="width-88"></span><span class="width-94"></span>
+          <span class="width-95"></span><span class="width-90"></span>
+          <span class="width-90"></span><span class="width-84"></span>
         </div>
       </div><svg class="scan-svg" viewBox="0 0 380 240" preserveAspectRatio="none">
    <path class="scan-path" d="M20 19 L364 19" style="stroke-dasharray:344;stroke-dashoffset:344;animation:dash 1.2s 0.3s ease forwards"/>
@@ -550,21 +550,21 @@
       <h3>Marking Pattern</h3>
       <p class="desc">A reader’s gaze sticks to one vertical band while scrolling — typically the center column. Common on mobile and during continuous-scroll reading where the cursor or thumb leads the eye.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="One vertical line with four stops runs down the middle of the page." class="hp2">
+    <div class="demo"><div role="img" aria-label="One vertical line with four stops runs down the middle of the page." class="homepage-drawing">
         <div class="hp2-nav"><span class="hp2-logo"></span><span class="hp2-logo-line"></span><div class="hp2-nav-links"><span></span><span></span><span></span></div></div>
         <div class="hp2-hero">
           <div class="hp2-hero-text"><div class="hp2-headline"></div><div class="hp2-line"></div><div class="hp2-line short"></div><div class="hp2-cta"></div></div>
           <div class="hp2-hero-img"></div>
         </div>
         <div class="hp2-body">
-          <span class="w-92"></span><span class="w-90"></span>
-          <span class="w-96"></span><span class="w-86"></span>
-          <span class="w-88"></span><span class="w-94"></span>
-          <span class="w-95"></span><span class="w-90"></span>
-          <span class="w-90"></span><span class="w-84"></span>
+          <span class="width-92"></span><span class="width-90"></span>
+          <span class="width-96"></span><span class="width-86"></span>
+          <span class="width-88"></span><span class="width-94"></span>
+          <span class="width-95"></span><span class="width-90"></span>
+          <span class="width-90"></span><span class="width-84"></span>
         </div>
       </div><svg class="scan-svg" viewBox="0 0 380 240" preserveAspectRatio="none">
-   <path class="scan-path" d="M190 34 L190 208" style="stroke-dasharray:174;stroke-dashoffset:174;animation:dash 1.6s 0.5s ease forwards"/></svg><div class="scan-dots"><span class="dot-el" style="left:50.0%;top:24.2%"></span><span class="dot-el d2" style="left:50.0%;top:43.8%"></span><span class="dot-el d4" style="left:50.0%;top:64.6%"></span><span class="dot-el d6" style="left:50.0%;top:81.7%"></span></div></div>
+   <path class="scan-path" d="M190 34 L190 208" style="stroke-dasharray:174;stroke-dashoffset:174;animation:dash 1.6s 0.5s ease forwards"/></svg><div class="scan-dots"><span class="scan-dot-mark" style="left:50.0%;top:24.2%"></span><span class="scan-dot-mark delay-2" style="left:50.0%;top:43.8%"></span><span class="scan-dot-mark delay-4" style="left:50.0%;top:64.6%"></span><span class="scan-dot-mark delay-6" style="left:50.0%;top:81.7%"></span></div></div>
     <div class="meta">
       <div class="meta-cell"><div class="label">Audience</div><div class="value">Mobile / scroll-focused users</div></div>
       <div class="meta-cell"><div class="label">Context</div><div class="value">Long articles · Mobile feeds</div></div>
@@ -581,15 +581,15 @@
       <p class="desc">Users skip large sections of content and land on visually distinct spots — buttons, prices, numbers, or boldface — like finding islands of meaning across a sea of text.</p>
     </div>
     <div class="demo"><div role="img" aria-label="Six separate dots land on a heading, column tops and buttons, skipping everything between." class="pricing">
-        <div class="pr-eyebrow"></div>
-        <div class="pr-headline"></div>
-        <div class="pr-table">
-          <div class="pr-cell"></div><div class="pr-cell"></div><div class="pr-cell hot"></div>
-          <div class="pr-cell"></div><div class="pr-cell"></div><div class="pr-cell"></div>
+        <div class="pricing-eyebrow"></div>
+        <div class="pricing-headline"></div>
+        <div class="pricing-table">
+          <div class="pricing-cell"></div><div class="pricing-cell"></div><div class="pricing-cell is-highlighted"></div>
+          <div class="pricing-cell"></div><div class="pricing-cell"></div><div class="pricing-cell"></div>
         </div>
-        <div class="pr-ctas"><div class="pr-cta"></div><div class="pr-cta"></div><div class="pr-cta hot"></div></div>
+        <div class="pricing-ctas"><div class="pricing-cta"></div><div class="pricing-cta"></div><div class="pricing-cta is-highlighted"></div></div>
       </div><svg class="scan-svg" viewBox="0 0 380 240" preserveAspectRatio="none">
-</svg><div class="scan-dots"><span class="dot-el" style="left:50.0%;top:17.5%"></span><span class="dot-el d2" style="left:79.5%;top:32.5%"></span><span class="dot-el d3" style="left:79.5%;top:85.4%"></span><span class="dot-el d4" style="left:22.6%;top:85.4%"></span><span class="dot-el d5" style="left:51.1%;top:85.4%"></span><span class="dot-el d6" style="left:22.6%;top:32.5%"></span></div></div>
+</svg><div class="scan-dots"><span class="scan-dot-mark" style="left:50.0%;top:17.5%"></span><span class="scan-dot-mark delay-2" style="left:79.5%;top:32.5%"></span><span class="scan-dot-mark delay-3" style="left:79.5%;top:85.4%"></span><span class="scan-dot-mark delay-4" style="left:22.6%;top:85.4%"></span><span class="scan-dot-mark delay-5" style="left:51.1%;top:85.4%"></span><span class="scan-dot-mark delay-6" style="left:22.6%;top:32.5%"></span></div></div>
     <div class="meta">
       <div class="meta-cell"><div class="label">Audience</div><div class="value">Goal-oriented searchers</div></div>
       <div class="meta-cell"><div class="label">Context</div><div class="value">Search results · Product specs</div></div>
@@ -605,18 +605,18 @@
       <h3>Layer-Cake Pattern</h3>
       <p class="desc">Eyes glide from heading to heading down the page, skipping body text entirely — only diving in when a heading promises something relevant. Hierarchy carries the entire experience.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Only two horizontal sweeps cross the headings, leaving the body text between them unread." class="hp2">
+    <div class="demo"><div role="img" aria-label="Only two horizontal sweeps cross the headings, leaving the body text between them unread." class="homepage-drawing">
         <div class="hp2-nav"><span class="hp2-logo"></span><span class="hp2-logo-line"></span><div class="hp2-nav-links"><span></span><span></span><span></span></div></div>
         <div class="hp2-hero">
           <div class="hp2-hero-text"><div class="hp2-headline"></div><div class="hp2-line"></div><div class="hp2-line short"></div><div class="hp2-cta"></div></div>
           <div class="hp2-hero-img"></div>
         </div>
         <div class="hp2-body">
-          <span class="w-92"></span><span class="w-90"></span>
-          <span class="w-96"></span><span class="w-86"></span>
-          <span class="w-88"></span><span class="w-94"></span>
-          <span class="w-95"></span><span class="w-90"></span>
-          <span class="w-90"></span><span class="w-84"></span>
+          <span class="width-92"></span><span class="width-90"></span>
+          <span class="width-96"></span><span class="width-86"></span>
+          <span class="width-88"></span><span class="width-94"></span>
+          <span class="width-95"></span><span class="width-90"></span>
+          <span class="width-90"></span><span class="width-84"></span>
         </div>
       </div><svg class="scan-svg" viewBox="0 0 380 240" preserveAspectRatio="none">
    <rect x="12" y="50" width="230" height="20" fill="var(--skel-emphasis)" opacity="0.08"/>
@@ -639,9 +639,9 @@
       <h3>Bypassing Pattern</h3>
       <p class="desc">When lines share repeated openings — “Step 1:”, “Note:”, or the identical leading word in every row of a table — readers skip the prefix entirely and jump straight to the unique content. It’s the dominant pattern for scanning tables and lists of structured information, where the eye bypasses the redundant text down each column.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A zigzag path jumps past the identical start of every row in a list." class="by">
+    <div class="demo"><div role="img" aria-label="A zigzag path jumps past the identical start of every row in a list." class="bypass-drawing">
       <svg class="scan-svg" viewBox="0 0 380 210" preserveAspectRatio="none">
-        <rect class="by-start" x="16" y="20.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="20.5" width="268" height="9" rx="4.5"/><rect class="by-start" x="16" y="52.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="52.5" width="232" height="9" rx="4.5"/><rect class="by-start" x="16" y="84.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="84.5" width="280" height="9" rx="4.5"/><rect class="by-start" x="16" y="116.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="116.5" width="214" height="9" rx="4.5"/><rect class="by-start" x="16" y="148.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="148.5" width="252" height="9" rx="4.5"/><rect class="by-start" x="16" y="180.5" width="44" height="9" rx="4.5"/><rect class="by-line" x="72" y="180.5" width="226" height="9" rx="4.5"/>
+        <rect class="bypass-start" x="16" y="20.5" width="44" height="9" rx="4.5"/><rect class="bypass-line" x="72" y="20.5" width="268" height="9" rx="4.5"/><rect class="bypass-start" x="16" y="52.5" width="44" height="9" rx="4.5"/><rect class="bypass-line" x="72" y="52.5" width="232" height="9" rx="4.5"/><rect class="bypass-start" x="16" y="84.5" width="44" height="9" rx="4.5"/><rect class="bypass-line" x="72" y="84.5" width="280" height="9" rx="4.5"/><rect class="bypass-start" x="16" y="116.5" width="44" height="9" rx="4.5"/><rect class="bypass-line" x="72" y="116.5" width="214" height="9" rx="4.5"/><rect class="bypass-start" x="16" y="148.5" width="44" height="9" rx="4.5"/><rect class="bypass-line" x="72" y="148.5" width="252" height="9" rx="4.5"/><rect class="bypass-start" x="16" y="180.5" width="44" height="9" rx="4.5"/><rect class="bypass-line" x="72" y="180.5" width="226" height="9" rx="4.5"/>
         <path class="scan-path" d="M78 25 H170 L78 57 H158 L78 89 H176 L78 121 H150 L78 153 H166 L78 185 H204" style="stroke-dasharray:1017;stroke-dashoffset:1017;animation:dash 2.2s 0.4s ease forwards"/>
       </svg></div></div>
     
@@ -659,7 +659,7 @@
   </div>
 
     <article class="card">
-    <div class="demo"><div role="img" aria-label="A highlighted summary box sits on top, above faint text likely to be skipped." class="aix"><div class="ans"><span class="l w-94"></span><span class="l w-86"></span><span class="l w-58"></span></div><span class="ln" style="width:70%;margin-top:6px"></span><span class="ln w-88"></span><span class="ln w-80"></span><span class="ln w-62"></span></div></div>
+    <div class="demo"><div role="img" aria-label="A highlighted summary box sits on top, above faint text likely to be skipped." class="ai-drawing"><div class="answer"><span class="text-bar width-94"></span><span class="text-bar width-86"></span><span class="text-bar width-58"></span></div><span class="text-line" style="width:70%;margin-top:6px"></span><span class="text-line width-88"></span><span class="text-line width-80"></span><span class="text-line width-62"></span></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>AI Summaries Short-Circuit Scanning</h3>
@@ -672,7 +672,7 @@
 
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Two small highlighted source tags stand out inside an otherwise grey answer." class="aix"><div class="ans" style="background:var(--surface)"><span class="l" style="width:94%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="l" style="width:52%;background:var(--skel-strong);opacity:0.5"></span><span class="cite"><i></i></span></div><span class="l" style="width:80%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="l" style="width:38%;background:var(--skel-strong);opacity:0.5"></span><span class="cite"><i style="width:14px"></i></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Two small highlighted source tags stand out inside an otherwise grey answer." class="ai-drawing"><div class="answer" style="background:var(--surface)"><span class="text-bar" style="width:94%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="text-bar" style="width:52%;background:var(--skel-strong);opacity:0.5"></span><span class="citation"><i></i></span></div><span class="text-bar" style="width:80%;background:var(--skel-strong);opacity:0.5"></span><div style="display:flex;gap:6px;align-items:center"><span class="text-bar" style="width:38%;background:var(--skel-strong);opacity:0.5"></span><span class="citation"><i style="width:14px"></i></span></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>Scanning for Citations</h3>
@@ -685,11 +685,11 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Nielsen Norman Group</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Nielsen Norman Group</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/articles/how-people-read-online/" target="_blank" rel="noopener">
           <span class="title">How People Read Online: New and Old Findings</span>
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
@@ -708,9 +708,9 @@
         </a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Eye_tracking" target="_blank" rel="noopener">
           <span class="title">Eye Tracking</span>
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>

@@ -1090,7 +1090,7 @@
   const apply = () => {
     if (!ready) document.documentElement.lang = lang;
     // chrome strings
-    document.querySelectorAll('.nb-title, .nb-text, .nb-cta-label, .related-label, .card .related a, .sheet-title, .sheet-label, .sheet-opt, .btn-save, .btn-cancel, .footer-head, .footer-col a, .feature-label, .examples-head, .skip-link, .menu-label, .menu-group-label h3, .menu-link, .cat-label, .gl-group h2, .pp-group h2, .about-section h2, .map-group h2, .meta .label, .ref-label, .eyeline, .category-label, .pt-desc, .menu-view-tab, .sheet-tab, .help-item h3, .help-item p, .keys-col, .keys-then, .keys-action, .bm-col, .bm-clear, .bm-empty, .bm-section, .view-tab, .yr-ctl, .theme-tab, .theme-select option, .share-label, .bm-label, .bm-empty, .search-recent-label').forEach(el => {
+    document.querySelectorAll('.notebook-title, .notebook-text, .notebook-cta-label, .related-label, .card .related a, .sheet-title, .sheet-label, .sheet-option, .btn-save, .btn-cancel, .footer-head, .footer-col a, .feature-label, .examples-head, .skip-link, .menu-label, .menu-group-label h3, .menu-link, .section-heading, .glossary-group h2, .people-group h2, .about-section h2, .sitemap-group h2, .meta .label, .references-heading, .eyeline, .category-label, .page-type-desc, .menu-view-tab, .sheet-tab, .help-item h3, .help-item p, .keys-col, .keys-then, .keys-action, .bookmarks-column, .bookmarks-clear, .bookmarks-empty, .bookmark-section, .view-tab, .year-control, .theme-tab, .theme-select option, .share-label, .bookmarks-label, .bookmarks-empty, .search-recent-label').forEach(el => {
       const tr = t(el.textContent) || title(el.textContent);
       if (tr) el.textContent = tr;
     });
@@ -1145,7 +1145,7 @@
       document.documentElement.classList.remove('i18n-wait');
       if (window.uxNewTabs) window.uxNewTabs();   // the overlay just replaced some of the links
     };
-    fetch('i18n/' + lang + '/' + page + '.json?v=57')
+    fetch('i18n/' + lang + '/' + page + '.json?v=58')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);

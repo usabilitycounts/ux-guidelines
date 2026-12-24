@@ -102,48 +102,58 @@ def parse(md):
     return meta, title, intro, sections
 
 
-PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 14px 0 6px; }
-  .ad-run code { font-size: 0.95em; padding: 6px 10px; }
-  .ad-list { margin: 0; padding-left: 22px; list-style: disc; }
-  .ad-list li { color: var(--text-secondary); line-height: var(--lh-base); padding-left: 4px; }
-  .ad-list li + li { margin-top: 10px; }
-  .ad-list li::marker { color: var(--text-faint); }
-  .ad-list strong, .rm-intro strong { color: var(--text-primary); font-weight: 600; }
-  .ad-list code, .rm-intro code, .rm-group > p code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
-  .ad-values { list-style: none; margin: 6px 0 0; padding: 0; }
-  .ad-values li + li { margin-top: 4px; }
-  .ad-front { padding: 8px 32px 72px; }
-  @media (max-width: 600px) { .ad-front { padding: 8px 20px 48px; } }
-  .ad-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-  .ad-links a { display: block; padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
-  .ad-links a:hover { border-color: var(--text-primary); }
-  .ad-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
-  .ad-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
-  .ad-copy { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin: -4px 0 -4px 4px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--text-secondary); vertical-align: middle; cursor: pointer; }
-  .ad-copy:hover { background: var(--demo-bg); color: var(--text-primary); }
-  .ad-copy svg { width: 16px; height: 16px; }
-  .ad-copy .i-done, .ad-copy.done .i-copy { display: none; }
-  .ad-copy.done .i-done { display: block; }
-  .ad-copy.done { color: var(--text-primary); }
-  .ad-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .rm-content > .rm-group, .rm-content > .rm-intro { padding-left: 0; padding-right: 0; }
-  .rm-content > .rm-group { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
-  .rm-content > .rm-group h2 { margin-top: 0; }
-  @media (max-width: 980px) { .rm-layout { grid-template-columns: minmax(0, 1fr); } }
-  .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 40px; padding: 18px 0; border-top: 1px solid var(--border); }
-  .comparison:first-of-type { border-top: 0; padding-top: 4px; }
-  .comparison h3 { grid-column: 1 / -1; font-size: var(--fs-body); font-weight: 600; margin: 0 0 4px; }
-  .comparison-service { font-size: var(--fs-tag); color: var(--text-secondary); }
-  .comparison p, .comparison ul { margin: 2px 0 0; padding: 0; list-style: none; color: var(--text-secondary); line-height: var(--lh-base); }
-  .comparison li + li { margin-top: 8px; }
-  .comparison code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
-  .event-group { font-size: var(--fs-body); font-weight: 600; margin: 24px 0 8px; }
-  @media (max-width: 600px) { .comparison { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+PAGE_CSS = '''  .admin-example { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 14px 0 6px; }
+  .admin-example code { font-size: 0.95em; padding: 6px 10px; }
+  .admin-list { margin: 0; padding-left: 22px; list-style: disc; }
+  .admin-list li { color: var(--text-secondary); line-height: var(--lh-base); padding-left: 4px; }
+  .admin-list li + li { margin-top: 10px; }
+  .admin-list li::marker { color: var(--text-faint); }
+  .admin-list strong, .admin-intro strong { color: var(--text-primary); font-weight: 600; }
+  .admin-list code, .admin-intro code, .admin-section > p code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
+  .admin-values { list-style: none; margin: 6px 0 0; padding: 0; }
+  .admin-values li + li { margin-top: 4px; }
+  .admin-home { padding: 8px 32px 72px; }
+  @media (max-width: 600px) { .admin-home { padding: 8px 20px 48px; } }
+  .admin-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .admin-links a { display: block; padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
+  .admin-links a:hover { border-color: var(--text-primary); }
+  .admin-links strong { display: block; font-weight: 600; margin-bottom: 4px; }
+  .admin-links span { color: var(--text-secondary); font-size: var(--fs-ui); }
+  .copy-value { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin: -4px 0 -4px 4px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--text-secondary); vertical-align: middle; cursor: pointer; }
+  .copy-value:hover { background: var(--demo-bg); color: var(--text-primary); }
+  .copy-value svg { width: 16px; height: 16px; }
+  .copy-value .done-icon, .copy-value.done .copy-icon { display: none; }
+  .copy-value.done .done-icon { display: block; }
+  .copy-value.done { color: var(--text-primary); }
+  .copy-message { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .admin-content > .admin-section, .admin-content > .admin-intro { padding-left: 0; padding-right: 0; }
+  .admin-content > .admin-section { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
+  .admin-content > .admin-section h2 { margin-top: 0; }
+  @media (max-width: 980px) { .admin-layout { grid-template-columns: minmax(0, 1fr); } }
+  .comparison-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 8px 0 0; }
+  .comparison-table th, .comparison-table td { padding: 12px 24px 12px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); line-height: var(--lh-base); font-size: var(--fs-body); }
+  .comparison-table thead th { font-size: var(--fs-ui); font-weight: 600; color: var(--text-primary); border-bottom-color: var(--text-primary); }
+  .comparison-table thead th:first-child { width: 24%; }
+  .comparison-table tbody th { font-weight: 600; color: var(--text-primary); }
+  .comparison-table td { color: var(--text-secondary); }
+  .comparison-table td a { color: var(--text-primary); }
+  .comparison-table .table-group { padding-top: 28px; }
+  .comparison-table code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; font-weight: 400; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
+  @media (max-width: 600px) {   /* phones: each row stacks, and each cell says which service it is */
+    .comparison-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .comparison-table, .comparison-table tbody, .comparison-table tr, .comparison-table tbody th, .comparison-table td { display: block; }
+    .comparison-table tr { padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .comparison-table tbody th, .comparison-table td { padding: 0; border: 0; }
+    .comparison-table td { margin-top: 8px; }
+    .comparison-table td:empty { display: none; }
+    .comparison-table td::before { content: attr(data-column); display: block; font-size: var(--fs-tag); color: var(--text-secondary); }
+    .comparison-table .table-group { padding-top: 14px; }
+  }
 '''
 
 NAV_SCRIPT = '''<script>
 document.addEventListener('DOMContentLoaded', function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll('.rm-nav a'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.admin-nav a'));
   var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
   var scroller = window.uxScroller || window;
   var lock = -1, lockTimer = 0;
@@ -210,15 +220,15 @@ def copy_button(line):
     if not m:
         return ''
     icon = '<svg class="{}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
-    return (f'<button type="button" class="ad-copy" data-copy="{m[2]}" aria-label="Copy {m[1].lower()} {m[2]}" title="Copy">'
-            + icon.format('i-copy', '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>')
-            + icon.format('i-done', '<path d="M20 6 9 17l-5-5"/>') + '</button>')
+    return (f'<button type="button" class="copy-value" data-copy="{m[2]}" aria-label="Copy {m[1].lower()} {m[2]}" title="Copy">'
+            + icon.format('copy-icon', '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>')
+            + icon.format('done-icon', '<path d="M20 6 9 17l-5-5"/>') + '</button>')
 
 
 COPY_SCRIPT = '''<script>
 (function () {
   var status = document.getElementById('copy-status');
-  document.querySelectorAll('.ad-copy').forEach(function (b) {
+  document.querySelectorAll('.copy-value').forEach(function (b) {
     var timer;
     b.addEventListener('click', function () {
       navigator.clipboard.writeText(b.dataset.copy).then(function () {
@@ -242,18 +252,18 @@ def register():
     text = open(f'{SITE}/py/events.md', encoding='utf-8').read().split('\n## Register the values in Google Analytics\n')[1]
     def item(i):
         first, *values = i.split('\n  - ')
-        more = '\n      <ul class="ad-values">\n' + ''.join(f'        <li>{inline(v)}{copy_button(v)}</li>\n' for v in values) + '      </ul>\n    ' if values else ''
+        more = '\n      <ul class="admin-values">\n' + ''.join(f'        <li>{inline(v)}{copy_button(v)}</li>\n' for v in values) + '      </ul>\n    ' if values else ''
         return f'    <li>{inline(first)}{more}</li>\n'
     body = ''
     for part in text.strip().split('\n\n'):
         if part.startswith('- '):
-            body += '  <ul class="ad-list">\n' + ''.join(item(i) for i in part[2:].split('\n- ')) + '  </ul>\n'
+            body += '  <ul class="admin-list">\n' + ''.join(item(i) for i in part[2:].split('\n- ')) + '  </ul>\n'
         else:
             body += f'  <p{" style=" + chr(34) + "margin-top:24px" + chr(34) if body else ""}>{inline(part)}</p>\n'
     return f'''
-<section class="rm-group" id="register-the-values">
-  <h2 class="cat-label">Register the values</h2>
-{body}  <span id="copy-status" class="ad-status" role="status"></span>
+<section class="admin-section" id="register-the-values">
+  <h2 class="section-heading">Register the values</h2>
+{body}  <span id="copy-status" class="copy-message" role="status"></span>
 </section>
 '''
 
@@ -276,32 +286,32 @@ def service_page(service, head, menu):
 </header>
 
 <main>
-<div class="rm-layout">
-<nav class="rm-nav" aria-label="On this page">
-  <div class="rm-nav-sticky">
+<div class="admin-layout">
+<nav class="admin-nav" aria-label="On this page">
+  <div class="admin-nav-sticky">
     <ul>
 {nav}      <li><a href="#see-admin-pages">See other admin pages</a></li>
     </ul>
   </div>
 </nav>
-<div class="rm-content">
-<div class="rm-intro">
+<div class="admin-content">
+<div class="admin-intro">
   <p>Every name the site sends is a verb and a noun. Its values are always in English, whatever language the page was read in, so one page or tab is one row in {name[:-7]}. An event with no values listed sends only what comes with every event.</p>
 {"".join(f"  <p>{n}</p>" + chr(10) for n in notes)}</div>
 '''
     for title, items in groups:
-        body += f'\n<section class="rm-group" id="{slug(title)}">\n  <h2 class="cat-label">{html.escape(title)}</h2>\n  <ul class="ad-list">\n'
+        body += f'\n<section class="admin-section" id="{slug(title)}">\n  <h2 class="section-heading">{html.escape(title)}</h2>\n  <ul class="admin-list">\n'
         for n, when, values in items:
             body += f'    <li><strong><code>{n}</code></strong> {inline(when)}'
             if values:
-                body += '\n      <ul class="ad-values">\n' + ''.join(f'        <li>{inline(v)}</li>\n' for v in values) + '      </ul>\n    '
+                body += '\n      <ul class="admin-values">\n' + ''.join(f'        <li>{inline(v)}</li>\n' for v in values) + '      </ul>\n    '
             body += '</li>\n'
         body += '  </ul>\n</section>\n'
     if google:
         body += register()
     body += '''
-<section class="rm-group" id="see-admin-pages">
-  <h2 class="cat-label">See other admin pages</h2>
+<section class="admin-section" id="see-admin-pages">
+  <h2 class="section-heading">See other admin pages</h2>
   <p>Generated from <code>py/events.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
 ''' + page_links(page) + '''
 </section>
@@ -320,18 +330,28 @@ def compare_page(head, menu):
     amplitude, google = dict(events('Amplitude', 'Google')), dict(events('Google', 'Amplitude'))
     code = lambda v: f'<code>{v}</code>'
 
-    def pair(title, left, right):
-        cell = lambda name, body: f'<div><span class="comparison-service">{name}</span>{body}</div>'
-        return f'  <div class="comparison">\n    <h3>{title}</h3>\n    {cell("Amplitude", left)}\n    {cell("Google Analytics", right)}\n  </div>\n'
+    def table(first, rows, columns=('Amplitude', 'Google Analytics')):
+        """Rows of (name, cell, cell); a row with only a name is a group heading."""
+        out = (f'  <table class="comparison-table">\n    <thead><tr><th scope="col">{first}</th>'
+               + ''.join(f'<th scope="col">{c}</th>' for c in columns) + '</tr></thead>\n    <tbody>\n')
+        for name, *cells in rows:
+            if cells:
+                out += (f'      <tr><th scope="row">{name}</th>'
+                        + ''.join(f'<td data-column="{c}">{x}</td>' for c, x in zip(columns, cells)) + '</tr>\n')
+            else:
+                out += f'      <tr><th class="table-group" scope="colgroup" colspan="3">{name}</th></tr>\n'
+        return out + '    </tbody>\n  </table>\n'
 
-    def listed(items):
-        return '<ul>' + ''.join(f'<li>{code(n)} {inline(when)}</li>' for n, when, _ in items) + '</ul>'
+    def rows_of(left, right):
+        """One row per name, with what each service does with it."""
+        left, right = ({n: inline(when) for n, when, _ in items} for items in (left, right))
+        return [(code(n), left.get(n, 'Not sent'), right.get(n, 'Not sent')) for n in dict.fromkeys([*left, *right])]
 
-    differences = ''
+    differences = []
     for item in source.split('\n## Compare the services\n')[1].split('\n## ')[0].strip()[2:].split('\n- '):
         title, left, right = item.split('\n  - ')
-        side = lambda s: '<p>' + (lambda t: t[0].upper() + t[1:])(inline(s.split(': ', 1)[1])) + '</p>'
-        differences += pair(title.strip('*'), side(left), side(right))
+        side = lambda s: (lambda t: t[0].upper() + t[1:])(inline(s.split(': ', 1)[1]))
+        differences.append((title.strip('*'), side(left), side(right)))
 
     # where each value appears: registered names come from the Register section
     registered = {p: d for d, p in re.findall(r'Dimension name: `([^`]+)`\n  - Event parameter: `([^`]+)`', source)}
@@ -341,35 +361,35 @@ def compare_page(head, menu):
         for name, _, values in items:
             for v in values:
                 used.setdefault(re.match(r'`(\w+)`', v)[1], []).append(name)
-    values = ''
+    values = []
     for v, names in sorted(used.items(), key=lambda x: -len(x[1])):
         if v in built_in:
-            place = f'<p>{built_in[v]}, which Google already has</p>'
+            place = f'{built_in[v]}, which Google already has'
         elif v in registered:
-            place = f'<p>{registered[v]}, once you <a href="/admin/{GOOGLE_PAGE}#register-the-values">register it</a></p>'
+            place = f'{registered[v]}, once you <a href="/admin/{GOOGLE_PAGE}#register-the-values">register it</a>'
         else:
             assert v == 'link_url', f'say where Google shows {v} in gen_admin.py'
-            place = '<p>Link URL, if Enhanced measurement fills it, or Link address once you register it</p>'
-        values += pair(f'{code(v)}, sent by {len(names)} event{"s" * (len(names) > 1)}', f'<p>The event property {code(v)}</p>', place)
+            place = 'Link URL, if Enhanced measurement fills it, or Link address once you register it'
+        values.append((code(v), f'The event property {code(v)}', place))
 
     every, auto = 'Send with every event', 'Count automatically'
     names = lambda groups: {n for t, items in groups.items() if t != every for n, _, _ in items}
     both = names(amplitude) & names(google)
     only = lambda groups: [i for t, items in groups.items() if t != every for i in items if i[0] not in both]
-    shared = ''
+    shared = []
     for title, items in amplitude.items():
         items = [i for i in items if i[0] in both]
         if items:
-            shared += f'  <h3 class="event-group">{title}</h3>\n  <ul class="ad-list">\n' + ''.join(
-                f'    <li><strong>{code(n)}</strong> {inline(when)}'
-                + (f' Sends {", ".join(code(re.match(r"`(.+?)`", v)[1]) for v in vals)}.' if vals else '') + '</li>\n'
-                for n, when, vals in items) + '  </ul>\n'
+            shared.append((title,))
+            for n, when, vals in items:
+                sent = ', '.join(code(re.match(r'`(.+?)`', v)[1]) for v in vals) or 'None of its own'
+                shared.append((code(n), inline(when), sent))
     secs = [
-        ('See the differences', differences),
-        ('Find each value', '  <p>The two services receive the same values and show them under different names.</p>\n' + values),
-        ('Check what comes with every event', pair('Sent every time', listed(amplitude[every]), listed(google[every]))),
-        ('Spot events in only one', pair('Not in the other service', listed(only(amplitude)), listed(only(google)))),
-        ('Look up events in both', f'  <p>These {len(both)} events reach both services with the same names and values.</p>\n' + shared),
+        ('See the differences', table('What to compare', differences)),
+        ('Find each value', '  <p>The two services receive the same values and show them under different names.</p>\n' + table('Value', values)),
+        ('Check what comes with every event', table('Value', rows_of(amplitude[every], google[every]))),
+        ('Spot events in only one', table('Event', rows_of(only(amplitude), only(google)))),
+        ('Look up events in both', f'  <p>These {len(both)} events reach both services with the same names and values.</p>\n' + table('Event', shared, ('When it is sent', 'Values it sends'))),
     ]
     head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{COMPARE_PAGE}')
     head = re.sub(r'<title>[^<]*</title>', '<title>Compare Events: Admin — UX Guidelines</title>', head)
@@ -382,21 +402,21 @@ def compare_page(head, menu):
 </header>
 
 <main>
-<div class="rm-layout">
-<nav class="rm-nav" aria-label="On this page">
-  <div class="rm-nav-sticky">
+<div class="admin-layout">
+<nav class="admin-nav" aria-label="On this page">
+  <div class="admin-nav-sticky">
     <ul>
 {nav}      <li><a href="#see-admin-pages">See other admin pages</a></li>
     </ul>
   </div>
 </nav>
-<div class="rm-content">
-<div class="rm-intro">
+<div class="admin-content">
+<div class="admin-intro">
   <p>The site sends {len(both)} events to both services. Amplitude gets {len(only(amplitude))} more, and Google counts {len(only(google))} by itself.</p>
 </div>
-''' + ''.join(f'\n<section class="rm-group" id="{slug(t)}">\n  <h2 class="cat-label">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
-<section class="rm-group" id="see-admin-pages">
-  <h2 class="cat-label">See other admin pages</h2>
+''' + ''.join(f'\n<section class="admin-section" id="{slug(t)}">\n  <h2 class="section-heading">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
+<section class="admin-section" id="see-admin-pages">
+  <h2 class="section-heading">See other admin pages</h2>
   <p>Generated from <code>py/events.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
 {page_links(COMPARE_PAGE)}
 </section>
@@ -412,7 +432,7 @@ def compare_page(head, menu):
 def page_links(but=None):
     """Cards for the admin pages; on a page itself, the front page and the others."""
     cards = [('', 'Admin', 'All the admin pages.')] if but else []
-    return '  <div class="ad-links">\n' + ''.join(
+    return '  <div class="admin-links">\n' + ''.join(
         f'    <a href="/admin/{p}"><strong>{name}</strong><span>{text}</span></a>\n'
         for p, name, text in cards + [x for x in PAGES if x[0] != but]) + '  </div>'
 
@@ -430,7 +450,7 @@ def sync_shell():
     assert not extra, f'add to PAGES in py/gen_admin.py: {sorted(extra)}'
     for p in glob.glob(f'{ADMIN}/*.html'):
         s = open(p, encoding='utf-8').read()
-        s = re.sub(r' *<div class="ad-links">.*?</div>', lambda m: page_links(os.path.basename(p)), s, flags=re.S)
+        s = re.sub(r' *<div class="admin-links">.*?</div>', lambda m: page_links(os.path.basename(p)), s, flags=re.S)
         if 'class="menu-links' in s:
             s = s.replace(shell(s), menu)
         s = re.sub(r"<script>try\{var t=localStorage.*?</script>", lambda m: theme, s, count=1)
@@ -449,7 +469,7 @@ def front_page(head, menu):
   <p class="subtitle">These pages stay on this computer. They are not linked from the site, uploaded, or on GitHub.</p>
 </header>
 
-<main class="ad-front">
+<main class="admin-home">
 {page_links()}
 </main>
 '''
@@ -470,7 +490,7 @@ def counts():
         'cards': sum(s.count('<article class="card"') for s in pages.values()),
         'languages': 1 + sum(os.path.isdir(f'{SITE}/{d}') for d in ('fr', 'de', 'sv', 'es', 'ja', 'zh')),
         'search': len(json.loads(read('search-index.json'))),
-        'people': pages['people.html'].count('class="pp-term" id="p-'),
+        'people': pages['people.html'].count('class="person-entry" id="p-'),
         'terms': len(re.findall(r'"@type": ?"DefinedTerm"', pages['glossary.html'])),
         'types': len(groups),
         'tasks': len(re.findall(r'<section class="section" data-name', pages['index.html'].split('data-view="task"')[1])),
@@ -499,7 +519,7 @@ def roadmap_page():
         body = ''
         for block in rest.strip().split('\n\n'):
             if block.startswith('- '):
-                body += '  <ul class="ad-list">\n' + ''.join(f'    <li>{cap(text(i))}</li>\n' for i in block[2:].split('\n- ')) + '  </ul>\n'
+                body += '  <ul class="admin-list">\n' + ''.join(f'    <li>{cap(text(i))}</li>\n' for i in block[2:].split('\n- ')) + '  </ul>\n'
             else:
                 body += f'  <p>{text(block)}</p>\n'
         secs.append((title.strip(), body))
@@ -511,20 +531,20 @@ def roadmap_page():
 </header>
 
 <main>
-<div class="rm-layout">
-<nav class="rm-nav" aria-label="On this page">
-  <div class="rm-nav-sticky">
+<div class="admin-layout">
+<nav class="admin-nav" aria-label="On this page">
+  <div class="admin-nav-sticky">
     <ul>
 {nav}      <li><a href="#see-admin-pages">See other admin pages</a></li>
     </ul>
   </div>
 </nav>
-<div class="rm-content">
-<div class="rm-intro">
+<div class="admin-content">
+<div class="admin-intro">
 {"".join(f"  <p>{text(p)}</p>" + chr(10) for p in intro.strip().split(chr(10) * 2))}</div>
-''' + ''.join(f'\n<section class="rm-group" id="{slug(t)}">\n  <h2 class="cat-label">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
-<section class="rm-group" id="see-admin-pages">
-  <h2 class="cat-label">See other admin pages</h2>
+''' + ''.join(f'\n<section class="admin-section" id="{slug(t)}">\n  <h2 class="section-heading">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
+<section class="admin-section" id="see-admin-pages">
+  <h2 class="section-heading">See other admin pages</h2>
   <p>Generated from <code>admin/roadmap.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
 {page_links('roadmap.html')}
 </section>
@@ -551,21 +571,21 @@ def design_page(head, menu):
 </header>
 
 <main>
-<div class="rm-layout">
-<nav class="rm-nav" aria-label="On this page">
-  <div class="rm-nav-sticky">
+<div class="admin-layout">
+<nav class="admin-nav" aria-label="On this page">
+  <div class="admin-nav-sticky">
     <ul>
 {nav}      <li><a href="#see-admin-pages">See other admin pages</a></li>
     </ul>
   </div>
 </nav>
-<div class="rm-content ds">
+<div class="admin-content design-system">
 '''
     for t, content in secs:
-        body += f'\n<section class="rm-group" id="{slug(t)}">\n  <h2 class="cat-label">{t}</h2>\n  {content}\n</section>\n'
+        body += f'\n<section class="admin-section" id="{slug(t)}">\n  <h2 class="section-heading">{t}</h2>\n  {content}\n</section>\n'
     body += f'''
-<section class="rm-group" id="see-admin-pages">
-  <h2 class="cat-label">See other admin pages</h2>
+<section class="admin-section" id="see-admin-pages">
+  <h2 class="section-heading">See other admin pages</h2>
   <p>Generated from <code>tokens.css</code> by <code>py/gen_design_system.py</code>. Other internal pages, none linked from the site:</p>
 {page_links(DESIGN_PAGE)}
 </section>
@@ -591,8 +611,9 @@ def main():
     head = re.sub(r'<title>[^<]*</title>', '<title>Claude: Add a Guideline Page — UX Guidelines</title>', head)
     head = head.replace('https://www.ux-guidelines.com/admin/roadmap.html', f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}')
     css = head[head.index('<style>') + 7:head.index('</style>')]
-    css = '\n'.join(l for l in css.split('\n') if '.rm-tab' not in l and '.rm-view[hidden]' not in l and '.rm-where' not in l and '.ad-' not in l and '.rm-content > .rm-group' not in l and '.rm-key' not in l
-                    and not re.search(r'\.rm-item( \.rm-where)? \{ grid-', l)) + PAGE_CSS
+    # roadmap.html's own rules, without the ones PAGE_CSS writes itself (its link rules stay)
+    own = r'\.admin-(list|links|home|example|values|meta|key)(?! a\b)|\.admin-content > \.admin-section'
+    css = '\n'.join(l for l in css.split('\n') if not re.search(own, l)) + PAGE_CSS
     head = head[:head.index('<style>') + 7] + css + head[head.index('</style>'):]
     menu = rm[head_end:rm.index('<header>')]
 
@@ -606,30 +627,30 @@ def main():
 </header>
 
 <main>
-<div class="rm-layout">
-<nav class="rm-nav" aria-label="On this page">
-  <div class="rm-nav-sticky">
+<div class="admin-layout">
+<nav class="admin-nav" aria-label="On this page">
+  <div class="admin-nav-sticky">
     <ul>
 {nav}
     </ul>
   </div>
 </nav>
-<div class="rm-content">
-<div class="rm-intro">
+<div class="admin-content">
+<div class="admin-intro">
   <p>{inline(meta.get("description", ""))}</p>
-  <div class="ad-run"><code>/{name} Trust Calibration, Algorithm Aversion</code><span>Or ask in plain words: “add Trust Calibration.”</span></div>
+  <div class="admin-example"><code>/{name} Trust Calibration, Algorithm Aversion</code><span>Or ask in plain words: “add Trust Calibration.”</span></div>
 {"".join(f"  <p>{inline(p)}</p>" + chr(10) for p in intro)}</div>
 '''
     for sid, s in zip(ids, sections):
         lead = ''.join(f'\n  <p>{inline(p)}</p>' for p in s['lead'])
-        body += f'\n<section class="rm-group" id="{sid}">\n  <h2 class="cat-label">{html.escape(s["title"])}</h2>{lead}\n  <ul class="ad-list">\n'
+        body += f'\n<section class="admin-section" id="{sid}">\n  <h2 class="section-heading">{html.escape(s["title"])}</h2>{lead}\n  <ul class="admin-list">\n'
         for h, b in s['items']:
             lead_in = f'<strong>{inline(h)}.</strong> ' if h else ''
             body += f'    <li>{lead_in}{inline(b)}</li>\n'
         body += '  </ul>\n</section>\n'
     body += f'''
-<section class="rm-group" id="admin-pages">
-  <h2 class="cat-label">See other admin pages</h2>
+<section class="admin-section" id="admin-pages">
+  <h2 class="section-heading">See other admin pages</h2>
   <p>Generated from <code>.claude/skills/{name}/SKILL.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
 {page_links(CLAUDE_PAGE)}
 </section>

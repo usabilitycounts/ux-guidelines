@@ -2,7 +2,7 @@
 <html lang="en" data-page="stroop-effect">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/stroop-effect.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/stroop-effect.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,37 +44,37 @@
 <meta name="twitter:title" content="Stroop Effect: When a Label and Its Color Disagree on Screen">
 <meta name="twitter:description" content="Reading is automatic; naming a color is not. When a label and its color carry different meanings — a green Delete button, a red success badge — the two readings collide and the person slows down, hesitates, and misclicks more often.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Stroop Effect: When a Label and Its Color Disagree on Screen", "description": "Reading is automatic; naming a color is not. When a label and its color carry different meanings — a green Delete button, a red success badge — the two readings collide and the person slows down, hesitates, and misclicks more often.", "url": "https://www.ux-guidelines.com/stroop-effect.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/stroop-effect.html", "image": "https://www.ux-guidelines.com/og/en/stroop-effect.png", "datePublished": "2026-09-16", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Design Controls"}, {"@type": "ListItem", "position": 3, "name": "Stroop Effect: When a Label and Its Color Disagree on Screen", "item": "https://www.ux-guidelines.com/stroop-effect.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   
 
-  .st { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
-  .st .row { display: flex; align-items: center; gap: 10px; }
-  .st .btn { height: 34px; border-radius: 9px; display: flex; align-items: center; justify-content: center; padding: 0 18px; flex: none; }
-  .st .btn i { display: block; height: 7px; border-radius: 3.5px; background: #fff; opacity: 0.95; }
-  .st .btn.good { background: #3fa96a; } .st .btn.bad { background: #cf4a4a; } .st .btn.warn { background: #d79a2b; }
-  .st .btn.grey { background: var(--surface); } .st .btn.grey i { background: var(--skel-strong); opacity: 0.6; }
-  .st .badge { height: 22px; border-radius: 11px; display: flex; align-items: center; padding: 0 12px; flex: none; }
-  .st .badge i { display: block; height: 5px; width: 30px; border-radius: 2.5px; background: #fff; opacity: 0.95; }
-  .st .badge.good { background: #3fa96a; } .st .badge.bad { background: #cf4a4a; } .st .badge.warn { background: #d79a2b; }
-  .st .rows { display: flex; flex-direction: column; gap: 6px; flex: 1; min-height: 0; justify-content: center; }
-  .st .r { display: flex; align-items: center; gap: 10px; height: 24px; border-radius: 6px; background: var(--surface); padding: 0 10px; }
-  .st .r span.k { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.45; flex: 1; display: block; }
-  .st .swatch { width: 26px; height: 26px; border-radius: 7px; flex: none; }
-  .st .swatch.good { background: #3fa96a; } .st .swatch.bad { background: #cf4a4a; } .st .swatch.warn { background: #d79a2b; }
-  .st .swatch.blue { background: var(--il-accent); }
-  .st .ln { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
-  .st .col { flex: 1; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
-  .st .clash { position: relative; }
-  .st .clash::after { content: ''; position: absolute; inset: -5px; border-radius: 13px; box-shadow: 0 0 0 2px var(--il-accent); }
-  .st .pair { display: flex; align-items: center; gap: 10px; }
-  .st .glyph { width: 26px; height: 26px; border-radius: 6px; background: var(--skel-strong); opacity: 0.5; flex: none; }
-  .st .glyph.b { background: var(--il-accent); opacity: 1; }
-  .st .bars { display: flex; align-items: flex-end; gap: 10px; flex: 1; min-height: 0; }
-  .st .bars i { flex: 1; border-radius: 5px 5px 0 0; display: block; background: var(--skel); opacity: 0.4; }
-  .st .bars i.b { background: var(--il-accent); opacity: 1; }
+  .stroop-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+  .stroop-drawing .row { display: flex; align-items: center; gap: 10px; }
+  .stroop-drawing .btn { height: 34px; border-radius: 9px; display: flex; align-items: center; justify-content: center; padding: 0 18px; flex: none; }
+  .stroop-drawing .btn i { display: block; height: 7px; border-radius: 3.5px; background: #fff; opacity: 0.95; }
+  .stroop-drawing .btn.good { background: #3fa96a; } .stroop-drawing .btn.bad { background: #cf4a4a; } .stroop-drawing .btn.warn { background: #d79a2b; }
+  .stroop-drawing .btn.grey { background: var(--surface); } .stroop-drawing .btn.grey i { background: var(--skel-strong); opacity: 0.6; }
+  .stroop-drawing .badge { height: 22px; border-radius: 11px; display: flex; align-items: center; padding: 0 12px; flex: none; }
+  .stroop-drawing .badge i { display: block; height: 5px; width: 30px; border-radius: 2.5px; background: #fff; opacity: 0.95; }
+  .stroop-drawing .badge.good { background: #3fa96a; } .stroop-drawing .badge.bad { background: #cf4a4a; } .stroop-drawing .badge.warn { background: #d79a2b; }
+  .stroop-drawing .rows { display: flex; flex-direction: column; gap: 6px; flex: 1; min-height: 0; justify-content: center; }
+  .stroop-drawing .answer-row { display: flex; align-items: center; gap: 10px; height: 24px; border-radius: 6px; background: var(--surface); padding: 0 10px; }
+  .stroop-drawing .answer-row span.key-bar { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.45; flex: 1; display: block; }
+  .stroop-drawing .swatch { width: 26px; height: 26px; border-radius: 7px; flex: none; }
+  .stroop-drawing .swatch.good { background: #3fa96a; } .stroop-drawing .swatch.bad { background: #cf4a4a; } .stroop-drawing .swatch.warn { background: #d79a2b; }
+  .stroop-drawing .swatch.blue { background: var(--il-accent); }
+  .stroop-drawing .text-line { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
+  .stroop-drawing .column { flex: 1; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+  .stroop-drawing .clash { position: relative; }
+  .stroop-drawing .clash::after { content: ''; position: absolute; inset: -5px; border-radius: 13px; box-shadow: 0 0 0 2px var(--il-accent); }
+  .stroop-drawing .pair { display: flex; align-items: center; gap: 10px; }
+  .stroop-drawing .glyph { width: 26px; height: 26px; border-radius: 6px; background: var(--skel-strong); opacity: 0.5; flex: none; }
+  .stroop-drawing .glyph.is-accent { background: var(--il-accent); opacity: 1; }
+  .stroop-drawing .bars { display: flex; align-items: flex-end; gap: 10px; flex: 1; min-height: 0; }
+  .stroop-drawing .bars i { flex: 1; border-radius: 5px 5px 0 0; display: block; background: var(--skel); opacity: 0.4; }
+  .stroop-drawing .bars i.is-accent { background: var(--il-accent); opacity: 1; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -277,11 +277,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">The classic case</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>The Green Delete Button</h3>
       <p class="desc">Green says proceed and safe; Delete says stop and think. Put them on the same button and every person meets a small contradiction they must resolve before clicking.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A highlighted green button sits above a red one, so color and action may clash." class="st"><div class="row" style="justify-content:center"><span class="btn good clash"><i style="width:44px"></i></span></div><div class="row" style="justify-content:center"><span class="btn bad"><i style="width:44px"></i></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A highlighted green button sits above a red one, so color and action may clash." class="stroop-drawing"><div class="row" style="justify-content:center"><span class="btn good clash"><i style="width:44px"></i></span></div><div class="row" style="justify-content:center"><span class="btn bad"><i style="width:44px"></i></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Destructive actions</div></div>
       <div><div class="label">Use when</div><div class="value">Color carries a convention</div></div>
@@ -292,11 +292,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Channels</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Color Is a Second Label</h3>
       <p class="desc">A color is not decoration on a control; it is a second statement about what the control does. Choose it as deliberately as the words, because people read both.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Red, green and amber squares each mark their own line of text, like a second label." class="st"><div class="row"><span class="swatch bad"></span><div class="col"><span class="ln" style="width:70%"></span></div></div><div class="row"><span class="swatch good"></span><div class="col"><span class="ln" style="width:54%"></span></div></div><div class="row"><span class="swatch warn"></span><div class="col"><span class="ln" style="width:62%"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Red, green and amber squares each mark their own line of text, like a second label." class="stroop-drawing"><div class="row"><span class="swatch bad"></span><div class="column"><span class="text-line" style="width:70%"></span></div></div><div class="row"><span class="swatch good"></span><div class="column"><span class="text-line" style="width:54%"></span></div></div><div class="row"><span class="swatch warn"></span><div class="column"><span class="text-line" style="width:62%"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Button and badge systems</div></div>
       <div><div class="label">Use when</div><div class="value">Palette carries semantics</div></div>
@@ -307,11 +307,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Dashboards</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Status Colors That Lie</h3>
       <p class="desc">A red badge reading Healthy, or an amber row labelled Resolved, forces a double take on exactly the screens people scan fastest. Status color and status word must say the same thing.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Four rows carry colored status badges, and the red one in the top row is circled." class="st"><div class="rows"><div class="r"><span class="k"></span><span class="badge bad clash"><i></i></span></div><div class="r"><span class="k"></span><span class="badge good"><i></i></span></div><div class="r"><span class="k"></span><span class="badge warn"><i></i></span></div><div class="r"><span class="k"></span><span class="badge good"><i></i></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Four rows carry colored status badges, and the red one in the top row is circled." class="stroop-drawing"><div class="rows"><div class="answer-row"><span class="key-bar"></span><span class="badge bad clash"><i></i></span></div><div class="answer-row"><span class="key-bar"></span><span class="badge good"><i></i></span></div><div class="answer-row"><span class="key-bar"></span><span class="badge warn"><i></i></span></div><div class="answer-row"><span class="key-bar"></span><span class="badge good"><i></i></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Monitoring and admin screens</div></div>
       <div><div class="label">Use when</div><div class="value">Rows are scanned, not read</div></div>
@@ -323,11 +323,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Conventions</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Borrowed Meanings</h3>
       <p class="desc">Red for destructive, green for confirm, amber for caution: these are conventions people bring with them. Breaking one to fit a brand palette moves the cost onto every user, every time.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Red, green and amber squares in a row, above two lines of text." class="st"><div class="row" style="gap:14px;justify-content:center"><span class="swatch bad"></span><span class="swatch good"></span><span class="swatch warn"></span></div><div class="col" style="flex:none"><span class="ln" style="width:80%"></span><span class="ln" style="width:56%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Red, green and amber squares in a row, above two lines of text." class="stroop-drawing"><div class="row" style="gap:14px;justify-content:center"><span class="swatch bad"></span><span class="swatch good"></span><span class="swatch warn"></span></div><div class="column" style="flex:none"><span class="text-line" style="width:80%"></span><span class="text-line" style="width:56%"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Design systems</div></div>
       <div><div class="label">Use when</div><div class="value">Defining semantic colors</div></div>
@@ -339,11 +339,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Beyond color</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Icons That Contradict</h3>
       <p class="desc">The same interference appears between an icon and its label: a download arrow beside the word Upload, a trash can labelled Archive. Two channels, one contradiction, the same pause.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A download arrow labelled Download, and below it the same arrow labelled Upload, circled as a mismatch." class="il-stage"><svg class="il-svg" viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet"><rect x="84" y="36" width="212" height="54" rx="12" fill="var(--surface)"/><g transform="translate(104 47) scale(1.35)" fill="none" stroke="var(--il-accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></g><text x="154" y="70" text-anchor="start" fill="var(--skel-strong)" style="font:700 20px/1 var(--font-sans, system-ui, sans-serif)">Download</text><rect x="84" y="120" width="212" height="54" rx="12" fill="var(--surface)"/><g transform="translate(104 131) scale(1.35)" fill="none" stroke="var(--skel-strong)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></g><text x="154" y="154" text-anchor="start" fill="var(--skel-strong)" style="font:700 20px/1 var(--font-sans, system-ui, sans-serif)">Upload</text><rect x="76" y="112" width="228" height="70" rx="18" fill="none" stroke="var(--il-accent)" stroke-width="3.5"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A download arrow labelled Download, and below it the same arrow labelled Upload, circled as a mismatch." class="drawing-stage"><svg class="drawing-svg" viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet"><rect x="84" y="36" width="212" height="54" rx="12" fill="var(--surface)"/><g transform="translate(104 47) scale(1.35)" fill="none" stroke="var(--il-accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></g><text x="154" y="70" text-anchor="start" fill="var(--skel-strong)" style="font:700 20px/1 var(--font-sans, system-ui, sans-serif)">Download</text><rect x="84" y="120" width="212" height="54" rx="12" fill="var(--surface)"/><g transform="translate(104 131) scale(1.35)" fill="none" stroke="var(--skel-strong)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></g><text x="154" y="154" text-anchor="start" fill="var(--skel-strong)" style="font:700 20px/1 var(--font-sans, system-ui, sans-serif)">Upload</text><rect x="76" y="112" width="228" height="70" rx="18" fill="none" stroke="var(--il-accent)" stroke-width="3.5"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Icon and label pairs</div></div>
       <div><div class="label">Use when</div><div class="value">Icons carry known meanings</div></div>
@@ -355,11 +355,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Culture</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>Color Is Not Universal</h3>
       <p class="desc">Red marks a fall in Western markets and a rise in Chinese ones; white reads as clean in some cultures and funereal in others. A conflict-free palette in one locale can conflict in the next.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Red and green squares arranged in a checkered pair of rows, their order swapped." class="st"><div class="row" style="gap:16px;justify-content:center"><span class="swatch bad"></span><span class="swatch good"></span></div><div class="row" style="gap:16px;justify-content:center"><span class="swatch good"></span><span class="swatch bad"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Red and green squares arranged in a checkered pair of rows, their order swapped." class="stroop-drawing"><div class="row" style="gap:16px;justify-content:center"><span class="swatch bad"></span><span class="swatch good"></span></div><div class="row" style="gap:16px;justify-content:center"><span class="swatch good"></span><span class="swatch bad"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Products shipped in many locales</div></div>
       <div><div class="label">Use when</div><div class="value">Color encodes direction or value</div></div>
@@ -370,11 +370,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Accessibility</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Color Alone Is Not a Label</h3>
       <p class="desc">Eight percent of men have some form of color vision deficiency, so a meaning carried only by color is missing for them. Pair every color signal with a word, an icon, or a shape.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Green and amber rows where colored labels with text back up the plain color squares." class="st"><div class="row"><span class="swatch good"></span><span class="badge good"><i></i></span><div class="col"><span class="ln" style="width:70%"></span></div></div><div class="row"><span class="swatch grey" style="background:var(--surface)"></span><span class="badge warn"><i></i></span><div class="col"><span class="ln" style="width:58%"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Green and amber rows where colored labels with text back up the plain color squares." class="stroop-drawing"><div class="row"><span class="swatch good"></span><span class="badge good"><i></i></span><div class="column"><span class="text-line" style="width:70%"></span></div></div><div class="row"><span class="swatch grey" style="background:var(--surface)"></span><span class="badge warn"><i></i></span><div class="column"><span class="text-line" style="width:58%"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Any status or feedback</div></div>
       <div><div class="label">Use when</div><div class="value">Color carries the meaning</div></div>
@@ -386,11 +386,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Testing</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>Audit the Conflicts</h3>
       <p class="desc">Walk the screens and list every place where a color and a word could disagree: buttons, badges, toasts, charts, empty states. The conflicts are easy to find once you look for them.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Five bars, with every other one highlighted as if flagged during a review." class="st"><div class="bars"><i class="b" style="height:40%"></i><i style="height:82%"></i><i class="b" style="height:36%"></i><i style="height:76%"></i><i class="b" style="height:44%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Five bars, with every other one highlighted as if flagged during a review." class="stroop-drawing"><div class="bars"><i class="is-accent" style="height:40%"></i><i style="height:82%"></i><i class="is-accent" style="height:36%"></i><i style="height:76%"></i><i class="is-accent" style="height:44%"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Design review</div></div>
       <div><div class="label">Use when</div><div class="value">A palette is being set</div></div>
@@ -405,10 +405,10 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Under two lines of text, a circled green button stands beside a plain grey one." class="st"><div class="row"><div class="col"><span class="ln" style="width:84%"></span><span class="ln" style="width:60%"></span></div></div><div class="row" style="justify-content:center"><span class="btn good clash"><i style="width:40px"></i></span><span class="btn grey"><i style="width:34px"></i></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Under two lines of text, a circled green button stands beside a plain grey one." class="stroop-drawing"><div class="row"><div class="column"><span class="text-line" style="width:84%"></span><span class="text-line" style="width:60%"></span></div></div><div class="row" style="justify-content:center"><span class="btn good clash"><i style="width:40px"></i></span><span class="btn grey"><i style="width:34px"></i></span></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Palettes Chosen Without Meaning</h3>
       <p class="desc">A model asked for a pretty interface will happily give a destructive action the accent color. Pass the semantics in with the request, then check the output against the labels.</p>
     </div>
@@ -419,10 +419,10 @@
     </div>
   </article>
   <article class="card">
-    <div class="demo"><div role="img" aria-label="A circled green badge sits beside two lines of text, coloring how they read." class="st"><div class="row"><span class="badge good clash"><i></i></span><div class="col"><span class="ln" style="width:88%"></span><span class="ln" style="width:64%"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A circled green badge sits beside two lines of text, coloring how they read." class="stroop-drawing"><div class="row"><span class="badge good clash"><i></i></span><div class="column"><span class="text-line" style="width:88%"></span><span class="text-line" style="width:64%"></span></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Coloring Confidence</h3>
       <p class="desc">Systems increasingly color-code how sure they are. If the badge is green while the sentence hedges, people believe the color and skip the caveat.</p>
     </div>
@@ -435,26 +435,26 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Original</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Original</h3>
+      <ul class="reference-list">
         <li><a href="https://doi.org/10.1037/h0054651" target="_blank" rel="noopener"><span class="title">Studies of Interference in Serial Verbal Reactions — John Ridley Stroop, 1935</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Stroop_effect" target="_blank" rel="noopener"><span class="title">Stroop Effect</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/John_Ridley_Stroop" target="_blank" rel="noopener"><span class="title">John Ridley Stroop</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Automaticity" target="_blank" rel="noopener"><span class="title">Automaticity</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Color_blindness" target="_blank" rel="noopener"><span class="title">Color Blindness</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Reference</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Reference</h3>
+      <ul class="reference-list">
         <li><a href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html" target="_blank" rel="noopener"><span class="title">Use of Color — WCAG Success Criterion 1.4.1</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.nngroup.com/articles/color-enhance-design/" target="_blank" rel="noopener"><span class="title">Color Universal Design</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>

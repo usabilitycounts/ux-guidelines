@@ -2,7 +2,7 @@
 <html lang="en" data-page="release-log">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/release-log.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/release-log.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -43,42 +43,42 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Release Log: New Pages and Improvements — UX Guidelines">
 <meta name="twitter:description" content="Every new page and notable improvement to UX Guidelines, by date, newest first.">
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
-  .rl-wrap { max-width: 1320px; margin: 0; padding: 8px 32px 72px; }
-  .rl-month h2 { font-size: calc(var(--fs-h2) + 4px); font-weight: 700; letter-spacing: -1px; margin: 32px 0 4px; }
-  .rl-month:first-child h2 { margin-top: 8px; }
-  .rl-day { padding: 20px 0; scroll-margin-top: 80px; }
-  .rl-date { display: block; margin-bottom: 10px; font-size: calc(var(--fs-body) + 4px); font-weight: 600; color: var(--text-primary); }
-  .rl-head { display: flex; align-items: center; gap: 8px; font-size: var(--fs-ui); font-weight: 600; letter-spacing: 0; color: var(--text-secondary); margin: 0 0 8px; }
-  .rl-head ~ .rl-head { margin-top: 16px; }
-  .rl-n { font-size: var(--fs-tag); font-weight: 500; color: var(--text-secondary); background: var(--surface-2); border-radius: 999px; padding: 1px 8px; }
-  .rl-pages { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 32px; }
-  .rl-pages a { font-size: var(--fs-body); color: var(--text-primary); text-decoration: none; }
-  .rl-pages a:hover { text-decoration: underline; }
-  .rl-notes { margin: 0; padding-left: 18px; }
-  .rl-notes li { font-size: var(--fs-body); color: var(--text-primary); line-height: var(--lh-base); padding: 2px 0; }
-  .rl-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 56px; align-items: stretch; }
-  .rl-nav { align-self: stretch; }
-  .rl-nav-sticky { position: sticky; top: 20px; }
-  .rl-nav ul { list-style: none; margin: 32px 0 0; padding: 0; }
-  .rl-nav a { display: block; padding: 6px 12px; border-left: 2px solid transparent; font-size: var(--fs-ui); color: var(--text-secondary); text-decoration: none; line-height: var(--lh-base); white-space: nowrap; transition: color 0.15s ease, border-color 0.15s ease; }
-  .rl-nav a:hover { color: var(--text-primary); }
-  .rl-nav a.active { color: var(--text-primary); font-weight: 600; border-left-color: var(--text-primary); }
-  .rl-month { scroll-margin-top: 76px; }
+  .side-nav-page { max-width: 1320px; margin: 0; padding: 8px 32px 72px; }
+  .release-month h2 { font-size: calc(var(--fs-h2) + 4px); font-weight: 700; letter-spacing: -1px; margin: 32px 0 4px; }
+  .release-month:first-child h2 { margin-top: 8px; }
+  .release-day { padding: 20px 0; scroll-margin-top: 80px; }
+  .release-date { display: block; margin-bottom: 10px; font-size: calc(var(--fs-body) + 4px); font-weight: 600; color: var(--text-primary); }
+  .release-heading { display: flex; align-items: center; gap: 8px; font-size: var(--fs-ui); font-weight: 600; letter-spacing: 0; color: var(--text-secondary); margin: 0 0 8px; }
+  .release-heading ~ .release-heading { margin-top: 16px; }
+  .release-count { font-size: var(--fs-tag); font-weight: 500; color: var(--text-secondary); background: var(--surface-2); border-radius: 999px; padding: 1px 8px; }
+  .release-pages { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 32px; }
+  .release-pages a { font-size: var(--fs-body); color: var(--text-primary); text-decoration: none; }
+  .release-pages a:hover { text-decoration: underline; }
+  .release-notes { margin: 0; padding-left: 18px; }
+  .release-notes li { font-size: var(--fs-body); color: var(--text-primary); line-height: var(--lh-base); padding: 2px 0; }
+  .side-nav-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 56px; align-items: stretch; }
+  .side-nav { align-self: stretch; }
+  .side-nav-sticky { position: sticky; top: 20px; }
+  .side-nav ul { list-style: none; margin: 32px 0 0; padding: 0; }
+  .side-nav a { display: block; padding: 6px 12px; border-left: 2px solid transparent; font-size: var(--fs-ui); color: var(--text-secondary); text-decoration: none; line-height: var(--lh-base); white-space: nowrap; transition: color 0.15s ease, border-color 0.15s ease; }
+  .side-nav a:hover { color: var(--text-primary); }
+  .side-nav a.active { color: var(--text-primary); font-weight: 600; border-left-color: var(--text-primary); }
+  .release-month { scroll-margin-top: 76px; }
   @media (max-width: 980px) {
-    .rl-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
-    .rl-nav-sticky { position: static; }
-    .rl-nav ul { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 8px -20px 0; padding: 0 20px; }
-    .rl-nav ul::-webkit-scrollbar { display: none; }
-    .rl-nav a { flex: 0 0 auto; border-left: 0; border-radius: 999px; background: var(--surface-2); padding: 6px 12px; }
-    .rl-nav a.active { background: var(--text-primary); color: var(--text-inverse); }
+    .side-nav-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .side-nav-sticky { position: static; }
+    .side-nav ul { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 8px -20px 0; padding: 0 20px; }
+    .side-nav ul::-webkit-scrollbar { display: none; }
+    .side-nav a { flex: 0 0 auto; border-left: 0; border-radius: 999px; background: var(--surface-2); padding: 6px 12px; }
+    .side-nav a.active { background: var(--text-primary); color: var(--text-inverse); }
   }
   @media (max-width: 600px) {
-    .rl-wrap { padding: 8px 20px 48px; }
+    .side-nav-page { padding: 8px 20px 48px; }
   }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -235,10 +235,10 @@
   <p class="subtitle">Every new page and notable improvement to UX Guidelines, newest first.</p>
 </header>
 
-<main class="rl-wrap">
-<div class="rl-layout">
-<nav class="rl-nav" aria-label="Months">
-  <div class="rl-nav-sticky">
+<main class="side-nav-page">
+<div class="side-nav-layout">
+<nav class="side-nav" aria-label="Months">
+  <div class="side-nav-sticky">
     <ul>
       <li><a href="#m-2026-12">December 2026</a></li>
       <li><a href="#m-2026-11">November 2026</a></li>
@@ -248,222 +248,222 @@
     </ul>
   </div>
 </nav>
-<div class="rl-content">
-  <section class="rl-month" id="m-2026-12">
+<div class="side-nav-content">
+  <section class="release-month" id="m-2026-12">
     <h2>December 2026</h2>
-    <article class="rl-day" id="r-2026-12-23">
-      <time class="rl-date" datetime="2026-12-23">December 23</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Recently viewed lists your last 10 pages.</li><li>A Privacy Policy page says what the site records and who receives it, and every footer shows when its page last changed.</li><li>Thirty-one drawings redrawn or corrected on 22 pages, so each one shows what its card describes.</li><li>Easier to use with a screen reader or keyboard: headings in order, panels that keep focus, and button names in every language.</li><li>Keyboard shortcuts can be turned off in Settings.</li><li>Every illustration now has a short description for screen readers, in all seven languages.</li><li>Search results list pages first, then the sections inside them.</li><li>Fixed bookmarks and recently viewed links that opened a missing page. Bookmarks you already saved are repaired.</li></ul>
+    <article class="release-day" id="r-2026-12-23">
+      <time class="release-date" datetime="2026-12-23">December 23</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Recently viewed lists your last 10 pages.</li><li>A Privacy Policy page says what the site records and who receives it, and every footer shows when its page last changed.</li><li>Thirty-one drawings redrawn or corrected on 22 pages, so each one shows what its card describes.</li><li>Easier to use with a screen reader or keyboard: headings in order, panels that keep focus, and button names in every language.</li><li>Keyboard shortcuts can be turned off in Settings.</li><li>Every illustration now has a short description for screen readers, in all seven languages.</li><li>Search results list pages first, then the sections inside them.</li><li>Fixed bookmarks and recently viewed links that opened a missing page. Bookmarks you already saved are repaired.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-12-22">
-      <time class="rl-date" datetime="2026-12-22">December 22</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Translated pages arrive already in their own language, so they open without a loading placeholder and search engines can read them.</li></ul>
+    <article class="release-day" id="r-2026-12-22">
+      <time class="release-date" datetime="2026-12-22">December 22</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Translated pages arrive already in their own language, so they open without a loading placeholder and search engines can read them.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-12-20">
-      <time class="rl-date" datetime="2026-12-20">December 20</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>UX Guidelines is now available in Swedish, listed after German in the language menus.</li><li>On phones, the language and theme menus on the home page open as menus in the site’s own style, with a preview of each theme.</li><li>The Release Log has a list of months on the left, so you can jump straight to any month.</li></ul>
+    <article class="release-day" id="r-2026-12-20">
+      <time class="release-date" datetime="2026-12-20">December 20</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>UX Guidelines is now available in Swedish, listed after German in the language menus.</li><li>On phones, the language and theme menus on the home page open as menus in the site’s own style, with a preview of each theme.</li><li>The Release Log has a list of months on the left, so you can jump straight to any month.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-12-17">
-      <time class="rl-date" datetime="2026-12-17">December 17</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">15</span></h3>
-        <ul class="rl-pages"><li><a href="algorithm-aversion.html">Algorithm Aversion</a></li><li><a href="decoy-effect.html">Decoy Effect</a></li><li><a href="endowed-progress-effect.html">Endowed Progress Effect</a></li><li><a href="framing-effect.html">Framing Effect</a></li><li><a href="hyperbolic-discounting.html">Hyperbolic Discounting</a></li><li><a href="inattentional-blindness.html">Inattentional Blindness</a></li><li><a href="information-foraging-theory.html">Information Foraging Theory</a></li><li><a href="labor-illusion.html">Labor Illusion</a></li><li><a href="mental-models.html">Mental Models</a></li><li><a href="mere-exposure-effect.html">Mere-Exposure Effect</a></li><li><a href="psychological-reactance.html">Psychological Reactance</a></li><li><a href="recognition-over-recall.html">Recognition Over Recall</a></li><li><a href="scarcity-effect.html">Scarcity Effect</a></li><li><a href="trust-calibration.html">Trust Calibration</a></li><li><a href="variable-rewards.html">Variable Rewards</a></li></ul>
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>The navigation panel and search results open under titles as large as a page title.</li><li>Portraits at the top of a page now run down to the end of its description.</li><li>German is now the second choice in the language menus.</li><li>The site map has a copy button that copies the address of every page, in the language you choose.</li><li>A banner at the bottom of every page links to a NotebookLM notebook where you can ask questions about the guidelines.</li></ul>
+    <article class="release-day" id="r-2026-12-17">
+      <time class="release-date" datetime="2026-12-17">December 17</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">15</span></h3>
+        <ul class="release-pages"><li><a href="algorithm-aversion.html">Algorithm Aversion</a></li><li><a href="decoy-effect.html">Decoy Effect</a></li><li><a href="endowed-progress-effect.html">Endowed Progress Effect</a></li><li><a href="framing-effect.html">Framing Effect</a></li><li><a href="hyperbolic-discounting.html">Hyperbolic Discounting</a></li><li><a href="inattentional-blindness.html">Inattentional Blindness</a></li><li><a href="information-foraging-theory.html">Information Foraging Theory</a></li><li><a href="labor-illusion.html">Labor Illusion</a></li><li><a href="mental-models.html">Mental Models</a></li><li><a href="mere-exposure-effect.html">Mere-Exposure Effect</a></li><li><a href="psychological-reactance.html">Psychological Reactance</a></li><li><a href="recognition-over-recall.html">Recognition Over Recall</a></li><li><a href="scarcity-effect.html">Scarcity Effect</a></li><li><a href="trust-calibration.html">Trust Calibration</a></li><li><a href="variable-rewards.html">Variable Rewards</a></li></ul>
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>The navigation panel and search results open under titles as large as a page title.</li><li>Portraits at the top of a page now run down to the end of its description.</li><li>German is now the second choice in the language menus.</li><li>The site map has a copy button that copies the address of every page, in the language you choose.</li><li>A banner at the bottom of every page links to a NotebookLM notebook where you can ask questions about the guidelines.</li></ul>
       </div>
     </article>
   </section>
-  <section class="rl-month" id="m-2026-11">
+  <section class="release-month" id="m-2026-11">
     <h2>November 2026</h2>
-    <article class="rl-day" id="r-2026-11-15">
-      <time class="rl-date" datetime="2026-11-15">November 15</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Every page is now checked in all six languages after each release, so a missing translation or a broken address can’t slip through.</li></ul>
+    <article class="release-day" id="r-2026-11-15">
+      <time class="release-date" datetime="2026-11-15">November 15</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Every page is now checked in all six languages after each release, so a missing translation or a broken address can’t slip through.</li></ul>
       </div>
     </article>
   </section>
-  <section class="rl-month" id="m-2026-10">
+  <section class="release-month" id="m-2026-10">
     <h2>October 2026</h2>
-    <article class="rl-day" id="r-2026-10-22">
-      <time class="rl-date" datetime="2026-10-22">October 22</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Removed the UI Tenets and Traps page.</li></ul>
+    <article class="release-day" id="r-2026-10-22">
+      <time class="release-date" datetime="2026-10-22">October 22</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Removed the UI Tenets and Traps page.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-10-15">
-      <time class="rl-date" datetime="2026-10-15">October 15</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>The language and theme menus on the home page work in Safari, and open as native pickers on phones.</li></ul>
+    <article class="release-day" id="r-2026-10-15">
+      <time class="release-date" datetime="2026-10-15">October 15</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>The language and theme menus on the home page work in Safari, and open as native pickers on phones.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-10-08">
-      <time class="rl-date" datetime="2026-10-08">October 8</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">3</span></h3>
-        <ul class="rl-pages"><li><a href="cognitive-models-of-information-retrieval.html">Cognitive Models of Information Retrieval</a></li><li><a href="decision-fatigue.html">Decision Fatigue</a></li><li><a href="principle-of-least-privilege.html">Principle of Least Privilege</a></li></ul>
+    <article class="release-day" id="r-2026-10-08">
+      <time class="release-date" datetime="2026-10-08">October 8</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">3</span></h3>
+        <ul class="release-pages"><li><a href="cognitive-models-of-information-retrieval.html">Cognitive Models of Information Retrieval</a></li><li><a href="decision-fatigue.html">Decision Fatigue</a></li><li><a href="principle-of-least-privilege.html">Principle of Least Privilege</a></li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-10-04">
-      <time class="rl-date" datetime="2026-10-04">October 4</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">25</span></h3>
-        <ul class="rl-pages"><li><a href="alarm-fatigue.html">Alarm Fatigue</a></li><li><a href="ambiguity-effect.html">Ambiguity Effect</a></li><li><a href="anchoring-effect.html">Anchoring Effect</a></li><li><a href="aspect-ratio.html">Aspect Ratio</a></li><li><a href="banner-blindness.html">Banner Blindness</a></li><li><a href="change-blindness.html">Change Blindness</a></li><li><a href="chartjunk.html">Chartjunk</a></li><li><a href="choice-architecture.html">Choice Architecture</a></li><li><a href="curb-cut-effect.html">Curb Cut Effect</a></li><li><a href="dark-patterns.html">Dark Patterns</a></li><li><a href="default-effect.html">Default Effect</a></li><li><a href="denomination-effect.html">Denomination Effect</a></li><li><a href="explainability.html">Explainability</a></li><li><a href="lindy-effect.html">Lindy Effect</a></li><li><a href="line-length.html">Line Length</a></li><li><a href="muller-lyer-illusion.html">Müller-Lyer Illusion</a></li><li><a href="negative-space.html">Negative Space</a></li><li><a href="nudge-theory.html">Nudge Theory</a></li><li><a href="picture-superiority-effect.html">Picture Superiority Effect</a></li><li><a href="principle-of-least-astonishment.html">Principle of Least Astonishment</a></li><li><a href="processing-fluency.html">Processing Fluency</a></li><li><a href="satisficing.html">Satisficing</a></li><li><a href="silver-ratio.html">Silver Ratio</a></li><li><a href="social-proof.html">Social Proof</a></li><li><a href="visual-search.html">Visual Search</a></li></ul>
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>A Release Log page, linked from the footer, and the RSS feed in all six languages.</li><li>The home page now lists 70 references, and item titles are slightly bolder.</li><li>Ten new entries in People, from Herbert A. Simon to Harry Brignull.</li></ul>
+    <article class="release-day" id="r-2026-10-04">
+      <time class="release-date" datetime="2026-10-04">October 4</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">25</span></h3>
+        <ul class="release-pages"><li><a href="alarm-fatigue.html">Alarm Fatigue</a></li><li><a href="ambiguity-effect.html">Ambiguity Effect</a></li><li><a href="anchoring-effect.html">Anchoring Effect</a></li><li><a href="aspect-ratio.html">Aspect Ratio</a></li><li><a href="banner-blindness.html">Banner Blindness</a></li><li><a href="change-blindness.html">Change Blindness</a></li><li><a href="chartjunk.html">Chartjunk</a></li><li><a href="choice-architecture.html">Choice Architecture</a></li><li><a href="curb-cut-effect.html">Curb Cut Effect</a></li><li><a href="dark-patterns.html">Dark Patterns</a></li><li><a href="default-effect.html">Default Effect</a></li><li><a href="denomination-effect.html">Denomination Effect</a></li><li><a href="explainability.html">Explainability</a></li><li><a href="lindy-effect.html">Lindy Effect</a></li><li><a href="line-length.html">Line Length</a></li><li><a href="muller-lyer-illusion.html">Müller-Lyer Illusion</a></li><li><a href="negative-space.html">Negative Space</a></li><li><a href="nudge-theory.html">Nudge Theory</a></li><li><a href="picture-superiority-effect.html">Picture Superiority Effect</a></li><li><a href="principle-of-least-astonishment.html">Principle of Least Astonishment</a></li><li><a href="processing-fluency.html">Processing Fluency</a></li><li><a href="satisficing.html">Satisficing</a></li><li><a href="silver-ratio.html">Silver Ratio</a></li><li><a href="social-proof.html">Social Proof</a></li><li><a href="visual-search.html">Visual Search</a></li></ul>
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>A Release Log page, linked from the footer, and the RSS feed in all six languages.</li><li>The home page now lists 70 references, and item titles are slightly bolder.</li><li>Ten new entries in People, from Herbert A. Simon to Harry Brignull.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-10-02">
-      <time class="rl-date" datetime="2026-10-02">October 2</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>An Other group on the home page for references that aren’t about a kind of page.</li><li>Every footer now carries the copyright line.</li></ul>
+    <article class="release-day" id="r-2026-10-02">
+      <time class="release-date" datetime="2026-10-02">October 2</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>An Other group on the home page for references that aren’t about a kind of page.</li><li>Every footer now carries the copyright line.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-10-01">
-      <time class="rl-date" datetime="2026-10-01">October 1</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">2</span></h3>
-        <ul class="rl-pages"><li><a href="ebbinghaus-illusion.html">Ebbinghaus Illusion</a></li><li><a href="survivorship-bias.html">Survivorship Bias</a></li></ul>
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Copy any illustration as a PNG image, not just as SVG.</li></ul>
+    <article class="release-day" id="r-2026-10-01">
+      <time class="release-date" datetime="2026-10-01">October 1</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">2</span></h3>
+        <ul class="release-pages"><li><a href="ebbinghaus-illusion.html">Ebbinghaus Illusion</a></li><li><a href="survivorship-bias.html">Survivorship Bias</a></li></ul>
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Copy any illustration as a PNG image, not just as SVG.</li></ul>
       </div>
     </article>
   </section>
-  <section class="rl-month" id="m-2026-09">
+  <section class="release-month" id="m-2026-09">
     <h2>September 2026</h2>
-    <article class="rl-day" id="r-2026-09-23">
-      <time class="rl-date" datetime="2026-09-23">September 23</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">1</span></h3>
-        <ul class="rl-pages"><li><a href="microsoft-ai-guidelines.html">Microsoft’s 18 AI Guidelines</a></li></ul>
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Phones use one consistent side margin, with tighter spacing around card groups.</li></ul>
+    <article class="release-day" id="r-2026-09-23">
+      <time class="release-date" datetime="2026-09-23">September 23</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">1</span></h3>
+        <ul class="release-pages"><li><a href="microsoft-ai-guidelines.html">Microsoft’s 18 AI Guidelines</a></li></ul>
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Phones use one consistent side margin, with tighter spacing around card groups.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-18">
-      <time class="rl-date" datetime="2026-09-18">September 18</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Home page illustrations assemble as you scroll.</li><li>Placeholders stand in while a translation loads, and every font size sits on one type scale.</li></ul>
+    <article class="release-day" id="r-2026-09-18">
+      <time class="release-date" datetime="2026-09-18">September 18</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Home page illustrations assemble as you scroll.</li><li>Placeholders stand in while a translation loads, and every font size sits on one type scale.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-17">
-      <time class="rl-date" datetime="2026-09-17">September 17</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">1</span></h3>
-        <ul class="rl-pages"><li><a href="zipfs-law.html">Zipf’s Law</a></li></ul>
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>A not-found page that matches the rest of the site.</li><li>Accessibility: visible focus rings, search results you can move through by keyboard, and closed panels hidden from screen readers.</li><li>A sticky bar on phones keeps the page title, bookmark, and share in reach.</li></ul>
+    <article class="release-day" id="r-2026-09-17">
+      <time class="release-date" datetime="2026-09-17">September 17</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">1</span></h3>
+        <ul class="release-pages"><li><a href="zipfs-law.html">Zipf’s Law</a></li></ul>
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>A not-found page that matches the rest of the site.</li><li>Accessibility: visible focus rings, search results you can move through by keyboard, and closed panels hidden from screen readers.</li><li>A sticky bar on phones keeps the page title, bookmark, and share in reach.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-16">
-      <time class="rl-date" datetime="2026-09-16">September 16</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">7</span></h3>
-        <ul class="rl-pages"><li><a href="canons-of-page-construction.html">Canons of Page Construction</a></li><li><a href="golden-ratio.html">Golden Ratio</a></li><li><a href="human-in-the-loop.html">Human-in-the-Loop</a></li><li><a href="out-of-the-loop-problem.html">Out-of-the-Loop Problem</a></li><li><a href="rule-of-odds.html">Rule of Odds</a></li><li><a href="rule-of-thirds.html">Rule of Thirds</a></li><li><a href="stroop-effect.html">Stroop Effect</a></li></ul>
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>When to Use and How to Use sections on every reference page.</li><li>Portraits of the people behind the laws, and an RSS feed of new pages.</li></ul>
+    <article class="release-day" id="r-2026-09-16">
+      <time class="release-date" datetime="2026-09-16">September 16</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">7</span></h3>
+        <ul class="release-pages"><li><a href="canons-of-page-construction.html">Canons of Page Construction</a></li><li><a href="golden-ratio.html">Golden Ratio</a></li><li><a href="human-in-the-loop.html">Human-in-the-Loop</a></li><li><a href="out-of-the-loop-problem.html">Out-of-the-Loop Problem</a></li><li><a href="rule-of-odds.html">Rule of Odds</a></li><li><a href="rule-of-thirds.html">Rule of Thirds</a></li><li><a href="stroop-effect.html">Stroop Effect</a></li></ul>
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>When to Use and How to Use sections on every reference page.</li><li>Portraits of the people behind the laws, and an RSS feed of new pages.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-15">
-      <time class="rl-date" datetime="2026-09-15">September 15</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>A fact check corrected 24 pages, People, and the Glossary in all six languages.</li></ul>
+    <article class="release-day" id="r-2026-09-15">
+      <time class="release-date" datetime="2026-09-15">September 15</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>A fact check corrected 24 pages, People, and the Glossary in all six languages.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-14">
-      <time class="rl-date" datetime="2026-09-14">September 14</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Search opens as a full-width results sheet, and bookmarks open in a sheet with a count and Clear all.</li><li>On phones, theme and language become two dropdowns side by side.</li></ul>
+    <article class="release-day" id="r-2026-09-14">
+      <time class="release-date" datetime="2026-09-14">September 14</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Search opens as a full-width results sheet, and bookmarks open in a sheet with a count and Clear all.</li><li>On phones, theme and language become two dropdowns side by side.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-12">
-      <time class="rl-date" datetime="2026-09-12">September 12</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Search on phones drops in as a second row instead of hiding the top bar.</li></ul>
+    <article class="release-day" id="r-2026-09-12">
+      <time class="release-date" datetime="2026-09-12">September 12</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Search on phones drops in as a second row instead of hiding the top bar.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-11">
-      <time class="rl-date" datetime="2026-09-11">September 11</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>French, German, and Spanish pages get web addresses in their own language.</li><li>A Help panel with keyboard shortcuts: press ? for help and / to search.</li></ul>
+    <article class="release-day" id="r-2026-09-11">
+      <time class="release-date" datetime="2026-09-11">September 11</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>French, German, and Spanish pages get web addresses in their own language.</li><li>A Help panel with keyboard shortcuts: press ? for help and / to search.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-09">
-      <time class="rl-date" datetime="2026-09-09">September 9</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Universal Icons illustrations now use real Lucide icons.</li></ul>
+    <article class="release-day" id="r-2026-09-09">
+      <time class="release-date" datetime="2026-09-09">September 9</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Universal Icons illustrations now use real Lucide icons.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-06">
-      <time class="rl-date" datetime="2026-09-06">September 6</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>An accuracy audit applied 21 corrections across pages, People, and By Year.</li><li>Related links rechecked so that every one is on topic.</li></ul>
+    <article class="release-day" id="r-2026-09-06">
+      <time class="release-date" datetime="2026-09-06">September 6</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>An accuracy audit applied 21 corrections across pages, People, and By Year.</li><li>Related links rechecked so that every one is on topic.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-04">
-      <time class="rl-date" datetime="2026-09-04">September 4</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Section pills jump between home page groups, and a back-to-top button appears on every page.</li><li>Layouts tuned for tablets and phones.</li></ul>
+    <article class="release-day" id="r-2026-09-04">
+      <time class="release-date" datetime="2026-09-04">September 4</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Section pills jump between home page groups, and a back-to-top button appears on every page.</li><li>Layouts tuned for tablets and phones.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-03">
-      <time class="rl-date" datetime="2026-09-03">September 3</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Page Type groups get screen illustrations, and a Chat group for conversational pages and side panels.</li><li>A navy blue theme joins the theme options.</li></ul>
+    <article class="release-day" id="r-2026-09-03">
+      <time class="release-date" datetime="2026-09-03">September 3</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Page Type groups get screen illustrations, and a Chat group for conversational pages and side panels.</li><li>A navy blue theme joins the theme options.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-09-01">
-      <time class="rl-date" datetime="2026-09-01">September 1</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Copy any illustration as SVG from the button that appears on hover.</li></ul>
+    <article class="release-day" id="r-2026-09-01">
+      <time class="release-date" datetime="2026-09-01">September 1</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Copy any illustration as SVG from the button that appears on hover.</li></ul>
       </div>
     </article>
   </section>
-  <section class="rl-month" id="m-2026-08">
+  <section class="release-month" id="m-2026-08">
     <h2>August 2026</h2>
-    <article class="rl-day" id="r-2026-08-28">
-      <time class="rl-date" datetime="2026-08-28">August 28</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>Page Type and Task Type tabs on the home page, with each reference in exactly one Page Type group.</li></ul>
+    <article class="release-day" id="r-2026-08-28">
+      <time class="release-date" datetime="2026-08-28">August 28</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>Page Type and Task Type tabs on the home page, with each reference in exactly one Page Type group.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-08-27">
-      <time class="rl-date" datetime="2026-08-27">August 27</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>A second home page view groups references by the kind of page they apply to.</li><li>Every home page description shortened to seven words or fewer.</li></ul>
+    <article class="release-day" id="r-2026-08-27">
+      <time class="release-date" datetime="2026-08-27">August 27</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>A second home page view groups references by the kind of page they apply to.</li><li>Every home page description shortened to seven words or fewer.</li></ul>
       </div>
     </article>
-    <article class="rl-day" id="r-2026-08-23">
-      <time class="rl-date" datetime="2026-08-23">August 23</time>
-      <div class="rl-body">
-        <h3 class="rl-head"><span class="rl-kind">New pages</span><span class="rl-n">45</span></h3>
-        <ul class="rl-pages"><li><a href="aesthetic-usability-effect.html">Aesthetic-Usability Effect</a></li><li><a href="automation-bias.html">Automation Bias</a></li><li><a href="chestertons-fence.html">Chesterton’s Fence</a></li><li><a href="cognitive-load-theory.html">Cognitive Load Theory</a></li><li><a href="contour-bias.html">Contour Bias</a></li><li><a href="conways-law.html">Conway’s Law</a></li><li><a href="curse-of-knowledge.html">Curse of Knowledge</a></li><li><a href="data-visualization.html">Data Visualization</a></li><li><a href="doherty-threshold.html">Doherty Threshold</a></li><li><a href="eye-scanning-patterns.html">Eye-Scanning Patterns</a></li><li><a href="fitts-law.html">Fitts’s Law</a></li><li><a href="fogg-behavior-model.html">Fogg Behavior Model</a></li><li><a href="galls-law.html">Gall’s Law</a></li><li><a href="gestalt-principles.html">Gestalt Principles</a></li><li><a href="goodharts-law.html">Goodhart’s Law</a></li><li><a href="grid-and-hierarchy.html">Grid and Hierarchy</a></li><li><a href="gutenberg-principle.html">Gutenberg Principle</a></li><li><a href="hicks-law.html">Hick’s Law</a></li><li><a href="hofstadters-law.html">Hofstadter’s Law</a></li><li><a href="hook-model.html">Hook Model</a></li><li><a href="ikea-effect.html">IKEA Effect</a></li><li><a href="jakobs-law.html">Jakob’s Law</a></li><li><a href="millers-law.html">Miller’s Law</a></li><li><a href="navigation-patterns.html">Navigation Patterns</a></li><li><a href="nielsens-heuristics.html">Nielsen’s 10 Heuristics</a></li><li><a href="normans-principles.html">Norman’s Principles</a></li><li><a href="paradox-of-choice.html">Paradox of Choice</a></li><li><a href="pareto-principle.html">Pareto Principle</a></li><li><a href="peak-end-rule.html">Peak-End Rule</a></li><li><a href="postels-law.html">Postel’s Law</a></li><li><a href="power-law-of-practice.html">Power Law of Practice</a></li><li><a href="progressive-disclosure.html">Progressive Disclosure</a></li><li><a href="rams-principles.html">Rams’ 10 Principles</a></li><li><a href="serial-position-effect.html">Serial Position Effect</a></li><li><a href="shneiderman-eight-golden-rules.html">Shneiderman’s Eight Golden Rules</a></li><li><a href="steering-law.html">Steering Law</a></li><li><a href="teslers-law.html">Tesler’s Law</a></li><li><a href="tognazzinis-first-principles.html">Tognazzini’s First Principles</a></li><li><a href="uncanny-valley.html">Uncanny Valley</a></li><li><a href="universal-icons.html">Universal Icons</a></li><li><a href="von-restorff-effect.html">Von Restorff Effect</a></li><li><a href="wcag-pour.html">WCAG and POUR</a></li><li><a href="weber-fechner-law.html">Weber-Fechner Law</a></li><li><a href="yerkes-dodson-law.html">Yerkes-Dodson Law</a></li><li><a href="zeigarnik-effect.html">Zeigarnik Effect</a></li></ul>
-        <h3 class="rl-head"><span class="rl-kind">Improvements</span></h3>
-        <ul class="rl-notes"><li>UX Guidelines launches in six languages: English, French, German, Spanish, Japanese, and Chinese.</li><li>Glossary, People, By Year, and Site Map pages, plus bookmarks, sharing, and a share image for every page in every language.</li></ul>
+    <article class="release-day" id="r-2026-08-23">
+      <time class="release-date" datetime="2026-08-23">August 23</time>
+      <div class="release-body">
+        <h3 class="release-heading"><span class="release-kind">New pages</span><span class="release-count">45</span></h3>
+        <ul class="release-pages"><li><a href="aesthetic-usability-effect.html">Aesthetic-Usability Effect</a></li><li><a href="automation-bias.html">Automation Bias</a></li><li><a href="chestertons-fence.html">Chesterton’s Fence</a></li><li><a href="cognitive-load-theory.html">Cognitive Load Theory</a></li><li><a href="contour-bias.html">Contour Bias</a></li><li><a href="conways-law.html">Conway’s Law</a></li><li><a href="curse-of-knowledge.html">Curse of Knowledge</a></li><li><a href="data-visualization.html">Data Visualization</a></li><li><a href="doherty-threshold.html">Doherty Threshold</a></li><li><a href="eye-scanning-patterns.html">Eye-Scanning Patterns</a></li><li><a href="fitts-law.html">Fitts’s Law</a></li><li><a href="fogg-behavior-model.html">Fogg Behavior Model</a></li><li><a href="galls-law.html">Gall’s Law</a></li><li><a href="gestalt-principles.html">Gestalt Principles</a></li><li><a href="goodharts-law.html">Goodhart’s Law</a></li><li><a href="grid-and-hierarchy.html">Grid and Hierarchy</a></li><li><a href="gutenberg-principle.html">Gutenberg Principle</a></li><li><a href="hicks-law.html">Hick’s Law</a></li><li><a href="hofstadters-law.html">Hofstadter’s Law</a></li><li><a href="hook-model.html">Hook Model</a></li><li><a href="ikea-effect.html">IKEA Effect</a></li><li><a href="jakobs-law.html">Jakob’s Law</a></li><li><a href="millers-law.html">Miller’s Law</a></li><li><a href="navigation-patterns.html">Navigation Patterns</a></li><li><a href="nielsens-heuristics.html">Nielsen’s 10 Heuristics</a></li><li><a href="normans-principles.html">Norman’s Principles</a></li><li><a href="paradox-of-choice.html">Paradox of Choice</a></li><li><a href="pareto-principle.html">Pareto Principle</a></li><li><a href="peak-end-rule.html">Peak-End Rule</a></li><li><a href="postels-law.html">Postel’s Law</a></li><li><a href="power-law-of-practice.html">Power Law of Practice</a></li><li><a href="progressive-disclosure.html">Progressive Disclosure</a></li><li><a href="rams-principles.html">Rams’ 10 Principles</a></li><li><a href="serial-position-effect.html">Serial Position Effect</a></li><li><a href="shneiderman-eight-golden-rules.html">Shneiderman’s Eight Golden Rules</a></li><li><a href="steering-law.html">Steering Law</a></li><li><a href="teslers-law.html">Tesler’s Law</a></li><li><a href="tognazzinis-first-principles.html">Tognazzini’s First Principles</a></li><li><a href="uncanny-valley.html">Uncanny Valley</a></li><li><a href="universal-icons.html">Universal Icons</a></li><li><a href="von-restorff-effect.html">Von Restorff Effect</a></li><li><a href="wcag-pour.html">WCAG and POUR</a></li><li><a href="weber-fechner-law.html">Weber-Fechner Law</a></li><li><a href="yerkes-dodson-law.html">Yerkes-Dodson Law</a></li><li><a href="zeigarnik-effect.html">Zeigarnik Effect</a></li></ul>
+        <h3 class="release-heading"><span class="release-kind">Improvements</span></h3>
+        <ul class="release-notes"><li>UX Guidelines launches in six languages: English, French, German, Spanish, Japanese, and Chinese.</li><li>Glossary, People, By Year, and Site Map pages, plus bookmarks, sharing, and a share image for every page in every language.</li></ul>
       </div>
     </article>
   </section>
@@ -473,7 +473,7 @@
 <script>
 // Month navigation: highlight the month in view; a click scrolls to it
 document.addEventListener('DOMContentLoaded', function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll('.rl-nav a'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side-nav a'));
   var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
   var scroller = window.uxScroller || window;
   var lock = -1, lockTimer = 0;

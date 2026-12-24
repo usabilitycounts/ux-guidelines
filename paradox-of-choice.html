@@ -2,7 +2,7 @@
 <html lang="en" data-page="choice-overload">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/paradox-of-choice.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/paradox-of-choice.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Paradox of Choice: Choice Overload and Decision Paralysis">
 <meta name="twitter:description" content="More options can mean fewer decisions. The research behind choice overload — and the patterns that get people past decision paralysis.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Paradox of Choice: Choice Overload and Decision Paralysis", "description": "More options can mean fewer decisions. The research behind choice overload — and the patterns that get people past decision paralysis.", "url": "https://www.ux-guidelines.com/paradox-of-choice.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/paradox-of-choice.html", "image": "https://www.ux-guidelines.com/og/en/paradox-of-choice.png", "datePublished": "2026-08-23", "dateModified": "2026-12-17", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Shape Choices"}, {"@type": "ListItem", "position": 3, "name": "Paradox of Choice: Choice Overload and Decision Paralysis", "item": "https://www.ux-guidelines.com/paradox-of-choice.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
     --c1: #6b6b6b;   /* paradox */
@@ -62,10 +62,10 @@
   /* Grid + cards */
 
   /* Card 1 spans full row */
-  .card.c1 .demo { aspect-ratio: 16 / 10; height: auto; display: flex; align-items: center; justify-content: center; text-align: center; }
-  .card.c1 .quote { font-size: var(--fs-feature); font-weight: 400; color: var(--text-primary); line-height: var(--lh-base); max-width: 720px; }
-  .card.c1 .quote em { font-style: italic;  font-weight: 500; }
-  .card.c1 .meta { grid-template-columns: 1fr 1fr; }
+  .card.card-1 .demo { aspect-ratio: 16 / 10; height: auto; display: flex; align-items: center; justify-content: center; text-align: center; }
+  .card.card-1 .quote { font-size: var(--fs-feature); font-weight: 400; color: var(--text-primary); line-height: var(--lh-base); max-width: 720px; }
+  .card.card-1 .quote em { font-style: italic;  font-weight: 500; }
+  .card.card-1 .meta { grid-template-columns: 1fr 1fr; }
 
   @keyframes grow-bar { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 
@@ -77,8 +77,8 @@
   .jar { width: 14px; height: 18px; background: var(--c2); border-radius: 2px 2px 3px 3px; opacity: 0.7; }
 
   @media (max-width: 600px) {
-    .card.c1 { grid-column: unset; }
-    .card.c1 .meta { grid-template-columns: 1fr 1fr; }
+    .card.card-1 { grid-column: unset; }
+    .card.card-1 .meta { grid-template-columns: 1fr 1fr; }
     
     
   }
@@ -88,34 +88,34 @@
   .law-feature .formula-box .quote em {  font-style: italic; font-weight: 500; }
 
   /* Choice overload illustrations */
-  .co { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
-  .co .grid { display: grid; gap: 8px; }
-  .co .tile { border-radius: 6px; background: var(--skel); opacity: 0.3; aspect-ratio: 1; }
-  .co .tile.faint { opacity: 0.15; }
-  .co .tile.b { background: var(--il-accent); opacity: 1; }
-  .co .split { display: flex; gap: 18px; flex: 1; min-height: 0; align-items: center; }
-  .co .row { height: 18px; border-radius: 6px; background: var(--surface); display: flex; align-items: center; padding: 0 10px; gap: 8px; }
-  .co .row i { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.55; display: block; }
-  .co .row.hot { background: rgba(56,189,248,0.15); }
-  .co .row.hot i { background: var(--il-accent); opacity: 1; }
-  .co .check { width: 12px; height: 12px; border-radius: 50%; background: var(--il-accent); margin-left: auto; flex: none; }
-  .co .radio { width: 12px; height: 12px; border-radius: 50%; background: var(--skel); opacity: 0.35; flex: none; }
-  .co .radio.on { background: var(--il-accent); opacity: 1; }
-  .co .chip { height: 18px; border-radius: 9px; background: var(--surface); padding: 0 12px; display: flex; align-items: center; flex: none; }
-  .co .chip i { height: 5px; width: 22px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
-  .co .chip.b { background: rgba(56,189,248,0.18); }
-  .co .chip.b i { background: var(--il-accent); opacity: 1; }
-  .co .cel { border-radius: 8px; background: var(--surface); flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 10px; }
-  .co .cel .th { border-radius: 5px; background: var(--skel); opacity: 0.3; flex: 1; }
-  .co .cel .l { height: 5px; border-radius: 2.5px; background: var(--skel); opacity: 0.4; }
-  .co .cel.b { background: rgba(56,189,248,0.12); }
-  .co .cel.b .th { background: var(--il-accent); opacity: 0.5; }
-  .co .cards { display: flex; gap: 10px; flex: 1; min-height: 0; }
-  .co .track { position: relative; height: 8px; border-radius: 4px; background: var(--surface); }
-  .co .track .band { position: absolute; top: 0; bottom: 0; border-radius: 4px; background: rgba(56,189,248,0.35); }
-  .co .track .knob { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: var(--il-accent); transform: translate(-50%,-50%); }
+  .options-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+  .options-drawing .grid { display: grid; gap: 8px; }
+  .options-drawing .tile { border-radius: 6px; background: var(--skel); opacity: 0.3; aspect-ratio: 1; }
+  .options-drawing .tile.faint { opacity: 0.15; }
+  .options-drawing .tile.is-accent { background: var(--il-accent); opacity: 1; }
+  .options-drawing .split { display: flex; gap: 18px; flex: 1; min-height: 0; align-items: center; }
+  .options-drawing .row { height: 18px; border-radius: 6px; background: var(--surface); display: flex; align-items: center; padding: 0 10px; gap: 8px; }
+  .options-drawing .row i { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.55; display: block; }
+  .options-drawing .row.is-highlighted { background: rgba(56,189,248,0.15); }
+  .options-drawing .row.is-highlighted i { background: var(--il-accent); opacity: 1; }
+  .options-drawing .check { width: 12px; height: 12px; border-radius: 50%; background: var(--il-accent); margin-left: auto; flex: none; }
+  .options-drawing .radio { width: 12px; height: 12px; border-radius: 50%; background: var(--skel); opacity: 0.35; flex: none; }
+  .options-drawing .radio.on { background: var(--il-accent); opacity: 1; }
+  .options-drawing .chip { height: 18px; border-radius: 9px; background: var(--surface); padding: 0 12px; display: flex; align-items: center; flex: none; }
+  .options-drawing .chip i { height: 5px; width: 22px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
+  .options-drawing .chip.is-accent { background: rgba(56,189,248,0.18); }
+  .options-drawing .chip.is-accent i { background: var(--il-accent); opacity: 1; }
+  .options-drawing .tile-card { border-radius: 8px; background: var(--surface); flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 10px; }
+  .options-drawing .tile-card .thumbnail { border-radius: 5px; background: var(--skel); opacity: 0.3; flex: 1; }
+  .options-drawing .tile-card .text-bar { height: 5px; border-radius: 2.5px; background: var(--skel); opacity: 0.4; }
+  .options-drawing .tile-card.is-accent { background: rgba(56,189,248,0.12); }
+  .options-drawing .tile-card.is-accent .thumbnail { background: var(--il-accent); opacity: 0.5; }
+  .options-drawing .cards { display: flex; gap: 10px; flex: 1; min-height: 0; }
+  .options-drawing .track { position: relative; height: 8px; border-radius: 4px; background: var(--surface); }
+  .options-drawing .track .band { position: absolute; top: 0; bottom: 0; border-radius: 4px; background: rgba(56,189,248,0.35); }
+  .options-drawing .track .knob { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: var(--il-accent); transform: translate(-50%,-50%); }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -318,11 +318,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Field study</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>The Jam Study</h3>
       <p class="desc"><a href="people.html#p-sheena-iyengar">Sheena Iyengar</a>’s 1995 supermarket experiment, published in 2000: a tasting display with 24 jams attracted more shoppers, but a display with only 6 jams converted ten times as many of the shoppers who stopped (30% versus 3%). More choice drew the crowd; less choice closed the sale.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A crowded grid of 24 small squares beside six larger ones, two of which are highlighted." class="il-stage"><svg class="il-svg" viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet"><g transform="translate(0 10)"><rect x="24" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="24" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="24" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="24" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="216" y="56" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/><rect x="264" y="56" width="40" height="40" rx="8" fill="var(--il-accent)"/><rect x="312" y="56" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/><rect x="216" y="104" width="40" height="40" rx="8" fill="var(--il-accent)"/><rect x="264" y="104" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/><rect x="312" y="104" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/></g></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A crowded grid of 24 small squares beside six larger ones, two of which are highlighted." class="drawing-stage"><svg class="drawing-svg" viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet"><g transform="translate(0 10)"><rect x="24" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="44" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="24" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="70" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="24" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="96" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="24" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="50" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="76" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="102" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="128" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="154" y="122" width="20" height="20" rx="5" fill="var(--skel)" opacity="0.35"/><rect x="216" y="56" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/><rect x="264" y="56" width="40" height="40" rx="8" fill="var(--il-accent)"/><rect x="312" y="56" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/><rect x="216" y="104" width="40" height="40" rx="8" fill="var(--il-accent)"/><rect x="264" y="104" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/><rect x="312" y="104" width="40" height="40" rx="8" fill="var(--skel)" opacity="0.35"/></g></svg></div></div>
     <div class="meta">
       <div><div class="label">Study</div><div class="value">Iyengar and Lepper, 2000</div></div>
       <div><div class="label">Result</div><div class="value">6 jams → 10× more sales</div></div>
@@ -334,11 +334,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Paralysis</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Decision Paralysis</h3>
       <p class="desc">When the cognitive cost of choosing exceeds the perceived benefit, users defer the decision entirely. They close the tab, save the cart for later, or pick “I’ll think about it” — and most never come back.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A grid of fifteen identical grey squares, with nothing to tell one from another." class="co"><div class="grid" style="grid-template-columns:repeat(5,1fr)"><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A grid of fifteen identical grey squares, with nothing to tell one from another." class="options-drawing"><div class="grid" style="grid-template-columns:repeat(5,1fr)"><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span><span class="tile faint"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Symptom</div><div class="value">Abandoned cart · long sessions</div></div>
       <div><div class="label">Cause</div><div class="value">Cost of choice &gt; perceived gain</div></div>
@@ -350,11 +350,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Regret</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Post-Decision Regret</h3>
       <p class="desc">Users who finally choose from a large set are less satisfied than those who chose from a small one. Every alternative becomes a hypothetical regret — “what if I’d picked the other one?”</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A list of five options with the second one picked and the other four left grey." class="co gap-7"><div class="row"><i class="w-30"></i><span class="radio"></span></div><div class="row hot"><i class="w-36"></i><span class="check"></span></div><div class="row"><i class="w-26"></i><span class="radio"></span></div><div class="row"><i class="w-32"></i><span class="radio"></span></div><div class="row"><i class="w-24"></i><span class="radio"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A list of five options with the second one picked and the other four left grey." class="options-drawing gap-7"><div class="row"><i class="width-30"></i><span class="radio"></span></div><div class="row is-highlighted"><i class="width-36"></i><span class="check"></span></div><div class="row"><i class="width-26"></i><span class="radio"></span></div><div class="row"><i class="width-32"></i><span class="radio"></span></div><div class="row"><i class="width-24"></i><span class="radio"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Reported</div><div class="value">Lower satisfaction with same item</div></div>
       <div><div class="label">Why</div><div class="value">Hypothetical alternatives loom</div></div>
@@ -366,11 +366,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Curation</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Curation Over Quantity</h3>
       <p class="desc">Editorial pre-selection — “our 5 picks” — converts better than the full catalog. The user trades infinite optionality for trust in your taste, and usually accepts.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three large cards, the first highlighted, stand above a row of eight tiny grey squares." class="il-stage"><svg class="il-svg" viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet"><rect x="26" y="24" width="102" height="106" rx="10" fill="rgba(56,189,248,0.14)"/><rect x="37" y="35" width="80" height="62" rx="6" fill="var(--il-accent)" opacity="0.55"/><rect x="37" y="108" width="64" height="7" rx="3.5" fill="var(--skel)" opacity="0.5"/><rect x="139" y="24" width="102" height="106" rx="10" fill="var(--surface)"/><rect x="150" y="35" width="80" height="62" rx="6" fill="var(--skel)" opacity="0.35"/><rect x="150" y="108" width="56" height="7" rx="3.5" fill="var(--skel)" opacity="0.5"/><rect x="252" y="24" width="102" height="106" rx="10" fill="var(--surface)"/><rect x="263" y="35" width="80" height="62" rx="6" fill="var(--skel)" opacity="0.35"/><rect x="263" y="108" width="60" height="7" rx="3.5" fill="var(--skel)" opacity="0.5"/><rect x="69" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="100" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="131" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="162" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="193" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="224" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="255" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="286" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Three large cards, the first highlighted, stand above a row of eight tiny grey squares." class="drawing-stage"><svg class="drawing-svg" viewBox="0 0 380 210" preserveAspectRatio="xMidYMid meet"><rect x="26" y="24" width="102" height="106" rx="10" fill="rgba(56,189,248,0.14)"/><rect x="37" y="35" width="80" height="62" rx="6" fill="var(--il-accent)" opacity="0.55"/><rect x="37" y="108" width="64" height="7" rx="3.5" fill="var(--skel)" opacity="0.5"/><rect x="139" y="24" width="102" height="106" rx="10" fill="var(--surface)"/><rect x="150" y="35" width="80" height="62" rx="6" fill="var(--skel)" opacity="0.35"/><rect x="150" y="108" width="56" height="7" rx="3.5" fill="var(--skel)" opacity="0.5"/><rect x="252" y="24" width="102" height="106" rx="10" fill="var(--surface)"/><rect x="263" y="35" width="80" height="62" rx="6" fill="var(--skel)" opacity="0.35"/><rect x="263" y="108" width="60" height="7" rx="3.5" fill="var(--skel)" opacity="0.5"/><rect x="69" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="100" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="131" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="162" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="193" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="224" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="255" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/><rect x="286" y="154" width="25" height="25" rx="6" fill="var(--skel)" opacity="0.25"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Discovery · Onboarding</div></div>
       <div><div class="label">Pattern</div><div class="value">Editor’s picks · Staff favorites</div></div>
@@ -382,11 +382,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Architecture</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>Choice Architecture</h3>
       <p class="desc">How options are framed shapes which ones get picked. A pre-selected default, a recommended badge, or simply listing options in a particular order steers behavior more than the choice itself.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three options in a list, the middle one preselected and carrying a highlighted badge." class="co gap-7"><div class="row"><span class="radio"></span><i class="w-28"></i></div><div class="row hot"><span class="radio on"></span><i class="w-34"></i><span class="chip b" style="margin-left:auto;height:14px"><i style="width:16px"></i></span></div><div class="row"><span class="radio"></span><i class="w-24"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three options in a list, the middle one preselected and carrying a highlighted badge." class="options-drawing gap-7"><div class="row"><span class="radio"></span><i class="width-28"></i></div><div class="row is-highlighted"><span class="radio on"></span><i class="width-34"></i><span class="chip is-accent" style="margin-left:auto;height:14px"><i style="width:16px"></i></span></div><div class="row"><span class="radio"></span><i class="width-24"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Levers</div><div class="value">Defaults · order · framing · badges</div></div>
       <div><div class="label">Concept</div><div class="value">Thaler and Sunstein · “Nudge”</div></div>
@@ -398,11 +398,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Filter</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Filter and Sort to Reduce</h3>
       <p class="desc">When you can’t reduce the catalog, let the user reduce it. Filters turn an unbrowsable 2,000 into a manageable 20 the user actually wants. Good filter UI is choice overload’s safety valve.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three filter chips, the first active, above a short list of three results." class="co gap-10"><div style="display:flex;gap:8px"><span class="chip b"><i></i></span><span class="chip"><i style="width:18px"></i></span><span class="chip"><i style="width:26px"></i></span></div><div class="row"><i class="w-36"></i></div><div class="row"><i class="w-30"></i></div><div class="row"><i class="w-33"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three filter chips, the first active, above a short list of three results." class="options-drawing gap-10"><div style="display:flex;gap:8px"><span class="chip is-accent"><i></i></span><span class="chip"><i style="width:18px"></i></span><span class="chip"><i style="width:26px"></i></span></div><div class="row"><i class="width-36"></i></div><div class="row"><i class="width-30"></i></div><div class="row"><i class="width-33"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">E-commerce · Catalogs · Search</div></div>
       <div><div class="label">Show</div><div class="value">Active filters · result count</div></div>
@@ -414,11 +414,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Personalize</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>Recommendations</h3>
       <p class="desc">Use data — popularity, similar users, prior behavior — to pre-narrow the set. “Because you watched…” is a choice reduction in disguise, and it’s why streaming services don’t show their full catalog up front.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A labeled highlighted rule introduces three suggested cards, the first one highlighted." class="co gap-12"><div style="display:flex;align-items:center;gap:10px"><span class="chip"><i></i></span><span style="flex:1;height:3px;border-radius:1.5px;background:var(--il-accent);display:block"></span></div><div class="cards" style="flex:0 0 52%"><div class="cel b"><span class="th"></span><span class="l w-76"></span></div><div class="cel"><span class="th"></span><span class="l w-68"></span></div><div class="cel"><span class="th"></span><span class="l w-80"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A labeled highlighted rule introduces three suggested cards, the first one highlighted." class="options-drawing gap-12"><div style="display:flex;align-items:center;gap:10px"><span class="chip"><i></i></span><span style="flex:1;height:3px;border-radius:1.5px;background:var(--il-accent);display:block"></span></div><div class="cards" style="flex:0 0 52%"><div class="tile-card is-accent"><span class="thumbnail"></span><span class="text-bar width-76"></span></div><div class="tile-card"><span class="thumbnail"></span><span class="text-bar width-68"></span></div><div class="tile-card"><span class="thumbnail"></span><span class="text-bar width-80"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Media · Shopping · News feeds</div></div>
       <div><div class="label">Inputs</div><div class="value">History · cohort · explicit prefs</div></div>
@@ -430,11 +430,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Compare</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Comparison Limits</h3>
       <p class="desc">Side-by-side comparison is useful for 2–4 items. Past that, the table becomes a fresh source of overload — too many rows of subtle differences, no clear “best” answer.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Five comparison columns, the second highlighted, with the last two fading out of view." class="co" style="flex-direction:row;gap:10px;align-items:stretch"><div class="cel"><span class="l" style="width:70%;opacity:0.6"></span><span class="l"></span><span class="l w-80"></span><span class="l w-60"></span></div><div class="cel b"><span class="l" style="width:70%;background:var(--il-accent);opacity:1"></span><span class="l"></span><span class="l w-80"></span><span class="l w-60"></span></div><div class="cel"><span class="l" style="width:70%;opacity:0.6"></span><span class="l"></span><span class="l w-80"></span><span class="l w-60"></span></div><div class="cel" style="opacity:0.35"><span class="l w-70"></span><span class="l"></span><span class="l w-80"></span></div><div class="cel" style="opacity:0.15"><span class="l w-70"></span><span class="l"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Five comparison columns, the second highlighted, with the last two fading out of view." class="options-drawing" style="flex-direction:row;gap:10px;align-items:stretch"><div class="tile-card"><span class="text-bar" style="width:70%;opacity:0.6"></span><span class="text-bar"></span><span class="text-bar width-80"></span><span class="text-bar width-60"></span></div><div class="tile-card is-accent"><span class="text-bar" style="width:70%;background:var(--il-accent);opacity:1"></span><span class="text-bar"></span><span class="text-bar width-80"></span><span class="text-bar width-60"></span></div><div class="tile-card"><span class="text-bar" style="width:70%;opacity:0.6"></span><span class="text-bar"></span><span class="text-bar width-80"></span><span class="text-bar width-60"></span></div><div class="tile-card" style="opacity:0.35"><span class="text-bar width-70"></span><span class="text-bar"></span><span class="text-bar width-80"></span></div><div class="tile-card" style="opacity:0.15"><span class="text-bar width-70"></span><span class="text-bar"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Sweet spot</div><div class="value">2 – 4 items</div></div>
       <div><div class="label">Past 4</div><div class="value">Let user pick 2 to compare</div></div>
@@ -446,11 +446,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Sweet spot</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>The Working Range</h3>
       <p class="desc">No magic number — it depends on the decision’s stakes, the user’s expertise, and visual differentiation. But the field-tested range that avoids both arbitrary-feeling sparseness and overload is roughly 3 to 10, with most teams landing around 5 to 7.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A slider with a highlighted band left of center and the handle resting inside it." class="co" style="gap:18px;padding:18px 34px"><div class="track"><span class="band" style="left:22%;width:34%"></span><span class="knob" style="left:38%"></span></div><div style="display:flex;justify-content:space-between"><span style="width:24px;height:6px;border-radius:3px;background:var(--skel);opacity:0.3;display:block"></span><span style="width:24px;height:6px;border-radius:3px;background:var(--skel);opacity:0.3;display:block"></span><span style="width:24px;height:6px;border-radius:3px;background:var(--skel);opacity:0.3;display:block"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A slider with a highlighted band left of center and the handle resting inside it." class="options-drawing" style="gap:18px;padding:18px 34px"><div class="track"><span class="band" style="left:22%;width:34%"></span><span class="knob" style="left:38%"></span></div><div style="display:flex;justify-content:space-between"><span style="width:24px;height:6px;border-radius:3px;background:var(--skel);opacity:0.3;display:block"></span><span style="width:24px;height:6px;border-radius:3px;background:var(--skel);opacity:0.3;display:block"></span><span style="width:24px;height:6px;border-radius:3px;background:var(--skel);opacity:0.3;display:block"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Default range</div><div class="value">3 – 10</div></div>
       <div><div class="label">Related</div><div class="value"><a href="millers-law.html">Miller’s Law</a> (7 ± 2)</div></div>
@@ -465,7 +465,7 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Three cards with the first highlighted, above an input field with a round send button." class="co gap-12"><div class="cards" style="flex:0 0 46%"><div class="cel b"><span class="th"></span><span class="l w-72"></span></div><div class="cel"><span class="th"></span><span class="l w-64"></span></div><div class="cel"><span class="th"></span><span class="l w-78"></span></div></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three cards with the first highlighted, above an input field with a round send button." class="options-drawing gap-12"><div class="cards" style="flex:0 0 46%"><div class="tile-card is-accent"><span class="thumbnail"></span><span class="text-bar width-72"></span></div><div class="tile-card"><span class="thumbnail"></span><span class="text-bar width-64"></span></div><div class="tile-card"><span class="thumbnail"></span><span class="text-bar width-78"></span></div></div><div class="chat-input"><span class="box"></span><span class="send"></span></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>AI Curates the Set</h3>
@@ -477,7 +477,7 @@
   </article>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="One highlighted choice with two small buttons beneath it for questioning or changing it." class="co gap-12"><div class="row hot hpx-26"><i class="w-40"></i><span class="check"></span></div><div style="display:flex;gap:8px"><span class="chip"><i style="width:18px"></i></span><span class="chip"><i style="width:26px"></i></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="One highlighted choice with two small buttons beneath it for questioning or changing it." class="options-drawing gap-12"><div class="row is-highlighted height-26"><i class="width-40"></i><span class="check"></span></div><div style="display:flex;gap:8px"><span class="chip"><i style="width:18px"></i></span><span class="chip"><i style="width:26px"></i></span></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>The Trust Trade</h3>
@@ -490,11 +490,11 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Overchoice" target="_blank" rel="noopener"><span class="title">Overchoice (Choice Overload)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/The_Paradox_of_Choice" target="_blank" rel="noopener"><span class="title">The Paradox of Choice — book</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Barry_Schwartz_(psychologist)" target="_blank" rel="noopener"><span class="title">Barry Schwartz</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
@@ -502,16 +502,16 @@
         <li><a href="https://en.wikipedia.org/wiki/Nudge_(book)" target="_blank" rel="noopener"><span class="title">Nudge — choice architecture</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Nielsen Norman Group</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Nielsen Norman Group</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/articles/psychology-study-guide/" target="_blank" rel="noopener"><span class="title">Psychology for UX — study guide</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.nngroup.com/articles/simplicity-vs-choice/" target="_blank" rel="noopener"><span class="title">Simplicity Wins over Abundance of Choice</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Talks and Original Sources</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Talks and Original Sources</h3>
+      <ul class="reference-list">
         <li><a href="https://www.ted.com/talks/barry_schwartz_the_paradox_of_choice" target="_blank" rel="noopener"><span class="title">Barry Schwartz — Paradox of Choice (TED)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.ted.com/talks/sheena_iyengar_how_to_make_choosing_easier" target="_blank" rel="noopener"><span class="title">Sheena Iyengar — How to Make Choosing Easier (TED)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>

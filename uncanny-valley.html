@@ -2,7 +2,7 @@
 <html lang="en" data-page="uncanny-valley">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/uncanny-valley.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/uncanny-valley.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,25 +44,25 @@
 <meta name="twitter:title" content="Uncanny Valley: Why Almost-Human Design Unsettles">
 <meta name="twitter:description" content="Masahiro Mori observed in 1970 that affinity for a humanlike figure rises with realism, then plunges into unease just short of convincing. The valley now swallows voices and text, not just faces.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Uncanny Valley: Why Almost-Human Design Unsettles", "description": "Masahiro Mori observed in 1970 that affinity for a humanlike figure rises with realism, then plunges into unease just short of convincing. The valley now swallows voices and text, not just faces.", "url": "https://www.ux-guidelines.com/uncanny-valley.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/uncanny-valley.html", "image": "https://www.ux-guidelines.com/og/en/uncanny-valley.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Retain Users"}, {"@type": "ListItem", "position": 3, "name": "Uncanny Valley: Why Almost-Human Design Unsettles", "item": "https://www.ux-guidelines.com/uncanny-valley.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
-  .uv-ghost { fill: none; stroke: var(--skel); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.35; }
-  .uv-dot { fill: var(--il-accent); }
-  .uv-row3 { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-evenly; }
-  .uv-face { width: 52px; height: 52px; border-radius: 50%; background: var(--skel); opacity: 0.5; }
-  .uv-face.off { border-radius: 42% 58% 55% 45%; opacity: 0.28; }
-  .uv-face.strong { opacity: 0.85; }
-  .uv-person { display: flex; flex-direction: column; align-items: center; gap: 10px; }
-  .uv-person i { display: block; width: 44px; height: 8px; border-radius: 4px; background: var(--skel); opacity: 0.35; }
-  .uv-wave { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; gap: 5px; padding: 0 30px; }
-  .uv-wave span { width: 7px; border-radius: 3.5px; background: var(--il-accent); }
-  .uv-wave span.off { background: var(--skel); opacity: 0.3; }
-  .uv-chat { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 0 32px; }
-  .uv-bubble { height: 26px; border-radius: 13px; background: var(--skel); opacity: 0.32; width: 55%; }
-  .uv-bubble.me { align-self: flex-end; background: var(--il-accent); opacity: 0.85; width: 44%; }
-  .uv-bubble.off { border-radius: 13px 13px 13px 3px; opacity: 0.18; width: 62%; }
+  .uncanny-ghost { fill: none; stroke: var(--skel); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.35; }
+  .uncanny-dot { fill: var(--il-accent); }
+  .uncanny-row { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-evenly; }
+  .uncanny-face { width: 52px; height: 52px; border-radius: 50%; background: var(--skel); opacity: 0.5; }
+  .uncanny-face.off { border-radius: 42% 58% 55% 45%; opacity: 0.28; }
+  .uncanny-face.strong { opacity: 0.85; }
+  .uncanny-person { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .uncanny-person i { display: block; width: 44px; height: 8px; border-radius: 4px; background: var(--skel); opacity: 0.35; }
+  .uncanny-wave { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; gap: 5px; padding: 0 30px; }
+  .uncanny-wave span { width: 7px; border-radius: 3.5px; background: var(--il-accent); }
+  .uncanny-wave span.off { background: var(--skel); opacity: 0.3; }
+  .uncanny-chat { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 0 32px; }
+  .uncanny-bubble { height: 26px; border-radius: 13px; background: var(--skel); opacity: 0.32; width: 55%; }
+  .uncanny-bubble.is-sent { align-self: flex-end; background: var(--il-accent); opacity: 0.85; width: 44%; }
+  .uncanny-bubble.off { border-radius: 13px 13px 13px 3px; opacity: 0.18; width: 62%; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -264,13 +264,13 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">The curve</span>
-      <span class="num">01 / 08</span>
+      <span class="card-number">01 / 08</span>
       <h3>The Shape of the Valley</h3>
       <p class="desc">Affinity climbs as a figure gains human likeness — a toy robot beats an industrial arm. Then, just short of convincing, the curve plunges: the figure stops reading as a charming machine and starts reading as a wrong human.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A rising curve plunges into a sharp dip, marked with a dot, then climbs higher." class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
-      <path class="il-stroke" d="M16 168 C70 156 112 108 150 78 C168 64 184 56 196 68 C210 84 218 148 230 164 C242 178 254 132 270 96 C292 48 332 26 364 20" style="stroke-dasharray:520;stroke-dashoffset:520;animation:dash 2s 0.4s ease forwards"/>
-      <circle class="uv-dot" cx="231" cy="164" r="7"/>
+    <div class="demo"><div role="img" aria-label="A rising curve plunges into a sharp dip, marked with a dot, then climbs higher." class="drawing-stage"><svg class="drawing-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
+      <path class="drawing-stroke" d="M16 168 C70 156 112 108 150 78 C168 64 184 56 196 68 C210 84 218 148 230 164 C242 178 254 132 270 96 C292 48 332 26 364 20" style="stroke-dasharray:520;stroke-dashoffset:520;animation:dash 2s 0.4s ease forwards"/>
+      <circle class="uncanny-dot" cx="231" cy="164" r="7"/>
     </svg></div></div>
     <div class="meta">
       <div><div class="label">X axis</div><div class="value">Human likeness</div></div>
@@ -281,13 +281,13 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Motion</span>
-      <span class="num">02 / 08</span>
+      <span class="card-number">02 / 08</span>
       <h3>Movement Deepens the Valley</h3>
       <p class="desc">Mori’s second observation: motion amplifies everything. A still figure that is slightly off is unsettling; the same figure moving — with dead eyes or mistimed gestures — is far worse. Animation raises the peaks and digs the valley deeper.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two valley curves, the highlighted one rising higher and dipping far deeper than the grey." class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
-      <path class="uv-ghost" d="M16 156 C70 146 116 112 156 90 C174 80 188 76 200 86 C212 96 220 128 232 138 C244 148 258 118 276 94 C300 62 336 44 364 38"/>
-      <path class="il-stroke" d="M16 168 C70 154 112 100 150 68 C168 54 184 46 196 60 C210 78 218 162 230 176 C242 188 254 134 270 94 C292 44 332 22 364 16" style="stroke-dasharray:560;stroke-dashoffset:560;animation:dash 2s 0.5s ease forwards"/>
+    <div class="demo"><div role="img" aria-label="Two valley curves, the highlighted one rising higher and dipping far deeper than the grey." class="drawing-stage"><svg class="drawing-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
+      <path class="uncanny-ghost" d="M16 156 C70 146 116 112 156 90 C174 80 188 76 200 86 C212 96 220 128 232 138 C244 148 258 118 276 94 C300 62 336 44 364 38"/>
+      <path class="drawing-stroke" d="M16 168 C70 154 112 100 150 68 C168 54 184 46 196 60 C210 78 218 162 230 176 C242 188 254 134 270 94 C292 44 332 22 364 16" style="stroke-dasharray:560;stroke-dashoffset:560;animation:dash 2s 0.5s ease forwards"/>
     </svg></div></div>
     <div class="meta">
       <div><div class="label">Still</div><div class="value">Shallow dip</div></div>
@@ -298,11 +298,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Design</span>
-      <span class="num">03 / 08</span>
+      <span class="card-number">03 / 08</span>
       <h3>Stylize or Perfect</h3>
       <p class="desc">The valley has two safe shores. Deliberate stylization — Pixar faces, cartoon mascots, obvious robots — sits happily on the near side. Flawless realism sits on the far side. The expensive mistake is stopping in between.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three figures in a row, a plain circle, a pale irregular blob and a darker circle." class="uv-row3"><span class="uv-face"></span><span class="uv-face off"></span><span class="uv-face strong"></span></div></div>
+    <div class="demo"><div role="img" aria-label="Three figures in a row, a plain circle, a pale irregular blob and a darker circle." class="uncanny-row"><span class="uncanny-face"></span><span class="uncanny-face off"></span><span class="uncanny-face strong"></span></div></div>
     <div class="meta">
       <div><div class="label">Near shore</div><div class="value">Honest stylization</div></div>
       <div><div class="label">Far shore</div><div class="value">Flawless realism</div></div>
@@ -312,14 +312,14 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Faces</span>
-      <span class="num">04 / 08</span>
+      <span class="card-number">04 / 08</span>
       <h3>Faces, Avatars, and CGI</h3>
       <p class="desc">Audiences flinched at the near-human faces of early CGI films while cheerfully loving stylized ones. Product avatars follow the same rule: a friendly illustrated character outperforms a photoreal face that blinks a little wrong.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three labelled avatars, the middle one pale and oddly shaped between two round ones." class="uv-row3">
-      <div class="uv-person"><span class="uv-face" style="width:44px;height:44px"></span><i></i></div>
-      <div class="uv-person"><span class="uv-face off" style="width:44px;height:44px"></span><i></i></div>
-      <div class="uv-person"><span class="uv-face strong" style="width:44px;height:44px"></span><i></i></div>
+    <div class="demo"><div role="img" aria-label="Three labelled avatars, the middle one pale and oddly shaped between two round ones." class="uncanny-row">
+      <div class="uncanny-person"><span class="uncanny-face" style="width:44px;height:44px"></span><i></i></div>
+      <div class="uncanny-person"><span class="uncanny-face off" style="width:44px;height:44px"></span><i></i></div>
+      <div class="uncanny-person"><span class="uncanny-face strong" style="width:44px;height:44px"></span><i></i></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Loved</div><div class="value">Stylized characters</div></div>
@@ -330,11 +330,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Why</span>
-      <span class="num">05 / 08</span>
+      <span class="card-number">05 / 08</span>
       <h3>Why It Happens</h3>
       <p class="desc">The leading explanations agree on the mechanism: a near-human figure makes the brain predict a human, and every subtle miss — skin, gaze, rhythm — is a prediction error. The figure is judged as a defective person, not an impressive machine.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A list of six rows in two groups, with a couple of lines knocked out of alignment." class="il split"><div class="col"><div class="row"><i class="w-34"></i></div><div class="row"><i class="w-28"></i></div><div class="row"><i class="w-31"></i></div></div><div class="col"><div class="row"><i style="width:34%;margin-left:12%"></i></div><div class="row"><i class="w-28"></i></div><div class="row"><i style="width:31%;margin-left:8%"></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A list of six rows in two groups, with a couple of lines knocked out of alignment." class="drawing split"><div class="column"><div class="row"><i class="width-34"></i></div><div class="row"><i class="width-28"></i></div><div class="row"><i class="width-31"></i></div></div><div class="column"><div class="row"><i style="width:34%;margin-left:12%"></i></div><div class="row"><i class="width-28"></i></div><div class="row"><i style="width:31%;margin-left:8%"></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Expectation</div><div class="value">A human</div></div>
       <div><div class="label">Perception</div><div class="value">Almost a human</div></div>
@@ -344,14 +344,14 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Practice</span>
-      <span class="num">06 / 08</span>
+      <span class="card-number">06 / 08</span>
       <h3>Designing Around the Valley</h3>
       <p class="desc">Pick a shore before you build. Set expectations early — a machine that announces itself as a machine is judged as one. And when realism is the goal, budget for the last five percent, because that is where the valley lives.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A grey valley curve with highlighted dots on both sides of the dip, never inside it." class="il-stage"><svg class="il-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
-      <path class="uv-ghost" d="M16 168 C70 156 112 108 150 78 C168 64 184 56 196 68 C210 84 218 148 230 164 C242 178 254 132 270 96 C292 48 332 26 364 20"/>
-      <circle class="uv-dot" cx="150" cy="78" r="7"/>
-      <circle class="uv-dot" cx="352" cy="23" r="7"/>
+    <div class="demo"><div role="img" aria-label="A grey valley curve with highlighted dots on both sides of the dip, never inside it." class="drawing-stage"><svg class="drawing-svg" viewBox="0 0 380 200" preserveAspectRatio="none">
+      <path class="uncanny-ghost" d="M16 168 C70 156 112 108 150 78 C168 64 184 56 196 68 C210 84 218 148 230 164 C242 178 254 132 270 96 C292 48 332 26 364 20"/>
+      <circle class="uncanny-dot" cx="150" cy="78" r="7"/>
+      <circle class="uncanny-dot" cx="352" cy="23" r="7"/>
     </svg></div></div>
     <div class="meta">
       <div><div class="label">Decide</div><div class="value">Which shore, up front</div></div>
@@ -369,14 +369,14 @@
   <article class="card">
     <div class="card-header">
       <span class="tag ai-tag">In the Age of AI</span>
-      <span class="num">07 / 08</span>
+      <span class="card-number">07 / 08</span>
       <h3>The Voice Valley</h3>
       <p class="desc">Synthetic voices with human fillers — breaths, “um,” warm hesitation — triggered the same recoil as near-human faces: people felt tricked, not charmed. A capable voice that is honestly synthetic sits safely on the near shore.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A sound waveform with a faded, faltering gap between two lively highlighted bursts." class="uv-wave">
-      <span class="hpx-22"></span><span class="hpx-44"></span><span class="hpx-30"></span><span class="hpx-56"></span><span class="hpx-38"></span><span class="hpx-50"></span>
-      <span class="off hpx-14"></span><span class="off hpx-10"></span><span class="off hpx-16"></span><span class="off hpx-9"></span>
-      <span class="hpx-46"></span><span class="hpx-28"></span><span class="hpx-52"></span><span class="hpx-34"></span><span class="hpx-20"></span>
+    <div class="demo"><div role="img" aria-label="A sound waveform with a faded, faltering gap between two lively highlighted bursts." class="uncanny-wave">
+      <span class="height-22"></span><span class="height-44"></span><span class="height-30"></span><span class="height-56"></span><span class="height-38"></span><span class="height-50"></span>
+      <span class="off height-14"></span><span class="off height-10"></span><span class="off height-16"></span><span class="off height-9"></span>
+      <span class="height-46"></span><span class="height-28"></span><span class="height-52"></span><span class="height-34"></span><span class="height-20"></span>
     </div></div>
     <div class="meta">
       <div><div class="label">Backlash</div><div class="value">Feeling deceived</div></div>
@@ -386,14 +386,14 @@
   <article class="card">
     <div class="card-header">
       <span class="tag ai-tag">In the Age of AI</span>
-      <span class="num">08 / 08</span>
+      <span class="card-number">08 / 08</span>
       <h3>The Text Valley</h3>
       <p class="desc">AI prose falls into the valley too: generic warmth, hedged symmetry, empathy with nobody behind it. Readers sense the almost-human rhythm before they can name it. Honest, plainly machine-assisted writing reads better than an imitation of a person.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A chat of three message bubbles, with the middle reply on the right highlighted." class="uv-chat">
-      <span class="uv-bubble"></span>
-      <span class="uv-bubble me"></span>
-      <span class="uv-bubble off"></span>
+    <div class="demo"><div role="img" aria-label="A chat of three message bubbles, with the middle reply on the right highlighted." class="uncanny-chat">
+      <span class="uncanny-bubble"></span>
+      <span class="uncanny-bubble is-sent"></span>
+      <span class="uncanny-bubble off"></span>
     </div></div>
     <div class="meta">
       <div><div class="label">Tell</div><div class="value">Almost-right rhythm</div></div>
@@ -404,18 +404,18 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Uncanny_valley" target="_blank" rel="noopener"><span class="title">Uncanny Valley</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Masahiro_Mori_(roboticist)" target="_blank" rel="noopener"><span class="title">Masahiro Mori — roboticist</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">IEEE Spectrum</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">IEEE Spectrum</h3>
+      <ul class="reference-list">
         <li><a href="https://spectrum.ieee.org/the-uncanny-valley" target="_blank" rel="noopener"><span class="title">The Uncanny Valley — the original essay, translated</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>

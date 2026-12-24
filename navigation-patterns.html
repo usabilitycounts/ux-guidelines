@@ -2,7 +2,7 @@
 <html lang="en" data-page="navigation">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/navigation-patterns.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/navigation-patterns.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Navigation Patterns: Global, Local, Breadcrumbs, and Search">
 <meta name="twitter:description" content="Navigation is the connective tissue of a product. Each layer does a different job — give them the right weight and the structure becomes invisible.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Navigation Patterns: Global, Local, Breadcrumbs, and Search", "description": "Navigation is the connective tissue of a product. Each layer does a different job — give them the right weight and the structure becomes invisible.", "url": "https://www.ux-guidelines.com/navigation-patterns.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/navigation-patterns.html", "image": "https://www.ux-guidelines.com/og/en/navigation-patterns.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Design Controls"}, {"@type": "ListItem", "position": 3, "name": "Navigation Patterns: Global, Local, Breadcrumbs, and Search", "item": "https://www.ux-guidelines.com/navigation-patterns.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
     --ai: #0d9488;
@@ -55,70 +55,70 @@
 
   /* Demo helpers */
   .browser-mini { background: var(--bg); border: 1.5px solid var(--border); border-radius: 14px; overflow: hidden; }
-  .bm-bar { height: 30px; background: #ececec; border-bottom: 1.5px solid var(--border); display: flex; align-items: center; gap: 8px; padding: 0 14px; }
-  .bm-dot { width: 13px; height: 13px; border-radius: 50%; background: #9a9a9a; }
-  .bm-url { flex: 1; height: 13px; margin-left: 10px; border-radius: 6.5px; background: rgba(107, 107, 107, 0.22); }
+  .browser-mini-bar { height: 30px; background: #ececec; border-bottom: 1.5px solid var(--border); display: flex; align-items: center; gap: 8px; padding: 0 14px; }
+  .browser-mini-dot { width: 13px; height: 13px; border-radius: 50%; background: #9a9a9a; }
+  .browser-mini-url { flex: 1; height: 13px; margin-left: 10px; border-radius: 6.5px; background: rgba(107, 107, 107, 0.22); }
 
   
-  .bf-body { flex: 1 1 auto; min-height: 0; padding: 0; background: transparent; display: flex; }
+  .browser-frame-body { flex: 1 1 auto; min-height: 0; padding: 0; background: transparent; display: flex; }
   /* browser-frame illustrations fill the whole tile (match .browser) */
   .demo:has(.browser-frame), .demo:has(.browser-mini) { padding: 0 !important; background: none; border: none; }
   .demo:has(.browser-frame) > .demo-label, .demo:has(.browser-frame) > .demo-tag, .demo:has(.browser-mini) > .demo-label, .demo:has(.browser-mini) > .demo-tag { display: none; }
 
   /* Navigation pattern illustrations */
-  .nv { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; }
-  .nv .b { background: var(--skel); opacity: 0.55; border-radius: 4px; display: block; }
-  .nv .b.faint { opacity: 0.32; }
-  .nv .hot { background: var(--il-accent); opacity: 1; border-radius: 4px; }
-  .nv .hotwash { background: rgba(56,189,248,0.16); border-radius: 8px; }
-  .nv-bar { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 8px; }
-  .nv-bar .logo { width: 9px; height: 9px; border-radius: 50%; background: var(--skel-strong); opacity: 0.7; }
-  .nv-bar .pill { width: 26px; height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.6; }
-  .nv-bar .pill.hot { opacity: 1; }
-  .nv-body { flex: 1; display: flex; flex-direction: column; gap: 7px; padding: 6px 0; }
-  .nv-body .b { height: 6px; }
-  .nv-body .blk { height: 26px; border-radius: 6px; margin-top: 4px; }
-  .nv-cols { display: flex; gap: 12px; flex: 1; }
-  .nv-side { flex: 0 0 30%; display: flex; flex-direction: column; gap: 8px; padding: 10px; border-radius: 8px; }
-  .nv-side .b { height: 7px; }
-  .nv-main { flex: 1; display: flex; flex-direction: column; gap: 7px; padding: 10px 0; }
-  .nv-main .b { height: 6px; }
-  .nv-crumbs { display: flex; align-items: center; gap: 7px; padding: 4px 0; }
-  .nv-crumbs .c { height: 8px; width: 34px; border-radius: 4px; background: var(--skel); opacity: 0.5; }
-  .nv-crumbs .sep { width: 4px; height: 4px; border-radius: 50%; background: var(--skel); opacity: 0.5; }
-  .nv-crumbs .c.hot { opacity: 1; width: 46px; }
-  .nv-foot { border-radius: 8px; padding: 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 16px; }
-  .nv-foot .b { height: 5px; }
-  .nv-chat { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 8px; justify-content: flex-end; padding: 6px 0; }
-  .nv-chat .bub { border-radius: 10px; padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; max-width: 62%; }
-  .nv-chat .bub.user { align-self: flex-end; background: var(--skel-strong); opacity: 0.75; border-bottom-right-radius: 3px; }
-  .nv-chat .bub.user i { height: 5px; border-radius: 2px; background: var(--bg); opacity: 0.8; display: block; }
-  .nv-chat .bub.ai { align-self: flex-start; background: var(--surface); border-bottom-left-radius: 3px; }
-  .nv-chat .bub.ai i { height: 5px; border-radius: 2px; background: var(--skel); opacity: 0.7; display: block; }
-  .nv-input { display: flex; align-items: center; gap: 8px; }
-  .nv-input .box { flex: 1; height: 24px; background: var(--surface); border-radius: 12px; }
-  .nv-input .send { width: 24px; height: 24px; border-radius: 50%; background: var(--il-accent); flex: none; }
-  .nv-list { flex: 1; display: flex; flex-direction: column; gap: 8px; justify-content: center; }
-  .nv-list .row { height: 24px; border-radius: 6px; background: var(--skel); opacity: 0.22; display: flex; align-items: center; padding: 0 10px; gap: 8px; }
-  .nv-list .row.hot { background: rgba(56,189,248,0.15); opacity: 1; }
-  .nv-list .row i { height: 6px; width: 40%; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; display: block; }
-  .nv-list .row.hot i { background: var(--il-accent); opacity: 1; }
-  .nv-list .row .spark { width: 10px; height: 10px; border-radius: 50%; background: var(--il-accent); margin-left: auto; }
+  .navigation-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; }
+  .navigation-drawing .block { background: var(--skel); opacity: 0.55; border-radius: 4px; display: block; }
+  .navigation-drawing .block.faint { opacity: 0.32; }
+  .navigation-drawing .is-highlighted { background: var(--il-accent); opacity: 1; border-radius: 4px; }
+  .navigation-drawing .hotwash { background: rgba(56,189,248,0.16); border-radius: 8px; }
+  .navigation-bar { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 8px; }
+  .navigation-bar .logo { width: 9px; height: 9px; border-radius: 50%; background: var(--skel-strong); opacity: 0.7; }
+  .navigation-bar .pill { width: 26px; height: 6px; border-radius: 3px; background: var(--skel); opacity: 0.6; }
+  .navigation-bar .pill.is-highlighted { opacity: 1; }
+  .navigation-body { flex: 1; display: flex; flex-direction: column; gap: 7px; padding: 6px 0; }
+  .navigation-body .block { height: 6px; }
+  .navigation-body .shape-block { height: 26px; border-radius: 6px; margin-top: 4px; }
+  .navigation-cols { display: flex; gap: 12px; flex: 1; }
+  .navigation-side { flex: 0 0 30%; display: flex; flex-direction: column; gap: 8px; padding: 10px; border-radius: 8px; }
+  .navigation-side .block { height: 7px; }
+  .navigation-main { flex: 1; display: flex; flex-direction: column; gap: 7px; padding: 10px 0; }
+  .navigation-main .block { height: 6px; }
+  .navigation-crumbs { display: flex; align-items: center; gap: 7px; padding: 4px 0; }
+  .navigation-crumbs .crumb { height: 8px; width: 34px; border-radius: 4px; background: var(--skel); opacity: 0.5; }
+  .navigation-crumbs .sep { width: 4px; height: 4px; border-radius: 50%; background: var(--skel); opacity: 0.5; }
+  .navigation-crumbs .crumb.is-highlighted { opacity: 1; width: 46px; }
+  .navigation-foot { border-radius: 8px; padding: 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 16px; }
+  .navigation-foot .block { height: 5px; }
+  .navigation-chat { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 8px; justify-content: flex-end; padding: 6px 0; }
+  .navigation-chat .bubble { border-radius: 10px; padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; max-width: 62%; }
+  .navigation-chat .bubble.user { align-self: flex-end; background: var(--skel-strong); opacity: 0.75; border-bottom-right-radius: 3px; }
+  .navigation-chat .bubble.user i { height: 5px; border-radius: 2px; background: var(--bg); opacity: 0.8; display: block; }
+  .navigation-chat .bubble.ai { align-self: flex-start; background: var(--surface); border-bottom-left-radius: 3px; }
+  .navigation-chat .bubble.ai i { height: 5px; border-radius: 2px; background: var(--skel); opacity: 0.7; display: block; }
+  .navigation-input { display: flex; align-items: center; gap: 8px; }
+  .navigation-input .box { flex: 1; height: 24px; background: var(--surface); border-radius: 12px; }
+  .navigation-input .send { width: 24px; height: 24px; border-radius: 50%; background: var(--il-accent); flex: none; }
+  .navigation-list { flex: 1; display: flex; flex-direction: column; gap: 8px; justify-content: center; }
+  .navigation-list .row { height: 24px; border-radius: 6px; background: var(--skel); opacity: 0.22; display: flex; align-items: center; padding: 0 10px; gap: 8px; }
+  .navigation-list .row.is-highlighted { background: rgba(56,189,248,0.15); opacity: 1; }
+  .navigation-list .row i { height: 6px; width: 40%; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; display: block; }
+  .navigation-list .row.is-highlighted i { background: var(--il-accent); opacity: 1; }
+  .navigation-list .row .spark { width: 10px; height: 10px; border-radius: 50%; background: var(--il-accent); margin-left: auto; }
   /* A small card is shorter than the drawing was made for, whatever the screen */
-  .demo:has(> .nv) { container-type: inline-size; }
+  .demo:has(> .navigation-drawing) { container-type: inline-size; }
   @container (max-width: 360px) {
-    .nv { padding: 12px 20px; gap: 7px; }
-    .nv-body, .nv-main { gap: 5px; padding: 3px 0; }
-    .nv-body .blk { height: 22px; margin-top: 2px; }
-    .nv-side { gap: 6px; padding: 8px 10px; }
-    .nv-side .b { height: 6px; }
-    .nv-chat { gap: 5px; padding: 0; }
-    .nv-chat .bub { padding: 5px 10px; }
-    .nv-chat .bub.ai i { max-width: 100%; }
-    .nv-body .b:last-child:nth-child(6) { display: none; }
+    .navigation-drawing { padding: 12px 20px; gap: 7px; }
+    .navigation-body, .navigation-main { gap: 5px; padding: 3px 0; }
+    .navigation-body .shape-block { height: 22px; margin-top: 2px; }
+    .navigation-side { gap: 6px; padding: 8px 10px; }
+    .navigation-side .block { height: 6px; }
+    .navigation-chat { gap: 5px; padding: 0; }
+    .navigation-chat .bubble { padding: 5px 10px; }
+    .navigation-chat .bubble.ai i { max-width: 100%; }
+    .navigation-body .block:last-child:nth-child(6) { display: none; }
   }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -299,19 +299,19 @@
 <h2 class="visually-hidden examples-head">Examples</h2>
 
   <!-- 1. Global / Primary -->
-  <article class="card n1">
+  <article class="card card-1">
     <div class="card-header">
       <span class="tag">Primary</span>
       <h3>Global Navigation</h3>
       <p class="desc">The persistent top-level nav present across the whole product. It exposes the main sections of the site or app and stays put as users move around — the stable map everything else hangs off of.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A highlighted bar spans the top of the page, above the content." class="nv">
-      <div class="nv-bar hotwash"><span class="logo"></span><span class="flex-1"></span><span class="pill hot" style="background:var(--il-accent)"></span><span class="pill"></span><span class="pill"></span><span class="pill"></span></div>
-      <div class="nv-body">
-        <span class="b" style="width:45%;height:9px"></span>
-        <span class="b faint w-92"></span><span class="b faint w-85"></span>
-        <span class="b faint blk w-100"></span>
-        <span class="b faint w-88"></span><span class="b faint w-70"></span>
+    <div class="demo"><div role="img" aria-label="A highlighted bar spans the top of the page, above the content." class="navigation-drawing">
+      <div class="navigation-bar hotwash"><span class="logo"></span><span class="flex-1"></span><span class="pill is-highlighted" style="background:var(--il-accent)"></span><span class="pill"></span><span class="pill"></span><span class="pill"></span></div>
+      <div class="navigation-body">
+        <span class="block" style="width:45%;height:9px"></span>
+        <span class="block faint width-92"></span><span class="block faint width-85"></span>
+        <span class="block faint shape-block width-100"></span>
+        <span class="block faint width-88"></span><span class="block faint width-70"></span>
       </div>
     </div></div>
     <div class="meta">
@@ -322,25 +322,25 @@
   </article>
 
   <!-- 2. Local / Secondary -->
-  <article class="card n2">
+  <article class="card card-2">
     <div class="card-header">
       <span class="tag">Secondary</span>
       <h3>Local Navigation</h3>
       <p class="desc">Contextual nav within a section, showing the siblings and children of the current area. It lets people browse around where they already are without zooming all the way back out to the top level.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A highlighted sidebar of grouped links runs down the left of the content." class="nv">
-      <div class="nv-cols">
-        <div class="nv-side hotwash">
-          <span class="b" style="width:70%;height:8px;opacity:0.6"></span>
-          <span class="hot" style="height:12px;width:100%"></span>
-          <span class="b w-85"></span><span class="b w-75"></span><span class="b" style="width:66%;height:8px;opacity:0.6;margin-top:6px"></span>
-          <span class="b w-82"></span><span class="b w-64"></span>
+    <div class="demo"><div role="img" aria-label="A highlighted sidebar of grouped links runs down the left of the content." class="navigation-drawing">
+      <div class="navigation-cols">
+        <div class="navigation-side hotwash">
+          <span class="block" style="width:70%;height:8px;opacity:0.6"></span>
+          <span class="is-highlighted" style="height:12px;width:100%"></span>
+          <span class="block width-85"></span><span class="block width-75"></span><span class="block" style="width:66%;height:8px;opacity:0.6;margin-top:6px"></span>
+          <span class="block width-82"></span><span class="block width-64"></span>
         </div>
-        <div class="nv-main">
-          <span class="b faint" style="width:55%;height:9px"></span>
-          <span class="b faint w-95"></span><span class="b faint w-88"></span>
-          <span class="b faint" style="width:100%;height:22px;opacity:0.12;border-radius:6px"></span>
-          <span class="b faint w-92"></span><span class="b faint w-85"></span><span class="b faint w-60"></span>
+        <div class="navigation-main">
+          <span class="block faint" style="width:55%;height:9px"></span>
+          <span class="block faint width-95"></span><span class="block faint width-88"></span>
+          <span class="block faint" style="width:100%;height:22px;opacity:0.12;border-radius:6px"></span>
+          <span class="block faint width-92"></span><span class="block faint width-85"></span><span class="block faint width-60"></span>
         </div>
       </div>
     </div></div>
@@ -352,19 +352,19 @@
   </article>
 
   <!-- 3. Utility -->
-  <article class="card n3">
+  <article class="card card-3">
     <div class="card-header">
       <span class="tag">Supporting</span>
       <h3>Utility Navigation</h3>
       <p class="desc">Account, settings, search, help, cart — the supporting tools that sit apart from the content hierarchy, often in the top-right. They’re available everywhere but aren’t part of the main browsing path.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three highlighted round icons sit apart in the top right corner." class="nv">
-      <div class="nv-bar"><span class="logo"></span><span class="pill" style="opacity:0.35"></span><span class="flex-1"></span><span class="hot" style="width:10px;height:10px;border-radius:50%"></span><span class="hot" style="width:10px;height:10px;border-radius:50%"></span><span class="hot" style="width:14px;height:14px;border-radius:50%"></span></div>
-      <div class="nv-body">
-        <span class="b" style="width:45%;height:9px"></span>
-        <span class="b faint w-92"></span><span class="b faint w-85"></span>
-        <span class="b faint blk w-100"></span>
-        <span class="b faint w-88"></span><span class="b faint w-70"></span>
+    <div class="demo"><div role="img" aria-label="Three highlighted round icons sit apart in the top right corner." class="navigation-drawing">
+      <div class="navigation-bar"><span class="logo"></span><span class="pill" style="opacity:0.35"></span><span class="flex-1"></span><span class="is-highlighted" style="width:10px;height:10px;border-radius:50%"></span><span class="is-highlighted" style="width:10px;height:10px;border-radius:50%"></span><span class="is-highlighted" style="width:14px;height:14px;border-radius:50%"></span></div>
+      <div class="navigation-body">
+        <span class="block" style="width:45%;height:9px"></span>
+        <span class="block faint width-92"></span><span class="block faint width-85"></span>
+        <span class="block faint shape-block width-100"></span>
+        <span class="block faint width-88"></span><span class="block faint width-70"></span>
       </div>
     </div></div>
     <div class="meta">
@@ -375,19 +375,19 @@
   </article>
 
   <!-- 4. Breadcrumbs -->
-  <article class="card n4">
+  <article class="card card-4">
     <div class="card-header">
       <span class="tag">Wayfinding</span>
       <h3>Breadcrumbs</h3>
       <p class="desc">Show the user’s location in the hierarchy and provide a path back up. Best for deep, hierarchical structures where people need to understand how far down they are and step back out one level at a time.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A trail of three linked crumbs above the content, the last one highlighted." class="nv">
-      <div class="nv-crumbs"><span class="c"></span><span class="sep"></span><span class="c"></span><span class="sep"></span><span class="c hot" style="background:var(--il-accent)"></span></div>
-      <div class="nv-body">
-        <span class="b" style="width:45%;height:9px"></span>
-        <span class="b faint w-92"></span><span class="b faint w-85"></span>
-        <span class="b faint blk w-100"></span>
-        <span class="b faint w-88"></span><span class="b faint w-70"></span>
+    <div class="demo"><div role="img" aria-label="A trail of three linked crumbs above the content, the last one highlighted." class="navigation-drawing">
+      <div class="navigation-crumbs"><span class="crumb"></span><span class="sep"></span><span class="crumb"></span><span class="sep"></span><span class="crumb is-highlighted" style="background:var(--il-accent)"></span></div>
+      <div class="navigation-body">
+        <span class="block" style="width:45%;height:9px"></span>
+        <span class="block faint width-92"></span><span class="block faint width-85"></span>
+        <span class="block faint shape-block width-100"></span>
+        <span class="block faint width-88"></span><span class="block faint width-70"></span>
       </div>
     </div></div>
     <div class="meta">
@@ -398,21 +398,21 @@
   </article>
 
   <!-- 5. Footer -->
-  <article class="card n5">
+  <article class="card card-5">
     <div class="card-header">
       <span class="tag">Catch-all</span>
       <h3>Footer Navigation</h3>
       <p class="desc">A catch-all for legal links, secondary links, and sitemap-style access. Lower priority than the primary nav, but useful for completeness and for SEO — it’s where people look when the main nav doesn’t have what they need.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A highlighted block with three columns of links sits at the bottom of the page." class="nv">
-      <div class="nv-body flex-1">
-        <span class="b faint" style="width:50%;height:9px"></span>
-        <span class="b faint w-90"></span><span class="b faint w-84"></span>
+    <div class="demo"><div role="img" aria-label="A highlighted block with three columns of links sits at the bottom of the page." class="navigation-drawing">
+      <div class="navigation-body flex-1">
+        <span class="block faint" style="width:50%;height:9px"></span>
+        <span class="block faint width-90"></span><span class="block faint width-84"></span>
       </div>
-      <div class="nv-foot hotwash">
-        <span class="b" style="width:60%;height:7px;opacity:0.7"></span><span class="b" style="width:60%;height:7px;opacity:0.7"></span><span class="b" style="width:60%;height:7px;opacity:0.7"></span>
-        <span class="b w-80"></span><span class="b w-75"></span><span class="b w-82"></span>
-        <span class="b w-70"></span><span class="b w-78"></span><span class="b w-65"></span>
+      <div class="navigation-foot hotwash">
+        <span class="block" style="width:60%;height:7px;opacity:0.7"></span><span class="block" style="width:60%;height:7px;opacity:0.7"></span><span class="block" style="width:60%;height:7px;opacity:0.7"></span>
+        <span class="block width-80"></span><span class="block width-75"></span><span class="block width-82"></span>
+        <span class="block width-70"></span><span class="block width-78"></span><span class="block width-65"></span>
       </div>
     </div></div>
     <div class="meta">
@@ -430,17 +430,17 @@
   </div>
 
   <!-- 6. AI: Conversational nav -->
-  <article class="card n6">
+  <article class="card card-6">
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>Ask, Don’t Browse</h3>
       <p class="desc">A prompt box is becoming a parallel way to navigate: instead of clicking through sections, users describe the destination and the assistant takes them there. Menus stay as the visible map of what’s possible — and the safety net when the ask falls short.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A chat thread of alternating messages above an input with a highlighted send button." class="nv">
-      <div class="nv-chat">
-        <div class="bub user"><i style="width:90px"></i></div>
-        <div class="bub ai"><i style="width:120px"></i><i style="width:95px"></i></div>
-        <div class="bub user"><i style="width:64px"></i></div>
+    <div class="demo"><div role="img" aria-label="A chat thread of alternating messages above an input with a highlighted send button." class="navigation-drawing">
+      <div class="navigation-chat">
+        <div class="bubble user"><i style="width:90px"></i></div>
+        <div class="bubble ai"><i style="width:120px"></i><i style="width:95px"></i></div>
+        <div class="bubble user"><i style="width:64px"></i></div>
       </div>
       <div class="chat-input"><span class="box"></span><span class="send"></span></div>
     </div></div>
@@ -452,18 +452,18 @@
   </article>
 
   <!-- 7. AI: Adaptive nav -->
-  <article class="card n7">
+  <article class="card card-7">
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>Adaptive and Surfaced Destinations</h3>
       <p class="desc">AI can reorder, surface, or hide destinations based on what a user is likely to need next. Powerful for relevance — but keep the global chrome stable, or you erode the predictable map that makes navigation trustworthy.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A list of destinations with one highlighted at the top and three faded below." class="nv">
-      <div class="nv-list">
-        <div class="row hot"><i></i><span class="spark"></span></div>
-        <div class="row"><i class="w-32"></i></div>
-        <div class="row"><i class="w-36"></i></div>
-        <div class="row"><i class="w-28"></i></div>
+    <div class="demo"><div role="img" aria-label="A list of destinations with one highlighted at the top and three faded below." class="navigation-drawing">
+      <div class="navigation-list">
+        <div class="row is-highlighted"><i></i><span class="spark"></span></div>
+        <div class="row"><i class="width-32"></i></div>
+        <div class="row"><i class="width-36"></i></div>
+        <div class="row"><i class="width-28"></i></div>
       </div>
     </div></div>
     <div class="meta">
@@ -477,26 +477,26 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Nielsen Norman Group</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Nielsen Norman Group</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/articles/navigation-cognitive-strain/" target="_blank" rel="noopener"><span class="title">Navigation: You Are Here</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.nngroup.com/articles/breadcrumbs/" target="_blank" rel="noopener"><span class="title">Breadcrumbs: 11 Design Guidelines</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://www.nngroup.com/articles/footers/" target="_blank" rel="noopener"><span class="title">Footers: Design Guidelines</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Reference and Encyclopedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Reference and Encyclopedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Web_navigation" target="_blank" rel="noopener"><span class="title">Web Navigation — Wikipedia</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Breadcrumb_navigation" target="_blank" rel="noopener"><span class="title">Breadcrumb Navigation — Wikipedia</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Patterns and Guidelines</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Patterns and Guidelines</h3>
+      <ul class="reference-list">
         <li><a href="https://www.smashingmagazine.com/2017/05/basic-patterns-mobile-navigation/" target="_blank" rel="noopener"><span class="title">Basic Patterns for Mobile Navigation</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://m3.material.io/foundations/layout/layout-overview/overview" target="_blank" rel="noopener"><span class="title">Material Design — Navigation and Layout</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>

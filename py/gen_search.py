@@ -52,7 +52,7 @@ for f in sorted(glob.glob(f'{SITE}/*.html')):
             entries.append({'u': base, 'p': page_title, 't': text_of(h3),
                             'b': (text_of(desc) if desc is not None else '')[:220]})
 
-    for term in (n for n in tb.order if 'gl-term' in n.classes or 'pp-term' in n.classes):
+    for term in (n for n in tb.order if 'glossary-term' in n.classes or 'person-entry' in n.classes):
         label = next((c for c in tb.order if 'label' in c.classes and inside(c, term)), None)
         body = next((c for c in tb.order if c.tag == 'p' and 'where' not in c.classes and inside(c, term)), None)
         if label is not None and text_of(label):

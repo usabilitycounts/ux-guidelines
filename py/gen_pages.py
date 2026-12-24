@@ -140,7 +140,7 @@ def tables():
     out = subprocess.run([NODE, '-e', f'process.stdout.write(JSON.stringify({js.rstrip()}))'],
                          capture_output=True, text=True, check=True).stdout
     t = json.loads(out)
-    labels = re.search(r"querySelectorAll\('(\.nb-title,[^']+)'\)", src).group(1)
+    labels = re.search(r"querySelectorAll\('(\.notebook-title,[^']+)'\)", src).group(1)
     t['LABELS'] = [x.strip() for x in labels.split(',')]
     t['CHROME'] = {l: {norm(k): v for k, v in d.items()} for l, d in t['CHROME'].items()}
     t['TITLES'] = {norm(k): v for k, v in t['TITLES'].items()}

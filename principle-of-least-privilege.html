@@ -2,7 +2,7 @@
 <html lang="en" data-page="principle-of-least-privilege">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/principle-of-least-privilege.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/principle-of-least-privilege.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,23 +44,23 @@
 <meta name="twitter:title" content="Principle of Least Privilege: Grant Only What the Task Needs">
 <meta name="twitter:description" content="Every person, program, and AI agent should get only the access its job requires, and only for as long as it needs it. Less access means a smaller blast radius when something goes wrong, and fewer frightening choices for the people asked to grant it.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Principle of Least Privilege: Grant Only What the Task Needs", "description": "Every person, program, and AI agent should get only the access its job requires, and only for as long as it needs it. Less access means a smaller blast radius when something goes wrong, and fewer frightening choices for the people asked to grant it.", "url": "https://www.ux-guidelines.com/principle-of-least-privilege.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/principle-of-least-privilege.html", "image": "https://www.ux-guidelines.com/og/en/principle-of-least-privilege.png", "datePublished": "2026-10-08", "dateModified": "2026-10-08", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems"}, {"@type": "ListItem", "position": 3, "name": "Principle of Least Privilege: Grant Only What the Task Needs", "item": "https://www.ux-guidelines.com/principle-of-least-privilege.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
-  .gx { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 8px 14px; }
-  .gx svg { width: 100%; height: 100%; display: block; }
-  .gx .a { fill: var(--il-accent); }
-  .gx .b { fill: var(--skel-strong); opacity: 0.22; }
-  .gx .g { fill: var(--skel-strong); opacity: 0.45; }
-  .gx .gh { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; stroke-dasharray: 3 3; opacity: 0.55; }
-  .gx .ga { fill: none; stroke: var(--il-accent); stroke-width: 2; stroke-dasharray: 3 3; }
-  .gx .ax { stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.35; fill: none; }
-  .gx .ol { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.5; }
-  .gx .ln { fill: none; stroke: var(--il-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-  .gx .lg { fill: none; stroke: var(--skel-strong); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.45; }
-  .gx .t { fill: var(--skel-strong); opacity: 0.7; font: 600 9px/1 var(--font-sans, system-ui, sans-serif); }
-  .gx .ta { fill: var(--il-accent); font: 700 10px/1 var(--font-sans, system-ui, sans-serif); }
+  .shape-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 8px 14px; }
+  .shape-drawing svg { width: 100%; height: 100%; display: block; }
+  .shape-drawing .shape-accent { fill: var(--il-accent); }
+  .shape-drawing .shape-faint { fill: var(--skel-strong); opacity: 0.22; }
+  .shape-drawing .shape-muted { fill: var(--skel-strong); opacity: 0.45; }
+  .shape-drawing .outline-dashed { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; stroke-dasharray: 3 3; opacity: 0.55; }
+  .shape-drawing .outline-dashed-accent { fill: none; stroke: var(--il-accent); stroke-width: 2; stroke-dasharray: 3 3; }
+  .shape-drawing .axis-line { stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.35; fill: none; }
+  .shape-drawing .outline { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.5; }
+  .shape-drawing .line-accent { fill: none; stroke: var(--il-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .shape-drawing .line-muted { fill: none; stroke: var(--skel-strong); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.45; }
+  .shape-drawing .label-muted { fill: var(--skel-strong); opacity: 0.7; font: 600 9px/1 var(--font-sans, system-ui, sans-serif); }
+  .shape-drawing .label-accent { fill: var(--il-accent); font: 700 10px/1 var(--font-sans, system-ui, sans-serif); }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -260,11 +260,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">The classic</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>Only What the Job Needs</h3>
       <p class="desc">Saltzer’s rule is simple: every program and every privileged user should operate with the least privilege needed to finish the job. A backup account can run backups; it doesn’t need to install software.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Twelve grey tiles in a grid with only two highlighted as the access granted." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="46" y="18" width="26" height="22" rx="5" class="b"/><rect x="80" y="18" width="26" height="22" rx="5" class="a"/><rect x="114" y="18" width="26" height="22" rx="5" class="b"/><rect x="148" y="18" width="26" height="22" rx="5" class="b"/><rect x="46" y="48" width="26" height="22" rx="5" class="b"/><rect x="80" y="48" width="26" height="22" rx="5" class="b"/><rect x="114" y="48" width="26" height="22" rx="5" class="a"/><rect x="148" y="48" width="26" height="22" rx="5" class="b"/><rect x="46" y="78" width="26" height="22" rx="5" class="b"/><rect x="80" y="78" width="26" height="22" rx="5" class="b"/><rect x="114" y="78" width="26" height="22" rx="5" class="b"/><rect x="148" y="78" width="26" height="22" rx="5" class="b"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Twelve grey tiles in a grid with only two highlighted as the access granted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="46" y="18" width="26" height="22" rx="5" class="shape-faint"/><rect x="80" y="18" width="26" height="22" rx="5" class="shape-accent"/><rect x="114" y="18" width="26" height="22" rx="5" class="shape-faint"/><rect x="148" y="18" width="26" height="22" rx="5" class="shape-faint"/><rect x="46" y="48" width="26" height="22" rx="5" class="shape-faint"/><rect x="80" y="48" width="26" height="22" rx="5" class="shape-faint"/><rect x="114" y="48" width="26" height="22" rx="5" class="shape-accent"/><rect x="148" y="48" width="26" height="22" rx="5" class="shape-faint"/><rect x="46" y="78" width="26" height="22" rx="5" class="shape-faint"/><rect x="80" y="78" width="26" height="22" rx="5" class="shape-faint"/><rect x="114" y="78" width="26" height="22" rx="5" class="shape-faint"/><rect x="148" y="78" width="26" height="22" rx="5" class="shape-faint"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Explaining the idea</div></div>
       <div><div class="label">Use when</div><div class="value">Deciding what access to grant</div></div>
@@ -275,11 +275,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Timing</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Drop It When You Are Done</h3>
       <p class="desc">Early Unix’s login program started with superuser rights and gave them up as soon as they were no longer needed. Grant elevated access at the last possible moment, and take it back right after.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="One tall highlighted bar at the start, then four short grey bars at a low level." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M20 100L200 100" class="ax"/><rect x="30" y="26" width="26" height="74" rx="4" class="a"/><rect x="66" y="76" width="22" height="24" rx="4" class="g"/><rect x="96" y="76" width="22" height="24" rx="4" class="g"/><rect x="126" y="76" width="22" height="24" rx="4" class="g"/><rect x="156" y="76" width="22" height="24" rx="4" class="g"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="One tall highlighted bar at the start, then four short grey bars at a low level." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M20 100L200 100" class="axis-line"/><rect x="30" y="26" width="26" height="74" rx="4" class="shape-accent"/><rect x="66" y="76" width="22" height="24" rx="4" class="shape-muted"/><rect x="96" y="76" width="22" height="24" rx="4" class="shape-muted"/><rect x="126" y="76" width="22" height="24" rx="4" class="shape-muted"/><rect x="156" y="76" width="22" height="24" rx="4" class="shape-muted"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Admin actions and sudo-style flows</div></div>
       <div><div class="label">Use when</div><div class="value">A task needs temporary power</div></div>
@@ -290,11 +290,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Permissions</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Ask When It Is Needed</h3>
       <p class="desc">A 2012 study found that only 17 percent of Android users paid attention to permissions at install time, and just 3 percent could answer all the comprehension questions. Ask for access in context, when a feature needs it, and say why.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A phone screen with text and a permission prompt that has a highlighted button." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="78" y="8" width="64" height="106" rx="10" class="b"/><rect x="86" y="20" width="48" height="4" rx="2" class="g"/><rect x="86" y="29" width="48" height="4" rx="2" class="g"/><rect x="86" y="38" width="28.8" height="4" rx="2" class="g"/><rect x="84" y="52" width="52" height="40" rx="6" class="g"/><rect x="98" y="78" width="24" height="8" rx="4" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A phone screen with text and a permission prompt that has a highlighted button." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="78" y="8" width="64" height="106" rx="10" class="shape-faint"/><rect x="86" y="20" width="48" height="4" rx="2" class="shape-muted"/><rect x="86" y="29" width="48" height="4" rx="2" class="shape-muted"/><rect x="86" y="38" width="28.8" height="4" rx="2" class="shape-muted"/><rect x="84" y="52" width="52" height="40" rx="6" class="shape-muted"/><rect x="98" y="78" width="24" height="8" rx="4" class="shape-accent"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Mobile and desktop permissions</div></div>
       <div><div class="label">Use when</div><div class="value">A feature needs camera, location, or contacts</div></div>
@@ -306,11 +306,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Scopes</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Request Scopes Incrementally</h3>
       <p class="desc">Sign in with basic access first, and ask for more only when someone reaches a feature that needs it. Incremental authorization keeps the first request small and easy to agree to.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three bars growing longer downward, with only the first and shortest one highlighted." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="30" y="18" width="50" height="18" rx="5" class="a"/><rect x="30" y="46" width="100" height="18" rx="5" class="b"/><rect x="30" y="74" width="160" height="18" rx="5" class="b"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Three bars growing longer downward, with only the first and shortest one highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="30" y="18" width="50" height="18" rx="5" class="shape-accent"/><rect x="30" y="46" width="100" height="18" rx="5" class="shape-faint"/><rect x="30" y="74" width="160" height="18" rx="5" class="shape-faint"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">OAuth and third-party sign-in</div></div>
       <div><div class="label">Use when</div><div class="value">Features need different data</div></div>
@@ -321,11 +321,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Accounts</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Make Ordinary Access the Default</h3>
       <p class="desc">In a 2010 study of Windows users, all 45 participants worked in administrator accounts, and 91 percent didn’t know the benefits of low-privilege ones. Make limited accounts the default and elevation easy, so people aren’t pushed to run as admin.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three user figures, only the last one marked with a highlighted dot." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="46" cy="62" r="9" class="g"/><rect x="31" y="74" width="30" height="18" rx="8" class="g"/><circle cx="110" cy="62" r="9" class="g"/><rect x="95" y="74" width="30" height="18" rx="8" class="g"/><circle cx="174" cy="62" r="9" class="g"/><rect x="159" y="74" width="30" height="18" rx="8" class="g"/><circle cx="185" cy="54" r="6" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Three user figures, only the last one marked with a highlighted dot." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="46" cy="62" r="9" class="shape-muted"/><rect x="31" y="74" width="30" height="18" rx="8" class="shape-muted"/><circle cx="110" cy="62" r="9" class="shape-muted"/><rect x="95" y="74" width="30" height="18" rx="8" class="shape-muted"/><circle cx="174" cy="62" r="9" class="shape-muted"/><rect x="159" y="74" width="30" height="18" rx="8" class="shape-muted"/><circle cx="185" cy="54" r="6" class="shape-accent"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Account setup and team invites</div></div>
       <div><div class="label">Use when</div><div class="value">New users choose an access level</div></div>
@@ -337,11 +337,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Prompts</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>Elevation Prompts Wear Thin</h3>
       <p class="desc">The same study found that 69 percent of participants didn’t respond to Windows’ elevation prompts correctly. When prompts appear constantly, people approve them by habit, so keep them rare and tied to clearly consequential actions.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Four identical prompts in a row, each with the same highlighted button." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="18" y="24" width="38" height="72" rx="6" class="b"/><rect x="25" y="34" width="24" height="4" rx="2" class="g"/><rect x="25" y="42" width="14.4" height="4" rx="2" class="g"/><rect x="25" y="78" width="24" height="9" rx="4.5" class="a"/><rect x="65" y="24" width="38" height="72" rx="6" class="b"/><rect x="72" y="34" width="24" height="4" rx="2" class="g"/><rect x="72" y="42" width="14.4" height="4" rx="2" class="g"/><rect x="72" y="78" width="24" height="9" rx="4.5" class="a"/><rect x="112" y="24" width="38" height="72" rx="6" class="b"/><rect x="119" y="34" width="24" height="4" rx="2" class="g"/><rect x="119" y="42" width="14.4" height="4" rx="2" class="g"/><rect x="119" y="78" width="24" height="9" rx="4.5" class="a"/><rect x="159" y="24" width="38" height="72" rx="6" class="b"/><rect x="166" y="34" width="24" height="4" rx="2" class="g"/><rect x="166" y="42" width="14.4" height="4" rx="2" class="g"/><rect x="166" y="78" width="24" height="9" rx="4.5" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Four identical prompts in a row, each with the same highlighted button." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="18" y="24" width="38" height="72" rx="6" class="shape-faint"/><rect x="25" y="34" width="24" height="4" rx="2" class="shape-muted"/><rect x="25" y="42" width="14.4" height="4" rx="2" class="shape-muted"/><rect x="25" y="78" width="24" height="9" rx="4.5" class="shape-accent"/><rect x="65" y="24" width="38" height="72" rx="6" class="shape-faint"/><rect x="72" y="34" width="24" height="4" rx="2" class="shape-muted"/><rect x="72" y="42" width="14.4" height="4" rx="2" class="shape-muted"/><rect x="72" y="78" width="24" height="9" rx="4.5" class="shape-accent"/><rect x="112" y="24" width="38" height="72" rx="6" class="shape-faint"/><rect x="119" y="34" width="24" height="4" rx="2" class="shape-muted"/><rect x="119" y="42" width="14.4" height="4" rx="2" class="shape-muted"/><rect x="119" y="78" width="24" height="9" rx="4.5" class="shape-accent"/><rect x="159" y="24" width="38" height="72" rx="6" class="shape-faint"/><rect x="166" y="34" width="24" height="4" rx="2" class="shape-muted"/><rect x="166" y="42" width="14.4" height="4" rx="2" class="shape-muted"/><rect x="166" y="78" width="24" height="9" rx="4.5" class="shape-accent"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Confirmation and elevation dialogs</div></div>
       <div><div class="label">Use when</div><div class="value">Prompts appear often</div></div>
@@ -353,11 +353,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Roles</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Design Roles Around Tasks</h3>
       <p class="desc">Giving someone read-write access when read access would do violates least privilege. Build roles such as viewer, editor, and admin around real jobs, and default new members to the most limited one that works.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three columns of permissions with four, two and one highlighted from the top." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="40" y="16" width="36" height="18" rx="4" class="a"/><rect x="40" y="40" width="36" height="18" rx="4" class="a"/><rect x="40" y="64" width="36" height="18" rx="4" class="a"/><rect x="40" y="88" width="36" height="18" rx="4" class="a"/><rect x="92" y="16" width="36" height="18" rx="4" class="a"/><rect x="92" y="40" width="36" height="18" rx="4" class="a"/><rect x="92" y="64" width="36" height="18" rx="4" class="b"/><rect x="92" y="88" width="36" height="18" rx="4" class="b"/><rect x="144" y="16" width="36" height="18" rx="4" class="a"/><rect x="144" y="40" width="36" height="18" rx="4" class="b"/><rect x="144" y="64" width="36" height="18" rx="4" class="b"/><rect x="144" y="88" width="36" height="18" rx="4" class="b"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="Three columns of permissions with four, two and one highlighted from the top." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="40" y="16" width="36" height="18" rx="4" class="shape-accent"/><rect x="40" y="40" width="36" height="18" rx="4" class="shape-accent"/><rect x="40" y="64" width="36" height="18" rx="4" class="shape-accent"/><rect x="40" y="88" width="36" height="18" rx="4" class="shape-accent"/><rect x="92" y="16" width="36" height="18" rx="4" class="shape-accent"/><rect x="92" y="40" width="36" height="18" rx="4" class="shape-accent"/><rect x="92" y="64" width="36" height="18" rx="4" class="shape-faint"/><rect x="92" y="88" width="36" height="18" rx="4" class="shape-faint"/><rect x="144" y="16" width="36" height="18" rx="4" class="shape-accent"/><rect x="144" y="40" width="36" height="18" rx="4" class="shape-faint"/><rect x="144" y="64" width="36" height="18" rx="4" class="shape-faint"/><rect x="144" y="88" width="36" height="18" rx="4" class="shape-faint"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Team and workspace permissions</div></div>
       <div><div class="label">Use when</div><div class="value">Roles are being defined</div></div>
@@ -368,11 +368,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Limits</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>The True Minimum Is Hard to Find</h3>
       <p class="desc">Predicting exactly what access a program or person will need is impractical, so the access actually granted usually exceeds the true minimum. Remove what is clearly unnecessary, then review and revoke over time.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A short grey bar above a highlighted bar more than twice as long." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="30" y="36" width="70" height="16" rx="8" class="g"/><rect x="30" y="66" width="160" height="16" rx="8" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A short grey bar above a highlighted bar more than twice as long." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="30" y="36" width="70" height="16" rx="8" class="shape-muted"/><rect x="30" y="66" width="160" height="16" rx="8" class="shape-accent"/></svg></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Access reviews and audits</div></div>
       <div><div class="label">Use when</div><div class="value">Permissions accumulate</div></div>
@@ -387,10 +387,10 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="A highlighted agent connects to just two of six tools, leaving the rest unreached." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M60 60L140 30M60 60L140 90" class="ln"/><circle cx="56" cy="60" r="16" class="a"/><rect x="132" y="18" width="26" height="24" rx="5" class="g"/><rect x="172" y="18" width="26" height="24" rx="5" class="b"/><rect x="132" y="48" width="26" height="24" rx="5" class="b"/><rect x="172" y="48" width="26" height="24" rx="5" class="b"/><rect x="132" y="78" width="26" height="24" rx="5" class="g"/><rect x="172" y="78" width="26" height="24" rx="5" class="b"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A highlighted agent connects to just two of six tools, leaving the rest unreached." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M60 60L140 30M60 60L140 90" class="line-accent"/><circle cx="56" cy="60" r="16" class="shape-accent"/><rect x="132" y="18" width="26" height="24" rx="5" class="shape-muted"/><rect x="172" y="18" width="26" height="24" rx="5" class="shape-faint"/><rect x="132" y="48" width="26" height="24" rx="5" class="shape-faint"/><rect x="172" y="48" width="26" height="24" rx="5" class="shape-faint"/><rect x="132" y="78" width="26" height="24" rx="5" class="shape-muted"/><rect x="172" y="78" width="26" height="24" rx="5" class="shape-faint"/></svg></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Give Agents Scoped Tools</h3>
       <p class="desc">OWASP lists excessive agency, meaning too much functionality, permission, or autonomy, as a top risk for LLM applications. Give an agent only the tools and data its task requires, with the narrowest permissions that work.</p>
     </div>
@@ -402,10 +402,10 @@
     </div>
   </article>
   <article class="card">
-    <div class="demo"><div role="img" aria-label="A line of five small steps stops just short of one large highlighted block." class="gx"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M24 60L150 60" class="lg"/><circle cx="30" cy="60" r="7" class="g"/><circle cx="56" cy="60" r="7" class="g"/><circle cx="82" cy="60" r="7" class="g"/><circle cx="108" cy="60" r="7" class="g"/><circle cx="134" cy="60" r="7" class="g"/><rect x="160" y="42" width="36" height="36" rx="8" class="a"/></svg></div></div>
+    <div class="demo"><div role="img" aria-label="A line of five small steps stops just short of one large highlighted block." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M24 60L150 60" class="line-muted"/><circle cx="30" cy="60" r="7" class="shape-muted"/><circle cx="56" cy="60" r="7" class="shape-muted"/><circle cx="82" cy="60" r="7" class="shape-muted"/><circle cx="108" cy="60" r="7" class="shape-muted"/><circle cx="134" cy="60" r="7" class="shape-muted"/><rect x="160" y="42" width="36" height="36" rx="8" class="shape-accent"/></svg></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Confirm the Irreversible</h3>
       <p class="desc">Let agents act on their own within narrow bounds, and pause for a person before anything consequential or hard to undo, such as payments, deletions, or messages sent on someone’s behalf.</p>
     </div>
@@ -419,35 +419,35 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Original</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Original</h3>
+      <ul class="reference-list">
         <li><a href="https://doi.org/10.1145/361011.361067" target="_blank" rel="noopener"><span class="title">Protection and the Control of Information Sharing in Multics — Saltzer, 1974</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://doi.org/10.1109/PROC.1975.9939" target="_blank" rel="noopener"><span class="title">The Protection of Information in Computer Systems — Saltzer and Schroeder, 1975</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://doi.org/10.1145/1479992.1480073" target="_blank" rel="noopener"><span class="title">Protection Systems and Protection Implementations — Needham, 1972</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Research</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Research</h3>
+      <ul class="reference-list">
         <li><a href="https://doi.org/10.1145/2335356.2335360" target="_blank" rel="noopener"><span class="title">Android Permissions: User Attention, Comprehension, and Behavior — Felt et al., 2012</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://doi.org/10.1145/1837110.1837112" target="_blank" rel="noopener"><span class="title">Do Windows Users Follow the Principle of Least Privilege? — Motiee, Hawkey and Beznosov, 2010</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Practice</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Practice</h3>
+      <ul class="reference-list">
         <li><a href="https://developer.apple.com/design/human-interface-guidelines/privacy" target="_blank" rel="noopener"><span class="title">Requesting Permission — Apple Human Interface Guidelines</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://developer.android.com/training/permissions/requesting" target="_blank" rel="noopener"><span class="title">Request Runtime Permissions — Android Developers</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://developers.google.com/identity/protocols/oauth2/web-server#incrementalAuth" target="_blank" rel="noopener"><span class="title">Incremental Authorization — Google Identity</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" target="_blank" rel="noopener"><span class="title">LLM06: Excessive Agency — OWASP Top 10 for LLM Applications</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Principle_of_least_privilege" target="_blank" rel="noopener"><span class="title">Principle of Least Privilege</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Privilege_escalation" target="_blank" rel="noopener"><span class="title">Privilege Escalation</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>

@@ -77,56 +77,56 @@ def menu_html(active_file):
     return '\n'.join(out)
 
 
-# Shared illustration primitives (namespace .il), matching the site's skeleton language.
-IL_CSS = '''
+# Shared illustration primitives (namespace .drawing), matching the site's skeleton language.
+DRAWING_CSS = '''
   /* Illustrations */
-  .il { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
-  .il .ln { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
-  .il .ln.faint { opacity: 0.22; }
-  .il .row { height: 20px; border-radius: 6px; background: var(--surface); display: flex; align-items: center; padding: 0 10px; gap: 8px; flex: none; }
-  .il .row i { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.55; display: block; }
-  .il .row.hot { background: rgba(56,189,248,0.15); }
-  .il .row.hot i { background: #38bdf8; opacity: 1; }
-  .il .row.ghost { background: var(--skel); opacity: 0.12; }
-  .il .bars { display: flex; align-items: flex-end; gap: 8px; flex: 1; min-height: 0; }
-  .il .bars i { flex: 1; border-radius: 5px 5px 0 0; background: var(--skel); opacity: 0.4; display: block; }
-  .il .bars i.b { background: #38bdf8; opacity: 1; }
-  .il .meter { height: 12px; border-radius: 6px; background: var(--surface); overflow: hidden; flex: none; }
-  .il .meter i { display: block; height: 100%; border-radius: 6px; background: #38bdf8; }
-  .il .plot { position: relative; width: 100%; flex: 1; min-height: 0; }
-  .il .plot svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .il .pt { position: absolute; width: 13px; height: 13px; border-radius: 50%; background: #38bdf8; transform: translate(-50%,-50%); }
-  .il .pt.g { background: var(--skel-strong); opacity: 0.6; }
-  .il .pt.k { background: #111; }
-  .il .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--skel); opacity: 0.5; flex: none; }
-  .il .dot.b { background: #38bdf8; opacity: 1; }
-  .il .grid2 { display: grid; gap: 8px; flex: 1; min-height: 0; }
-  .il .tile { border-radius: 7px; background: var(--skel); opacity: 0.25; }
-  .il .tile.b { background: #38bdf8; opacity: 1; }
-  .il .tile.s { background: var(--surface); opacity: 1; }
-  .il .chip { height: 18px; border-radius: 9px; background: var(--surface); padding: 0 12px; display: flex; align-items: center; flex: none; }
-  .il .chip i { height: 5px; width: 22px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
-  .il .chip.b { background: rgba(56,189,248,0.18); }
-  .il .chip.b i { background: #38bdf8; opacity: 1; }
-  .il .field { height: 26px; border-radius: 8px; background: #fff; box-shadow: inset 0 0 0 1.5px rgba(0,0,0,0.14); display: flex; align-items: center; padding: 0 10px; gap: 8px; flex: none; }
-  .il .field i { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; display: block; }
-  .il .chk { width: 12px; height: 12px; border-radius: 50%; background: #38bdf8; margin-left: auto; flex: none; }
-  .il .bub { border-radius: 10px; background: var(--surface); padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; }
-  .il .bub .l { height: 5px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
-  .il .bub.me { background: rgba(56,189,248,0.15); align-self: flex-end; }
-  .il .bub.me .l { background: #38bdf8; opacity: 1; }
-  .il .think { display: flex; gap: 5px; align-items: center; }
-  .il .think b { width: 8px; height: 8px; border-radius: 50%; background: #38bdf8; animation: il-pulse 1.2s ease-in-out infinite; }
-  .il .think b:nth-child(2) { animation-delay: 0.2s; }
-  .il .think b:nth-child(3) { animation-delay: 0.4s; }
-  @keyframes il-pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
-  .il .split { display: flex; gap: 16px; flex: 1; min-height: 0; align-items: stretch; }
-  .il .col { flex: 1; display: flex; flex-direction: column; gap: 7px; justify-content: center; min-width: 0; }
-  .il .stepper { display: flex; align-items: center; padding: 0 8px; flex: none; }
-  .il .stepper .nd { width: 14px; height: 14px; border-radius: 50%; background: var(--skel); opacity: 0.5; flex: none; }
-  .il .stepper .nd.b { background: #38bdf8; opacity: 1; }
-  .il .stepper .lnk { flex: 1; height: 3px; background: var(--skel); opacity: 0.3; }
-  .il .stepper .lnk.b { background: #38bdf8; opacity: 1; }'''
+  .drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 9px; justify-content: center; }
+  .drawing .text-line { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
+  .drawing .text-line.faint { opacity: 0.22; }
+  .drawing .row { height: 20px; border-radius: 6px; background: var(--surface); display: flex; align-items: center; padding: 0 10px; gap: 8px; flex: none; }
+  .drawing .row i { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.55; display: block; }
+  .drawing .row.is-highlighted { background: rgba(56,189,248,0.15); }
+  .drawing .row.is-highlighted i { background: #38bdf8; opacity: 1; }
+  .drawing .row.is-ghost { background: var(--skel); opacity: 0.12; }
+  .drawing .bars { display: flex; align-items: flex-end; gap: 8px; flex: 1; min-height: 0; }
+  .drawing .bars i { flex: 1; border-radius: 5px 5px 0 0; background: var(--skel); opacity: 0.4; display: block; }
+  .drawing .bars i.is-accent { background: #38bdf8; opacity: 1; }
+  .drawing .meter { height: 12px; border-radius: 6px; background: var(--surface); overflow: hidden; flex: none; }
+  .drawing .meter i { display: block; height: 100%; border-radius: 6px; background: #38bdf8; }
+  .drawing .plot { position: relative; width: 100%; flex: 1; min-height: 0; }
+  .drawing .plot svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .drawing .plot-point { position: absolute; width: 13px; height: 13px; border-radius: 50%; background: #38bdf8; transform: translate(-50%,-50%); }
+  .drawing .plot-point.is-muted { background: var(--skel-strong); opacity: 0.6; }
+  .drawing .plot-point.is-dark { background: #111; }
+  .drawing .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--skel); opacity: 0.5; flex: none; }
+  .drawing .dot.is-accent { background: #38bdf8; opacity: 1; }
+  .drawing .two-columns { display: grid; gap: 8px; flex: 1; min-height: 0; }
+  .drawing .tile { border-radius: 7px; background: var(--skel); opacity: 0.25; }
+  .drawing .tile.is-accent { background: #38bdf8; opacity: 1; }
+  .drawing .tile.is-surface { background: var(--surface); opacity: 1; }
+  .drawing .chip { height: 18px; border-radius: 9px; background: var(--surface); padding: 0 12px; display: flex; align-items: center; flex: none; }
+  .drawing .chip i { height: 5px; width: 22px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
+  .drawing .chip.is-accent { background: rgba(56,189,248,0.18); }
+  .drawing .chip.is-accent i { background: #38bdf8; opacity: 1; }
+  .drawing .field { height: 26px; border-radius: 8px; background: #fff; box-shadow: inset 0 0 0 1.5px rgba(0,0,0,0.14); display: flex; align-items: center; padding: 0 10px; gap: 8px; flex: none; }
+  .drawing .field i { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; display: block; }
+  .drawing .check-dot { width: 12px; height: 12px; border-radius: 50%; background: #38bdf8; margin-left: auto; flex: none; }
+  .drawing .bubble { border-radius: 10px; background: var(--surface); padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; }
+  .drawing .bubble .text-bar { height: 5px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.5; display: block; }
+  .drawing .bubble.is-sent { background: rgba(56,189,248,0.15); align-self: flex-end; }
+  .drawing .bubble.is-sent .text-bar { background: #38bdf8; opacity: 1; }
+  .drawing .typing-dots { display: flex; gap: 5px; align-items: center; }
+  .drawing .typing-dots b { width: 8px; height: 8px; border-radius: 50%; background: #38bdf8; animation: drawing-pulse 1.2s ease-in-out infinite; }
+  .drawing .typing-dots b:nth-child(2) { animation-delay: 0.2s; }
+  .drawing .typing-dots b:nth-child(3) { animation-delay: 0.4s; }
+  @keyframes drawing-pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+  .drawing .split { display: flex; gap: 16px; flex: 1; min-height: 0; align-items: stretch; }
+  .drawing .column { flex: 1; display: flex; flex-direction: column; gap: 7px; justify-content: center; min-width: 0; }
+  .drawing .stepper { display: flex; align-items: center; padding: 0 8px; flex: none; }
+  .drawing .stepper .step-node { width: 14px; height: 14px; border-radius: 50%; background: var(--skel); opacity: 0.5; flex: none; }
+  .drawing .stepper .step-node.is-accent { background: #38bdf8; opacity: 1; }
+  .drawing .stepper .step-link { flex: 1; height: 3px; background: var(--skel); opacity: 0.3; }
+  .drawing .stepper .step-link.is-accent { background: #38bdf8; opacity: 1; }'''
 
 EXT_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>'
 
@@ -143,7 +143,7 @@ def build_page(d):
         cards.append(f'''  <article class="card">
     <div class="card-header">
       <span class="tag">{tag}</span>
-      <span class="num">{i:02d} / {total:02d}</span>
+      <span class="card-number">{i:02d} / {total:02d}</span>
       <h3>{title}</h3>
       <p class="desc">{desc}</p>
     </div>
@@ -160,7 +160,7 @@ def build_page(d):
         ai_cards.append(f'''  <article class="card">
     <div class="card-header">
       <span class="tag ai-tag">In the Age of AI</span>
-      <span class="num">{k:02d} / {total:02d}</span>
+      <span class="card-number">{k:02d} / {total:02d}</span>
       <h3>{title}</h3>
       <p class="desc">{desc}</p>
     </div>
@@ -175,9 +175,9 @@ def build_page(d):
         lis = '\n        '.join(
             f'<li><a href="{u}" target="_blank" rel="noopener"><span class="title">{t}</span>{EXT_SVG}</a></li>'
             for t, u in links)
-        refs.append(f'''    <div class="ref-group">
-      <h3 class="label ref-source-label">{group}</h3>
-      <ul class="ref-list">
+        refs.append(f'''    <div class="reference-group">
+      <h3 class="label reference-source">{group}</h3>
+      <ul class="reference-list">
         {lis}
       </ul>
     </div>''')
@@ -219,7 +219,7 @@ def build_page(d):
   /* Page-specific illustration CSS only. Anything shared belongs in tokens.css:
      a copy here overrides the stylesheet and then goes stale the moment the
      stylesheet changes, which is how 39 pages ended up naming an old grey. */
-{IL_CSS}
+{DRAWING_CSS}
 </style>
 <script defer src="tokens.js?v=7"></script>
 </head>
@@ -282,8 +282,8 @@ def build_page(d):
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
 {chr(10).join(refs)}
   </div>
 </section>

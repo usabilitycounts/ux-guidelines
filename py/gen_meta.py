@@ -117,8 +117,8 @@ def get_ld(s):
     return json.loads(m.group(1)) if m else None
 
 
-PERSON = re.compile(r'<div class="pp-term" id="(p-[^"]+)"><div class="label">(.*?)</div>', re.S)
-TERM = re.compile(r'<div class="gl-term"[^>]*><div class="label">(.*?)</div>', re.S)
+PERSON = re.compile(r'<div class="person-entry" id="(p-[^"]+)"><div class="label">(.*?)</div>', re.S)
+TERM = re.compile(r'<div class="glossary-term"[^>]*><div class="label">(.*?)</div>', re.S)
 NOT_PROFILES = {'news.stthomas.edu'}    # a news story about someone, not their page
 
 

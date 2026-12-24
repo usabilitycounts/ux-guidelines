@@ -2,7 +2,7 @@
 <html lang="en" data-page="zipf">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/zipfs-law.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/zipfs-law.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,33 +44,33 @@
 <meta name="twitter:title" content="Zipf’s Law: Why a Few Items Get Most of the Use">
 <meta name="twitter:description" content="Rank anything by how often it is used and the counts fall away on a steep, predictable curve: the second item gets about half the traffic of the first, the third about a third. Navigation, search ranking, and feature priority all sit on that curve.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Zipf’s Law: Why a Few Items Get Most of the Use", "description": "Rank anything by how often it is used and the counts fall away on a steep, predictable curve: the second item gets about half the traffic of the first, the third about a third. Navigation, search ranking, and feature priority all sit on that curve.", "url": "https://www.ux-guidelines.com/zipfs-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/zipfs-law.html", "image": "https://www.ux-guidelines.com/og/en/zipfs-law.png", "datePublished": "2026-09-17", "dateModified": "2026-09-17", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems"}, {"@type": "ListItem", "position": 3, "name": "Zipf’s Law: Why a Few Items Get Most of the Use", "item": "https://www.ux-guidelines.com/zipfs-law.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   
 
-  .zp { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
-  .zp .bars { display: flex; align-items: flex-end; gap: 6px; flex: 1; min-height: 0; }
-  .zp .bars i { flex: 1; border-radius: 4px 4px 0 0; display: block; background: var(--skel); opacity: 0.4; }
-  .zp .bars i.b { background: var(--il-accent); opacity: 1; }
-  .zp .rows { display: flex; flex-direction: column; gap: 6px; flex: 1; min-height: 0; justify-content: center; }
-  .zp .r { display: flex; align-items: center; gap: 10px; height: 24px; border-radius: 6px; background: var(--surface); padding: 0 10px; }
-  .zp .r.b { background: var(--il-accent); }
-  .zp .r span.k { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.45; display: block; }
-  .zp .r.b span.k { background: #fff; opacity: 0.95; }
-  .zp .nav { display: flex; gap: 8px; align-items: center; }
-  .zp .nav span { height: 26px; border-radius: 7px; background: var(--surface); flex: none; display: block; }
-  .zp .nav span.b { background: var(--il-accent); }
-  .zp .ln { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
-  .zp .col { flex: 1; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
-  .zp .row { display: flex; align-items: center; gap: 10px; }
-  .zp .chip { height: 22px; border-radius: 11px; background: var(--surface); flex: none; display: block; }
-  .zp .chip.b { background: var(--il-accent); }
-  .zp .more { height: 22px; border-radius: 11px; border: 1.5px dashed var(--skel-strong); opacity: 0.5; flex: none; display: block; }
-  .zp .curve { flex: 1; min-height: 0; display: flex; align-items: flex-end; gap: 4px; }
-  .zp .curve i { flex: 1; display: block; border-radius: 3px 3px 0 0; background: var(--skel); opacity: 0.4; }
-  .zp .curve i.b { background: var(--il-accent); opacity: 1; }
+  .zipf-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+  .zipf-drawing .bars { display: flex; align-items: flex-end; gap: 6px; flex: 1; min-height: 0; }
+  .zipf-drawing .bars i { flex: 1; border-radius: 4px 4px 0 0; display: block; background: var(--skel); opacity: 0.4; }
+  .zipf-drawing .bars i.is-accent { background: var(--il-accent); opacity: 1; }
+  .zipf-drawing .rows { display: flex; flex-direction: column; gap: 6px; flex: 1; min-height: 0; justify-content: center; }
+  .zipf-drawing .result-row { display: flex; align-items: center; gap: 10px; height: 24px; border-radius: 6px; background: var(--surface); padding: 0 10px; }
+  .zipf-drawing .result-row.is-accent { background: var(--il-accent); }
+  .zipf-drawing .result-row span.key-bar { height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.45; display: block; }
+  .zipf-drawing .result-row.is-accent span.key-bar { background: #fff; opacity: 0.95; }
+  .zipf-drawing .nav { display: flex; gap: 8px; align-items: center; }
+  .zipf-drawing .nav span { height: 26px; border-radius: 7px; background: var(--surface); flex: none; display: block; }
+  .zipf-drawing .nav span.block { background: var(--il-accent); }
+  .zipf-drawing .text-line { display: block; height: 7px; border-radius: 3.5px; background: var(--skel); opacity: 0.4; }
+  .zipf-drawing .column { flex: 1; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+  .zipf-drawing .row { display: flex; align-items: center; gap: 10px; }
+  .zipf-drawing .chip { height: 22px; border-radius: 11px; background: var(--surface); flex: none; display: block; }
+  .zipf-drawing .chip.is-accent { background: var(--il-accent); }
+  .zipf-drawing .more { height: 22px; border-radius: 11px; border: 1.5px dashed var(--skel-strong); opacity: 0.5; flex: none; display: block; }
+  .zipf-drawing .curve { flex: 1; min-height: 0; display: flex; align-items: flex-end; gap: 4px; }
+  .zipf-drawing .curve i { flex: 1; display: block; border-radius: 3px 3px 0 0; background: var(--skel); opacity: 0.4; }
+  .zipf-drawing .curve i.is-accent { background: var(--il-accent); opacity: 1; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -271,11 +271,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">The curve</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>The Short Head</h3>
       <p class="desc">Rank your pages, features, or queries by use and the top handful will account for most of the total. That head is where layout, speed, and polish repay the effort.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Fifteen bars falling steeply then levelling off, with the three tallest highlighted." class="zp"><div class="curve"><i class="b" style="height:92%"></i><i class="b" style="height:48%"></i><i class="b" style="height:32%"></i><i class="" style="height:24%"></i><i class="" style="height:19%"></i><i class="" style="height:16%"></i><i class="" style="height:14%"></i><i class="" style="height:12%"></i><i class="" style="height:11%"></i><i class="" style="height:10%"></i><i class="" style="height:9%"></i><i class="" style="height:8%"></i><i class="" style="height:8%"></i><i class="" style="height:7%"></i><i class="" style="height:7%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Fifteen bars falling steeply then levelling off, with the three tallest highlighted." class="zipf-drawing"><div class="curve"><i class="is-accent" style="height:92%"></i><i class="is-accent" style="height:48%"></i><i class="is-accent" style="height:32%"></i><i class="" style="height:24%"></i><i class="" style="height:19%"></i><i class="" style="height:16%"></i><i class="" style="height:14%"></i><i class="" style="height:12%"></i><i class="" style="height:11%"></i><i class="" style="height:10%"></i><i class="" style="height:9%"></i><i class="" style="height:8%"></i><i class="" style="height:8%"></i><i class="" style="height:7%"></i><i class="" style="height:7%"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Prioritising work</div></div>
       <div><div class="label">Use when</div><div class="value">Usage data exists</div></div>
@@ -287,11 +287,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Navigation</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Put the Head in the Nav</h3>
       <p class="desc">A navigation bar holds a handful of destinations. Fill it from the top of the ranked list rather than from the org chart, and most people never need to open a menu.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A navigation bar with three highlighted items and two faded ones, above two text lines." class="zp"><div class="nav"><span class="b" style="width:64px"></span><span class="b" style="width:52px"></span><span class="b" style="width:58px"></span><span style="width:40px"></span><span style="width:34px"></span></div><div class="col" style="flex:none"><span class="ln" style="width:84%"></span><span class="ln" style="width:58%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A navigation bar with three highlighted items and two faded ones, above two text lines." class="zipf-drawing"><div class="nav"><span class="block" style="width:64px"></span><span class="block" style="width:52px"></span><span class="block" style="width:58px"></span><span style="width:40px"></span><span style="width:34px"></span></div><div class="column" style="flex:none"><span class="text-line" style="width:84%"></span><span class="text-line" style="width:58%"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Primary navigation</div></div>
       <div><div class="label">Use when</div><div class="value">Traffic is measurable</div></div>
@@ -303,11 +303,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Search</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Ranking Follows the Curve</h3>
       <p class="desc">Query logs are Zipf-shaped too. A small set of searches repeats endlessly, so hand-tuning the top hundred results beats tuning the algorithm for everything else.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A list of four results where the top two are highlighted and the rest faded." class="zp"><div class="rows"><div class="r b"><span class="k" style="width:58%"></span></div><div class="r b"><span class="k" style="width:44%"></span></div><div class="r"><span class="k" style="width:36%"></span></div><div class="r"><span class="k" style="width:30%"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A list of four results where the top two are highlighted and the rest faded." class="zipf-drawing"><div class="rows"><div class="result-row is-accent"><span class="key-bar" style="width:58%"></span></div><div class="result-row is-accent"><span class="key-bar" style="width:44%"></span></div><div class="result-row"><span class="key-bar" style="width:36%"></span></div><div class="result-row"><span class="key-bar" style="width:30%"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Site search</div></div>
       <div><div class="label">Use when</div><div class="value">Queries are logged</div></div>
@@ -318,11 +318,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">The tail</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>The Tail Is Long, Not Empty</h3>
       <p class="desc">Items below the head are individually rare and collectively large. Cutting them because each one looks small removes a meaningful share of total use.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="The same falling bars, now with the three tallest greyed and the long tail highlighted." class="zp"><div class="curve"><i class="" style="height:92%"></i><i class="" style="height:48%"></i><i class="" style="height:32%"></i><i class="b" style="height:24%"></i><i class="b" style="height:19%"></i><i class="b" style="height:16%"></i><i class="b" style="height:14%"></i><i class="b" style="height:12%"></i><i class="b" style="height:11%"></i><i class="b" style="height:10%"></i><i class="b" style="height:9%"></i><i class="b" style="height:8%"></i><i class="b" style="height:8%"></i><i class="b" style="height:7%"></i><i class="b" style="height:7%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="The same falling bars, now with the three tallest greyed and the long tail highlighted." class="zipf-drawing"><div class="curve"><i class="" style="height:92%"></i><i class="" style="height:48%"></i><i class="" style="height:32%"></i><i class="is-accent" style="height:24%"></i><i class="is-accent" style="height:19%"></i><i class="is-accent" style="height:16%"></i><i class="is-accent" style="height:14%"></i><i class="is-accent" style="height:12%"></i><i class="is-accent" style="height:11%"></i><i class="is-accent" style="height:10%"></i><i class="is-accent" style="height:9%"></i><i class="is-accent" style="height:8%"></i><i class="is-accent" style="height:8%"></i><i class="is-accent" style="height:7%"></i><i class="is-accent" style="height:7%"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Decisions about pruning</div></div>
       <div><div class="label">Use when</div><div class="value">Removal is on the table</div></div>
@@ -334,11 +334,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Menus</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Rank, Then Cut</h3>
       <p class="desc">Hick’s Law says fewer options are faster to choose from. Zipf tells you which ones to keep: the head stays visible and the tail moves behind a More.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three highlighted pills kept and a fourth reduced to a dashed outline, above a line." class="zp"><div class="row"><span class="chip b" style="width:60px"></span><span class="chip b" style="width:48px"></span><span class="chip b" style="width:54px"></span><span class="more" style="width:44px"></span></div><div class="col" style="flex:none"><span class="ln" style="width:70%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three highlighted pills kept and a fourth reduced to a dashed outline, above a line." class="zipf-drawing"><div class="row"><span class="chip is-accent" style="width:60px"></span><span class="chip is-accent" style="width:48px"></span><span class="chip is-accent" style="width:54px"></span><span class="more" style="width:44px"></span></div><div class="column" style="flex:none"><span class="text-line" style="width:70%"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Menus and toolbars</div></div>
       <div><div class="label">Use when</div><div class="value">The list outgrew its space</div></div>
@@ -350,11 +350,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Words</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>Write With the Common Words</h3>
       <p class="desc">The pattern began in language. A small vocabulary covers most of what people read, so copy built from frequent words is read faster and translates more cleanly.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A plain paragraph of four even grey lines with nothing standing out." class="zp"><div class="col"><span class="ln" style="width:96%"></span><span class="ln" style="width:88%"></span><span class="ln" style="width:92%"></span><span class="ln" style="width:64%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A plain paragraph of four even grey lines with nothing standing out." class="zipf-drawing"><div class="column"><span class="text-line" style="width:96%"></span><span class="text-line" style="width:88%"></span><span class="text-line" style="width:92%"></span><span class="text-line" style="width:64%"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Interface copy</div></div>
       <div><div class="label">Use when</div><div class="value">The audience is broad</div></div>
@@ -365,11 +365,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Caution</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>Traffic Follows Placement</h3>
       <p class="desc">The ranking you measure is partly the ranking you caused. Something buried three levels down is rare because it is buried, not because nobody wanted it.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="One large highlighted item in front of two smaller faded ones, above a panel." class="zp"><div class="nav"><span class="b" style="width:70px"></span><span style="width:44px"></span><span style="width:38px"></span></div><div class="rows" style="flex:none"><div class="r"><span class="k" style="width:28%"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="One large highlighted item in front of two smaller faded ones, above a panel." class="zipf-drawing"><div class="nav"><span class="block" style="width:70px"></span><span style="width:44px"></span><span style="width:38px"></span></div><div class="rows" style="flex:none"><div class="result-row"><span class="key-bar" style="width:28%"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Reading analytics</div></div>
       <div><div class="label">Use when</div><div class="value">Deciding what to cut</div></div>
@@ -380,11 +380,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Fit</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>Not Every Set Is Zipfian</h3>
       <p class="desc">The curve describes large, unconstrained sets: words, pages, queries, cities. A ten-item settings screen used by one team has no head and no tail worth the name.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Five highlighted bars of roughly similar height, with no steep head or tail." class="zp"><div class="bars"><i class="b" style="height:70%"></i><i class="b" style="height:62%"></i><i class="b" style="height:74%"></i><i class="b" style="height:58%"></i><i class="b" style="height:66%"></i></div></div></div>
+    <div class="demo"><div role="img" aria-label="Five highlighted bars of roughly similar height, with no steep head or tail." class="zipf-drawing"><div class="bars"><i class="is-accent" style="height:70%"></i><i class="is-accent" style="height:62%"></i><i class="is-accent" style="height:74%"></i><i class="is-accent" style="height:58%"></i><i class="is-accent" style="height:66%"></i></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Choosing an analysis</div></div>
       <div><div class="label">Use when</div><div class="value">The set is large</div></div>
@@ -399,10 +399,10 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="A steeply falling distribution with three highlighted leaders and a thin faded tail above a line." class="zp"><div class="curve"><i class="b" style="height:92%"></i><i class="b" style="height:48%"></i><i class="b" style="height:32%"></i><i class="" style="height:24%"></i><i class="" style="height:19%"></i><i class="" style="height:16%"></i><i class="" style="height:14%"></i><i class="" style="height:12%"></i><i class="" style="height:11%"></i><i class="" style="height:10%"></i><i class="" style="height:9%"></i><i class="" style="height:8%"></i><i class="" style="height:8%"></i><i class="" style="height:7%"></i><i class="" style="height:7%"></i></div><div class="col" style="flex:none"><span class="ln" style="width:54%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A steeply falling distribution with three highlighted leaders and a thin faded tail above a line." class="zipf-drawing"><div class="curve"><i class="is-accent" style="height:92%"></i><i class="is-accent" style="height:48%"></i><i class="is-accent" style="height:32%"></i><i class="" style="height:24%"></i><i class="" style="height:19%"></i><i class="" style="height:16%"></i><i class="" style="height:14%"></i><i class="" style="height:12%"></i><i class="" style="height:11%"></i><i class="" style="height:10%"></i><i class="" style="height:9%"></i><i class="" style="height:8%"></i><i class="" style="height:8%"></i><i class="" style="height:7%"></i><i class="" style="height:7%"></i></div><div class="column" style="flex:none"><span class="text-line" style="width:54%"></span></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Thin on the Tail</h3>
       <p class="desc">A model has met the common case endlessly and the rare one barely at all. Fluency does not fall off with frequency, so tail answers arrive confident and wrong.</p>
     </div>
@@ -413,10 +413,10 @@
     </div>
   </article>
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Three prompt rows, the first two highlighted and the third faded." class="zp"><div class="rows"><div class="r b"><span class="k" style="width:62%"></span></div><div class="r b"><span class="k" style="width:48%"></span></div><div class="r"><span class="k" style="width:34%"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three prompt rows, the first two highlighted and the third faded." class="zipf-drawing"><div class="rows"><div class="result-row is-accent"><span class="key-bar" style="width:62%"></span></div><div class="result-row is-accent"><span class="key-bar" style="width:48%"></span></div><div class="result-row"><span class="key-bar" style="width:34%"></span></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Prompts Have a Head Too</h3>
       <p class="desc">What people type at an assistant is Zipf-shaped like any other query log. Handling the top hundred prompts deliberately beats tuning for an average nobody sends.</p>
     </div>
@@ -429,26 +429,26 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Original</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Original</h3>
+      <ul class="reference-list">
         <li><a href="https://archive.org/details/in.ernet.dli.2015.90211" target="_blank" rel="noopener"><span class="title">Human Behavior and the Principle of Least Effort — George Kingsley Zipf, 1949</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Zipf%27s_law" target="_blank" rel="noopener"><span class="title">Zipf’s Law</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/George_Kingsley_Zipf" target="_blank" rel="noopener"><span class="title">George Kingsley Zipf</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Principle_of_least_effort" target="_blank" rel="noopener"><span class="title">Principle of Least Effort</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Long_tail" target="_blank" rel="noopener"><span class="title">Long Tail</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Reference</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Reference</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/articles/zipf-curves-and-website-popularity/" target="_blank" rel="noopener"><span class="title">Zipf Curves and Website Popularity — Jakob Nielsen</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Power_law" target="_blank" rel="noopener"><span class="title">Power Law of Distribution</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>

@@ -54,8 +54,8 @@ Sections in page order. `build.py` produces this markup from `content.py`; match
 
 Each of the ten cards has a small abstract drawing that follows the theme.
 
-1. **Format.** Inline SVG, `viewBox="0 0 220 120"`, inside `<div class="demo"><div class="gx">`, with `aria-hidden="true"`. No images, and no text longer than a word or two.
-2. **Shapes and colors.** Only the shared classes, so the drawing works in all four themes: `a` accent fill; `g` and `b` grey fills; `ln` and `lg` accent and grey lines; `ax` axes; `ol` outlines; `ga` and `gh` dashed lines; `t` and `ta` short labels. One accent element per drawing.
+1. **Format.** Inline SVG, `viewBox="0 0 220 120"`, inside `<div class="demo"><div class="shape-drawing">`, with `aria-hidden="true"`. No images, and no text longer than a word or two.
+2. **Shapes and colors.** Only the shared classes, so the drawing works in all four themes: `shape-accent` accent fill; `shape-muted` and `shape-faint` grey fills; `line-accent` and `line-muted` lines; `axis-line` axes; `outline` outlines; `outline-dashed-accent` and `outline-dashed` dashed lines; `label-muted` and `label-accent` short labels. A new class is named for what it is, in whole words, never an abbreviation. One accent element per drawing.
 3. **Look at them.** Open every new page in the browser in the light and dark themes. Shapes must not touch the edges or overlap.
 4. **Describe them.** Screen readers read one sentence for each drawing. Write `py/alts/<page>.json`, one object per drawing in page order: `{"card": "the card's English title", "en": "…", "fr": "…", "de": "…", "sv": "…", "es": "…", "ja": "…", "zh": "…"}`. Say what is drawn and what it shows, in 8 to 20 words. Say "highlighted" for the accent, because the color changes with the theme. No colons and no "Illustration of". Then run `py/gen_alts.py`. The preflight stops the deploy if a drawing has no description or a card was moved.
 

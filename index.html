@@ -2,7 +2,7 @@
 <html lang="en" data-page="index">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/index.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/index.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="UX Guidelines: Research-Backed UX Laws and Design Patterns">
 <meta name="twitter:description" content="A library of research-backed design references: eye-scanning patterns, cognitive laws, usability heuristics, grids, icons, and data visualization — each explained with origins, practice, and what changes in the age of AI.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://www.ux-guidelines.com/?q={search_term_string}"}, "query-input": "required name=search_term_string"}, "@id": "https://www.ux-guidelines.com/#website", "inLanguage": "en", "description": "A library of research-backed design references: eye-scanning patterns, cognitive laws, usability heuristics, grids, icons, and data visualization — each explained with origins, practice, and what changes in the age of AI.", "publisher": {"@id": "https://www.ux-guidelines.com/#organization"}}, {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   
 
@@ -53,7 +53,7 @@
 
 
   .section-head { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; }
-  .section-ico { width: 22px; height: 22px; color: var(--text-faint); flex: 0 0 auto; }
+  .section-icon { width: 22px; height: 22px; color: var(--text-faint); flex: 0 0 auto; }
   .category-label { font-size: calc(var(--fs-h2) + 4px); font-weight: 700; color: var(--text-primary); margin: 0; line-height: var(--lh-base); letter-spacing: -1px; }
   @media (min-width: 480px) { .category-label { white-space: nowrap; } }
   /* 12-column grid: screen = 3 cols, content = 9 cols, every link = 3 cols.
@@ -66,46 +66,46 @@
   /* the description shares the heading line only while it fits on one line;
      min-content width of max-content means it drops whole to the next line instead of wrapping beside the heading */
   .home-main .section-head { align-items: baseline; flex-wrap: wrap; row-gap: 2px; }
-  .pt-desc { font-size: var(--fs-ui); color: var(--text-secondary); margin-left: 6px; min-width: min(100%, max-content); }
+  .page-type-desc { font-size: var(--fs-ui); color: var(--text-secondary); margin-left: 6px; min-width: min(100%, max-content); }
   .home-main .cards-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 44px; padding: 0; }
   .has-screen .section-body { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 44px; row-gap: 12px; align-items: start; }
-  .pt-screen { grid-column: span 3; }
-  .pt-main { grid-column: span 9; }
+  .page-type-screen { grid-column: span 3; }
+  .page-type-main { grid-column: span 9; }
   .has-screen .cards-grid { grid-template-columns: repeat(3, 1fr); }
-  .pt-screen { --pt-skel: #9a9a9a; --pt-accent: var(--il-accent); background: #ffffff; border: 1.5px solid var(--border); border-radius: 14px; aspect-ratio: 16 / 10; overflow: hidden; display: flex; flex-direction: column; }
-  .pt-screen .pt-body { flex: 1 1 auto; min-height: 0; }
-  :root.dark .pt-screen { --pt-accent: #3f3f46; }
-  :root.beige .pt-screen { --pt-accent: #8b5e34; }
-  :root.blue .pt-screen { --pt-accent: #60a5fa; }
-  .pt-screen .pt-body svg { display: block; width: 100%; height: 100%; }
+  .page-type-screen { --page-type-skel: #9a9a9a; --page-type-accent: var(--il-accent); background: #ffffff; border: 1.5px solid var(--border); border-radius: 14px; aspect-ratio: 16 / 10; overflow: hidden; display: flex; flex-direction: column; }
+  .page-type-screen .page-type-body { flex: 1 1 auto; min-height: 0; }
+  :root.dark .page-type-screen { --page-type-accent: #3f3f46; }
+  :root.beige .page-type-screen { --page-type-accent: #8b5e34; }
+  :root.blue .page-type-screen { --page-type-accent: #60a5fa; }
+  .page-type-screen .page-type-body svg { display: block; width: 100%; height: 100%; }
   /* The window stays put and its contents assemble, a row at a time, as the
      section arrives. Each shape fades to its own opacity, which JS copies onto
      the element as --o, since the rects carry different values. The class is
      only set when the reveal can run, so with no JS the screens just show. */
-  .screens-anim .pt-screen .pt-body svg > * { opacity: 0; }
-  .screens-anim .pt-screen.in .pt-body svg > * {
-    animation: pt-part-in 0.42s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  .screens-anim .page-type-screen .page-type-body svg > * { opacity: 0; }
+  .screens-anim .page-type-screen.in .page-type-body svg > * {
+    animation: page-type-part-in 0.42s cubic-bezier(0.2, 0.7, 0.3, 1) both;
     transform-box: fill-box;
     transform-origin: left center;
   }
-  @keyframes pt-part-in {
+  @keyframes page-type-part-in {
     from { opacity: 0; transform: translateY(5px) scaleX(0.94); }
     to   { opacity: var(--o, 1); transform: none; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .screens-anim .pt-screen .pt-body svg > * { opacity: var(--o, 1); }
-    .screens-anim .pt-screen.in .pt-body svg > * { animation: none; }
+    .screens-anim .page-type-screen .page-type-body svg > * { opacity: var(--o, 1); }
+    .screens-anim .page-type-screen.in .page-type-body svg > * { animation: none; }
   }
 
-  .home-main .card, .home-main .tcard { display: block; text-decoration: none; color: inherit; padding: 0 0 6px; min-width: 0; background: transparent; border: 0; grid-template-rows: unset; grid-row: unset; }
-  .home-main .card h3, .home-main .tcard h3 { font-size: var(--fs-body); font-weight: 500; letter-spacing: 0; line-height: var(--lh-base); margin: 0; }
-  .home-main .card:hover h3, .home-main .tcard:hover h3 { text-decoration: underline; }
-  .home-main .card .desc, .home-main .tcard .desc { display: block; font-size: var(--fs-ui); color: var(--text-secondary); margin: 2px 0 0; }
-  .home-main .card .card-foot, .home-main .tcard .card-foot { display: none; }
-  .home-main .card .arrow, .home-main .tcard .arrow { display: none; }
+  .home-main .card, .home-main .task-card { display: block; text-decoration: none; color: inherit; padding: 0 0 6px; min-width: 0; background: transparent; border: 0; grid-template-rows: unset; grid-row: unset; }
+  .home-main .card h3, .home-main .task-card h3 { font-size: var(--fs-body); font-weight: 500; letter-spacing: 0; line-height: var(--lh-base); margin: 0; }
+  .home-main .card:hover h3, .home-main .task-card:hover h3 { text-decoration: underline; }
+  .home-main .card .desc, .home-main .task-card .desc { display: block; font-size: var(--fs-ui); color: var(--text-secondary); margin: 2px 0 0; }
+  .home-main .card .card-footer, .home-main .task-card .card-footer { display: none; }
+  .home-main .card .arrow, .home-main .task-card .arrow { display: none; }
   .home-main .view-tabs { display: flex; width: max-content; margin: 0 auto 14px; background: transparent; border-radius: 0; padding: 0; gap: 28px; border-bottom: 1px solid var(--border); }
   .view-tabs .lang-tab { padding: 6px 2px 10px; border-radius: 0; font-size: 0.875rem; }
-  .view-tabs .lang-tab.active, .view-tabs.has-ind .lang-tab.active { background: transparent; box-shadow: none; font-weight: 600; color: var(--text-primary); }
+  .view-tabs .lang-tab.active, .view-tabs.has-indicator .lang-tab.active { background: transparent; box-shadow: none; font-weight: 600; color: var(--text-primary); }
   .view-tabs .tab-indicator { top: auto; bottom: -1px; height: 2px; border-radius: 0; background: var(--text-primary); box-shadow: none; }
   /* Section tabs: a segmented control, the same as the theme tabs in the header */
   .section-pills { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; margin: 0 auto; max-width: 100%; width: max-content; padding: 3px; background: var(--surface-2); border-radius: 8px; }
@@ -116,11 +116,11 @@
   /* the selected section: a raised white segment, like the active theme */
   .section-pill.current { background: var(--bg); color: var(--text-primary); font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); }
   /* With the sliding segment in place, it carries the white and the shadow, and glides between tabs */
-  .section-pills.has-ind .section-pill.current { background: transparent; box-shadow: none; }
-  .section-ind { position: absolute; left: 0; top: 0; width: 0; height: 0; border-radius: 5px; background: var(--bg); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); transition: left 0.24s ease, top 0.24s ease, width 0.24s ease, height 0.24s ease; }
+  .section-pills.has-indicator .section-pill.current { background: transparent; box-shadow: none; }
+  .section-indicator { position: absolute; left: 0; top: 0; width: 0; height: 0; border-radius: 5px; background: var(--bg); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); transition: left 0.24s ease, top 0.24s ease, width 0.24s ease, height 0.24s ease; }
   /* the newly chosen section eases in */
-  @keyframes sec-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-  .home-main .section.sec-in { animation: sec-in 0.28s ease both; }
+  @keyframes section-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .home-main .section.section-in { animation: section-in 0.28s ease both; }
   /* A pill jump must clear the sticky bar above it. The bar changes height
      when the pills wrap, so JS measures it; 76px is only the fallback. */
   .home-main .section { scroll-margin-top: calc(var(--home-sticky-h, 76px) + var(--home-section-gap, 14px)); }
@@ -131,52 +131,52 @@
     .home-main .section + .section { margin-top: 36px; }
     .home-main .cards-grid, .has-screen .cards-grid { grid-template-columns: 1fr 1fr; }
     .has-screen .section-body { grid-template-columns: 1fr; gap: 16px; }
-    .pt-screen, .pt-main { grid-column: auto; }
-    .pt-screen { max-width: 340px; }
+    .page-type-screen, .page-type-main { grid-column: auto; }
+    .page-type-screen { max-width: 340px; }
     /* the heading keeps its own line; the description sits beneath it */
     .home-main .section-head { flex-wrap: wrap; row-gap: 2px; }
-    .pt-desc { flex: 1 0 100%; margin-left: 0; }
+    .page-type-desc { flex: 1 0 100%; margin-left: 0; }
     /* pills: one scrolling line, as on phones */
     /* the segmented tabs wrap onto a second line, like the header's tab groups */
   }
   /* Phones: the section tabs become an accordion under the view tabs */
-  .section-dd { display: none; }
-  .acc { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); overflow: hidden; }
+  .section-dropdown { display: none; }
+  .accordion { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); overflow: hidden; }
   /* same height and type as the language and theme dropdowns above (40px with the border) */
-  .acc-btn { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; height: 38px; padding: 0 12px 0 14px; font: inherit; font-size: 15px; font-weight: 400; color: var(--text-primary); background: transparent; border: 0; text-align: left; cursor: pointer; }
-  .acc-chev { flex-shrink: 0; color: var(--text-secondary); transition: transform 0.2s ease; }
-  .acc.open .acc-chev { transform: rotate(180deg); }
-  .acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.22s ease; }
-  .acc.open .acc-panel { grid-template-rows: 1fr; }
-  .acc-inner { overflow: hidden; min-height: 0; }
-  .acc-list { border-top: 1px solid var(--border); padding: 4px 0; }
+  .accordion-btn { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; height: 38px; padding: 0 12px 0 14px; font: inherit; font-size: 15px; font-weight: 400; color: var(--text-primary); background: transparent; border: 0; text-align: left; cursor: pointer; }
+  .accordion-chevron { flex-shrink: 0; color: var(--text-secondary); transition: transform 0.2s ease; }
+  .accordion.open .accordion-chevron { transform: rotate(180deg); }
+  .accordion-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.22s ease; }
+  .accordion.open .accordion-panel { grid-template-rows: 1fr; }
+  .accordion-inner { overflow: hidden; min-height: 0; }
+  .accordion-list { border-top: 1px solid var(--border); padding: 4px 0; }
   /* While the list is open the bar scrolls with the page, so every row stays reachable on short screens */
-  .home-sticky.acc-open { position: relative; }
-  .acc-opt { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px 0 14px; font: inherit; font-size: 15px; color: var(--text-primary); background: transparent; border: 0; text-align: left; cursor: pointer; }
-  .acc-opt:hover, .acc-opt:focus-visible { background: var(--demo-bg); }
-  .acc-check { flex-shrink: 0; visibility: hidden; }
-  .acc-opt[aria-pressed="true"] { font-weight: 600; }
-  .acc-opt[aria-pressed="true"] .acc-check { visibility: visible; }
-  @media (prefers-reduced-motion: reduce) { .acc-panel, .acc-chev { transition: none; } }
+  .home-sticky.accordion-open { position: relative; }
+  .accordion-option { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px 0 14px; font: inherit; font-size: 15px; color: var(--text-primary); background: transparent; border: 0; text-align: left; cursor: pointer; }
+  .accordion-option:hover, .accordion-option:focus-visible { background: var(--demo-bg); }
+  .accordion-check { flex-shrink: 0; visibility: hidden; }
+  .accordion-option[aria-pressed="true"] { font-weight: 600; }
+  .accordion-option[aria-pressed="true"] .accordion-check { visibility: visible; }
+  @media (prefers-reduced-motion: reduce) { .accordion-panel, .accordion-chevron { transition: none; } }
   @media (max-width: 600px) {
     .home-sticky .section-pills { display: none; }
-    .home-sticky .section-dd { display: block; text-align: left; }
+    .home-sticky .section-dropdown { display: block; text-align: left; }
   }
   /* Tablet: screen beside the heading, links two across underneath */
   @media (min-width: 601px) and (max-width: 980px) {
     .has-screen .section-body { grid-template-columns: 210px 1fr; column-gap: 26px; row-gap: 18px; align-items: start; }
-    .has-screen .pt-main { display: contents; }
-    .has-screen .pt-screen { grid-column: 1; grid-row: 1; max-width: none; }
+    .has-screen .page-type-main { display: contents; }
+    .has-screen .page-type-screen { grid-column: 1; grid-row: 1; max-width: none; }
     .has-screen .section-head { grid-column: 2; grid-row: 1; padding-bottom: 0; align-self: center; }
     .has-screen .cards-grid { grid-column: 1 / -1; grid-row: 2; }
   }
   @media (max-width: 600px) {
     .section-pills { padding: 0 16px; margin: 0 -16px; }
     .home-main .cards-grid, .has-screen .cards-grid { grid-template-columns: 1fr; }
-    .pt-screen { max-width: 100%; }
+    .page-type-screen { max-width: 100%; }
     .home-layout { padding: 20px 16px 80px; }
     .home-main .section-head { flex-wrap: wrap; row-gap: 2px; }
-    .pt-desc { flex: 1 0 100%; margin-left: 0; }
+    .page-type-desc { flex: 1 0 100%; margin-left: 0; }
     .home-main .view-tabs { margin-bottom: 18px; gap: 22px; }
   }
 @media (hover: none) {
@@ -201,32 +201,32 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 }
 .dropdown-btn:hover, .dropdown.open .dropdown-btn { background-color: var(--demo-bg); }
 .dropdown.open .dropdown-btn { border-color: var(--text-primary); }
-.dropdown-ico { flex: 0 0 auto; color: var(--text-secondary); }
-.dd-value { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.dd-chev { flex: 0 0 auto; color: var(--text-secondary); transition: transform 0.2s ease; }
-.dropdown.open .dd-chev { transform: rotate(180deg); }
+.dropdown-icon { flex: 0 0 auto; color: var(--text-secondary); }
+.dropdown-value { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dropdown-chevron { flex: 0 0 auto; color: var(--text-secondary); transition: transform 0.2s ease; }
+.dropdown.open .dropdown-chevron { transform: rotate(180deg); }
 /* The menu: a raised card under the control, rows sized for a thumb */
-.dd-menu {
+.dropdown-menu {
   position: absolute; z-index: 60; top: calc(100% + 6px); left: 0; min-width: 100%; width: max-content; max-width: calc(100vw - 40px);
   padding: 6px; background: var(--bg); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-pop);
-  transform-origin: top left; animation: dd-in 0.14s ease-out;
+  transform-origin: top left; animation: dropdown-in 0.14s ease-out;
 }
-.dd-end .dd-menu { left: auto; right: 0; transform-origin: top right; }
-.dd-menu[hidden] { display: none; }
-@keyframes dd-in { from { opacity: 0; transform: translateY(-4px) scale(0.98); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .dd-menu { animation: none; } .dd-chev { transition: none; } }
-.dd-opt {
+.dropdown-align-end .dropdown-menu { left: auto; right: 0; transform-origin: top right; }
+.dropdown-menu[hidden] { display: none; }
+@keyframes dropdown-in { from { opacity: 0; transform: translateY(-4px) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dropdown-menu { animation: none; } .dropdown-chevron { transition: none; } }
+.dropdown-option {
   display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 0 12px; margin: 0;
   font: inherit; font-size: 16px; color: var(--text-primary); text-align: left; cursor: pointer;
   background: transparent; border: 0; border-radius: 9px; -webkit-tap-highlight-color: transparent;
 }
-.dd-opt + .dd-opt { margin-top: 2px; }
-.dd-opt:hover, .dd-opt:focus-visible { background: var(--surface-2); outline: none; }
-.dd-opt[aria-selected="true"] { background: var(--text-primary); color: var(--bg); font-weight: 600; }
-.dd-name { flex: 1 1 auto; white-space: nowrap; }
-.dd-check { flex: 0 0 auto; visibility: hidden; }
-.dd-opt[aria-selected="true"] .dd-check { visibility: visible; }
-.dd-swatch {
+.dropdown-option + .dropdown-option { margin-top: 2px; }
+.dropdown-option:hover, .dropdown-option:focus-visible { background: var(--surface-2); outline: none; }
+.dropdown-option[aria-selected="true"] { background: var(--text-primary); color: var(--bg); font-weight: 600; }
+.dropdown-name { flex: 1 1 auto; white-space: nowrap; }
+.dropdown-check { flex: 0 0 auto; visibility: hidden; }
+.dropdown-option[aria-selected="true"] .dropdown-check { visibility: visible; }
+.dropdown-swatch {
   flex: 0 0 auto; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 7px;
   font-size: 11px; font-weight: 600; box-shadow: inset 0 0 0 1px rgba(127, 127, 127, 0.35);
 }
@@ -239,7 +239,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 .lang-tabs { position: relative; }
 .tab-indicator { position: absolute; top: 3px; bottom: 3px; left: 0; width: 0; border-radius: 5px; background: var(--bg); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); transition: left 0.24s ease, width 0.24s ease; opacity: 0; }
 .lang-tabs .lang-tab { position: relative; z-index: 1; }
-.lang-tabs.has-ind .lang-tab.active { background: transparent; box-shadow: none; }
+.lang-tabs.has-indicator .lang-tab.active { background: transparent; box-shadow: none; }
 .lang-tab .lang-abbr { display: none; }
 @media (max-width: 600px) {
   header { padding-top: 18px; }
@@ -259,7 +259,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   .hero-dropdowns .dropdown { flex: 1 1 0; min-width: 0; }
 }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -440,7 +440,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     ind.className = 'tab-indicator';
     ind.setAttribute('aria-hidden', 'true');
     group.prepend(ind);
-    group.classList.add('has-ind');
+    group.classList.add('has-indicator');
     function place(animate) {
       var a = group.querySelector('.lang-tab.active');
       if (!a) { ind.style.opacity = '0'; return; }
@@ -469,8 +469,8 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   // same wrapper, and only a press outside it closes the menu, so a tap on an
   // option always lands (closing on blur is what lost taps in mobile Safari).
   // Choosing an option clicks the tab it stands for, so the tab's own handler runs.
-  var CHECK = '<svg class="dd-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
-  var CHEVRON = '<svg class="dd-chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
+  var CHECK = '<svg class="dropdown-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+  var CHEVRON = '<svg class="dropdown-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
   var openMenu = null;
   function closeOpen(focus) { if (openMenu) openMenu(false, focus); }
   document.addEventListener('pointerdown', function (e) {
@@ -478,7 +478,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   }, true);
   function buildDropdown(items, getName, opts) {
     var wrap = document.createElement('div');
-    wrap.className = 'dropdown' + (opts.align === 'end' ? ' dd-end' : '');
+    wrap.className = 'dropdown' + (opts.align === 'end' ? ' dropdown-align-end' : '');
     var id = 'dd-' + Math.random().toString(36).slice(2, 8);
     var btn = document.createElement('button');
     btn.type = 'button';
@@ -486,10 +486,10 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     btn.setAttribute('aria-haspopup', 'listbox');
     btn.setAttribute('aria-expanded', 'false');
     btn.setAttribute('aria-controls', id);
-    btn.innerHTML = (opts.icon || '') + '<span class="dd-value"></span>' + CHEVRON;
+    btn.innerHTML = (opts.icon || '') + '<span class="dropdown-value"></span>' + CHEVRON;
     if (opts.label) btn.setAttribute('aria-label', opts.label);
     var menu = document.createElement('div');
-    menu.className = 'dd-menu';
+    menu.className = 'dropdown-menu';
     menu.id = id;
     menu.setAttribute('role', 'listbox');
     if (opts.label) menu.setAttribute('aria-label', opts.label);
@@ -497,11 +497,11 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     var rows = items.map(function (el, i) {
       var o = document.createElement('button');
       o.type = 'button';
-      o.className = 'dd-opt';
+      o.className = 'dropdown-option';
       o.setAttribute('role', 'option');
       o.tabIndex = -1;
       if (el.getAttribute('lang')) o.setAttribute('lang', el.getAttribute('lang'));
-      o.innerHTML = (opts.swatch ? opts.swatch(el) : '') + '<span class="dd-name"></span>' + CHECK;
+      o.innerHTML = (opts.swatch ? opts.swatch(el) : '') + '<span class="dropdown-name"></span>' + CHECK;
       o.addEventListener('click', function () { setOpen(false, true); el.click(); });
       menu.appendChild(o);
       return o;
@@ -534,10 +534,10 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     var sync = function () {
       var on = active();
       items.forEach(function (el, k) {
-        rows[k].querySelector('.dd-name').textContent = getName(el);
+        rows[k].querySelector('.dropdown-name').textContent = getName(el);
         rows[k].setAttribute('aria-selected', k === on ? 'true' : 'false');
       });
-      btn.querySelector('.dd-value').textContent = getName(items[on]);
+      btn.querySelector('.dropdown-value').textContent = getName(items[on]);
     };
     sync();
     // Follow the tabs: the active one changing, and their names being translated
@@ -545,8 +545,8 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     items.forEach(function (el) { mo.observe(el, { attributes: true, attributeFilter: ['class'], childList: true, characterData: true, subtree: true }); });
     return wrap;
   }
-  var GLOBE = '<svg class="dropdown-ico" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>';
-  var SUN = '<svg class="dropdown-ico" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+  var GLOBE = '<svg class="dropdown-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>';
+  var SUN = '<svg class="dropdown-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
   var langTabs = document.querySelector('header .lang-switch');
   var themeTabs = document.querySelector('header .theme-tabs');
   if (langTabs && themeTabs) {
@@ -560,7 +560,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       return b.textContent;
     }, { label: 'Theme', icon: SUN, align: 'end', swatch: function (b) {
       var c = { light: ['#ffffff', '#111111'], dark: ['#161616', '#f2f2f2'], beige: ['#f5f0e8', '#111111'], blue: ['#0d1b2a', '#ffffff'] }[b.dataset.theme] || ['#ffffff', '#111111'];
-      return '<span class="dd-swatch" aria-hidden="true" style="background:' + c[0] + ';color:' + c[1] + '">Aa</span>';
+      return '<span class="dropdown-swatch" aria-hidden="true" style="background:' + c[0] + ';color:' + c[1] + '">Aa</span>';
     } }));
     langTabs.parentNode.insertBefore(row, langTabs);
   }
@@ -626,12 +626,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   <button type="button" class="lang-tab view-tab" data-view="task" aria-pressed="false">Task Type</button>
 </div>
 <section class="section" data-name="build-systems">
-  <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="14" y="3" rx="1"/><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"/></svg><h2 class="category-label">Build Systems</h2><span class="pt-desc">The laws behind the architecture, governing how teams, systems, and estimates really behave.</span></div>
+  <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="14" y="3" rx="1"/><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"/></svg><h2 class="category-label">Build Systems</h2><span class="page-type-desc">The laws behind the architecture, governing how teams, systems, and estimates really behave.</span></div>
   <div class="cards-grid">
       <a class="card" href="teslers-law.html">
         <h3>Tesler’s Law</h3>
         <p class="desc">Complexity never disappears; someone absorbs it.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -639,7 +639,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="galls-law.html">
         <h3>Gall’s Law</h3>
         <p class="desc">Working systems grow from simple ones.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -647,7 +647,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="conways-law.html">
         <h3>Conway’s Law</h3>
         <p class="desc">Products mirror the teams that build them.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -655,7 +655,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="postels-law.html">
         <h3>Postel’s Law</h3>
         <p class="desc">Accept input generously, send output carefully.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -663,7 +663,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="goodharts-law.html">
         <h3>Goodhart’s Law</h3>
         <p class="desc">Targets stop measuring once they're targets.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -671,7 +671,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="survivorship-bias.html">
         <h3>Survivorship Bias</h3>
         <p class="desc">The failures you can’t see change the conclusion.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Wald, 1943</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -679,7 +679,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="lindy-effect.html">
         <h3>Lindy Effect</h3>
         <p class="desc">What has lasted is likely to last.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Goldman, 1964</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -687,7 +687,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="hofstadters-law.html">
         <h3>Hofstadter’s Law</h3>
         <p class="desc">Everything takes longer than expected.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -695,7 +695,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="pareto-principle.html">
         <h3>Pareto Principle</h3>
         <p class="desc">Eighty percent comes from twenty percent.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -703,7 +703,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="zipfs-law.html">
         <h3>Zipf’s Law</h3>
         <p class="desc">A few items carry most of the use.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">1 / rank</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -711,7 +711,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="human-in-the-loop.html">
         <h3>Human-in-the-Loop</h3>
         <p class="desc">Where human judgment sits in automation.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">3 postures</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -719,7 +719,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="out-of-the-loop-problem.html">
         <h3>Out-of-the-Loop Problem</h3>
         <p class="desc">Watching automation erodes the skill to take over.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">3 failure modes</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -727,7 +727,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="explainability.html">
         <h3>Explainability</h3>
         <p class="desc">Show people why, not just what.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Shortliffe, 1970s</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -735,7 +735,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="trust-calibration.html">
         <h3>Trust Calibration</h3>
         <p class="desc">Trust it exactly as much as it deserves.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Lee and See, 2004</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -743,7 +743,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="principle-of-least-privilege.html">
         <h3>Principle of Least Privilege</h3>
         <p class="desc">Grant only what the task needs.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Saltzer, 1974</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -751,12 +751,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   </div>
 </section>
 <section class="section" data-name="apply-standards">
-  <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><h2 class="category-label">Apply Standards</h2><span class="pt-desc">The canonical checklists and standards that settle arguments and keep quality from drifting.</span></div>
+  <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><h2 class="category-label">Apply Standards</h2><span class="page-type-desc">The canonical checklists and standards that settle arguments and keep quality from drifting.</span></div>
   <div class="cards-grid">
       <a class="card" href="nielsens-heuristics.html">
         <h3>Nielsen’s 10 Heuristics</h3>
         <p class="desc">Ten usability principles — the standard checklist.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">10 principles</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -764,7 +764,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="normans-principles.html">
         <h3>Norman’s Principles</h3>
         <p class="desc">The vocabulary of everyday design.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -772,7 +772,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="rams-principles.html">
         <h3>Rams’ 10 Principles</h3>
         <p class="desc">Ten questions good design must answer.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">10 principles</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -780,7 +780,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="shneiderman-eight-golden-rules.html">
         <h3>Shneiderman’s Eight Golden Rules</h3>
         <p class="desc">Eight golden rules of interface design.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">8 rules</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -788,7 +788,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="tognazzinis-first-principles.html">
         <h3>Tognazzini’s First Principles</h3>
         <p class="desc">Sixteen principles for interaction design.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -796,7 +796,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="wcag-pour.html">
         <h3>WCAG and POUR</h3>
         <p class="desc">Perceivable, operable, understandable, robust.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">4 principles</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -804,7 +804,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="curb-cut-effect.html">
         <h3>Curb Cut Effect</h3>
         <p class="desc">Designed for disability, used by everyone.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Berkeley, 1972</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -812,7 +812,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="chestertons-fence.html">
         <h3>Chesterton’s Fence</h3>
         <p class="desc">Understand it before you remove it.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 rules</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -820,7 +820,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="microsoft-ai-guidelines.html">
         <h3>Microsoft’s 18 AI Guidelines</h3>
         <p class="desc">Eighteen checks for AI that faces a user.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">18 guidelines</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -829,12 +829,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 </section>
 
 <section class="section" data-name="design-controls">
-  <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg><h2 class="category-label">Design Controls</h2><span class="pt-desc">Targets, feedback, and forgiving controls, tuned to how hands and attention actually behave.</span></div>
+  <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg><h2 class="category-label">Design Controls</h2><span class="page-type-desc">Targets, feedback, and forgiving controls, tuned to how hands and attention actually behave.</span></div>
   <div class="cards-grid">
       <a class="card" href="fitts-law.html">
         <h3>Fitts’s Law</h3>
         <p class="desc">Big, close targets are faster.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">10 applications</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -842,7 +842,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="steering-law.html">
         <h3>Steering Law</h3>
         <p class="desc">Narrow paths slow the pointer.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 tunnels</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -850,7 +850,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="contour-bias.html">
         <h3>Contour Bias</h3>
         <p class="desc">Rounded feels safe; sharp reads urgent.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Bar, 2006</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -858,7 +858,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="stroop-effect.html">
         <h3>Stroop Effect</h3>
         <p class="desc">Conflicting label and color slows people down.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">2 channels</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -866,7 +866,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="navigation-patterns.html">
         <h3>Navigation Patterns</h3>
         <p class="desc">The proven ways users find things.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -874,7 +874,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="cognitive-models-of-information-retrieval.html">
         <h3>Cognitive Models of Information Retrieval</h3>
         <p class="desc">Search is a path, not a single query.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Bates, 1989</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -882,7 +882,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="information-foraging-theory.html">
         <h3>Information Foraging Theory</h3>
         <p class="desc">People follow the scent of information.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Pirolli and Card, 1999</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -890,7 +890,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="doherty-threshold.html">
         <h3>Doherty Threshold</h3>
         <p class="desc">Respond within 400 milliseconds.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">400 ms</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -898,7 +898,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="change-blindness.html">
         <h3>Change Blindness</h3>
         <p class="desc">Changes go unseen unless attention is on them.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Rensink, 1997</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -906,7 +906,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="inattentional-blindness.html">
         <h3>Inattentional Blindness</h3>
         <p class="desc">Looking is not the same as seeing.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Mack and Rock, 1998</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -914,7 +914,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="alarm-fatigue.html">
         <h3>Alarm Fatigue</h3>
         <p class="desc">Too many alerts, and none get through.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Joint Commission, 2013</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -922,7 +922,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="power-law-of-practice.html">
         <h3>Power Law of Practice</h3>
         <p class="desc">Repetition makes every task faster.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -930,7 +930,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="yerkes-dodson-law.html">
         <h3>Yerkes-Dodson Law</h3>
         <p class="desc">Some pressure helps; too much hurts.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -940,12 +940,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 
 
 <section class="section" data-name="retain-users">
-  <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><h2 class="category-label">Retain Users</h2><span class="pt-desc">Delight, memory, and habit — the reasons people return long after the first visit.</span></div>
+  <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><h2 class="category-label">Retain Users</h2><span class="page-type-desc">Delight, memory, and habit — the reasons people return long after the first visit.</span></div>
   <div class="cards-grid">
       <a class="card" href="aesthetic-usability-effect.html">
         <h3>Aesthetic-Usability Effect</h3>
         <p class="desc">Beautiful feels easier to use.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 lessons</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -953,7 +953,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="mere-exposure-effect.html">
         <h3>Mere-Exposure Effect</h3>
         <p class="desc">Seen before, liked more.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Zajonc, 1968</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -961,7 +961,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="peak-end-rule.html">
         <h3>Peak-End Rule</h3>
         <p class="desc">People remember peaks and endings.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 moments</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -969,7 +969,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="uncanny-valley.html">
         <h3>Uncanny Valley</h3>
         <p class="desc">Almost-human unsettles more than machines.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Mori, 1970</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -977,7 +977,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="zeigarnik-effect.html">
         <h3>Zeigarnik Effect</h3>
         <p class="desc">Unfinished tasks stay on the mind.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 loops</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -985,7 +985,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="fogg-behavior-model.html">
         <h3>Fogg Behavior Model</h3>
         <p class="desc">Behavior needs motivation, ability, a prompt.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -993,7 +993,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="hook-model.html">
         <h3>Hook Model</h3>
         <p class="desc">Trigger, action, reward, investment — repeat.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1001,7 +1001,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="variable-rewards.html">
         <h3>Variable Rewards</h3>
         <p class="desc">Maybe this time keeps people checking.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Ferster and Skinner, 1957</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1009,7 +1009,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="ikea-effect.html">
         <h3>IKEA Effect</h3>
         <p class="desc">We overvalue what we help build.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Norton, 2011</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1017,7 +1017,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="labor-illusion.html">
         <h3>Labor Illusion</h3>
         <p class="desc">Show the work, and the wait feels worth it.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Buell and Norton, 2011</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1025,7 +1025,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="endowed-progress-effect.html">
         <h3>Endowed Progress Effect</h3>
         <p class="desc">A head start pulls people to the finish.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Nunes and Drèze, 2006</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1034,12 +1034,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 </section>
 
 <section class="section" data-name="compose-pages">
-  <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg><h2 class="category-label">Compose Pages</h2><span class="pt-desc">Where the eye goes and why, and how structure decides what gets seen first.</span></div>
+  <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg><h2 class="category-label">Compose Pages</h2><span class="page-type-desc">Where the eye goes and why, and how structure decides what gets seen first.</span></div>
   <div class="cards-grid">
       <a class="card" href="eye-scanning-patterns.html">
         <h3>Eye-Scanning Patterns</h3>
         <p class="desc">Six scan shapes from eye-tracking research.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 patterns</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1047,7 +1047,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="visual-search.html">
         <h3>Visual Search</h3>
         <p class="desc">Unique features pop out; similar items slow the hunt.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Treisman, 1980</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1055,7 +1055,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="banner-blindness.html">
         <h3>Banner Blindness</h3>
         <p class="desc">Anything that looks like an ad gets ignored.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Benway and Lane, 1998</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1063,7 +1063,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="gutenberg-principle.html">
         <h3>Gutenberg Principle</h3>
         <p class="desc">Reading gravity flows toward bottom-right.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">4 quadrants</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1071,7 +1071,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="grid-and-hierarchy.html">
         <h3>Grid and Hierarchy</h3>
         <p class="desc">Grids organize space; hierarchy directs attention.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">10 systems</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1079,7 +1079,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="golden-ratio.html">
         <h3>Golden Ratio</h3>
         <p class="desc">Unequal parts that still relate.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">φ ≈ 1.618</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1087,7 +1087,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="silver-ratio.html">
         <h3>Silver Ratio</h3>
         <p class="desc">A longer, bolder division: 1 to 2.414.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">1 + √2</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1095,7 +1095,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="aspect-ratio.html">
         <h3>Aspect Ratio</h3>
         <p class="desc">The frame decides what fits and what jumps.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Edison, 1892</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1103,7 +1103,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="rule-of-thirds.html">
         <h3>Rule of Thirds</h3>
         <p class="desc">Focal points off center, on purpose.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">3 × 3 grid</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1111,7 +1111,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="rule-of-odds.html">
         <h3>Rule of Odds</h3>
         <p class="desc">Three or five feel like one group.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">3, 5, 7</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1119,7 +1119,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="canons-of-page-construction.html">
         <h3>Canons of Page Construction</h3>
         <p class="desc">The margins behind readable pages.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">2 : 3 : 4 : 6 margins</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1127,7 +1127,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="line-length.html">
         <h3>Line Length</h3>
         <p class="desc">Keep reading lines between 45 and 75 characters.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Tinker, 1929</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1135,7 +1135,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="gestalt-principles.html">
         <h3>Gestalt Principles</h3>
         <p class="desc">How the mind groups what it sees.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">10 principles</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1143,7 +1143,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="negative-space.html">
         <h3>Negative Space</h3>
         <p class="desc">The empty space does the organizing.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Rubin, 1915</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1151,7 +1151,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="von-restorff-effect.html">
         <h3>Von Restorff Effect</h3>
         <p class="desc">The different one gets remembered.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 uses</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1159,7 +1159,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="weber-fechner-law.html">
         <h3>Weber-Fechner Law</h3>
         <p class="desc">Perception scales with ratios, not amounts.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1167,7 +1167,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="ebbinghaus-illusion.html">
         <h3>Ebbinghaus Illusion</h3>
         <p class="desc">The same circle looks bigger or smaller in different company.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Titchener, 1901</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1175,7 +1175,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="muller-lyer-illusion.html">
         <h3>Müller-Lyer Illusion</h3>
         <p class="desc">Arrow ends change how long a line looks.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Müller-Lyer, 1889</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1184,12 +1184,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 </section>
 
 <section class="section" data-name="explain-data">
-  <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg><h2 class="category-label">Explain Data</h2><span class="pt-desc">Making information effortless to absorb, so understanding costs the reader as little as possible.</span></div>
+  <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg><h2 class="category-label">Explain Data</h2><span class="page-type-desc">Making information effortless to absorb, so understanding costs the reader as little as possible.</span></div>
   <div class="cards-grid">
       <a class="card" href="data-visualization.html">
         <h3>Data Visualization</h3>
         <p class="desc">Sixteen chart types, grouped by question.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">16 chart types</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1197,7 +1197,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="chartjunk.html">
         <h3>Chartjunk</h3>
         <p class="desc">Ink that shows no data gets in the way.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Tufte, 1983</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1205,7 +1205,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="universal-icons.html">
         <h3>Universal Icons</h3>
         <p class="desc">The few glyphs everyone already reads.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1213,7 +1213,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="picture-superiority-effect.html">
         <h3>Picture Superiority Effect</h3>
         <p class="desc">Pictures are remembered better than words.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Shepard, 1967</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1221,7 +1221,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="processing-fluency.html">
         <h3>Processing Fluency</h3>
         <p class="desc">What is easy to process feels true.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Jacoby and Dallas, 1981</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1229,7 +1229,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="progressive-disclosure.html">
         <h3>Progressive Disclosure</h3>
         <p class="desc">Show essentials now, reveal more later.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 patterns</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1237,7 +1237,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="cognitive-load-theory.html">
         <h3>Cognitive Load Theory</h3>
         <p class="desc">Working memory is the real bottleneck.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">3 loads</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1245,7 +1245,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="millers-law.html">
         <h3>Miller’s Law</h3>
         <p class="desc">About seven chunks, plus or minus two.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1253,7 +1253,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="recognition-over-recall.html">
         <h3>Recognition Over Recall</h3>
         <p class="desc">Show it, don’t make them remember it.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Nielsen, 1994</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1261,7 +1261,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="serial-position-effect.html">
         <h3>Serial Position Effect</h3>
         <p class="desc">First and last stick; middle fades.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 positions</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1269,7 +1269,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="curse-of-knowledge.html">
         <h3>Curse of Knowledge</h3>
         <p class="desc">Experts can't imagine not knowing.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">6 antidotes</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1277,7 +1277,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="mental-models.html">
         <h3>Mental Models</h3>
         <p class="desc">People use the product they imagine.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Craik, 1943</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1286,12 +1286,12 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 </section>
 
 <section class="section" data-name="shape-choices">
-  <div class="section-head"><svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg><h2 class="category-label">Shape Choices</h2><span class="pt-desc">Shaping decisions people can actually make, without the paralysis that too many options bring.</span></div>
+  <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg><h2 class="category-label">Shape Choices</h2><span class="page-type-desc">Shaping decisions people can actually make, without the paralysis that too many options bring.</span></div>
   <div class="cards-grid">
       <a class="card" href="hicks-law.html">
         <h3>Hick’s Law</h3>
         <p class="desc">More choices mean slower decisions.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">10 applications</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1299,7 +1299,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="jakobs-law.html">
         <h3>Jakob’s Law</h3>
         <p class="desc">Your site should work like others.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">+ AI era</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1307,7 +1307,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="principle-of-least-astonishment.html">
         <h3>Principle of Least Astonishment</h3>
         <p class="desc">Behave the way people expect.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">PL/I, 1967</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1315,7 +1315,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="paradox-of-choice.html">
         <h3>Paradox of Choice</h3>
         <p class="desc">Fewer options, easier decisions.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">10 patterns</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1323,7 +1323,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="decision-fatigue.html">
         <h3>Decision Fatigue</h3>
         <p class="desc">Every choice makes the next one worse.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Vohs et al., 2008</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1331,7 +1331,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="satisficing.html">
         <h3>Satisficing</h3>
         <p class="desc">People pick the first option that is good enough.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Simon, 1956</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1339,7 +1339,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="choice-architecture.html">
         <h3>Choice Architecture</h3>
         <p class="desc">How options are presented changes what people pick.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Thaler and Sunstein, 2008</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1347,7 +1347,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="nudge-theory.html">
         <h3>Nudge Theory</h3>
         <p class="desc">Make the better choice the easier one.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Thaler and Sunstein, 2008</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1355,7 +1355,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="psychological-reactance.html">
         <h3>Psychological Reactance</h3>
         <p class="desc">Push too hard, and people push back.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Brehm, 1966</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1363,7 +1363,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="default-effect.html">
         <h3>Default Effect</h3>
         <p class="desc">Most people keep whatever is preselected.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Johnson and Goldstein, 2003</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1371,7 +1371,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="social-proof.html">
         <h3>Social Proof</h3>
         <p class="desc">When unsure, people copy what others do.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Cialdini, 1984</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1379,7 +1379,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="scarcity-effect.html">
         <h3>Scarcity Effect</h3>
         <p class="desc">Less of it makes people want it more.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Worchel, Lee and Adewole, 1975</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1387,7 +1387,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="anchoring-effect.html">
         <h3>Anchoring Effect</h3>
         <p class="desc">The first number sets the frame.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Tversky and Kahneman, 1974</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1395,7 +1395,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="decoy-effect.html">
         <h3>Decoy Effect</h3>
         <p class="desc">A worse option makes another look better.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Huber, Payne and Puto, 1982</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1403,7 +1403,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="framing-effect.html">
         <h3>Framing Effect</h3>
         <p class="desc">Same facts, different choice.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Tversky and Kahneman, 1981</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1411,7 +1411,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="denomination-effect.html">
         <h3>Denomination Effect</h3>
         <p class="desc">Small units get spent; big ones get saved.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Raghubir and Srivastava, 2009</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1419,7 +1419,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="ambiguity-effect.html">
         <h3>Ambiguity Effect</h3>
         <p class="desc">Known odds beat unknown ones.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Ellsberg, 1961</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1427,7 +1427,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="hyperbolic-discounting.html">
         <h3>Hyperbolic Discounting</h3>
         <p class="desc">A reward today outweighs a bigger one later.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Ainslie, 1975</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1435,7 +1435,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="automation-bias.html">
         <h3>Automation Bias</h3>
         <p class="desc">People over-trust the machine's suggestion.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Mosier, 1996</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
         </div>
@@ -1443,7 +1443,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="algorithm-aversion.html">
         <h3>Algorithm Aversion</h3>
         <p class="desc">One error, and the machine is out.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Dietvorst, Simmons and Massey, 2015</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1451,7 +1451,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       <a class="card" href="dark-patterns.html">
         <h3>Dark Patterns</h3>
         <p class="desc">Tricks that win the click and lose the trust.</p>
-        <div class="card-foot">
+        <div class="card-footer">
           <span class="tag">Brignull, 2010</span>
           <span class="arrow">Read <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
         </div>
@@ -1469,14 +1469,14 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 
 <script>
 (function () {
-  var TYPE_GROUPS = [{"label": "Every Page", "icon": "<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"/><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"/>", "slugs": ["curb-cut-effect", "mental-models", "nielsens-heuristics", "normans-principles", "power-law-of-practice", "principle-of-least-astonishment", "processing-fluency", "rams-principles", "shneiderman-eight-golden-rules", "tognazzinis-first-principles", "wcag-pour"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"9.6\" width=\"176\" height=\"8.0\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.45\"/><rect x=\"12\" y=\"27.2\" width=\"110\" height=\"7.2\" rx=\"4\" fill=\"var(--pt-skel)\" opacity=\"0.55\"/><rect x=\"12\" y=\"41.6\" width=\"176\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"12\" y=\"52.8\" width=\"160\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"12\" y=\"68.8\" width=\"84\" height=\"33.6\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"104\" y=\"68.8\" width=\"84\" height=\"33.6\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/></svg>", "desc": "The rules that apply to every screen, from the first prototype to the shipped product."}, {"label": "Chat", "icon": "<path d=\"M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1\"/>", "slugs": ["algorithm-aversion", "automation-bias", "doherty-threshold", "explainability", "human-in-the-loop", "labor-illusion", "microsoft-ai-guidelines", "out-of-the-loop-problem", "postels-law", "teslers-law", "trust-calibration", "uncanny-valley"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"104\" height=\"15.2\" rx=\"9.5\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"84\" y=\"35.2\" width=\"104\" height=\"15.2\" rx=\"9.5\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"59.2\" width=\"84\" height=\"15.2\" rx=\"9.5\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"12\" y=\"94.4\" width=\"176\" height=\"16.0\" rx=\"10\" fill=\"none\" stroke=\"var(--pt-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><circle cx=\"179\" cy=\"102.4\" r=\"6\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/></svg>", "desc": "Chat interfaces and AI copilots, where people weigh how much to trust the machine."}, {"label": "Dashboards", "icon": "<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"m19 9-5 5-4-4-3 3\"/>", "slugs": ["alarm-fatigue", "change-blindness", "chartjunk", "data-visualization", "ebbinghaus-illusion", "goodharts-law", "inattentional-blindness", "muller-lyer-illusion", "yerkes-dodson-law"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"12\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><rect x=\"20\" y=\"21\" width=\"26\" height=\"6\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"74\" y=\"12\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><rect x=\"82\" y=\"21\" width=\"26\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"136\" y=\"12\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><rect x=\"144\" y=\"21\" width=\"26\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"12\" y=\"82\" width=\"24\" height=\"26\" rx=\"4\" fill=\"var(--pt-skel)\" opacity=\"0.22\"/><rect x=\"50\" y=\"68\" width=\"24\" height=\"40\" rx=\"4\" fill=\"var(--pt-skel)\" opacity=\"0.22\"/><rect x=\"88\" y=\"76\" width=\"24\" height=\"32\" rx=\"4\" fill=\"var(--pt-skel)\" opacity=\"0.22\"/><rect x=\"126\" y=\"52\" width=\"24\" height=\"56\" rx=\"4\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"164\" y=\"62\" width=\"24\" height=\"46\" rx=\"4\" fill=\"var(--pt-skel)\" opacity=\"0.22\"/></svg>", "desc": "Status at a glance, honestly measured, so the numbers guide attention instead of skewing it."}, {"label": "Detail Pages", "icon": "<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>", "slugs": ["canons-of-page-construction", "gestalt-principles", "line-length", "picture-superiority-effect", "progressive-disclosure", "weber-fechner-law"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"112\" height=\"8.8\" rx=\"4\" fill=\"var(--pt-skel)\" opacity=\"0.55\"/><rect x=\"12\" y=\"30.4\" width=\"82\" height=\"46.4\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"104\" y=\"32.0\" width=\"84\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"104\" y=\"43.2\" width=\"84\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"104\" y=\"54.4\" width=\"62\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"104\" y=\"67.2\" width=\"46\" height=\"11.2\" rx=\"7\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"88.0\" width=\"176\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"12\" y=\"99.2\" width=\"150\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/></svg>", "desc": "One thing, fully explained, with depth available but never dumped on the reader at once."}, {"label": "Flows", "icon": "<circle cx=\"8\" cy=\"21\" r=\"1\"/><circle cx=\"19\" cy=\"21\" r=\"1\"/><path d=\"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12\"/>", "slugs": ["dark-patterns", "decision-fatigue", "endowed-progress-effect", "fogg-behavior-model", "hook-model", "hyperbolic-discounting", "ikea-effect", "nudge-theory", "peak-end-rule", "psychological-reactance", "variable-rewards", "zeigarnik-effect"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"28\" cy=\"19.2\" r=\"9\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><circle cx=\"100\" cy=\"19.2\" r=\"9\" fill=\"var(--pt-skel)\" opacity=\"0.35\"/><circle cx=\"172\" cy=\"19.2\" r=\"9\" fill=\"var(--pt-skel)\" opacity=\"0.35\"/><rect x=\"12\" y=\"38.4\" width=\"112\" height=\"49.6\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><rect x=\"22\" y=\"46.4\" width=\"70\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"22\" y=\"57.6\" width=\"92\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"22\" y=\"68.8\" width=\"80\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"134\" y=\"38.4\" width=\"54\" height=\"49.6\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><rect x=\"134\" y=\"97.6\" width=\"54\" height=\"12.8\" rx=\"8\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/></svg>", "desc": "Multi-step journeys that get finished, where momentum, memory, and a clear ending decide completion."}, {"label": "Forms", "icon": "<path d=\"M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1\"/><path d=\"M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5\"/><path d=\"M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1\"/><path d=\"M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7\"/><path d=\"M9 7v10\"/>", "slugs": ["choice-architecture", "cognitive-load-theory", "curse-of-knowledge", "default-effect", "millers-law", "recognition-over-recall", "stroop-effect"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"52\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.5\"/><rect x=\"12\" y=\"20.0\" width=\"130\" height=\"12.0\" rx=\"5\" fill=\"none\" stroke=\"var(--pt-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><rect x=\"12\" y=\"41.6\" width=\"64\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.5\"/><rect x=\"12\" y=\"50.4\" width=\"130\" height=\"12.0\" rx=\"5\" fill=\"none\" stroke=\"var(--pt-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><rect x=\"12\" y=\"72.0\" width=\"44\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.5\"/><rect x=\"12\" y=\"80.8\" width=\"86\" height=\"12.0\" rx=\"5\" fill=\"none\" stroke=\"var(--pt-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><rect x=\"12\" y=\"101.6\" width=\"56\" height=\"12.8\" rx=\"8\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/></svg>", "desc": "Asking for input without losing people, keeping the effort small and the errors forgiving."}, {"label": "Landing Pages", "icon": "<path d=\"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z\"/><path d=\"m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z\"/><path d=\"M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0\"/><path d=\"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5\"/>", "slugs": ["aesthetic-usability-effect", "aspect-ratio", "banner-blindness", "contour-bias", "eye-scanning-patterns", "framing-effect", "golden-ratio", "gutenberg-principle", "jakobs-law", "mere-exposure-effect", "negative-space", "rule-of-odds", "rule-of-thirds", "scarcity-effect", "silver-ratio", "social-proof", "von-restorff-effect"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"40\" y=\"27.2\" width=\"120\" height=\"10.4\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.55\"/><rect x=\"55\" y=\"44.8\" width=\"90\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"74\" y=\"60.8\" width=\"52\" height=\"13.6\" rx=\"8.5\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"20\" y=\"88.0\" width=\"46\" height=\"20.8\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"77\" y=\"88.0\" width=\"46\" height=\"20.8\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"134\" y=\"88.0\" width=\"46\" height=\"20.8\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/></svg>", "desc": "First impressions, trust, and the pitch, judged in the fraction of a second before reading."}, {"label": "Navigation", "icon": "<path d=\"M12 13v8\"/><path d=\"M12 3v3\"/><path d=\"M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z\"/>", "slugs": ["cognitive-models-of-information-retrieval", "fitts-law", "hicks-law", "information-foraging-theory", "navigation-patterns", "satisficing", "steering-law", "universal-icons", "zipfs-law"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"46\" height=\"97.6\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><rect x=\"20\" y=\"19.2\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"20\" y=\"32.0\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"20\" y=\"44.8\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"20\" y=\"57.6\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"20\" y=\"70.4\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"68\" y=\"11.2\" width=\"120\" height=\"8.8\" rx=\"4\" fill=\"var(--pt-skel)\" opacity=\"0.45\"/><rect x=\"68\" y=\"30.4\" width=\"120\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"68\" y=\"41.6\" width=\"104\" height=\"5.6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"68\" y=\"57.6\" width=\"120\" height=\"51.2\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/></svg>", "desc": "Getting around without getting lost, with easy targets and labels people already know."}, {"label": "Tables", "icon": "<path d=\"M12 3v18\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M3 15h18\"/>", "slugs": ["ambiguity-effect", "anchoring-effect", "decoy-effect", "denomination-effect", "grid-and-hierarchy", "paradox-of-choice", "serial-position-effect", "visual-search"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"50\" height=\"6.4\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.55\"/><rect x=\"76\" y=\"11.2\" width=\"50\" height=\"6.4\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.55\"/><rect x=\"140\" y=\"11.2\" width=\"48\" height=\"6.4\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.55\"/><rect x=\"12\" y=\"28.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"28.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"28.8\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"43.2\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"43.2\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"43.2\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"72.0\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"72.0\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"72.0\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"86.4\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"86.4\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"86.4\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"100.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"100.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"100.8\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"57.6\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"76\" y=\"57.6\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"57.6\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.28\"/></svg>", "desc": "Scanning, comparing, and finding the row, where density and hierarchy matter more than decoration."}, {"label": "Other", "icon": "<path d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><circle cx=\"17.5\" cy=\"17.5\" r=\"3.5\"/>", "slugs": ["chestertons-fence", "conways-law", "galls-law", "hofstadters-law", "lindy-effect", "pareto-principle", "principle-of-least-privilege", "survivorship-bias"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"70\" y=\"22\" width=\"60\" height=\"26\" rx=\"5\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"64\" width=\"52\" height=\"26\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"74\" y=\"64\" width=\"52\" height=\"26\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"136\" y=\"64\" width=\"52\" height=\"26\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/></svg>", "desc": "The people, plans, and decisions behind the product, rather than any one screen."}];
+  var TYPE_GROUPS = [{"label": "Every Page", "icon": "<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"/><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"/>", "slugs": ["curb-cut-effect", "mental-models", "nielsens-heuristics", "normans-principles", "power-law-of-practice", "principle-of-least-astonishment", "processing-fluency", "rams-principles", "shneiderman-eight-golden-rules", "tognazzinis-first-principles", "wcag-pour"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"9.6\" width=\"176\" height=\"8.0\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.45\"/><rect x=\"12\" y=\"27.2\" width=\"110\" height=\"7.2\" rx=\"4\" fill=\"var(--page-type-skel)\" opacity=\"0.55\"/><rect x=\"12\" y=\"41.6\" width=\"176\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"12\" y=\"52.8\" width=\"160\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"12\" y=\"68.8\" width=\"84\" height=\"33.6\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"104\" y=\"68.8\" width=\"84\" height=\"33.6\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/></svg>", "desc": "The rules that apply to every screen, from the first prototype to the shipped product."}, {"label": "Chat", "icon": "<path d=\"M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1\"/>", "slugs": ["algorithm-aversion", "automation-bias", "doherty-threshold", "explainability", "human-in-the-loop", "labor-illusion", "microsoft-ai-guidelines", "out-of-the-loop-problem", "postels-law", "teslers-law", "trust-calibration", "uncanny-valley"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"104\" height=\"15.2\" rx=\"9.5\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"84\" y=\"35.2\" width=\"104\" height=\"15.2\" rx=\"9.5\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"59.2\" width=\"84\" height=\"15.2\" rx=\"9.5\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"12\" y=\"94.4\" width=\"176\" height=\"16.0\" rx=\"10\" fill=\"none\" stroke=\"var(--page-type-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><circle cx=\"179\" cy=\"102.4\" r=\"6\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/></svg>", "desc": "Chat interfaces and AI copilots, where people weigh how much to trust the machine."}, {"label": "Dashboards", "icon": "<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"m19 9-5 5-4-4-3 3\"/>", "slugs": ["alarm-fatigue", "change-blindness", "chartjunk", "data-visualization", "ebbinghaus-illusion", "goodharts-law", "inattentional-blindness", "muller-lyer-illusion", "yerkes-dodson-law"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"12\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><rect x=\"20\" y=\"21\" width=\"26\" height=\"6\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"74\" y=\"12\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><rect x=\"82\" y=\"21\" width=\"26\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"136\" y=\"12\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><rect x=\"144\" y=\"21\" width=\"26\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"12\" y=\"82\" width=\"24\" height=\"26\" rx=\"4\" fill=\"var(--page-type-skel)\" opacity=\"0.22\"/><rect x=\"50\" y=\"68\" width=\"24\" height=\"40\" rx=\"4\" fill=\"var(--page-type-skel)\" opacity=\"0.22\"/><rect x=\"88\" y=\"76\" width=\"24\" height=\"32\" rx=\"4\" fill=\"var(--page-type-skel)\" opacity=\"0.22\"/><rect x=\"126\" y=\"52\" width=\"24\" height=\"56\" rx=\"4\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"164\" y=\"62\" width=\"24\" height=\"46\" rx=\"4\" fill=\"var(--page-type-skel)\" opacity=\"0.22\"/></svg>", "desc": "Status at a glance, honestly measured, so the numbers guide attention instead of skewing it."}, {"label": "Detail Pages", "icon": "<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>", "slugs": ["canons-of-page-construction", "gestalt-principles", "line-length", "picture-superiority-effect", "progressive-disclosure", "weber-fechner-law"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"112\" height=\"8.8\" rx=\"4\" fill=\"var(--page-type-skel)\" opacity=\"0.55\"/><rect x=\"12\" y=\"30.4\" width=\"82\" height=\"46.4\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"104\" y=\"32.0\" width=\"84\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"104\" y=\"43.2\" width=\"84\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"104\" y=\"54.4\" width=\"62\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"104\" y=\"67.2\" width=\"46\" height=\"11.2\" rx=\"7\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"88.0\" width=\"176\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"12\" y=\"99.2\" width=\"150\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/></svg>", "desc": "One thing, fully explained, with depth available but never dumped on the reader at once."}, {"label": "Flows", "icon": "<circle cx=\"8\" cy=\"21\" r=\"1\"/><circle cx=\"19\" cy=\"21\" r=\"1\"/><path d=\"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12\"/>", "slugs": ["dark-patterns", "decision-fatigue", "endowed-progress-effect", "fogg-behavior-model", "hook-model", "hyperbolic-discounting", "ikea-effect", "nudge-theory", "peak-end-rule", "psychological-reactance", "variable-rewards", "zeigarnik-effect"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"28\" cy=\"19.2\" r=\"9\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><circle cx=\"100\" cy=\"19.2\" r=\"9\" fill=\"var(--page-type-skel)\" opacity=\"0.35\"/><circle cx=\"172\" cy=\"19.2\" r=\"9\" fill=\"var(--page-type-skel)\" opacity=\"0.35\"/><rect x=\"12\" y=\"38.4\" width=\"112\" height=\"49.6\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><rect x=\"22\" y=\"46.4\" width=\"70\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"22\" y=\"57.6\" width=\"92\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"22\" y=\"68.8\" width=\"80\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"134\" y=\"38.4\" width=\"54\" height=\"49.6\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><rect x=\"134\" y=\"97.6\" width=\"54\" height=\"12.8\" rx=\"8\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/></svg>", "desc": "Multi-step journeys that get finished, where momentum, memory, and a clear ending decide completion."}, {"label": "Forms", "icon": "<path d=\"M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1\"/><path d=\"M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5\"/><path d=\"M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1\"/><path d=\"M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7\"/><path d=\"M9 7v10\"/>", "slugs": ["choice-architecture", "cognitive-load-theory", "curse-of-knowledge", "default-effect", "millers-law", "recognition-over-recall", "stroop-effect"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"52\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.5\"/><rect x=\"12\" y=\"20.0\" width=\"130\" height=\"12.0\" rx=\"5\" fill=\"none\" stroke=\"var(--page-type-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><rect x=\"12\" y=\"41.6\" width=\"64\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.5\"/><rect x=\"12\" y=\"50.4\" width=\"130\" height=\"12.0\" rx=\"5\" fill=\"none\" stroke=\"var(--page-type-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><rect x=\"12\" y=\"72.0\" width=\"44\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.5\"/><rect x=\"12\" y=\"80.8\" width=\"86\" height=\"12.0\" rx=\"5\" fill=\"none\" stroke=\"var(--page-type-skel)\" stroke-width=\"2\" opacity=\"0.4\"/><rect x=\"12\" y=\"101.6\" width=\"56\" height=\"12.8\" rx=\"8\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/></svg>", "desc": "Asking for input without losing people, keeping the effort small and the errors forgiving."}, {"label": "Landing Pages", "icon": "<path d=\"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z\"/><path d=\"m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z\"/><path d=\"M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0\"/><path d=\"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5\"/>", "slugs": ["aesthetic-usability-effect", "aspect-ratio", "banner-blindness", "contour-bias", "eye-scanning-patterns", "framing-effect", "golden-ratio", "gutenberg-principle", "jakobs-law", "mere-exposure-effect", "negative-space", "rule-of-odds", "rule-of-thirds", "scarcity-effect", "silver-ratio", "social-proof", "von-restorff-effect"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"40\" y=\"27.2\" width=\"120\" height=\"10.4\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.55\"/><rect x=\"55\" y=\"44.8\" width=\"90\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"74\" y=\"60.8\" width=\"52\" height=\"13.6\" rx=\"8.5\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"20\" y=\"88.0\" width=\"46\" height=\"20.8\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"77\" y=\"88.0\" width=\"46\" height=\"20.8\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"134\" y=\"88.0\" width=\"46\" height=\"20.8\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/></svg>", "desc": "First impressions, trust, and the pitch, judged in the fraction of a second before reading."}, {"label": "Navigation", "icon": "<path d=\"M12 13v8\"/><path d=\"M12 3v3\"/><path d=\"M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z\"/>", "slugs": ["cognitive-models-of-information-retrieval", "fitts-law", "hicks-law", "information-foraging-theory", "navigation-patterns", "satisficing", "steering-law", "universal-icons", "zipfs-law"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"46\" height=\"97.6\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><rect x=\"20\" y=\"19.2\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"20\" y=\"32.0\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"20\" y=\"44.8\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"20\" y=\"57.6\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"20\" y=\"70.4\" width=\"30\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"68\" y=\"11.2\" width=\"120\" height=\"8.8\" rx=\"4\" fill=\"var(--page-type-skel)\" opacity=\"0.45\"/><rect x=\"68\" y=\"30.4\" width=\"120\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"68\" y=\"41.6\" width=\"104\" height=\"5.6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"68\" y=\"57.6\" width=\"120\" height=\"51.2\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/></svg>", "desc": "Getting around without getting lost, with easy targets and labels people already know."}, {"label": "Tables", "icon": "<path d=\"M12 3v18\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M3 15h18\"/>", "slugs": ["ambiguity-effect", "anchoring-effect", "decoy-effect", "denomination-effect", "grid-and-hierarchy", "paradox-of-choice", "serial-position-effect", "visual-search"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"11.2\" width=\"50\" height=\"6.4\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.55\"/><rect x=\"76\" y=\"11.2\" width=\"50\" height=\"6.4\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.55\"/><rect x=\"140\" y=\"11.2\" width=\"48\" height=\"6.4\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.55\"/><rect x=\"12\" y=\"28.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"28.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"28.8\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"43.2\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"43.2\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"43.2\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"72.0\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"72.0\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"72.0\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"86.4\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"86.4\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"86.4\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"100.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"76\" y=\"100.8\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"100.8\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"12\" y=\"57.6\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"76\" y=\"57.6\" width=\"50\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/><rect x=\"140\" y=\"57.6\" width=\"48\" height=\"4.8\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.28\"/></svg>", "desc": "Scanning, comparing, and finding the row, where density and hierarchy matter more than decoration."}, {"label": "Other", "icon": "<path d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><circle cx=\"17.5\" cy=\"17.5\" r=\"3.5\"/>", "slugs": ["chestertons-fence", "conways-law", "galls-law", "hofstadters-law", "lindy-effect", "pareto-principle", "principle-of-least-privilege", "survivorship-bias"], "screen": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"70\" y=\"22\" width=\"60\" height=\"26\" rx=\"5\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"64\" width=\"52\" height=\"26\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"74\" y=\"64\" width=\"52\" height=\"26\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"136\" y=\"64\" width=\"52\" height=\"26\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/></svg>", "desc": "The people, plans, and decisions behind the product, rather than any one screen."}];
   var main = document.querySelector('.home-main');
   if (!main) return;
   var taskSections = Array.prototype.slice.call(main.querySelectorAll(':scope > .section'));
   main.querySelectorAll('.card[href]').forEach(function (c) { if (!c.dataset.slug) c.dataset.slug = c.getAttribute('href').replace(/\.html.*$/, ''); });
   // Task sections get a screen too, laid out like the page-type sections. Keyed by
   // the English heading, which a translated page carries in data-en.
-  var TASK_SCREENS = {"Build Systems": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"12\" width=\"172\" height=\"20\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"42\" width=\"52\" height=\"28\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"74\" y=\"42\" width=\"52\" height=\"28\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"134\" y=\"42\" width=\"52\" height=\"28\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"14\" y=\"80\" width=\"172\" height=\"26\" rx=\"5\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/></svg>", "Apply Standards": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"12\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"38\" y=\"16\" width=\"120\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"32\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"38\" y=\"36\" width=\"96\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"52\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"38\" y=\"56\" width=\"136\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"72\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"38\" y=\"76\" width=\"88\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"92\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"38\" y=\"96\" width=\"110\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/></svg>", "Design Controls": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"14\" width=\"84\" height=\"22\" rx=\"11\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"106\" y=\"14\" width=\"64\" height=\"22\" rx=\"11\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"14\" y=\"52\" width=\"44\" height=\"22\" rx=\"11\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><circle cx=\"47\" cy=\"63\" r=\"8\" fill=\"#ffffff\" opacity=\"1\"/><rect x=\"70\" y=\"52\" width=\"44\" height=\"22\" rx=\"11\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><circle cx=\"81\" cy=\"63\" r=\"8\" fill=\"#ffffff\" opacity=\"1\"/><rect x=\"14\" y=\"94\" width=\"172\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"94\" width=\"100\" height=\"6\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><circle cx=\"114\" cy=\"97\" r=\"9\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/></svg>", "Retain Users": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"39\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"64\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"89\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"114\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"139\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"164\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"14\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"39\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"64\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"89\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"114\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"139\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"164\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"14\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"39\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"64\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"89\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"114\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"139\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"164\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"14\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"39\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"64\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"89\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"114\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"139\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"164\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/></svg>", "Compose Pages": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"10\" width=\"176\" height=\"10\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.45\"/><rect x=\"12\" y=\"28\" width=\"110\" height=\"46\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"132\" y=\"30\" width=\"56\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"132\" y=\"42\" width=\"56\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"132\" y=\"54\" width=\"44\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"132\" y=\"66\" width=\"40\" height=\"10\" rx=\"5\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"84\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"74\" y=\"84\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/><rect x=\"136\" y=\"84\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--pt-skel)\" opacity=\"0.2\"/></svg>", "Explain Data": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><line x1=\"14\" y1=\"104\" x2=\"186\" y2=\"104\" stroke=\"var(--pt-skel)\" stroke-width=\"2\" opacity=\"0.35\"/><rect x=\"22\" y=\"74\" width=\"18\" height=\"30\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"50\" y=\"58\" width=\"18\" height=\"46\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"78\" y=\"66\" width=\"18\" height=\"38\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"106\" y=\"42\" width=\"18\" height=\"62\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"134\" y=\"50\" width=\"18\" height=\"54\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.25\"/><rect x=\"162\" y=\"24\" width=\"18\" height=\"80\" rx=\"3\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/></svg>", "Shape Choices": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"12\" width=\"172\" height=\"26\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><circle cx=\"30\" cy=\"25\" r=\"7\" fill=\"var(--pt-skel)\" opacity=\"0.35\"/><rect x=\"46\" y=\"22\" width=\"96\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"156\" y=\"22\" width=\"22\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"46\" width=\"172\" height=\"26\" rx=\"6\" fill=\"var(--pt-accent)\" opacity=\"0.18\"/><circle cx=\"30\" cy=\"59\" r=\"7\" fill=\"var(--pt-accent)\" opacity=\"0.9\"/><rect x=\"46\" y=\"56\" width=\"80\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"156\" y=\"56\" width=\"22\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"80\" width=\"172\" height=\"26\" rx=\"6\" fill=\"var(--pt-skel)\" opacity=\"0.15\"/><circle cx=\"30\" cy=\"93\" r=\"7\" fill=\"var(--pt-skel)\" opacity=\"0.35\"/><rect x=\"46\" y=\"90\" width=\"108\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.4\"/><rect x=\"156\" y=\"90\" width=\"22\" height=\"6\" rx=\"3\" fill=\"var(--pt-skel)\" opacity=\"0.3\"/></svg>"};
+  var TASK_SCREENS = {"Build Systems": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"12\" width=\"172\" height=\"20\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"42\" width=\"52\" height=\"28\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"74\" y=\"42\" width=\"52\" height=\"28\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"134\" y=\"42\" width=\"52\" height=\"28\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"14\" y=\"80\" width=\"172\" height=\"26\" rx=\"5\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/></svg>", "Apply Standards": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"12\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"38\" y=\"16\" width=\"120\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"32\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"38\" y=\"36\" width=\"96\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"52\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"38\" y=\"56\" width=\"136\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"72\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"38\" y=\"76\" width=\"88\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"92\" width=\"14\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"38\" y=\"96\" width=\"110\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/></svg>", "Design Controls": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"14\" width=\"84\" height=\"22\" rx=\"11\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"106\" y=\"14\" width=\"64\" height=\"22\" rx=\"11\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"14\" y=\"52\" width=\"44\" height=\"22\" rx=\"11\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><circle cx=\"47\" cy=\"63\" r=\"8\" fill=\"#ffffff\" opacity=\"1\"/><rect x=\"70\" y=\"52\" width=\"44\" height=\"22\" rx=\"11\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><circle cx=\"81\" cy=\"63\" r=\"8\" fill=\"#ffffff\" opacity=\"1\"/><rect x=\"14\" y=\"94\" width=\"172\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"94\" width=\"100\" height=\"6\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><circle cx=\"114\" cy=\"97\" r=\"9\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/></svg>", "Retain Users": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"39\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"64\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"89\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"114\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"139\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"164\" y=\"14\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"14\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"39\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"64\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"89\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"114\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"139\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"164\" y=\"38\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"14\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"39\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"64\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"89\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"114\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"139\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"164\" y=\"62\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"14\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"39\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"64\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"89\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"114\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"139\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"164\" y=\"86\" width=\"18\" height=\"14\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/></svg>", "Compose Pages": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"10\" width=\"176\" height=\"10\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.45\"/><rect x=\"12\" y=\"28\" width=\"110\" height=\"46\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"132\" y=\"30\" width=\"56\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"132\" y=\"42\" width=\"56\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"132\" y=\"54\" width=\"44\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"132\" y=\"66\" width=\"40\" height=\"10\" rx=\"5\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"12\" y=\"84\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"74\" y=\"84\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/><rect x=\"136\" y=\"84\" width=\"52\" height=\"24\" rx=\"5\" fill=\"var(--page-type-skel)\" opacity=\"0.2\"/></svg>", "Explain Data": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><line x1=\"14\" y1=\"104\" x2=\"186\" y2=\"104\" stroke=\"var(--page-type-skel)\" stroke-width=\"2\" opacity=\"0.35\"/><rect x=\"22\" y=\"74\" width=\"18\" height=\"30\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"50\" y=\"58\" width=\"18\" height=\"46\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"78\" y=\"66\" width=\"18\" height=\"38\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"106\" y=\"42\" width=\"18\" height=\"62\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"134\" y=\"50\" width=\"18\" height=\"54\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.25\"/><rect x=\"162\" y=\"24\" width=\"18\" height=\"80\" rx=\"3\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/></svg>", "Shape Choices": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"14\" y=\"12\" width=\"172\" height=\"26\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><circle cx=\"30\" cy=\"25\" r=\"7\" fill=\"var(--page-type-skel)\" opacity=\"0.35\"/><rect x=\"46\" y=\"22\" width=\"96\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"156\" y=\"22\" width=\"22\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"46\" width=\"172\" height=\"26\" rx=\"6\" fill=\"var(--page-type-accent)\" opacity=\"0.18\"/><circle cx=\"30\" cy=\"59\" r=\"7\" fill=\"var(--page-type-accent)\" opacity=\"0.9\"/><rect x=\"46\" y=\"56\" width=\"80\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"156\" y=\"56\" width=\"22\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/><rect x=\"14\" y=\"80\" width=\"172\" height=\"26\" rx=\"6\" fill=\"var(--page-type-skel)\" opacity=\"0.15\"/><circle cx=\"30\" cy=\"93\" r=\"7\" fill=\"var(--page-type-skel)\" opacity=\"0.35\"/><rect x=\"46\" y=\"90\" width=\"108\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.4\"/><rect x=\"156\" y=\"90\" width=\"22\" height=\"6\" rx=\"3\" fill=\"var(--page-type-skel)\" opacity=\"0.3\"/></svg>"};
   var FRAME = '<div class="frame-bar"><span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-url"></span></div>';
   taskSections.forEach(function (sec) {
     var head = sec.querySelector(':scope > .section-head'), grid = sec.querySelector(':scope > .cards-grid');
@@ -1486,11 +1486,11 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     var body = document.createElement('div');
     body.className = 'section-body';
     var scr = document.createElement('div');
-    scr.className = 'pt-screen';
+    scr.className = 'page-type-screen';
     scr.setAttribute('aria-hidden', 'true');
-    scr.innerHTML = FRAME + '<div class="pt-body">' + TASK_SCREENS[key] + '</div>';
+    scr.innerHTML = FRAME + '<div class="page-type-body">' + TASK_SCREENS[key] + '</div>';
     var col = document.createElement('div');
-    col.className = 'pt-main';
+    col.className = 'page-type-main';
     col.appendChild(head);
     col.appendChild(grid);
     body.appendChild(scr);
@@ -1511,32 +1511,32 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       sec.dataset.name = g.label.toLowerCase().replace(/ /g, '-');   // English, for the events
       var head = document.createElement('div');
       head.className = 'section-head';
-      head.innerHTML = '<svg class="section-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + g.icon + '</svg>';
+      head.innerHTML = '<svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + g.icon + '</svg>';
       var h2 = document.createElement('h2');
       h2.className = 'category-label';
       h2.textContent = t(g.label);
       head.appendChild(h2);
       var d = document.createElement('span');
-      d.className = 'pt-desc';
+      d.className = 'page-type-desc';
       d.textContent = t(g.desc);
       head.appendChild(d);
       var body = document.createElement('div');
       body.className = 'section-body';
       var scr = document.createElement('div');
-      scr.className = 'pt-screen';
+      scr.className = 'page-type-screen';
       scr.setAttribute('aria-hidden', 'true');
-      scr.innerHTML = '<div class="frame-bar"><span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-url"></span></div><div class="pt-body">' + (g.screen || '') + '</div>';
+      scr.innerHTML = '<div class="frame-bar"><span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-url"></span></div><div class="page-type-body">' + (g.screen || '') + '</div>';
       var grid = document.createElement('div');
       grid.className = 'cards-grid';
       g.slugs.forEach(function (slug) {
         var orig = main.querySelector('.card[data-slug="' + slug + '"]');
         if (!orig) return;
         var c = orig.cloneNode(true);
-        c.setAttribute('class', 'tcard');
+        c.setAttribute('class', 'task-card');
         grid.appendChild(c);
       });
       var col = document.createElement('div');
-      col.className = 'pt-main';
+      col.className = 'page-type-main';
       col.appendChild(head);
       col.appendChild(grid);
       body.appendChild(scr);
@@ -1557,7 +1557,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   // Copy each shape's own opacity onto it so the fade ends where it started,
   // and stagger the rows top to bottom.
   function armParts(screen) {
-    var parts = screen.querySelectorAll('.pt-body svg > *');
+    var parts = screen.querySelectorAll('.page-type-body svg > *');
     for (var i = 0; i < parts.length; i++) {
       var p = parts[i];
       if (!p.style.getPropertyValue('--o')) {
@@ -1567,13 +1567,13 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     }
   }
   function revealAll() {
-    document.querySelectorAll('.pt-screen').forEach(function (el) {
+    document.querySelectorAll('.page-type-screen').forEach(function (el) {
       armParts(el); el.classList.add('in');
     });
   }
   function observeScreens() {
     if (!screenObs) return;
-    document.querySelectorAll('.pt-screen:not([data-seen])').forEach(function (el) {
+    document.querySelectorAll('.page-type-screen:not([data-seen])').forEach(function (el) {
       el.dataset.seen = '1';
       screenObs.observe(el);
     });
@@ -1605,7 +1605,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   // On phones the section tabs fold into an accordion: the current section on
   // a full-width bar that opens the whole list in place, with roomy rows.
   var ddSlot = document.createElement('div');
-  ddSlot.className = 'section-dd';
+  ddSlot.className = 'section-dropdown';
   stickyBar.appendChild(ddSlot);
   // The pills are a second row of tabs, showing one section at a time. The
   // choice is kept per view for the session, so coming back from a page
@@ -1651,8 +1651,8 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     try { sessionStorage.setItem('ux-home-filter', JSON.stringify(filters)); } catch (e) {}
     applyFilter(true);
     sectionsFor(curView).forEach(function (s) {
-      s.classList.remove('sec-in');
-      if (s.style.display !== 'none') { void s.offsetWidth; s.classList.add('sec-in'); }
+      s.classList.remove('section-in');
+      if (s.style.display !== 'none') { void s.offsetWidth; s.classList.add('section-in'); }
     });
     // If the bar is stuck over the content, bring the top of the list back under it.
     var first = sectionsFor(curView).filter(function (s) { return s.style.display !== 'none'; })[0];
@@ -1660,8 +1660,8 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       first.scrollIntoView({ block: 'start' });
     }
   }
-  var CHEV = '<svg class="acc-chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
-  var CHECK = '<svg class="acc-check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+  var CHEV = '<svg class="accordion-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
+  var CHECK = '<svg class="accordion-check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
   var acc = null;
   function accSync() {
     if (!acc) return;
@@ -1674,7 +1674,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     acc.wrap.classList.toggle('open', open);
     acc.btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     acc.panel.inert = !open;
-    stickyBar.classList.toggle('acc-open', open);
+    stickyBar.classList.toggle('accordion-open', open);
     if (open) {
       // Unpinned, the bar falls back to its place in the page; bring it to the top of the scroller.
       var sc = window.uxScroller || document.scrollingElement;
@@ -1685,31 +1685,31 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   }
   function buildAccordion() {
     var wrap = document.createElement('div');
-    wrap.className = 'acc';
+    wrap.className = 'accordion';
     var btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'acc-btn';
+    btn.className = 'accordion-btn';
     btn.setAttribute('aria-expanded', 'false');
-    btn.setAttribute('aria-controls', 'section-acc-panel');
-    btn.innerHTML = '<span class="acc-val"></span>' + CHEV;
+    btn.setAttribute('aria-controls', 'section-accordion-panel');
+    btn.innerHTML = '<span class="accordion-value"></span>' + CHEV;
     var panel = document.createElement('div');
-    panel.className = 'acc-panel';
-    panel.id = 'section-acc-panel';
+    panel.className = 'accordion-panel';
+    panel.id = 'section-accordion-panel';
     panel.inert = true;
     var list = document.createElement('div');
-    list.className = 'acc-list';
+    list.className = 'accordion-list';
     var opts = pills.map(function (p) {
       var o = document.createElement('button');
       o.type = 'button';
-      o.className = 'acc-opt';
-      o.innerHTML = '<span class="acc-name"></span>' + CHECK;
+      o.className = 'accordion-option';
+      o.innerHTML = '<span class="accordion-name"></span>' + CHECK;
       o.firstChild.textContent = p.a.textContent;
       o.addEventListener('click', function () { accOpen(false); p.a.click(); });
       list.appendChild(o);
       return o;
     });
     var inner = document.createElement('div');
-    inner.className = 'acc-inner';
+    inner.className = 'accordion-inner';
     inner.appendChild(list);
     panel.appendChild(inner);
     wrap.appendChild(btn);
@@ -1745,10 +1745,10 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       pills.push({ a: a, id: it.id });
     });
     ind = document.createElement('span');
-    ind.className = 'section-ind';
+    ind.className = 'section-indicator';
     ind.setAttribute('aria-hidden', 'true');
     pillWrap.prepend(ind);
-    pillWrap.classList.add('has-ind');
+    pillWrap.classList.add('has-indicator');
     applyFilter();
     ddSlot.innerHTML = '';
     ddSlot.appendChild(buildAccordion());

@@ -20,11 +20,11 @@ SELECTORS = [
     ".meta .label", ".meta .value",
     ".meta-cell .label", ".meta-cell .value",
     ".ai-divider h2", ".ai-divider p",
-    ".cat-label",
-    ".gl-term .label", ".gl-term p",
-    ".pp-term .label", ".pp-term p", ".pp-term .where",
+    ".section-heading",
+    ".glossary-term .label", ".glossary-term p",
+    ".person-entry .label", ".person-entry p", ".person-entry .where",
     ".about-section h2", ".about-section p",
-    ".map-group h2", ".map-list a",
+    ".sitemap-group h2", ".sitemap-list a",
 ]
 
 VOID = {'meta','link','br','hr','img','input','source','path','circle','line','rect','polygon','polyline','ellipse','use','stop'}

@@ -88,14 +88,14 @@ for l in LANGS:
     realign('index', l, fill_index)
 
     def fill_gl(key, u, olds, oldt):
-        if key == '.gl-term .label':
+        if key == '.glossary-term .label':
             m = re.match(r'<a href="([^"]+)">([^<]+)</a>$', u)
             href, text = m.groups()
             for o, t in zip(olds, oldt):       # same term, link added or moved
                 if strip(o) == text:
                     return f'<a href="{href}">{strip(t)}</a>'
             return f'<a href="{href}">{x["glossary"][text]["term"]}</a>'
-        if key == '.gl-term p':
+        if key == '.glossary-term p':
             en = json.load(open(f'{SP}/tr/extras_en.json'))['glossary']
             term = [k for k, v in en.items() if v == u][0]
             return x['glossary'][term]['def']
@@ -105,15 +105,15 @@ for l in LANGS:
     prefix = None
     def fill_pp(key, u, olds, oldt):
         global prefix
-        if key == '.pp-term .label':
+        if key == '.person-entry .label':
             return u
-        if key == '.pp-term p' and u.startswith('Appears in '):
-            key = '.pp-term .where'
-        elif key == '.pp-term p':
+        if key == '.person-entry p' and u.startswith('Appears in '):
+            key = '.person-entry .where'
+        elif key == '.person-entry p':
             en = json.load(open(f'{SP}/tr/extras_en.json'))['people']
             pid = [k for k, v in en.items() if v == u][0]
             return x['people'][pid]
-        if key == '.pp-term .where':
+        if key == '.person-entry .where':
             for o, t in zip(olds, oldt):        # an existing line with links appended
                 if u.startswith(o):
                     extra = re.findall(r'<a href="([a-z0-9-]+)\.html">', u[len(o):])
@@ -125,19 +125,19 @@ for l in LANGS:
     realign('people', l, fill_pp)
 
     def fill_sm(key, u, olds, oldt):
-        if key == '.map-list a':
+        if key == '.sitemap-list a':
             s = [s for s in SLUGS if EN_TITLE[s] == u][0]; return x['titles'][s]
         raise KeyError((key, u))
     realign('sitemap', l, fill_sm)
 
     # by-year: positional titles in page order, not in the source units
     old_by = subprocess.run([GIT, 'show', 'HEAD:by-year.html'], capture_output=True, text=True).stdout
-    pat = r'<li class="yr-item"><span class="yr">\d+</span><a href="([a-z0-9-]+)\.html">'
+    pat = r'<li class="year-item"><span class="year">\d+</span><a href="([a-z0-9-]+)\.html">'
     old_order = re.findall(pat, old_by)
     new_order = re.findall(pat, open('by-year.html').read())
     ov = json.load(open(f'i18n/{l}/by-year.json'))
-    old_tr = dict(zip(old_order, ov['.yr-item a']))
-    assert len(old_order) == len(ov['.yr-item a'])
-    ov['.yr-item a'] = [old_tr[s] if s in old_tr else loc_title(s, l) for s in new_order]
+    old_tr = dict(zip(old_order, ov['.year-item a']))
+    assert len(old_order) == len(ov['.year-item a'])
+    ov['.year-item a'] = [old_tr[s] if s in old_tr else loc_title(s, l) for s in new_order]
     json.dump(ov, open(f'i18n/{l}/by-year.json', 'w'), ensure_ascii=False, indent=1)
 print('merged', OLD, '->', NEW)

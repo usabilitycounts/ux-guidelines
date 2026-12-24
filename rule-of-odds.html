@@ -2,7 +2,7 @@
 <html lang="en" data-page="rule-of-odds">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/rule-of-odds.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/rule-of-odds.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,48 +44,48 @@
 <meta name="twitter:title" content="Rule of Odds: Why Groups of Three and Five Feel Natural">
 <meta name="twitter:description" content="Groups of three or five feel more natural than even-numbered groups, which matters for feature cards and imagery. An odd count gives the eye a middle to rest on; an even one splits into pairs and asks to be compared.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Rule of Odds: Why Groups of Three and Five Feel Natural", "description": "Groups of three or five feel more natural than even-numbered groups, which matters for feature cards and imagery. An odd count gives the eye a middle to rest on; an even one splits into pairs and asks to be compared.", "url": "https://www.ux-guidelines.com/rule-of-odds.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/rule-of-odds.html", "image": "https://www.ux-guidelines.com/og/en/rule-of-odds.png", "datePublished": "2026-09-16", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Compose Pages"}, {"@type": "ListItem", "position": 3, "name": "Rule of Odds: Why Groups of Three and Five Feel Natural", "item": "https://www.ux-guidelines.com/rule-of-odds.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   
 
-  .glay { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 22px; }
-  .gb { background: var(--skel); opacity: 0.5; border-radius: 8px; }
-  .gb.hot { background: var(--il-accent); opacity: 1; }
-  .gb.dark { background: var(--skel-strong); opacity: 0.6; }
-  .ro-row { display: flex; gap: 12px; height: 100%; align-items: stretch; }
-  .ro-row .gb { flex: 1; }
-  .ro-row .gb.mid { flex: 1.15; }
-  .ro-cards { display: flex; gap: 12px; height: 100%; }
-  .ro-cards .c { flex: 1; border-radius: 8px; background: var(--surface); padding: 12px; display: flex; flex-direction: column; gap: 6px; }
-  .ro-cards .c i { display: block; height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; }
-  .ro-cards .c i.t { height: 10px; width: 60%; opacity: 0.85; }
-  .ro-cards .c.hot { box-shadow: inset 0 0 0 2px var(--il-accent); background: rgba(56,189,248,0.12); transform: scale(1.05); }
-  .ro-cards .c.hot i { background: var(--il-accent); opacity: 1; }
-  .ro-steps { display: flex; align-items: center; height: 100%; padding: 0 10px; }
-  .ro-steps .nd { width: 26px; height: 26px; border-radius: 50%; background: var(--il-accent); flex: none; }
-  .ro-steps .nd.g { background: var(--skel); opacity: 0.6; }
-  .ro-steps .ln { flex: 1; height: 4px; background: var(--skel); opacity: 0.4; }
-  .ro-objs { position: relative; height: 100%; }
-  .ro-objs span { position: absolute; border-radius: 50%; background: var(--skel-strong); opacity: 0.6; }
-  .ro-objs span.hot { background: var(--il-accent); opacity: 1; }
-  .ro-tabs { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; }
-  .ro-tabs .bar { display: flex; justify-content: space-around; align-items: center; height: 46px; border-radius: 10px; background: var(--surface); }
-  .ro-tabs .bar i { width: 18px; height: 18px; border-radius: 5px; background: var(--skel-strong); opacity: 0.5; display: block; }
-  .ro-tabs .bar i.hot { width: 26px; height: 26px; border-radius: 50%; background: var(--il-accent); opacity: 1; }
-  .ro-even { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; height: 100%; }
-  .ro-even .c { border-radius: 8px; background: var(--surface); padding: 10px; display: flex; flex-direction: column; gap: 5px; }
-  .ro-even .c i { display: block; height: 5px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.45; }
-  .ro-test { display: flex; gap: 14px; height: 100%; align-items: stretch; }
-  .ro-test .side { flex: 1; display: flex; gap: 6px; }
-  .ro-test .side span { flex: 1; border-radius: 6px; background: var(--skel); opacity: 0.45; }
-  .ro-test .side span.hot { background: var(--il-accent); opacity: 1; }
-  .ro-gen { display: flex; flex-direction: column; gap: 10px; height: 100%; justify-content: center; }
-  .ro-gen .bub { border-radius: 10px; background: rgba(56,189,248,0.15); padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; align-self: flex-end; width: 60%; }
-  .ro-gen .bub i { display: block; height: 5px; border-radius: 2.5px; background: var(--il-accent); }
-  .ro-gen .out { display: flex; gap: 8px; flex: 1; }
-  .ro-gen .out span { flex: 1; border-radius: 6px; background: var(--skel); opacity: 0.4; }
+  .layout-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 22px; }
+  .grid-block { background: var(--skel); opacity: 0.5; border-radius: 8px; }
+  .grid-block.is-highlighted { background: var(--il-accent); opacity: 1; }
+  .grid-block.dark { background: var(--skel-strong); opacity: 0.6; }
+  .odds-row { display: flex; gap: 12px; height: 100%; align-items: stretch; }
+  .odds-row .grid-block { flex: 1; }
+  .odds-row .grid-block.middle { flex: 1.15; }
+  .odds-cards { display: flex; gap: 12px; height: 100%; }
+  .odds-cards .mini-card { flex: 1; border-radius: 8px; background: var(--surface); padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .odds-cards .mini-card i { display: block; height: 6px; border-radius: 3px; background: var(--skel-strong); opacity: 0.5; }
+  .odds-cards .mini-card i.heading-line { height: 10px; width: 60%; opacity: 0.85; }
+  .odds-cards .mini-card.is-highlighted { box-shadow: inset 0 0 0 2px var(--il-accent); background: rgba(56,189,248,0.12); transform: scale(1.05); }
+  .odds-cards .mini-card.is-highlighted i { background: var(--il-accent); opacity: 1; }
+  .odds-steps { display: flex; align-items: center; height: 100%; padding: 0 10px; }
+  .odds-steps .step-node { width: 26px; height: 26px; border-radius: 50%; background: var(--il-accent); flex: none; }
+  .odds-steps .step-node.is-muted { background: var(--skel); opacity: 0.6; }
+  .odds-steps .text-line { flex: 1; height: 4px; background: var(--skel); opacity: 0.4; }
+  .odds-objects { position: relative; height: 100%; }
+  .odds-objects span { position: absolute; border-radius: 50%; background: var(--skel-strong); opacity: 0.6; }
+  .odds-objects span.is-highlighted { background: var(--il-accent); opacity: 1; }
+  .odds-tabs { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; }
+  .odds-tabs .bar { display: flex; justify-content: space-around; align-items: center; height: 46px; border-radius: 10px; background: var(--surface); }
+  .odds-tabs .bar i { width: 18px; height: 18px; border-radius: 5px; background: var(--skel-strong); opacity: 0.5; display: block; }
+  .odds-tabs .bar i.is-highlighted { width: 26px; height: 26px; border-radius: 50%; background: var(--il-accent); opacity: 1; }
+  .odds-even { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; height: 100%; }
+  .odds-even .mini-card { border-radius: 8px; background: var(--surface); padding: 10px; display: flex; flex-direction: column; gap: 5px; }
+  .odds-even .mini-card i { display: block; height: 5px; border-radius: 2.5px; background: var(--skel-strong); opacity: 0.45; }
+  .odds-test { display: flex; gap: 14px; height: 100%; align-items: stretch; }
+  .odds-test .side { flex: 1; display: flex; gap: 6px; }
+  .odds-test .side span { flex: 1; border-radius: 6px; background: var(--skel); opacity: 0.45; }
+  .odds-test .side span.is-highlighted { background: var(--il-accent); opacity: 1; }
+  .odds-generated { display: flex; flex-direction: column; gap: 10px; height: 100%; justify-content: center; }
+  .odds-generated .bubble { border-radius: 10px; background: rgba(56,189,248,0.15); padding: 8px 10px; display: flex; flex-direction: column; gap: 5px; align-self: flex-end; width: 60%; }
+  .odds-generated .bubble i { display: block; height: 5px; border-radius: 2.5px; background: var(--il-accent); }
+  .odds-generated .output { display: flex; gap: 8px; flex: 1; }
+  .odds-generated .output span { flex: 1; border-radius: 6px; background: var(--skel); opacity: 0.4; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -285,11 +285,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Feature cards</span>
-      <span class="num">01 / 10</span>
+      <span class="card-number">01 / 10</span>
       <h3>Three Across</h3>
       <p class="desc">A row of three feature cards has a middle card to anchor it and two wings to balance it. Four splits into two pairs and the row loses its center; if you have four features, show three and link to the rest.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three feature cards in a row, the middle one taller, highlighted and flanked evenly." class="glay"><div class="ro-cards"><div class="c"><i class="t"></i><i></i><i style="width:80%"></i></div><div class="c hot"><i class="t"></i><i></i><i style="width:80%"></i></div><div class="c"><i class="t"></i><i></i><i style="width:80%"></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three feature cards in a row, the middle one taller, highlighted and flanked evenly." class="layout-drawing"><div class="odds-cards"><div class="mini-card"><i class="heading-line"></i><i></i><i style="width:80%"></i></div><div class="mini-card is-highlighted"><i class="heading-line"></i><i></i><i style="width:80%"></i></div><div class="mini-card"><i class="heading-line"></i><i></i><i style="width:80%"></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Marketing pages</div></div>
       <div><div class="label">Use when</div><div class="value">Three or five equal items</div></div>
@@ -301,11 +301,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Pricing</span>
-      <span class="num">02 / 10</span>
+      <span class="card-number">02 / 10</span>
       <h3>Three Plans, One Highlighted</h3>
       <p class="desc">Pricing tables settle at three tiers for a reason: the middle plan has a natural place to be recommended, and the two beside it frame it as the sensible choice. Two plans force a binary; four hide the middle.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three equal plan columns, with the middle one highlighted as the recommended choice." class="glay"><div class="ro-row"><span class="gb"></span><span class="gb hot mid"></span><span class="gb"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three equal plan columns, with the middle one highlighted as the recommended choice." class="layout-drawing"><div class="odds-row"><span class="grid-block"></span><span class="grid-block is-highlighted middle"></span><span class="grid-block"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Plan pickers</div></div>
       <div><div class="label">Use when</div><div class="value">One option should lead</div></div>
@@ -316,11 +316,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Steps</span>
-      <span class="num">03 / 10</span>
+      <span class="card-number">03 / 10</span>
       <h3>Three Steps to Anything</h3>
       <p class="desc">Onboarding, checkout, and how-it-works sections read best as three or five steps. Three fits in working memory and promises little effort; five still reads as one process. Seven and up become a list, not a story.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three evenly spaced highlighted dots joined by one line, marking three steps." class="glay"><div class="ro-steps"><span class="nd"></span><span class="ln"></span><span class="nd"></span><span class="ln"></span><span class="nd"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="Three evenly spaced highlighted dots joined by one line, marking three steps." class="layout-drawing"><div class="odds-steps"><span class="step-node"></span><span class="text-line"></span><span class="step-node"></span><span class="text-line"></span><span class="step-node"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Flows and explainers</div></div>
       <div><div class="label">Use when</div><div class="value">Steps can be grouped</div></div>
@@ -332,11 +332,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Imagery</span>
-      <span class="num">04 / 10</span>
+      <span class="card-number">04 / 10</span>
       <h3>Objects in a Frame</h3>
       <p class="desc">Product shots, hero collages, and illustrations settle with three objects: one dominant, two supporting. Two objects stare at each other; four line up like a catalog. Vary size and spacing so the three do not read as a row.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="One large highlighted object with two smaller ones placed unevenly on either side." class="glay"><div class="ro-objs"><span class="hot" style="left:34%;top:18%;width:38%;height:60%;border-radius:12px"></span><span style="left:8%;top:52%;width:20%;height:32%;border-radius:8px"></span><span style="left:76%;top:44%;width:16%;height:26%;border-radius:8px"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="One large highlighted object with two smaller ones placed unevenly on either side." class="layout-drawing"><div class="odds-objects"><span class="is-highlighted" style="left:34%;top:18%;width:38%;height:60%;border-radius:12px"></span><span style="left:8%;top:52%;width:20%;height:32%;border-radius:8px"></span><span style="left:76%;top:44%;width:16%;height:26%;border-radius:8px"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Hero visuals</div></div>
       <div><div class="label">Use when</div><div class="value">Objects differ in size</div></div>
@@ -348,11 +348,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Navigation</span>
-      <span class="num">05 / 10</span>
+      <span class="card-number">05 / 10</span>
       <h3>Tabs and Toolbars</h3>
       <p class="desc">Mobile tab bars converge on three or five items because the middle slot becomes the home or primary action. An even count leaves the primary action off center, which is why four-tab bars so often add a fifth.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A five item tab bar with the middle one enlarged into a highlighted button." class="glay"><div class="ro-tabs"><div class="bar"><i></i><i></i><i class="hot"></i><i></i><i></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A five item tab bar with the middle one enlarged into a highlighted button." class="layout-drawing"><div class="odds-tabs"><div class="bar"><i></i><i></i><i class="is-highlighted"></i><i></i><i></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Tab bars</div></div>
       <div><div class="label">Use when</div><div class="value">One destination leads</div></div>
@@ -363,11 +363,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Emphasis</span>
-      <span class="num">06 / 10</span>
+      <span class="card-number">06 / 10</span>
       <h3>The Middle Element</h3>
       <p class="desc">An odd group gives you a middle to make bigger, brighter, or bolder. Use it: the recommended plan, the featured testimonial, the lead image. In an even group there is no middle, and emphasis has to fight the symmetry.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A tall highlighted block in the middle towers over an equal block on each side." class="glay"><div class="ro-row" style="align-items:center"><span class="gb" style="height:60%"></span><span class="gb hot" style="height:100%;flex:1.3"></span><span class="gb" style="height:60%"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A tall highlighted block in the middle towers over an equal block on each side." class="layout-drawing"><div class="odds-row" style="align-items:center"><span class="grid-block" style="height:60%"></span><span class="grid-block is-highlighted" style="height:100%;flex:1.3"></span><span class="grid-block" style="height:60%"></span></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Recommended options</div></div>
       <div><div class="label">Use when</div><div class="value">One item must stand out</div></div>
@@ -378,11 +378,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Judgment</span>
-      <span class="num">07 / 10</span>
+      <span class="card-number">07 / 10</span>
       <h3>When Even Wins</h3>
       <p class="desc">Comparisons, before-and-after pairs, side-by-side layouts, and data grids are even by nature. Two columns of text, four quadrants of a diagram, and a two-up gallery all read as structure, not as an unfinished trio.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two equal columns of text sit side by side, with neither one emphasised." class="glay"><div class="ro-even"><div class="c"><i style="width:60%"></i><i></i><i style="width:85%"></i></div><div class="c"><i style="width:60%"></i><i></i><i style="width:85%"></i></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Two equal columns of text sit side by side, with neither one emphasised." class="layout-drawing"><div class="odds-even"><div class="mini-card"><i style="width:60%"></i><i></i><i style="width:85%"></i></div><div class="mini-card"><i style="width:60%"></i><i></i><i style="width:85%"></i></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Comparisons and grids</div></div>
       <div><div class="label">Use when</div><div class="value">Items come in pairs</div></div>
@@ -393,11 +393,11 @@
   <article class="card">
     <div class="card-header">
       <span class="tag">Evidence</span>
-      <span class="num">08 / 10</span>
+      <span class="card-number">08 / 10</span>
       <h3>A Heuristic, Not a Law</h3>
       <p class="desc">No controlled study shows that three always beats four. What the rule encodes is a preference for a visible center and a dislike of leftover gaps. Test the count with real content; a strong fourth feature beats a weak trio every time.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A group of three bars highlights its middle, while a group of four highlights an end." class="glay"><div class="ro-test"><div class="side"><span></span><span class="hot"></span><span></span></div><div class="side"><span></span><span></span><span></span><span class="hot"></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="A group of three bars highlights its middle, while a group of four highlights an end." class="layout-drawing"><div class="odds-test"><div class="side"><span></span><span class="is-highlighted"></span><span></span></div><div class="side"><span></span><span></span><span></span><span class="is-highlighted"></span></div></div></div></div>
     <div class="meta">
       <div><div class="label">Best for</div><div class="value">Deciding what to cut</div></div>
       <div><div class="label">Use when</div><div class="value">Content is being trimmed to fit</div></div>
@@ -412,10 +412,10 @@
   </div>
 
   <article class="card">
-    <div class="demo"><div role="img" aria-label="Below a highlighted request, three results appear with the middle one picked out." class="glay"><div class="ro-gen"><div class="bub"><i style="width:80%"></i><i style="width:50%"></i></div><div class="out"><span></span><span style="background:var(--il-accent);opacity:1"></span><span></span></div></div></div></div>
+    <div class="demo"><div role="img" aria-label="Below a highlighted request, three results appear with the middle one picked out." class="layout-drawing"><div class="odds-generated"><div class="bubble"><i style="width:80%"></i><i style="width:50%"></i></div><div class="output"><span></span><span style="background:var(--il-accent);opacity:1"></span><span></span></div></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">09 / 10</span>
+      <span class="card-number">09 / 10</span>
       <h3>Asking for Three</h3>
       <p class="desc">When a model drafts a landing page or a slide, specify the count: three features, five steps, one highlighted plan. Left alone it pads to four or six to fill the grid, and the layout loses its center.</p>
     </div>
@@ -426,10 +426,10 @@
     </div>
   </article>
   <article class="card">
-    <div class="demo"><div role="img" aria-label="A dominant highlighted shape sits between a small low one and a smaller high one." class="glay"><div class="ro-objs"><span class="hot" style="left:30%;top:14%;width:44%;height:66%;border-radius:14px"></span><span style="left:6%;top:56%;width:18%;height:28%;border-radius:8px"></span><span style="left:80%;top:30%;width:14%;height:22%;border-radius:8px"></span></div></div></div>
+    <div class="demo"><div role="img" aria-label="A dominant highlighted shape sits between a small low one and a smaller high one." class="layout-drawing"><div class="odds-objects"><span class="is-highlighted" style="left:30%;top:14%;width:44%;height:66%;border-radius:14px"></span><span style="left:6%;top:56%;width:18%;height:28%;border-radius:8px"></span><span style="left:80%;top:30%;width:14%;height:22%;border-radius:8px"></span></div></div></div>
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
-      <span class="num">10 / 10</span>
+      <span class="card-number">10 / 10</span>
       <h3>Odd Groups in Generated Imagery</h3>
       <p class="desc">Image models happily render a pair of anything. Prompt for three objects at different sizes, and check that the result has one dominant element rather than three equals in a row.</p>
     </div>
@@ -442,25 +442,25 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Wikipedia</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Rule_of_odds" target="_blank" rel="noopener"><span class="title">Rule of Odds</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Composition_(visual_arts)" target="_blank" rel="noopener"><span class="title">Composition (Visual Arts)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/Gestalt_psychology" target="_blank" rel="noopener"><span class="title">Gestalt Psychology</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Nielsen Norman Group</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Nielsen Norman Group</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/" target="_blank" rel="noopener"><span class="title">Visual Hierarchy in UX</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Reference</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Reference</h3>
+      <ul class="reference-list">
         <li><a href="https://digital-photography-school.com/the-rule-of-odds/" target="_blank" rel="noopener"><span class="title">The Rule of Odds — Digital Photography School</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>

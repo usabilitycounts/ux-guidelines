@@ -2,7 +2,7 @@
 <html lang="en" data-page="norman">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=97','script');pl('i18n/'+eff+'/normans-principles.json?v=57','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/normans-principles.json?v=58','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -44,7 +44,7 @@
 <meta name="twitter:title" content="Norman’s Principles: Affordances, Signifiers, and Feedback">
 <meta name="twitter:description" content="Don Norman&#x27;s &quot;The Design of Everyday Things&quot; (1988) laid out a small set of design principles that became the foundation of HCI. The premise: a well-designed object tells you what it does, how to use it, and whether you got it right — without a manual.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Norman’s Principles: Affordances, Signifiers, and Feedback", "description": "Don Norman's \"The Design of Everyday Things\" (1988) laid out a small set of design principles that became the foundation of HCI. The premise: a well-designed object tells you what it does, how to use it, and whether you got it right — without a manual.", "url": "https://www.ux-guidelines.com/normans-principles.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/normans-principles.html", "image": "https://www.ux-guidelines.com/og/en/normans-principles.png", "datePublished": "2026-08-23", "dateModified": "2026-12-17", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Apply Standards"}, {"@type": "ListItem", "position": 3, "name": "Norman’s Principles: Affordances, Signifiers, and Feedback", "item": "https://www.ux-guidelines.com/normans-principles.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=189">
+<link rel="stylesheet" href="tokens.css?v=190">
 <style>
   :root {
 --ai: #0d9488;
@@ -53,27 +53,27 @@
   
 
   /* Norman illustrations */
-  .nx { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
-  .nx .b { background: var(--skel); opacity: 0.55; border-radius: 6px; display: block; }
-  .nx .b.faint { opacity: 0.32; }
-  .nx .hot { background: var(--il-accent); opacity: 1; border-radius: 6px; }
-  .nx .roww { display: flex; gap: 10px; align-items: center; }
-  .nx .btn3d { height: 30px; flex: 1; border-radius: 8px; background: var(--surface); border: 1.5px solid var(--border); box-shadow: 0 3px 0 var(--border); }
-  .nx .btn3d.hot { background: var(--il-accent); border-color: var(--il-accent); box-shadow: 0 3px 0 rgba(56,189,248,0.45); }
-  .nx .flat { height: 30px; flex: 1; border-radius: 8px; background: var(--skel); opacity: 0.18; }
-  .nx .knob { width: 26px; height: 26px; border-radius: 50%; background: var(--skel); opacity: 0.55; flex: none; }
-  .nx .knob.hot { background: var(--il-accent); opacity: 1; }
-  .nx .burner { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--skel); opacity: 0.5; flex: none; }
-  .nx .burner.hot { border-color: var(--il-accent); opacity: 1; }
-  .nx .track { height: 12px; border-radius: 6px; background: var(--skel); opacity: 0.22; overflow: hidden; }
-  .nx .fill { height: 100%; width: 62%; border-radius: 6px; background: var(--il-accent); }
-  .nx .toggle { width: 44px; height: 24px; border-radius: 12px; background: var(--il-accent); position: relative; flex: none; }
-  .nx .toggle::after { content: ''; position: absolute; top: 3px; right: 3px; width: 18px; height: 18px; border-radius: 50%; background: var(--bg); }
-  .nx .slot { height: 26px; background: var(--skel); opacity: 0.15; border-radius: 8px; flex: 1; }
-  .nx .piece { height: 26px; flex: 0 0 34%; border-radius: 8px; background: var(--skel-strong); opacity: 0.6; }
-  .nx .arrowline { stroke: var(--il-accent); stroke-width: 4; stroke-linecap: round; fill: none; }
+  .affordance-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+  .affordance-drawing .block { background: var(--skel); opacity: 0.55; border-radius: 6px; display: block; }
+  .affordance-drawing .block.faint { opacity: 0.32; }
+  .affordance-drawing .is-highlighted { background: var(--il-accent); opacity: 1; border-radius: 6px; }
+  .affordance-drawing .control-row { display: flex; gap: 10px; align-items: center; }
+  .affordance-drawing .btn3d { height: 30px; flex: 1; border-radius: 8px; background: var(--surface); border: 1.5px solid var(--border); box-shadow: 0 3px 0 var(--border); }
+  .affordance-drawing .btn3d.is-highlighted { background: var(--il-accent); border-color: var(--il-accent); box-shadow: 0 3px 0 rgba(56,189,248,0.45); }
+  .affordance-drawing .flat { height: 30px; flex: 1; border-radius: 8px; background: var(--skel); opacity: 0.18; }
+  .affordance-drawing .knob { width: 26px; height: 26px; border-radius: 50%; background: var(--skel); opacity: 0.55; flex: none; }
+  .affordance-drawing .knob.is-highlighted { background: var(--il-accent); opacity: 1; }
+  .affordance-drawing .burner { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--skel); opacity: 0.5; flex: none; }
+  .affordance-drawing .burner.is-highlighted { border-color: var(--il-accent); opacity: 1; }
+  .affordance-drawing .track { height: 12px; border-radius: 6px; background: var(--skel); opacity: 0.22; overflow: hidden; }
+  .affordance-drawing .fill { height: 100%; width: 62%; border-radius: 6px; background: var(--il-accent); }
+  .affordance-drawing .toggle { width: 44px; height: 24px; border-radius: 12px; background: var(--il-accent); position: relative; flex: none; }
+  .affordance-drawing .toggle::after { content: ''; position: absolute; top: 3px; right: 3px; width: 18px; height: 18px; border-radius: 50%; background: var(--bg); }
+  .affordance-drawing .slot { height: 26px; background: var(--skel); opacity: 0.15; border-radius: 8px; flex: 1; }
+  .affordance-drawing .piece { height: 26px; flex: 0 0 34%; border-radius: 8px; background: var(--skel-strong); opacity: 0.6; }
+  .affordance-drawing .arrowline { stroke: var(--il-accent); stroke-width: 4; stroke-linecap: round; fill: none; }
 </style>
-<script defer src="tokens.js?v=161"></script>
+<script defer src="tokens.js?v=162"></script>
 </head>
 <body>
 
@@ -272,15 +272,15 @@
 <div class="grid">
 <h2 class="visually-hidden examples-head">Examples</h2>
 
-  <article class="card n1">
+  <article class="card card-1">
     <div class="card-header">
       <span class="tag">Action</span>
       <h3>Affordances</h3>
       <p class="desc">The properties of an object that suggest how it can be used. A handle affords pulling, a button affords pushing, a knob affords turning. In software, affordances are mostly perceived — a button “looks clickable” because its shape echoes a physical one. When the affordance lies, the user fails.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Four blocks in a grid, the two on the left raised like buttons you can press." class="nx">
-      <div class="roww"><span class="btn3d hot"></span><span class="flat"></span></div>
-      <div class="roww"><span class="btn3d"></span><span class="flat"></span></div>
+    <div class="demo"><div role="img" aria-label="Four blocks in a grid, the two on the left raised like buttons you can press." class="affordance-drawing">
+      <div class="control-row"><span class="btn3d is-highlighted"></span><span class="flat"></span></div>
+      <div class="control-row"><span class="btn3d"></span><span class="flat"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Defined</div><div class="value">Suggests how to use</div></div>
@@ -290,17 +290,17 @@
     </div>
   </article>
 
-  <article class="card n2">
+  <article class="card card-2">
     <div class="card-header">
       <span class="tag">Cue</span>
       <h3>Signifiers</h3>
       <p class="desc">Norman added “signifier” to the second edition because “affordance” had been overloaded. A signifier is the visible signal — a label, an underline, an arrow — that points to where action is possible. Affordance is the underlying capability; signifier is what the user can actually see.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A list whose first item carries a highlighted marker, above a highlighted button and a grey one." class="nx">
-      <div class="roww"><span class="hot" style="width:14px;height:14px;border-radius:50%;flex:none"></span><span class="b" style="height:8px;flex:1"></span></div>
-      <div class="roww"><span class="b" style="width:14px;height:14px;border-radius:50%;flex:none;opacity:0.3"></span><span class="b faint" style="height:8px;flex:1"></span></div>
-      <div class="roww"><span class="b" style="width:14px;height:14px;border-radius:50%;flex:none;opacity:0.3"></span><span class="b faint" style="height:8px;flex:1"></span></div>
-      <div class="roww" style="margin-top:8px"><span class="hot" style="height:22px;flex:0 0 90px;border-radius:11px"></span><span class="b faint" style="height:22px;flex:0 0 90px;border-radius:11px"></span></div>
+    <div class="demo"><div role="img" aria-label="A list whose first item carries a highlighted marker, above a highlighted button and a grey one." class="affordance-drawing">
+      <div class="control-row"><span class="is-highlighted" style="width:14px;height:14px;border-radius:50%;flex:none"></span><span class="block" style="height:8px;flex:1"></span></div>
+      <div class="control-row"><span class="block" style="width:14px;height:14px;border-radius:50%;flex:none;opacity:0.3"></span><span class="block faint" style="height:8px;flex:1"></span></div>
+      <div class="control-row"><span class="block" style="width:14px;height:14px;border-radius:50%;flex:none;opacity:0.3"></span><span class="block faint" style="height:8px;flex:1"></span></div>
+      <div class="control-row" style="margin-top:8px"><span class="is-highlighted" style="height:22px;flex:0 0 90px;border-radius:11px"></span><span class="block faint" style="height:22px;flex:0 0 90px;border-radius:11px"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Defined</div><div class="value">The visible signal</div></div>
@@ -309,16 +309,16 @@
     </div>
   </article>
 
-  <article class="card n3">
+  <article class="card card-3">
     <div class="card-header">
       <span class="tag">Layout</span>
       <h3>Mapping</h3>
       <p class="desc">The relationship between controls and their effects. Light switches that match the position of the bulbs they control; stove knobs aligned with their burners; volume sliders that go up when sound goes up. Bad mapping is why hotel showers and laundry machines are the running joke of UX.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two sets of four circles in the same square layout, each with its top left highlighted." class="nx" style="flex-direction:row;align-items:center;gap:24px;justify-content:center">
-      <div style="display:flex;flex-direction:column;gap:14px"><span class="burner hot"></span><span class="burner"></span></div>
+    <div class="demo"><div role="img" aria-label="Two sets of four circles in the same square layout, each with its top left highlighted." class="affordance-drawing" style="flex-direction:row;align-items:center;gap:24px;justify-content:center">
+      <div style="display:flex;flex-direction:column;gap:14px"><span class="burner is-highlighted"></span><span class="burner"></span></div>
       <div style="display:flex;flex-direction:column;gap:14px"><span class="burner"></span><span class="burner"></span></div>
-      <div style="display:flex;flex-direction:column;gap:14px"><span class="knob hot"></span><span class="knob"></span></div>
+      <div style="display:flex;flex-direction:column;gap:14px"><span class="knob is-highlighted"></span><span class="knob"></span></div>
       <div style="display:flex;flex-direction:column;gap:14px"><span class="knob"></span><span class="knob"></span></div>
     </div></div>
     <div class="meta">
@@ -328,16 +328,16 @@
     </div>
   </article>
 
-  <article class="card n4">
+  <article class="card card-4">
     <div class="card-header">
       <span class="tag">Response</span>
       <h3>Feedback</h3>
       <p class="desc">Every action gets a visible, audible, or tactile response. Without feedback, the user is left guessing whether anything happened, and starts re-clicking, re-submitting, and double-paying. Spinners, toasts, ripple effects, haptic taps, sound — small cues, huge confidence.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A switch turned on, a progress bar partly filled and a status dot with a line." class="nx">
-      <div class="roww"><span class="toggle"></span><span class="b" style="height:8px;flex:0 0 34%"></span></div>
+    <div class="demo"><div role="img" aria-label="A switch turned on, a progress bar partly filled and a status dot with a line." class="affordance-drawing">
+      <div class="control-row"><span class="toggle"></span><span class="block" style="height:8px;flex:0 0 34%"></span></div>
       <div class="track"><div class="fill"></div></div>
-      <div class="roww"><span class="hot" style="width:10px;height:10px;border-radius:50%;flex:none"></span><span class="b faint" style="height:6px;flex:0 0 46%"></span></div>
+      <div class="control-row"><span class="is-highlighted" style="width:10px;height:10px;border-radius:50%;flex:none"></span><span class="block faint" style="height:6px;flex:0 0 46%"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Defined</div><div class="value">Show that it happened</div></div>
@@ -346,16 +346,16 @@
     </div>
   </article>
 
-  <article class="card n5">
+  <article class="card card-5">
     <div class="card-header">
       <span class="tag">Limits</span>
       <h3>Constraints</h3>
       <p class="desc">Limits that prevent invalid actions before they happen. A USB plug that only fits one way, a date picker that won’t let you pick before today, a tax form that grays out fields irrelevant to your filing status. Good constraints prevent errors invisibly; bad ones just frustrate.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Three rows of paired blocks in different widths and shades, the darkest at top left." class="nx">
-      <div class="roww"><span class="piece"></span><span class="slot" style="border-color:var(--il-accent)"></span></div>
-      <div class="roww"><span class="slot"></span><span class="piece" style="flex:0 0 50%;opacity:0.25"></span></div>
-      <div class="roww"><span class="b faint" style="height:22px;flex:1"></span><span class="b faint" style="height:22px;flex:1;opacity:0.1"></span></div>
+    <div class="demo"><div role="img" aria-label="Three rows of paired blocks in different widths and shades, the darkest at top left." class="affordance-drawing">
+      <div class="control-row"><span class="piece"></span><span class="slot" style="border-color:var(--il-accent)"></span></div>
+      <div class="control-row"><span class="slot"></span><span class="piece" style="flex:0 0 50%;opacity:0.25"></span></div>
+      <div class="control-row"><span class="block faint" style="height:22px;flex:1"></span><span class="block faint" style="height:22px;flex:1;opacity:0.1"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Kinds</div><div class="value">Physical · semantic · cultural · logical</div></div>
@@ -364,23 +364,23 @@
     </div>
   </article>
 
-  <article class="card n6">
+  <article class="card card-6">
     <div class="card-header">
       <span class="tag">Mental model</span>
       <h3>Conceptual Model</h3>
       <p class="desc">The simplified picture of how the thing works that the user carries in their head. The folder metaphor on the desktop, the page metaphor in a browser, the chain of messages in chat. When the system’s actual behavior diverges from the user’s conceptual model, every action becomes a guess.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A grey outline of lines on the left points by arrow to a highlighted matching one." class="nx" style="flex-direction:row;gap:16px;align-items:center">
+    <div class="demo"><div role="img" aria-label="A grey outline of lines on the left points by arrow to a highlighted matching one." class="affordance-drawing" style="flex-direction:row;gap:16px;align-items:center">
       <div style="flex:1;display:flex;flex-direction:column;gap:8px">
-        <span class="b" style="height:10px;width:60%"></span>
-        <span class="b faint" style="height:6px;width:90%"></span>
-        <span class="b faint" style="height:6px;width:75%"></span>
+        <span class="block" style="height:10px;width:60%"></span>
+        <span class="block faint" style="height:6px;width:90%"></span>
+        <span class="block faint" style="height:6px;width:75%"></span>
       </div>
       <svg viewBox="0 0 40 40" style="flex:none;width:40px;height:40px;overflow:visible"><path class="arrowline" d="M4 20 L30 20"/><path class="arrowline" d="M24 13 L32 20 L24 27"/></svg>
       <div style="flex:1;display:flex;flex-direction:column;gap:8px">
-        <span class="hot" style="height:10px;width:60%"></span>
-        <span class="b" style="height:6px;width:90%"></span>
-        <span class="b" style="height:6px;width:75%"></span>
+        <span class="is-highlighted" style="height:10px;width:60%"></span>
+        <span class="block" style="height:6px;width:90%"></span>
+        <span class="block" style="height:6px;width:75%"></span>
       </div>
     </div></div>
     <div class="meta">
@@ -390,15 +390,15 @@
     </div>
   </article>
 
-  <article class="card n7">
+  <article class="card card-7">
     <div class="card-header">
       <span class="tag">Discoverability</span>
       <h3>Visibility and Discoverability</h3>
       <p class="desc">Whatever can be done should be visible. Hidden controls, ⌘-only shortcuts, and “if you knew where to look” features all violate this. The user shouldn’t have to remember; the interface should show. Discoverability is what turns a powerful product into a usable one.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="A top row of three highlighted buttons in plain view above three faded ones." class="nx">
-      <div class="roww"><span class="hot" style="height:22px;flex:1;border-radius:11px"></span><span class="hot" style="height:22px;flex:1;border-radius:11px;opacity:0.6"></span><span class="hot" style="height:22px;flex:1;border-radius:11px;opacity:0.6"></span></div>
-      <div class="roww" style="margin-top:10px"><span class="b faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span><span class="b faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span><span class="b faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span></div>
+    <div class="demo"><div role="img" aria-label="A top row of three highlighted buttons in plain view above three faded ones." class="affordance-drawing">
+      <div class="control-row"><span class="is-highlighted" style="height:22px;flex:1;border-radius:11px"></span><span class="is-highlighted" style="height:22px;flex:1;border-radius:11px;opacity:0.6"></span><span class="is-highlighted" style="height:22px;flex:1;border-radius:11px;opacity:0.6"></span></div>
+      <div class="control-row" style="margin-top:10px"><span class="block faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span><span class="block faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span><span class="block faint" style="height:22px;flex:1;background:var(--skel);opacity:0.15;border-radius:11px"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Defined</div><div class="value">Show what’s possible</div></div>
@@ -407,20 +407,20 @@
     </div>
   </article>
 
-  <article class="card n8">
+  <article class="card card-8">
     <div class="card-header">
       <span class="tag">Sameness</span>
       <h3>Consistency</h3>
       <p class="desc">The same thing should always look the same and behave the same. Across screens, across products, and against the platform conventions users have already learned. Inconsistency forces users to constantly re-learn, undermining every other principle on this page.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Two panels side by side with the same headings and a highlighted button in the same spot." class="nx" style="flex-direction:row;gap:14px">
+    <div class="demo"><div role="img" aria-label="Two panels side by side with the same headings and a highlighted button in the same spot." class="affordance-drawing" style="flex-direction:row;gap:14px">
       <div style="flex:1;background:var(--surface);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:8px">
-        <span class="b" style="height:7px;width:55%"></span><span class="b faint" style="height:6px;width:85%"></span>
-        <span class="hot" style="height:16px;width:56px;border-radius:8px;margin-top:auto"></span>
+        <span class="block" style="height:7px;width:55%"></span><span class="block faint" style="height:6px;width:85%"></span>
+        <span class="is-highlighted" style="height:16px;width:56px;border-radius:8px;margin-top:auto"></span>
       </div>
       <div style="flex:1;background:var(--surface);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:8px">
-        <span class="b" style="height:7px;width:45%"></span><span class="b faint" style="height:6px;width:80%"></span>
-        <span class="hot" style="height:16px;width:56px;border-radius:8px;margin-top:auto"></span>
+        <span class="block" style="height:7px;width:45%"></span><span class="block faint" style="height:6px;width:80%"></span>
+        <span class="is-highlighted" style="height:16px;width:56px;border-radius:8px;margin-top:auto"></span>
       </div>
     </div></div>
     <div class="meta">
@@ -436,17 +436,17 @@
     <p>The conversational interface re-poses every one of Norman’s questions — what can I do, did it work, what does it know about my model?</p>
   </div>
 
-  <article class="card n9">
+  <article class="card card-9">
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>The Gulf of Execution Returns</h3>
       <p class="desc">Norman’s “gulf of execution” — the distance between what you want to do and how to do it — was nearly closed by direct manipulation interfaces. A blank chat box reopens it. There’s no signifier for what the model can do. Show the affordances back to the user: examples, suggested prompts, capability hints.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="An empty input with a send button and only a few faint lines below." class="nx">
+    <div class="demo"><div role="img" aria-label="An empty input with a send button and only a few faint lines below." class="affordance-drawing">
       <div class="chat-input"><span class="box"></span><span class="send"></span></div>
-      <div class="roww" style="margin-top:6px"><span class="b faint" style="height:6px;width:30%"></span></div>
-      <div class="roww"><span class="b faint" style="height:6px;width:44%"></span></div>
-      <div class="roww"><span class="b faint" style="height:6px;width:24%"></span></div>
+      <div class="control-row" style="margin-top:6px"><span class="block faint" style="height:6px;width:30%"></span></div>
+      <div class="control-row"><span class="block faint" style="height:6px;width:44%"></span></div>
+      <div class="control-row"><span class="block faint" style="height:6px;width:24%"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Reopened</div><div class="value">Gulf of execution</div></div>
@@ -455,17 +455,17 @@
     </div>
   </article>
 
-  <article class="card n10">
+  <article class="card card-10">
     <div class="card-header">
       <span class="tag ai-tag">✦ AI Era</span>
       <h3>Feedback for Generated Output</h3>
       <p class="desc">When the model returns an answer, the user’s gulf of evaluation reopens — “did it understand me, did it use the right sources?” Norman’s feedback principle still applies. Surface the reasoning, the sources, the confidence. A clean answer with no scaffolding feels fast but breaks trust on first error.</p>
     </div>
-    <div class="demo"><div role="img" aria-label="Lines of generated text followed by three small response controls, the first highlighted." class="nx">
-      <span class="b" style="height:6px;width:92%"></span>
-      <span class="b" style="height:6px;width:84%"></span>
-      <span class="b faint" style="height:6px;width:60%"></span>
-      <div class="roww" style="margin-top:10px"><span class="hot" style="width:26px;height:26px;border-radius:50%"></span><span class="b" style="width:26px;height:26px;border-radius:50%;opacity:0.3"></span><span class="b" style="width:44px;height:26px;border-radius:13px;opacity:0.3"></span></div>
+    <div class="demo"><div role="img" aria-label="Lines of generated text followed by three small response controls, the first highlighted." class="affordance-drawing">
+      <span class="block" style="height:6px;width:92%"></span>
+      <span class="block" style="height:6px;width:84%"></span>
+      <span class="block faint" style="height:6px;width:60%"></span>
+      <div class="control-row" style="margin-top:10px"><span class="is-highlighted" style="width:26px;height:26px;border-radius:50%"></span><span class="block" style="width:26px;height:26px;border-radius:50%;opacity:0.3"></span><span class="block" style="width:44px;height:26px;border-radius:13px;opacity:0.3"></span></div>
     </div></div>
     <div class="meta">
       <div><div class="label">Principle</div><div class="value">Feedback</div></div>
@@ -477,25 +477,25 @@
 </div>
 
 <section class="references">
-  <h2 class="ref-label">Further Reading</h2>
-  <div class="ref-groups">
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Original</h3>
-      <ul class="ref-list">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Original</h3>
+      <ul class="reference-list">
         <li><a href="https://www.nngroup.com/books/design-everyday-things-revised/" target="_blank" rel="noopener"><span class="title">The Design of Everyday Things (revised)</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://jnd.org/" target="_blank" rel="noopener"><span class="title">Don Norman — jnd.org</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Don Norman</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Don Norman</h3>
+      <ul class="reference-list">
         <li><a href="https://jnd.org/affordances-and-design/" target="_blank" rel="noopener"><span class="title">Affordances and Design — Don Norman</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://jnd.org/signifiers-not-affordances/" target="_blank" rel="noopener"><span class="title">Signifiers, Not Affordances — Don Norman</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
     </div>
-    <div class="ref-group">
-      <h3 class="label ref-source-label">Reference</h3>
-      <ul class="ref-list">
+    <div class="reference-group">
+      <h3 class="label reference-source">Reference</h3>
+      <ul class="reference-list">
         <li><a href="https://en.wikipedia.org/wiki/Don_Norman" target="_blank" rel="noopener"><span class="title">Don Norman — Wikipedia</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
         <li><a href="https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things" target="_blank" rel="noopener"><span class="title">The Design of Everyday Things — Wikipedia</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
       </ul>
