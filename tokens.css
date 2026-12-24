@@ -1103,7 +1103,7 @@ footer .copyright, footer .meta-info { color: #9a9a9a; }
 .bookmark-item:hover { text-decoration: underline; }
 .bookmark-remove { border: 0; background: transparent; color: var(--text-faint); width: 30px; height: 30px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
 .bookmark-remove:hover { color: var(--text-primary); background: var(--demo-bg); }
-.bookmarks-footer[hidden] { display: none; }
+.bookmarks-footer[hidden], .bookmarks-footer [hidden] { display: none; }
 @media (max-width: 600px) {
   .title-action { width: 36px; height: 36px; }
 }
@@ -1339,7 +1339,7 @@ html.i18n-wait .card .tag { background-image: none; background: var(--skel-fill-
   html.has-scroller, html.has-scroller body { height: auto; overflow: visible; display: block; }
   .page-scroll { overflow: visible; height: auto; }
   .topnav, .menu-panel, .menu-overlay, .settings-sheet, .bookmarks-sheet, .share-menu,
-  .title-actions, .skip-link, .lang-tabs, .search-sheet, footer { display: none !important; }
+  .title-actions, .cite-sheet, .skip-link, .lang-tabs, .search-sheet, footer { display: none !important; }
   .card, .demo, .law-feature, .reference-group { break-inside: avoid; }
   header { background: none; padding-top: 20px; }
 }
@@ -1366,7 +1366,46 @@ html.i18n-wait .card .tag { background-image: none; background: var(--skel-fill-
 .drawing-copy:hover { color: var(--text-primary); }
 .drawing-copy svg { width: 15px; height: 15px; }
 .drawing-copy.drawing-png { right: 40px; }
+.drawing-copy.drawing-markdown { right: 72px; }
+.chart:hover .drawing-copy { opacity: 1; }
+/* A chart is not a drawing to copy, so its one button takes the corner */
+.chart > .drawing-copy.drawing-markdown { right: 8px; }
+.chart > .drawing-copy svg { flex: none; width: 15px; height: 15px; }
+.card .chart { position: relative; }
 @media (hover: none) { .drawing-copy { opacity: 1; } }
+
+/* ---------- Reading time and progress ---------- */
+.reading-time { margin-left: 10px; font-size: var(--fs-ui); color: var(--text-secondary); white-space: nowrap; }
+.sticky-title .reading-time { display: none; }
+.reading-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--ink-fill); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; }
+/* A panel covers the page, so there is nothing to be partway through */
+.topnav:has([aria-expanded="true"]) .reading-progress { visibility: hidden; }
+/* On a phone the title needs the room, and both buttons are back at the top */
+@media (max-width: 600px) { .sticky-title .cite-btn, .sticky-title .markdown-btn { display: none; } }
+
+/* ---------- Cite this page ---------- */
+.cite-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; padding: 0 14px; }
+@media (max-width: 800px) { .cite-columns { grid-template-columns: minmax(0, 1fr); } }
+.cite-heading { margin: 0 0 14px; font-size: var(--fs-h3); font-weight: 600; color: var(--text-primary); }
+.cite-note { margin: 0 0 14px; font-size: var(--fs-ui); line-height: var(--lh-base); color: var(--text-secondary); }
+.cite-format { margin-bottom: 14px; padding: 6px 8px 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); }
+.cite-format-head { display: flex; align-items: center; justify-content: space-between; }
+.cite-format-head .sheet-label { margin: 0; padding: 0; text-transform: none; }
+.cite-copy { flex: none; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--text-secondary); cursor: pointer; }
+.cite-copy:hover { color: var(--text-primary); background: var(--demo-bg); }
+.cite-copy svg { width: 18px; height: 18px; }
+.cite-text { margin: 0; padding-right: 8px; font-size: var(--fs-ui); line-height: var(--lh-base); color: var(--text-primary); overflow-wrap: anywhere; }
+.cite-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: var(--fs-caption); white-space: pre-wrap; }
+.cite-source { font-size: var(--fs-ui); color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Offline reading, in Settings ---------- */
+.offline-note { margin: 0 0 10px; padding: 0 14px; font-size: var(--fs-ui); line-height: var(--lh-base); color: var(--text-secondary); }
+.offline-hint { margin: 10px 0 0; }
+.offline-hint[hidden], .offline-button[hidden] { display: none; }
+.offline-actions { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 14px; }
+.offline-button { padding: 8px 14px; border: 1px solid var(--border); border-radius: 8px; background: transparent; font-family: inherit; font-size: var(--fs-ui); font-weight: 600; color: var(--text-primary); cursor: pointer; }
+.offline-button:hover { background: var(--demo-bg); }
+@media (max-width: 600px) { .sheet-section.sheet-offline-section { grid-column: 1 / -1; } .offline-note, .offline-actions { padding: 0; } }
 
 /* Back to top */
 .to-top { position: fixed; right: 24px; bottom: calc(24px + var(--language-offer-height, 0px)); width: 46px; height: 46px; border-radius: 50%; background: var(--totop-bg); border: 1px solid rgba(255,255,255,0.14); color: #ffffff; box-shadow: var(--shadow-lift); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity 0.18s ease, transform 0.18s ease, color 0.15s ease, background 0.15s ease; z-index: 250; }

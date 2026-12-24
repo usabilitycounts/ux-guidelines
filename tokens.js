@@ -115,6 +115,169 @@ window.uxPageFile = () => (document.documentElement.getAttribute('data-page') ==
   });
 })();
 
+// ---- Copying text ----
+// Puts text on the clipboard, with a formatted version beside it when there is
+// one, so a citation pasted into a document keeps its italics.
+window.uxCopy = (text, html) => {
+  const old = () => {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand('copy');
+    ta.remove();
+    return ok ? Promise.resolve() : Promise.reject(new Error('copy'));
+  };
+  const c = navigator.clipboard;
+  if (!c) return old();
+  const plain = () => c.writeText(text).catch(old);
+  if (!html || !c.write || !window.ClipboardItem) return plain();
+  const blob = (t, type) => new Blob([t], { type });
+  return c.write([new ClipboardItem({ 'text/plain': blob(text, 'text/plain'), 'text/html': blob(html, 'text/html') })]).catch(plain);
+};
+// A copy button answers with a check mark for a moment
+window.uxCopied = (btn, icon) => {
+  const name = btn.getAttribute('aria-label'), title = btn.title;
+  if (btn.dataset.copied) return;
+  btn.dataset.copied = '1';
+  btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>';
+  btn.setAttribute('aria-label', 'Copied');
+  setTimeout(() => { btn.innerHTML = icon; btn.setAttribute('aria-label', name); btn.title = title; delete btn.dataset.copied; }, 1400);
+};
+
+// ---- Pages and cards as Markdown ----
+// Reads the page as it stands, so it comes out in the language on screen. The
+// drawings, tags, card numbers, and related links stay behind: this is the
+// text, for a document or a design review.
+window.uxPageUrl = 'https://www.ux-guidelines.com' + (location.pathname === '/' ? '/index.html' : location.pathname);
+window.uxMarkdown = (() => {
+  const SKIP = 'svg, img, button, script, style, .demo, .chart, .browser, .tag, .spark, .card-number, .related, .new-tab-note, .title-actions';
+  const BLOCK = 'h1, h2, h3, h4, h5, h6, p, ul, ol, table, div, section, article, li';
+  const tidy = t => t.replace(/\s+/g, ' ').replace(/ ([,.;:])/g, '$1').trim();
+  const inline = n => {
+    if (n.nodeType === 3) return n.data.replace(/\s+/g, ' ').replace(/([\\*_`[\]<])/g, '\\$1');
+    if (n.nodeType !== 1 || n.matches(SKIP)) return '';
+    const kids = () => [...n.childNodes].map(inline).join('');
+    const wrap = m => kids().replace(/^(\s*)([\s\S]*?)(\s*)$/, (x, a, b, c) => (b ? a + m + b + m + c : x));
+    switch (n.tagName) {
+      case 'EM': case 'I': return wrap('*');
+      case 'STRONG': case 'B': return wrap('**');
+      case 'CODE': return '`' + n.textContent + '`';
+      case 'BR': return ' ';
+      case 'A': { const t = kids().trim(); return t && n.getAttribute('href') ? '[' + t + '](' + (n.host === location.host ? 'https://www.ux-guidelines.com' + n.pathname + n.hash : n.href) + ')' : t; }
+      default: return kids();
+    }
+  };
+  // Returns blocks: { list: true } ones sit together, the rest have a blank line between
+  const walk = (n, level) => {
+    if (n.nodeType === 3) { const t = tidy(inline(n)); return t ? [{ t }] : []; }
+    if (n.nodeType !== 1 || n.matches(SKIP)) return [];
+    const h = n.tagName.match(/^H([1-6])$/);
+    if (h) { const t = tidy(inline(n)); return t ? [{ t: '#'.repeat(Math.max(1, h[1] - level)) + ' ' + t }] : []; }
+    if (n.tagName === 'UL' || n.tagName === 'OL') return [...n.children].map((li, i) => ({ t: (n.tagName === 'OL' ? (i + 1) + '. ' : '- ') + tidy(inline(li)), list: true })).filter(b => /\S\s+\S/.test(b.t));
+    if (n.tagName === 'TABLE') {
+      const rows = [...n.rows].map(r => '| ' + [...r.cells].map(c => tidy(inline(c)).replace(/\|/g, '\\|')).join(' | ') + ' |');
+      if (rows.length) rows.splice(1, 0, '|' + ' --- |'.repeat(n.rows[0].cells.length));
+      return rows.map(t => ({ t, list: true }));
+    }
+    const label = n.querySelector(':scope > .label'), value = n.querySelector(':scope > .value');
+    if (label && value) return [{ t: '- **' + tidy(inline(label)) + ':** ' + tidy(inline(value)), list: true }];
+    if (n.tagName !== 'P' && [...n.children].some(c => c.matches(BLOCK) && !c.matches(SKIP))) return [...n.childNodes].flatMap(c => walk(c, level));
+    const t = tidy(inline(n));
+    return t && !/^\d+ \/ \d+$/.test(t) ? [{ t }] : [];
+  };
+  const join = blocks => blocks.map((b, i) => (i ? (b.list && blocks[i - 1].list ? '\n' : '\n\n') : '') + b.t).join('') + '\n';
+  const h1 = () => tidy(inline(document.querySelector('header h1')));
+  const from = () => '[' + h1() + '](' + window.uxPageUrl + '), UX Guidelines';
+  return card => {
+    if (card) return join([...walk(card, 1), { t: from() }]);
+    const head = ['.tagline', '.subtitle'].map(c => document.querySelector('header ' + c)).filter(Boolean).map(el => ({ t: tidy(inline(el)) })).filter(b => b.t);
+    return join([{ t: '# ' + h1() }, ...head, ...walk(document.querySelector('main'), 0), { t: from() }]);
+  };
+})();
+// Lucide "file-text"
+window.uxMarkdownIcon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>';
+
+// ---- Offline reading ----
+// sw.js keeps every page a reader opens. Settings can save the rest, in the
+// language being read, and installing the site as an app does the same. The list
+// of what to save is offline.json (py/gen_offline.py). Its revision changes with
+// each release, and the saved pages are then brought up to date on a later visit.
+window.uxOffline = (() => {
+  if (window.uxAdmin || !('serviceWorker' in navigator) || !window.caches) return null;
+  const KEY = 'ux-offline';
+  const lang = (location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(?:\/|$)/) || [0, 'en'])[1];
+  const get = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const set = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} };
+  const say = () => document.dispatchEvent(new CustomEvent('ux-offline-changed'));
+  const api = { lang, total: 0, count: 0, busy: false, failed: false, prompt: null };
+  let listing = null;
+  const list = () => (listing = listing || fetch('/offline.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error('list')))).catch(e => { listing = null; throw e; }));
+  const page = slug => {
+    const S = (window.UX_SLUGS && window.UX_SLUGS[lang]) || {};
+    const file = slug === 'index' ? '' : (S[slug] || slug) + '.html';
+    return (lang === 'en' ? '/' : '/' + lang + '/') + file;
+  };
+  api.megabytes = () => list().then(d => Math.max(1, Math.round((d.bytes[lang] + d.imageBytes) / 1e6)));
+  api.saved = () => { const s = get(); return s.lang === lang && s.done; };
+  api.save = async () => {
+    if (api.busy) return;
+    api.busy = true; api.failed = false; api.count = 0; say();
+    try {
+      const d = await list();
+      const old = get();
+      const urls = [...d.files.map(u => [u, 'ux-files']), ...d.pages.map(p => [page(p), 'ux-pages']), ...d.images.map(u => [u, 'ux-files', true])];
+      const s = old.revision === d.revision && old.lang === lang ? old : { lang, revision: d.revision, count: 0, done: old.lang === lang && old.done };
+      set(s);
+      api.total = urls.length; api.count = s.count || 0; say();
+      while (api.count < urls.length) {
+        const part = urls.slice(api.count, api.count + 6);
+        await Promise.all(part.map(async ([u, name, once]) => {
+          const cache = await caches.open(name);
+          if (once && await cache.match(u)) return;
+          const r = await fetch(u, { cache: 'no-cache' });
+          if (!r.ok) throw new Error(u);
+          await cache.put(u, r);
+        }));
+        if (get().off) break;
+        api.count += part.length;
+        set({ ...get(), count: api.count, done: api.count >= urls.length || s.done });
+        say();
+      }
+    } catch (e) { api.failed = true; }
+    api.busy = false; say();
+  };
+  api.remove = async () => {
+    set({ off: true });   // an installed copy does not start saving again by itself
+    await Promise.all(['ux-pages', 'ux-files'].map(n => caches.delete(n)));
+    say();
+  };
+  const app = window.matchMedia('(display-mode: standalone)');
+  api.installed = () => app.matches || navigator.standalone === true;
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); api.prompt = e; say(); });
+  window.addEventListener('appinstalled', () => { api.prompt = null; window.uxTrack('install_app'); api.save(); });
+  // sw.js starts only after the first page has loaded, so it never saw that page:
+  // save it and its files from here
+  const keepFirst = () => {
+    if (!/(\/|\.html)$/.test(location.pathname)) return;
+    const put = (name, url, key) => fetch(url).then(r => (r.ok ? caches.open(name).then(c => c.put(key, r)) : null)).catch(() => {});
+    put('ux-pages', location.pathname, location.pathname.replace(/\/index\.html$/, '/'));
+    performance.getEntriesByType('resource').map(r => new URL(r.name)).filter(u => u.origin === location.origin && /\/(tokens\.(css|js)|i18n\.js|favicon\.svg|images\/[^/]+)$/.test(u.pathname))
+      .forEach(u => put('ux-files', u.href, u.pathname.replace(/^\/(fr|de|sv|es|ja|zh|ko)\//, '/') + u.search));
+  };
+  window.addEventListener('load', () => {
+    const first = !navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('/sw.js').then(() => { if (first) keepFirst(); }).catch(() => {});
+    const s = get();
+    const thrifty = navigator.connection && navigator.connection.saveData;
+    if (s.off || !navigator.onLine || (s.lang ? s.lang !== lang : !api.installed())) return;
+    if (!s.lang) { api.save(); return; }
+    if (!thrifty) list().then(d => { if (d.revision !== s.revision || !s.done) api.save(); }).catch(() => {});
+  });
+  return api;
+})();
+
 // Page scroll container: the document itself does not scroll, so the
 // scrollbar starts below the topnav instead of covering it.
 (() => {
@@ -347,6 +510,45 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   let staged = cur();
   const T = k => (window.uxT && window.uxT(k)) || k;
 
+  // Offline reading acts at once, unlike the choices above it, which wait for Save
+  let redraw = null;
+  document.addEventListener('ux-offline-changed', () => { if (redraw) redraw(); });
+  const offlineSection = () => {
+    const off = window.uxOffline;
+    const sec = document.createElement('div');
+    sec.className = 'sheet-section sheet-offline-section';
+    sec.innerHTML = '<h3 class="sheet-label"></h3><p class="offline-note" role="status"></p><div class="offline-actions"><button type="button" class="offline-button offline-save"></button><button type="button" class="offline-button offline-remove"></button><button type="button" class="offline-button offline-install"></button></div><p class="offline-note offline-hint"></p>';
+    const q = c => sec.querySelector(c);
+    const [note, save, remove, install, hint] = ['.offline-note', '.offline-save', '.offline-remove', '.offline-install', '.offline-hint'].map(q);
+    q('h3').textContent = T('Offline reading');
+    remove.textContent = T('Remove saved pages');
+    install.textContent = T('Install the app');
+    const apple = /iPhone|iPad/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    hint.textContent = T('On an iPhone or iPad, use Share, then Add to Home Screen.');
+    let size = '';
+    redraw = () => {
+      const saved = off.saved();
+      note.textContent = off.busy ? T('Saving pages') + (off.total ? ' ' + off.count + ' / ' + off.total : '')
+        : off.failed ? T('The pages could not be saved. Check your connection and try again.')
+          : saved ? T('Every page is saved on this device.')
+            : T('Pages you have opened can be read without a connection. Save the rest to read everything offline.');
+      save.textContent = T('Save all pages') + size;
+      const held = [save, remove, install].find(b => b === document.activeElement);
+      save.hidden = off.busy || (saved && !off.failed);
+      remove.hidden = off.busy || !saved;
+      install.hidden = !off.prompt;
+      hint.hidden = !apple || off.installed();
+      // the button just pressed is gone, so keep the reader's place in the panel
+      if (held && held.hidden) { const next = [remove, save].find(b => !b.hidden); (next || sheet.querySelector('.sheet-close')).focus({ preventScroll: true }); }
+    };
+    off.megabytes().then(n => { size = ' (' + n + ' MB)'; redraw(); }).catch(() => {});
+    save.addEventListener('click', () => { window.uxTrack('save_offline'); off.save(); });
+    remove.addEventListener('click', () => { window.uxTrack('remove_offline'); off.remove(); });
+    install.addEventListener('click', () => { const p = off.prompt; off.prompt = null; redraw(); if (p) p.prompt(); });
+    redraw();
+    return sec;
+  };
+
   const render = () => {
     sheet.innerHTML = '';
     const head = document.createElement('div');
@@ -457,6 +659,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     fsec.appendChild(frow);
     body.appendChild(fsec);
     section('Keyboard shortcuts', [['on', 'On'], ['off', 'Off']], 'keys');
+    if (window.uxOffline) body.appendChild(offlineSection());
     sheet.appendChild(body);
 
     const foot = document.createElement('div');
@@ -542,6 +745,9 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     ['Reference pages', 'Each page opens with the origin of the idea and the law stated plainly, followed by cards showing how to apply it, a section on AI interfaces, and further reading. Chips on a card link to the most relevant neighboring page.'],
     ['Copying illustrations', 'Hover any illustration for a copy button that places it on your clipboard as an SVG, named after its card, ready for Figma or a document.'],
     ['Bookmarks', 'The bookmark button beside a page title keeps the page in this browser only. Open your list from the bookmark icon in the top bar, where you can revisit or remove pages.'],
+    ['Sharing bookmarks', 'Copy link to list, in your bookmarks, puts every page you have saved into one link. Whoever opens it sees the list and can save it to their own bookmarks.'],
+    ['Citing and copying', 'The quotation mark beside a page title opens citations in APA, MLA, and BibTeX, for the page and for the work behind it. The document icon beside it copies the page as Markdown, and the same icon on an illustration copies that card.'],
+    ['Offline reading', 'Pages you have opened can be read without a connection. Settings can save every page, and most browsers can install the site as an app.'],
     ['Settings', 'Choose a theme, language, and font size, or turn keyboard shortcuts off. Changes apply when you save; a new language opens the same page at its translated address.']
   ];
   const isByYear = !!document.querySelector('.year-control');
@@ -1317,7 +1523,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const T = k => (window.uxT && window.uxT(k)) || k;
   const BM_KEY = 'ux-bookmarks';
   const getBM = () => { try { return JSON.parse(localStorage.getItem(BM_KEY) || '[]'); } catch (e) { return []; } };
-  const setBM0 = list => { try { localStorage.setItem(BM_KEY, JSON.stringify(list.slice(0, 24))); } catch (e) {} };
+  const setBM0 = list => { try { localStorage.setItem(BM_KEY, JSON.stringify(list.slice(0, 200))); } catch (e) {} };
   const setBM = l => { setBM0(l); document.dispatchEvent(new CustomEvent('ux-bookmarks-changed')); };
   window.uxBookmarks = getBM;
 
@@ -1443,6 +1649,147 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     sh.addEventListener('click', () => menu.classList.contains('open') ? closeShare() : openShare());
     document.addEventListener('click', e => { if (!shareWrap.contains(e.target)) closeShare(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeShare(); });
+
+    if (document.querySelector('.references')) {
+      // ---- Copy the page as Markdown ----
+      const md = document.createElement('button');
+      md.type = 'button';
+      md.className = 'title-action markdown-btn';
+      md.setAttribute('aria-label', 'Copy as Markdown');
+      md.title = 'Copy as Markdown';
+      md.innerHTML = window.uxMarkdownIcon;
+      md.addEventListener('click', () => window.uxCopy(window.uxMarkdown()).then(() => window.uxCopied(md, window.uxMarkdownIcon), () => {}));
+
+      // ---- Cite this page: the page and the work behind it, side by side ----
+      const cite = document.createElement('button');
+      cite.type = 'button';
+      cite.className = 'title-action cite-btn';
+      cite.setAttribute('aria-label', 'Cite this page');
+      cite.title = 'Cite this page';
+      cite.setAttribute('aria-haspopup', 'dialog');
+      cite.setAttribute('aria-expanded', 'false');
+      // Lucide "quote"
+      cite.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>';
+      actions.appendChild(cite);
+      actions.appendChild(md);
+
+      const sheet = document.createElement('div');
+      sheet.className = 'settings-sheet cite-sheet';
+      sheet.setAttribute('role', 'dialog');
+      sheet.setAttribute('aria-modal', 'true');
+      sheet.setAttribute('aria-label', 'Cite this page');
+      document.body.appendChild(sheet);
+      const isOpen = () => sheet.classList.contains('open');
+      const close = () => {
+        if (!isOpen()) return;
+        const had = sheet.contains(document.activeElement);
+        sheet.classList.remove('open');
+        cite.setAttribute('aria-expanded', 'false');
+        document.querySelectorAll('.page-scroll').forEach(part => { part.inert = false; });
+        if (had) cite.focus({ preventScroll: true });
+      };
+
+      const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const COPY = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>';
+      // Citation styles are written in English whatever language the page is in
+      const own = () => {
+        const name = h1.textContent.trim();
+        const time = document.querySelector('footer time[datetime]');
+        const [y, m, d] = (time ? time.getAttribute('datetime') : new Date().toISOString()).slice(0, 10).split('-').map(Number);
+        const month = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m - 1];
+        const short = [5, 6, 7].includes(m) ? month : month.slice(0, m === 9 ? 4 : 3) + '.';
+        const plain = name.replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
+        return {
+          apa: 'Neeman, P. (' + y + ', ' + month + ' ' + d + '). <em>' + esc(name) + '</em>. UX Guidelines. ' + url,
+          mla: 'Neeman, Patrick. “' + esc(name) + '.” <em>UX Guidelines</em>, ' + d + ' ' + short + ' ' + y + ', ' + url + '.',
+          bibtex: '@misc{neeman' + y + page.replace(/\.html$|-/g, '') + ',\n  author = {Neeman, Patrick},\n  title = {{' + plain + '}},\n  howpublished = {UX Guidelines},\n  year = {' + y + '},\n  month = ' + month.slice(0, 3).toLowerCase() + ',\n  url = {' + url + '}\n}'
+        };
+      };
+      const column = (heading, c, source) => {
+        const col = document.createElement('section');
+        col.className = 'cite-column';
+        const h = document.createElement('h3');
+        h.className = 'cite-heading';
+        h.textContent = heading;
+        col.appendChild(h);
+        if (!c.apa || c.kind === 'key') {
+          const p = document.createElement('p');
+          p.className = 'cite-note';
+          p.textContent = T(c.apa ? 'No single paper started this idea, but this is a good one to cite.' : 'This idea has no single original source. See Further Reading on the page for where to start.');
+          col.appendChild(p);
+        }
+        if (c.apa) [['APA', 'apa'], ['MLA', 'mla'], ['BibTeX', 'bibtex']].forEach(([label, key]) => {
+          const box = document.createElement('div');
+          box.className = 'cite-format';
+          box.innerHTML = '<div class="cite-format-head"><h4 class="sheet-label"></h4><button type="button" class="cite-copy"></button></div>' + (key === 'bibtex' ? '<pre class="cite-text cite-code" lang="en"></pre>' : '<p class="cite-text" lang="en"></p>');
+          box.querySelector('h4').textContent = label;
+          const text = box.querySelector('.cite-text');
+          if (key === 'bibtex') text.textContent = c[key]; else text.innerHTML = c[key];
+          const b = box.querySelector('button');
+          b.setAttribute('aria-label', 'Copy: ' + label + ', ' + heading);
+          b.title = 'Copy';
+          b.innerHTML = COPY;
+          b.addEventListener('click', () => {
+            window.uxTrack('copy_citation', { content_id: page.replace('.html', ''), content_type: source ? 'source' : 'page', method: key });
+            window.uxCopy(text.textContent, key === 'bibtex' ? '' : text.innerHTML).then(() => window.uxCopied(b, COPY), () => {});
+          });
+          col.appendChild(box);
+        });
+        if (source && c.url) {
+          const a = document.createElement('a');
+          a.className = 'cite-source'; a.href = c.url; a.target = '_blank'; a.rel = 'noopener';
+          a.textContent = T('Open the source');
+          col.appendChild(a);
+        }
+        return col;
+      };
+      let data = null;
+      const build = () => {
+        sheet.innerHTML = '<div class="sheet-head"><h2 class="sheet-title"></h2><button type="button" class="sheet-close" aria-label="Close citations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="cite-columns"></div>';
+        sheet.querySelector('h2').textContent = T('Cite this page');
+        sheet.querySelector('.sheet-close').addEventListener('click', close);
+        const cols = sheet.querySelector('.cite-columns');
+        cols.appendChild(column(T('This page'), own()));
+        const beside = () => {
+          const c = data[page.replace('.html', '')];
+          if (c && cols.children.length === 1) cols.appendChild(column(T(c.kind === 'key' ? 'Key source' : 'Original source'), c, true));
+          if (window.uxNewTabs) window.uxNewTabs();
+        };
+        if (data) beside();
+        else fetch('/citations.json').then(r => r.json()).then(d => { data = d; beside(); }).catch(() => {});
+      };
+      cite.addEventListener('click', () => {
+        closeShare();
+        build();
+        sheet.style.top = Math.round(document.querySelector('.topnav').getBoundingClientRect().bottom) + 'px';
+        sheet.classList.add('open');
+        sheet.inert = false;
+        cite.setAttribute('aria-expanded', 'true');
+        sheet.querySelector('.sheet-close').focus({ preventScroll: true });
+      });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+      // The top bar stays in reach; anything opened from it takes this panel's place
+      const bar = document.querySelector('.topnav');
+      bar.addEventListener('click', close, true);
+      bar.addEventListener('focusin', e => { if (e.target.matches('.search-input')) close(); });
+
+      // ---- Minutes to read ----
+      // Average speeds from the IReST study (Trauzettel-Klosinski and Dietz, 2012):
+      // words a minute, or characters for Japanese and Chinese, which put no spaces
+      // between words. The study left out Korean, so that one is an estimate.
+      const code = document.documentElement.lang.slice(0, 2);
+      const SPEED = { en: 228, fr: 195, de: 179, sv: 199, es: 218, ko: 190, ja: 357, zh: 255 };
+      const LABEL = { en: '# min read', fr: '# min de lecture', de: '# Min. Lesezeit', sv: '# min läsning', es: '# min de lectura', ja: '約#分で読めます', zh: '阅读约需 # 分钟', ko: '읽는 데 약 #분' };
+      if (SPEED[code]) {
+        const text = [...document.querySelectorAll('header .tagline, header .subtitle, main h2, main h3, main p, main li, main .label, main .value')]
+          .filter(el => !el.closest('.references, .related, .demo, .chart') && !el.parentElement.closest('p, li, .value')).map(el => el.textContent).join(' ');
+        const n = code === 'ja' || code === 'zh' ? text.replace(/\s/g, '').length : text.split(/\s+/).length;
+        const time = document.createElement('span');
+        time.className = 'reading-time';
+        time.textContent = LABEL[code].replace('#', Math.max(1, Math.round(n / SPEED[code])));
+        actions.appendChild(time);
+      }
+    }
 
     // ---- Site map: copy every page address in a chosen language ----
     // A menu picks the language. The addresses come from the untranslated page
@@ -1575,7 +1922,13 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     clear.type = 'button';
     clear.className = 'btn-cancel bookmarks-clear';
     clear.textContent = 'Clear all';
-    foot.appendChild(clear);
+    const share = document.createElement('button');
+    share.type = 'button';
+    share.className = 'btn-save bookmarks-share';
+    const keep = document.createElement('button');
+    keep.type = 'button';
+    keep.className = 'btn-save bookmarks-keep';
+    foot.append(share, keep, clear);
     sheet.appendChild(foot);
     document.body.appendChild(sheet);
 
@@ -1585,28 +1938,69 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       const h3 = link && link.closest('.menu-group') && link.closest('.menu-group').querySelector('.menu-group-label h3');
       return h3 ? h3.textContent : '';
     };
+    // ---- A list in a link ----
+    // /#bookmarks=fitts-law,hicks-law opens the panel on those pages. Only names of
+    // pages in the menu count, and nothing is saved until the reader says so.
+    const linkTo = u => document.querySelector('.menu-links .menu-link[href="' + local(u) + '"]') || document.querySelector('.menu-links .menu-link[href="' + u + '"]');
+    let shared = null;
+    const readShared = () => {
+      const m = location.hash.match(/^#bookmarks=([a-z0-9,-]+)/);
+      const list = m ? [...new Set(m[1].split(','))].map(id => ({ u: id + '.html', a: id !== 'index' && linkTo(id + '.html') })).filter(b => b.a).map(b => ({ t: b.a.textContent.trim(), u: b.u })) : [];
+      return list.length ? list : null;
+    };
+    const dropShared = () => {
+      if (!shared) return;
+      shared = null;
+      if (/^#bookmarks=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
+    };
+    const listUrl = () => 'https://www.ux-guidelines.com' + (location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)\//) || ['/'])[0] + '#bookmarks=' + getBM().map(b => b.u.replace('.html', '')).join(',');
+    share.addEventListener('click', () => window.uxCopy(listUrl()).then(() => {
+      share.textContent = T('Copied');
+      setTimeout(() => { share.textContent = T('Copy link to list'); }, 1400);
+    }, () => {}));
+    keep.addEventListener('click', () => {
+      const mine = getBM();
+      setBM([...shared.filter(b => !mine.some(o => o.u === b.u)), ...mine]);
+      dropShared();
+      build(); syncCount();
+      const pb = document.querySelector('.bookmark-btn');
+      if (pb && getBM().some(b => b.u === page)) { pb.classList.add('on'); pb.setAttribute('aria-pressed', 'true'); pb.innerHTML = pb.innerHTML.replace('fill="none"', 'fill="currentColor"'); }
+      x.focus({ preventScroll: true });
+    });
+
     // The button only appears once something is bookmarked; removing the last
     // bookmark hides it again and closes the sheet.
     const syncCount = () => {
       const n = getBM().length;
       count.textContent = String(n); count.hidden = !n; wrap.hidden = !n;
-      if (!n && isOpen()) close();
+      if (!n && !shared && isOpen()) close();
     };
     const build = () => {
       body.innerHTML = '';
-      const list = getBM();
+      const list = shared || getBM();
       foot.hidden = !list.length;
+      title.textContent = T(shared ? 'Shared bookmarks' : 'Bookmarks');
+      share.textContent = T('Copy link to list');
+      keep.textContent = T('Save to my bookmarks');
+      share.hidden = clear.hidden = !!shared;
+      keep.hidden = !shared;
+      if (shared) {
+        const p = document.createElement('p');
+        p.className = 'bookmarks-empty';
+        p.textContent = T('Someone shared these pages with you. Save them to keep them in your own bookmarks.');
+        body.appendChild(p);
+      }
       if (!list.length) {
         const e = document.createElement('p');
         e.className = 'bookmarks-empty';
-        e.textContent = 'No bookmarks yet. Use the bookmark button beside any page title to save it here.';
+        e.textContent = T('No bookmarks yet. Use the bookmark button beside any page title to save it here.');
         body.appendChild(e);
         return;
       }
       const table = document.createElement('table');
       table.className = 'bookmarks-table';
       const thead = document.createElement('thead');
-      thead.innerHTML = '<tr><th class="bookmarks-column">Page</th><th class="bookmarks-column">Section</th><th></th></tr>';
+      thead.innerHTML = '<tr><th class="bookmarks-column">' + T('Page') + '</th><th class="bookmarks-column">' + T('Section') + '</th><th></th></tr>';
       const tbody = document.createElement('tbody');
       list.forEach(b => {
         const tr = document.createElement('tr');
@@ -1628,7 +2022,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
           const pb = document.querySelector('.bookmark-btn');
           if (pb && b.u === page) { pb.classList.remove('on'); pb.setAttribute('aria-pressed', 'false'); pb.innerHTML = pb.innerHTML.replace('fill="currentColor"', 'fill="none"'); }
         });
-        td3.appendChild(rm);
+        if (!shared) td3.appendChild(rm);
         tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tbody.appendChild(tr);
       });
       table.appendChild(thead); table.appendChild(tbody); body.appendChild(table);
@@ -1657,6 +2051,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
       const was = isOpen();
       sheet.classList.remove('open');
       btn.setAttribute('aria-expanded', 'false');
+      if (was) dropShared();
       if (was && wrap.hidden) { const pb = document.querySelector('.bookmark-btn'); if (pb) pb.focus(); }
       else if (was && sheet.contains(document.activeElement)) btn.focus();
     };
@@ -1666,6 +2061,18 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     window.addEventListener('storage', syncCount);
     document.addEventListener('ux-bookmarks-changed', syncCount);
     syncCount();
+    const openShared = () => {
+      const list = readShared();
+      if (!list) return;
+      if (isOpen()) close();
+      shared = list;
+      open();
+      window.uxTrack('view_shared_bookmarks', { results_count: list.length });
+    };
+    window.addEventListener('hashchange', openShared);
+    // once i18n.js has its words, on a translated page
+    if (document.documentElement.lang === 'en') openShared();
+    else { let n = 0; const wait = setInterval(() => { if (window.uxT || ++n > 40) { clearInterval(wait); openShared(); } }, 50); }
     setTimeout(() => {
       if (!window.uxT) return;
       const l = window.uxT('Bookmarks');
@@ -1907,6 +2314,48 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   });
 })();
 
+// ---- Copy a card as Markdown ----
+// A third button beside Copy PNG and Copy SVG, on the pages that have guidelines
+if (document.querySelector('.references')) document.querySelectorAll('.card .demo, .card .chart').forEach(demo => {
+  const card = demo.closest('.card'), h3 = card.querySelector('h3');
+  if (!h3 || card.querySelector('.drawing-markdown')) return;
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'drawing-copy drawing-markdown';
+  btn.setAttribute('aria-label', 'Copy as Markdown: ' + h3.textContent.trim());
+  btn.title = 'Copy as Markdown';
+  btn.innerHTML = window.uxMarkdownIcon;
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    e.stopPropagation();
+    window.uxCopy(window.uxMarkdown(card)).then(() => window.uxCopied(btn, window.uxMarkdownIcon), () => {});
+  });
+  demo.insertBefore(btn, demo.querySelector('.drawing-png'));
+});
+
+// ---- Reading progress ----
+// A line along the bottom of the top bar that is full when the last section is
+// on screen, not the footer.
+(() => {
+  const nav = document.querySelector('.topnav'), main = document.querySelector('main'), box = window.uxScroller;
+  if (!nav || !box || !main || !document.querySelector('.references')) return;
+  const line = document.createElement('div');
+  line.className = 'reading-progress';
+  line.setAttribute('aria-hidden', 'true');
+  nav.appendChild(line);
+  let waiting = false;
+  const draw = () => {
+    waiting = false;
+    const length = main.offsetTop + main.offsetHeight - box.clientHeight;
+    line.style.transform = 'scaleX(' + (length > 0 ? Math.min(1, Math.max(0, box.scrollTop / length)) : 1) + ')';
+  };
+  const soon = () => { if (!waiting) { waiting = true; requestAnimationFrame(draw); } };
+  box.addEventListener('scroll', soon, { passive: true });
+  new ResizeObserver(soon).observe(main);
+  window.addEventListener('resize', soon);
+  draw();
+})();
+
 // ---- Back to top ----
 (() => {
   const btn = document.createElement('button');
@@ -2110,11 +2559,15 @@ window.uxNewTabs = () => {
     ['.theme-tab', b => off(b) && track('change_theme', { content_id: b.dataset.theme, method: 'home' })],
     ['.lang-tab[data-lang]', b => off(b) && track('change_language', { content_id: b.dataset.lang, method: 'home' })],
     ['.sheet-tab', b => b.getAttribute('aria-selected') !== 'true' && track('switch_tab', { content_id: b.dataset.view, method: 'help' })],
+    ['.markdown-btn', () => track('copy_markdown', { content_id: here })],
+    ['.drawing-markdown', b => track('copy_markdown', { content_id: drawing(b) })],
     ['.drawing-png', b => track('copy_png', { content_id: drawing(b) })],
     ['.drawing-copy', b => track('copy_svg', { content_id: drawing(b) })],
     ['.bookmark-btn', b => track(off(b) ? 'add_bookmark' : 'remove_bookmark', { content_id: here, method: 'page' })],
     ['.bookmark-remove', b => track('remove_bookmark', { content_id: id(b.closest('tr').querySelector('a').pathname), method: 'bookmarks' })],
     ['.bookmarks-clear', () => track('clear_bookmarks')],
+    ['.bookmarks-share', () => track('share_bookmarks', { results_count: window.uxBookmarks().length })],
+    ['.bookmarks-keep', () => track('save_shared_bookmarks')],
     ['.copy-list-menu .share-item', b => track('copy_list', { content_id: b.lang })],
     ['.share-item', () => track('copy_link', { content_id: here })],
     ['.settings-sheet .btn-cancel', () => track('cancel_settings')],
@@ -2135,7 +2588,7 @@ window.uxNewTabs = () => {
 
   // Panels open and close by button, shortcut, Escape, or a press outside, so
   // watch the panel rather than each way in and out.
-  [['.menu-panel', 'menu'], ['.settings-sheet:not(.help-sheet):not(.bookmarks-sheet):not(.search-sheet)', 'settings'], ['.help-sheet', 'help'],
+  [['.menu-panel', 'menu'], ['.settings-sheet:not(.help-sheet):not(.bookmarks-sheet):not(.search-sheet):not(.cite-sheet)', 'settings'], ['.cite-sheet', 'citations'], ['.help-sheet', 'help'],
     ['.bookmarks-sheet', 'bookmarks'], ['.share-menu:not(.copy-list-menu)', 'share'], ['.copy-list-menu', 'list']].forEach(([sel, name]) => {
     const el = document.querySelector(sel);
     if (!el) return;

@@ -5,6 +5,8 @@
 <script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=102','script');pl(['i18n',eff,'privacy-policy'].join('/')+'.json?v=62','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="images/app-icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RYQWVH971M"></script>
 <script>
@@ -45,7 +47,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy Policy: What This Site Records — UX Guidelines">
 <meta name="twitter:description" content="What this site records, who receives it, and how to say no.">
-<link rel="stylesheet" href="tokens.css?v=191">
+<link rel="stylesheet" href="tokens.css?v=192">
 <style>
   .side-nav-page { max-width: 1320px; margin: 0; padding: 8px 32px 72px; }
   .side-nav-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 56px; align-items: stretch; }
@@ -265,7 +267,7 @@
   <section class="about-section" id="cookies">
     <h2>Cookies and Storage</h2>
     <p>Google Analytics sets cookies with names that begin with _ga, which last up to two years. Amplitude sets two cookies with names that begin with AMP_, which last up to one year, and keeps some working data in your browser’s storage. The cookies hold a random number that tells a returning browser from a new one. One of Amplitude’s cookies also notes the site that sent you here.</p>
-    <p>Your theme, language, font, bookmarks, and recently viewed pages are saved in your own browser. The analytics services are told that a page was bookmarked or a setting was changed, and a recording shows your lists if you open them. Your device’s time zone is used to guess your country, so that the site can offer you the language of that country. The guess is made in your browser, and your answer is saved there. The analytics services are told which language was offered and what you chose.</p>
+    <p>Your theme, language, font, bookmarks, and recently viewed pages are saved in your own browser. So are the pages you open, so that you can read them without a connection. The analytics services are told that a page was bookmarked or a setting was changed, and a recording shows your lists if you open them. A link to your bookmarks holds only the names of the pages. Your device’s time zone is used to guess your country, so that the site can offer you the language of that country. The guess is made in your browser, and your answer is saved there. The analytics services are told which language was offered and what you chose.</p>
   </section>
 
   <section class="about-section" id="recipients">
@@ -275,7 +277,7 @@
 
   <section class="about-section" id="choices">
     <h2>Your Choices</h2>
-    <p>You can block cookies or use a content blocker, and everything else here will still work. Google also offers <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">a browser add-on</a> that turns off Google Analytics on every site. Clearing this site’s data in your browser removes the random numbers, along with your bookmarks and settings.</p>
+    <p>You can block cookies or use a content blocker, and everything else here will still work. Google also offers <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">a browser add-on</a> that turns off Google Analytics on every site. Clearing this site’s data in your browser removes the random numbers, along with your bookmarks, saved pages, and settings.</p>
   </section>
 
   <section class="about-section" id="questions">

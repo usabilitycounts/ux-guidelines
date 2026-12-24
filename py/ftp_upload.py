@@ -108,7 +108,7 @@ def build_staging():
 
 def build_pages():
     """Rebuild what is derived from the pages: metadata, translated pages, sitemap."""
-    for script in ('gen_meta.py', 'gen_pages.py', 'gen_sitemap.py'):
+    for script in ('gen_meta.py', 'gen_citations.py', 'gen_pages.py', 'gen_sitemap.py', 'gen_offline.py'):
         subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), script)], check=True)
 
 def run_preflight():

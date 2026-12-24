@@ -373,7 +373,7 @@ def compare_page(head, menu):
     registered = {p: d for d, p in re.findall(r'Dimension name: `([^`]+)`\n  - Event parameter: `([^`]+)`', source)}
     built_in = {'content_id': 'Content ID', 'content_type': 'Content type'}
     about = {p: t for t, p in re.findall(r'- \*\*([^*]+)\*\*\n  - Dimension name: `[^`]+`\n  - Event parameter: `([^`]+)`', source)}
-    about.update(content_id='What it was about', content_type='What kind of result it was', link_url='Where the link led')
+    about.update(content_id='What it was about', content_type='What kind of thing it was', link_url='Where the link led')
     used = {}
     for title, items in google.items():
         for name, _, values in items:

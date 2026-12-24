@@ -5,6 +5,8 @@
 <script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=102','script');pl(['i18n',eff,'by-year'].join('/')+'.json?v=62','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="images/app-icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RYQWVH971M"></script>
 <script>
@@ -45,7 +47,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="By Year: A Timeline of UX Laws and Principles">
 <meta name="twitter:description" content="Every dated law and reference on UX Guidelines in order, with the year of each. The list runs from the Rule of Thirds in 1797 to Microsoft’s AI guidelines in 2019.">
-<link rel="stylesheet" href="tokens.css?v=191">
+<link rel="stylesheet" href="tokens.css?v=192">
 <style>
   .year-page { max-width: 1440px; margin: 0; padding: 8px 32px 72px; }
   .year-centuries { display: grid; grid-template-columns: repeat(4, minmax(220px, 320px)); justify-content: start; gap: 12px 64px; align-items: start; }

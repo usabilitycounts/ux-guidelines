@@ -88,11 +88,22 @@ tab, or group is one row in the reports.
   - `content_id`: the page, such as `hicks-law`
   - `method`: one of `page`, `bookmarks`
 - **`clear_bookmarks`** *All bookmarks cleared.* Every bookmark is removed with Clear all.
+- **`share_bookmarks`** *Bookmark list shared.* Copy link to list is pressed in the bookmarks panel.
+  - `results_count`: a number, how many pages are in the list
+- **`view_shared_bookmarks`** *Shared list opened.* A link to someone’s bookmark list is opened.
+  - `results_count`: a number, how many pages are in the list
+- **`save_shared_bookmarks`** *Shared list saved.* Save to my bookmarks is pressed on a shared list.
 - **`share_page`** *Page shared.* A share option is chosen.
   - `method`: one of `x`, `linkedin`, `facebook`, `bluesky`, `email`
   - `content_id`: the page, such as `hicks-law`
 - **`copy_link`** *Link copied.* Copy link is chosen in the share menu.
   - `content_id`: the page, such as `hicks-law`
+- **`copy_citation`** *Citation copied.* A citation is copied from the Cite this page panel.
+  - `content_id`: the page, such as `hicks-law`
+  - `content_type`: what is cited, one of `page`, `source`
+  - `method`: the style, one of `apa`, `mla`, `bibtex`
+- **`copy_markdown`** *Copied as Markdown.* A page or a card is copied as Markdown.
+  - `content_id`: the page, such as `hicks-law`, or for a card, the page and the card’s number on it, such as `hicks-law-3`
 - **`copy_svg`** *Illustration copied as SVG.* An illustration is copied as SVG.
   - `content_id`: the page and the illustration’s number on it, such as `hicks-law-3`
 - **`copy_png`** *Illustration copied as PNG.* An illustration is copied as PNG.
@@ -125,6 +136,9 @@ tab, or group is one row in the reports.
   - `method`: always `settings`
 - **`save_settings`** *Settings saved.* Save is pressed in Settings.
 - **`cancel_settings`** *Settings canceled.* Cancel is pressed in Settings.
+- **`save_offline`** *Pages saved for offline.* Save all pages is pressed in Settings.
+- **`remove_offline`** *Offline pages removed.* Remove saved pages is pressed in Settings.
+- **`install_app`** *App installed.* The browser installs the site as an app.
 - **`use_shortcut`** *Shortcut used.* A keyboard shortcut is used.
   - `content_id`: the keys, one of `/`, `?`, `m`, `b`, `s`, `e`, `c`, `g h`, `g p`, `g y`
 - **`expand_group`** *Group expanded.* One group opens, in the phone menu or on By Year.
@@ -137,12 +151,14 @@ tab, or group is one row in the reports.
 - **`open_settings`** *Settings opened.* Settings opens, by any route.
 - **`open_help`** *Help opened.* Help opens, by any route.
 - **`open_bookmarks`** *Bookmarks opened.* The bookmarks panel opens, by any route.
+- **`open_citations`** *Citations opened.* The Cite this page panel opens.
 - **`open_share`** *Share menu opened.* The share menu opens, by any route.
 - **`open_list`** *Copy menu opened.* The copy menu on the Site Map opens, by any route.
 - **`close_menu`** *Menu closed.* The menu closes, by any route.
 - **`close_settings`** *Settings closed.* Settings closes, by any route.
 - **`close_help`** *Help closed.* Help closes, by any route.
 - **`close_bookmarks`** *Bookmarks closed.* The bookmarks panel closes, by any route.
+- **`close_citations`** *Citations closed.* The Cite this page panel closes.
 - **`close_share`** *Share menu closed.* The share menu closes, by any route.
 - **`close_list`** *Copy menu closed.* The copy menu on the Site Map closes, by any route.
 

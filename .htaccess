@@ -833,6 +833,9 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_URI} !\.html$
 RewriteRule ^(fr|de|sv|es|ja|zh|ko)/(.+)$ $2 [L]
 
+# The file that lets the site be installed as an app
+AddType application/manifest+json .webmanifest
+
 # Browser caching. A versioned address (?v=N) never changes, so it is kept for a
 # year; other images and icons for a week; feeds and data for an hour. Pages are
 # checked every time, so an edit shows at once.

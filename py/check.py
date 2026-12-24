@@ -310,11 +310,36 @@ def check_illustrations():
             fail(f'illustrations: {page}.html {p}')
 
 
+def check_citations():
+    """Every guideline has a row in py/gen_citations.py, even if only to say that
+    it has no single source, and citations.json matches."""
+    import json
+    from gen_citations import SOURCES
+    from gen_meta import public_pages
+    guidelines = {p for p in public_pages() if 'class="references"' in open(f'{SITE}/{p}.html').read()}
+    for p in sorted(guidelines ^ set(SOURCES)):
+        fail(f'citations: {p} is ' + ('missing from' if p in guidelines else 'not a guideline but is in') + ' SOURCES in py/gen_citations.py')
+    if set(json.load(open(f'{SITE}/citations.json'))) != set(SOURCES):
+        fail('citations: citations.json is out of date; run py/gen_citations.py')
+
+
+def check_offline():
+    """offline.json lists the site as it stands, so saved copies are complete."""
+    import json
+    from gen_offline import build
+    try:
+        current = json.load(open(f'{SITE}/offline.json')) == build()
+    except OSError:
+        current = False
+    if not current:
+        fail('offline: offline.json is out of date; run py/gen_offline.py')
+
+
 def main():
     for check in (check_div_balance, check_overlay_counts,
                   check_related_bidirectional, check_people_anchors,
                   check_home_count, check_menu_consistency,
-                  check_preload_versions, check_language_coverage, check_old_addresses, check_metadata, check_structure, check_illustrations, check_events):
+                  check_preload_versions, check_language_coverage, check_old_addresses, check_metadata, check_structure, check_illustrations, check_events, check_citations, check_offline):
         check()
     if failures:
         print(f'PREFLIGHT FAILED — {len(failures)} problem(s):')
@@ -325,7 +350,7 @@ def main():
           'bidirectional, anchors resolve, counts agree, menus consistent, '
           'preload versions match, every page built and current in every language, '
           'no old address lost, titles, authors, and dates in place, headings in order, '
-          'every illustration described, every event listed.')
+          'every illustration described, every event listed, every guideline citable, offline list current.')
 
 
 if __name__ == '__main__':

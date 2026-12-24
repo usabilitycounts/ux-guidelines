@@ -131,6 +131,7 @@ Each of the ten cards has a small abstract drawing that follows the theme.
 6. **People.** Each new researcher filed by surname, id `p-firstname-lastname`, a one-sentence bio, and "Appears in" linking the page. For people already listed, append the page to their "Appears in" line.
 7. **Related return chips.** Every Related link must be mutual: add a chip back on the other page, inside one of its cards' meta. A few older pages use compact card markup the script cannot parse (Yerkes-Dodson Law did); add those chips by hand.
 8. **Smaller lists.** Add the slug to its group in `GROUPS` in `py/gen_llms.py`. The counts on the Roadmap page update by themselves when `py/gen_admin.py` runs.
+9. **Citation.** Add the page to `SOURCES` in `py/gen_citations.py`, with the details of the original work taken from its DOI record, never from memory. Mark the source `original` if it started the idea, or `key` if it is only a good one to cite. If the idea has no single source, enter `None`. Then run `py/gen_citations.py`. The preflight stops the deploy if a page is missing.
 
 ## Translate it
 
@@ -144,7 +145,7 @@ French, German, Swedish, Spanish, Japanese, Chinese, Korean. A missing or misali
 ## Regenerate and check
 
 1. **Bump cache versions.** For each shared file that changed, raise its number on every page with a glob replace: `tokens.css?v=`, `tokens.js?v=`, `i18n.js?v=` (in tokens.js and each page head), and the overlay `.json?v=` (in i18n.js and each page head). An overlay change bumps all three of overlay, i18n.js, and tokens.js.
-2. **Run the generators.** `gen_slugs`, `gen_release_log`, `gen_meta` (titles, descriptions, author, and dates), `gen_alts` (illustration descriptions), `gen_pages` (every translated page as finished HTML), `gen_sitemap`, `gen_search`, `gen_llms`, `gen_rss`, `gen_admin`, each as `python3 py/<name>.py`, in that order. Start `gen_og` in the background; it is slow.
+2. **Run the generators.** `gen_slugs`, `gen_release_log`, `gen_meta` (titles, descriptions, author, and dates), `gen_alts` (illustration descriptions), `gen_citations`, `gen_pages` (every translated page as finished HTML), `gen_sitemap`, `gen_search`, `gen_llms`, `gen_rss`, `gen_admin`, `gen_offline` (the list of files to save for offline reading), each as `python3 py/<name>.py`, in that order. Start `gen_og` in the background; it is slow.
 3. **Preflight.** `python3 py/check.py` must print "Preflight clean". Fix the cause of any failure; there is no skip flag.
 4. **Every language.** `python3 py/check_live.py --base http://localhost:4178` must report every page found in every language.
 5. **Read the pages.** Open each new page in the browser, in English and at least one other language, and look at every illustration. Read the English once more against Write in Global English and Follow Associated Press style.
