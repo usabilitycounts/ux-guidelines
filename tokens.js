@@ -2334,26 +2334,36 @@ if (document.querySelector('.references')) document.querySelectorAll('.card .dem
 });
 
 // ---- Reading progress ----
-// A line along the bottom of the top bar that is full when the last section is
-// on screen, not the footer.
+// A line down the right margin that fills from the top, with a dot where the
+// reader is. It is full when the last section is on screen, not the footer.
 (() => {
-  const nav = document.querySelector('.topnav'), main = document.querySelector('main'), box = window.uxScroller;
-  if (!nav || !box || !main || !document.querySelector('.references')) return;
-  const line = document.createElement('div');
+  const main = document.querySelector('main'), box = window.uxScroller;
+  if (!box || !main || !document.querySelector('.references')) return;
+  const line = document.createElement('div'), fill = document.createElement('div');
   line.className = 'reading-progress';
   line.setAttribute('aria-hidden', 'true');
-  nav.appendChild(line);
-  let waiting = false;
+  fill.className = 'reading-progress-fill';
+  line.appendChild(fill);
+  document.body.appendChild(line);
   const draw = () => {
-    waiting = false;
     const length = main.offsetTop + main.offsetHeight - box.clientHeight;
-    line.style.transform = 'scaleX(' + (length > 0 ? Math.min(1, Math.max(0, box.scrollTop / length)) : 1) + ')';
+    fill.style.height = (length > 0 ? Math.min(1, Math.max(0, box.scrollTop / length)) : 1) * 100 + '%';
+    line.classList.toggle('show', box.scrollTop > 8);
   };
-  const soon = () => { if (!waiting) { waiting = true; requestAnimationFrame(draw); } };
-  box.addEventListener('scroll', soon, { passive: true });
-  new ResizeObserver(soon).observe(main);
-  window.addEventListener('resize', soon);
-  draw();
+  // Clear of the page title that sticks to the top, and of the scrollbar
+  const place = () => {
+    const r = box.getBoundingClientRect(), title = document.querySelector('.sticky-title');
+    line.style.top = r.top + (title ? title.offsetHeight : 0) + 12 + 'px';
+    line.style.bottom = window.innerHeight - r.bottom + 12 + 'px';
+    line.style.right = window.innerWidth - r.left - box.clientWidth + 5 + 'px';
+    draw();
+  };
+  const soon = f => { let waiting = false; return () => { if (!waiting) { waiting = true; requestAnimationFrame(() => { waiting = false; f(); }); } }; };
+  box.addEventListener('scroll', soon(draw), { passive: true });
+  const sizes = new ResizeObserver(soon(place));
+  sizes.observe(main);
+  sizes.observe(box);
+  place();
 })();
 
 // ---- Back to top ----

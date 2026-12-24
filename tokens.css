@@ -926,8 +926,8 @@ footer .copyright, footer .meta-info { color: #9a9a9a; }
 /* Title and close button share one row, the X centred on the title */
 .sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 0; margin: 0 0 22px; border-bottom: none; flex-shrink: 0; }
 .sheet-head .sheet-title { margin: 0; }
-/* Search results lead with the query, so their title matches the page titles */
-.search-sheet .sheet-title { font-size: var(--fs-h1); font-weight: 700; letter-spacing: -1px; line-height: var(--lh-tight); }
+/* Search results lead with the query, and citations with their heading, so both titles match the page titles */
+.search-sheet .sheet-title, .cite-sheet .sheet-title { font-size: var(--fs-h1); font-weight: 700; letter-spacing: -1px; line-height: var(--lh-tight); }
 .sheet-title {
   font-size: var(--fs-h2); color: var(--text-primary);
   font-weight: 600; margin: 10px 0 22px; padding-left: 14px;
@@ -1025,6 +1025,8 @@ footer .copyright, footer .meta-info { color: #9a9a9a; }
   pointer-events: none;
 }
 .sticky-title.show { transform: translateY(0); }
+/* An open panel has its own title in this place */
+body:has(.settings-sheet.open, .bookmarks-sheet.open, .menu-panel.open) .sticky-title { visibility: hidden; }
 /* The title truncates, not the bar: the share menu drops out of the bar and
    would be clipped by an overflow rule on the bar itself. */
 .sticky-title .sticky-title-text {
@@ -1377,9 +1379,15 @@ html.i18n-wait .card .tag { background-image: none; background: var(--skel-fill-
 /* ---------- Reading time and progress ---------- */
 .reading-time { margin-left: 10px; font-size: var(--fs-ui); color: var(--text-secondary); white-space: nowrap; }
 .sticky-title .reading-time { display: none; }
-.reading-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--ink-fill); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; }
-/* A panel covers the page, so there is nothing to be partway through */
-.topnav:has([aria-expanded="true"]) .reading-progress { visibility: hidden; }
+/* Runs down the right margin beside the scrollbar; tokens.js sets its place.
+   The dot marks where the reader is. Panels, at 300 and up, slide over it. */
+.reading-progress { position: fixed; width: 3px; border-radius: 2px; background: var(--border); opacity: 0; transition: opacity 0.18s ease; pointer-events: none; z-index: 90; }
+.reading-progress.show { opacity: 1; }
+.reading-progress-fill { height: 0; border-radius: 2px; background: var(--ink-fill); position: relative; }
+.reading-progress-fill::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--ink-fill); transform: translate(-50%, 50%); }
+@media (forced-colors: active) { .reading-progress { background: GrayText; } .reading-progress-fill, .reading-progress-fill::after { background: Highlight; } }
+@media (prefers-reduced-motion: reduce) { .reading-progress { transition: none; } }
+@media print { .reading-progress { display: none; } }
 /* On a phone the title needs the room, and both buttons are back at the top */
 @media (max-width: 600px) { .sticky-title .cite-btn, .sticky-title .markdown-btn { display: none; } }
 
