@@ -33,7 +33,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract import TreeBuilder, matches  # mini-DOM with the site's selector engine
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv', 'ko']
 SKIP = {'404.html'}
 
 failures = []
@@ -226,8 +226,30 @@ def check_language_coverage():
                     fail(f'languages: .htaccess does not redirect /{lang}/{en}.html to /{lang}/{local}.html')
 
 
+def check_old_addresses():
+    """Every address an earlier sitemap gave out still leads to a page."""
+    import subprocess
+    git = next((g for g in ('/Applications/Xcode.app/Contents/Developer/usr/bin/git', '/usr/bin/git') if os.path.exists(g)), 'git')
+    run = lambda *a: subprocess.run([git, *a], cwd=SITE, capture_output=True, text=True).stdout
+    root = 'https://www.ux-guidelines.com/'
+    now = set(re.findall(r'<loc>' + root + '([^<]*)', open(f'{SITE}/sitemap.xml').read()))
+    old = {u for r in run('log', '--format=%H', '--', 'sitemap.xml').split()
+           for u in re.findall(r'<loc>' + root + '([^<]*)', run('show', f'{r}:sitemap.xml'))} - now
+    rules = [(re.compile(a), b) for a, b in re.findall(r'^RewriteRule (\S+) /(\S*) \[R=301,L\]', open(f'{SITE}/.htaccess').read(), re.M)]
+    for u in sorted(old):
+        to = u
+        for _ in range(3):
+            hit = next(((m, b) for a, b in rules for m in [a.match(to)] if m), None)
+            if not hit:
+                break
+            to = re.sub(r'\$(\d)', lambda d: hit[0].group(int(d.group(1))), hit[1])
+        if to not in now:
+            fail(f'old address: /{u} was in the sitemap and now leads nowhere (add the old name to MOVED in slugs.py)')
+
+
 def check_metadata():
     from gen_meta import LIMIT, get_ld, people_list, public_pages, term_list
+    home = open(f'{SITE}/index.html').read()
     for page in public_pages():
         s = open(f'{SITE}/{page}.html').read()
         title = html.unescape(re.search(r'<title>([^<]*)</title>', s).group(1))
@@ -236,6 +258,11 @@ def check_metadata():
         first = (get_ld(s) or {'@graph': [{}]})['@graph'][0]
         if first.get('@type') == 'TechArticle' and not (first.get('author') and first.get('dateModified')):
             fail(f'metadata: {page}.html has no author or dates (run gen_meta.py)')
+        for trail in [x for x in (get_ld(s) or {}).get('@graph', []) if x.get('@type') == 'BreadcrumbList']:
+            for step in trail['itemListElement'][:-1]:
+                there = step.get('item', '').partition('#')[2]
+                if not step.get('item') or (there and f'<section class="section" id="{there}"' not in home):
+                    fail(f'metadata: the breadcrumb "{step["name"]}" on {page}.html does not lead anywhere (run gen_meta.py)')
         listed = {'people': 'itemListElement', 'glossary': 'hasDefinedTerm'}.get(page)
         if listed and first[listed] != (people_list(s, first['url']) if page == 'people' else term_list(s)):
             fail(f'metadata: the list in the structured data of {page}.html does not match the page (run gen_meta.py)')
@@ -283,7 +310,7 @@ def main():
     for check in (check_div_balance, check_overlay_counts,
                   check_related_bidirectional, check_people_anchors,
                   check_home_count, check_menu_consistency,
-                  check_preload_versions, check_language_coverage, check_metadata, check_structure, check_illustrations, check_events):
+                  check_preload_versions, check_language_coverage, check_old_addresses, check_metadata, check_structure, check_illustrations, check_events):
         check()
     if failures:
         print(f'PREFLIGHT FAILED — {len(failures)} problem(s):')
@@ -293,7 +320,7 @@ def main():
     print('Preflight clean: divs balanced, overlays aligned, related links '
           'bidirectional, anchors resolve, counts agree, menus consistent, '
           'preload versions match, every page built and current in every language, '
-          'titles, authors, and dates in place, headings in order, '
+          'no old address lost, titles, authors, and dates in place, headings in order, '
           'every illustration described, every event listed.')
 
 

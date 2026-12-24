@@ -5,7 +5,7 @@ Title comes from the page h1 (translated via the TITLES table in i18n.js);
 beneath it sits the page's subtitle (translated via the language overlays),
 left-aligned, up to three lines. Pages that carry a hero portrait show it
 full-bleed down the right edge, which narrows the text column.
-Latin languages use Helvetica Neue; ja/zh use Hiragino Sans GB.
+Latin languages use Helvetica Neue; ja/zh use Hiragino Sans GB; ko uses Apple SD Gothic Neo.
 """
 import glob
 import json
@@ -16,8 +16,8 @@ from urllib.parse import unquote
 from PIL import Image, ImageDraw, ImageFont
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['en', 'fr', 'de', 'es', 'ja', 'zh', 'sv']
-LANG_IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4, 'sv': 5}
+LANGS = ['en', 'fr', 'de', 'es', 'ja', 'zh', 'sv', 'ko']
+LANG_IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4, 'sv': 5, 'ko': 6}
 W, H = 1200, 630
 INK, GREY, ACCENT = (17, 17, 17), (107, 107, 107), (56, 189, 248)
 IMG_W = 420          # width of the portrait panel on the right
@@ -47,7 +47,21 @@ def cjk_font(size, weight):
     return ImageFont.load_default()
 
 
+def korean_font(size, weight):
+    want = 'Bold' if weight == 'bold' else 'Regular'
+    for i in range(20):
+        try:
+            f = ImageFont.truetype('/System/Library/Fonts/AppleSDGothicNeo.ttc', size, index=i)
+        except OSError:
+            break
+        if f.getname() == ('Apple SD Gothic Neo', want):
+            return f
+    return ImageFont.load_default()
+
+
 def font_for(lang, size, weight):
+    if lang == 'ko':     # Korean wraps at spaces, so it is not one of the cjk languages below
+        return korean_font(size, weight)
     return cjk_font(size, weight) if lang in ('ja', 'zh') else latin_font(size, weight)
 
 

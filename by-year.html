@@ -2,7 +2,7 @@
 <html lang="en" data-page="by-year">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=99','script');pl('i18n/'+eff+'/by-year.json?v=59','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=100','script');pl(['i18n',eff,'by-year'].join('/')+'.json?v=60','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -22,6 +22,7 @@
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (Svenska)" href="https://www.ux-guidelines.com/sv/feed.xml" hreflang="sv">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (한국어)" href="https://www.ux-guidelines.com/ko/feed.xml" hreflang="ko">
 <link rel="canonical" href="https://www.ux-guidelines.com/by-year.html">
 <link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/by-year.html">
 <link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/por-ano.html">
@@ -30,6 +31,7 @@
 <link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/par-annee.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/by-year.html">
 <link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/by-year.html">
+<link rel="alternate" hreflang="ko" href="https://www.ux-guidelines.com/ko/by-year.html">
 <link rel="alternate" hreflang="x-default" href="https://www.ux-guidelines.com/by-year.html">
 <meta property="og:title" content="By Year: A Timeline of UX Laws and Principles">
 <meta property="og:description" content="Every law and reference on UX Guidelines in chronological order — from Weber in 1834 to the Hook Model in 2014, with the year each was established.">
@@ -43,7 +45,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="By Year: A Timeline of UX Laws and Principles">
 <meta name="twitter:description" content="Every law and reference on UX Guidelines in chronological order — from Weber in 1834 to the Hook Model in 2014, with the year each was established.">
-<link rel="stylesheet" href="tokens.css?v=190">
+<link rel="stylesheet" href="tokens.css?v=191">
 <style>
   .year-page { max-width: 1440px; margin: 0; padding: 8px 32px 72px; }
   .year-centuries { display: grid; grid-template-columns: repeat(4, minmax(220px, 320px)); justify-content: start; gap: 12px 64px; align-items: start; }
@@ -70,7 +72,7 @@
   .year-byline { display: none; }
   @media (max-width: 600px) { .year-page { padding: 8px 20px 48px; } }
 </style>
-<script defer src="tokens.js?v=163"></script>
+<script defer src="tokens.js?v=164"></script>
 </head>
 <body>
 

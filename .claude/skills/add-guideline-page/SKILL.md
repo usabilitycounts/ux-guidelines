@@ -1,6 +1,6 @@
 ---
 name: add-guideline-page
-description: Add one or more new guideline pages (a law, effect, principle, bias, or theory) to UX Guidelines, from research to a committed, checked page in all seven languages. Use whenever the user asks to add, create, or write new pages for ux-guidelines.com, for example "add Trust Calibration, Algorithm Aversion".
+description: Add one or more new guideline pages (a law, effect, principle, bias, or theory) to UX Guidelines, from research to a committed, checked page in all eight languages. Use whenever the user asks to add, create, or write new pages for ux-guidelines.com, for example "add Trust Calibration, Algorithm Aversion".
 ---
 
 # Add a guideline page
@@ -13,7 +13,7 @@ Work in batches: research and write every page in the request together, wire the
 
 The decisions that keep a page from duplicating or contradicting the rest of the site.
 
-1. **Know what a page is.** One idea, explained for product managers and designers: where it came from, what it says, when and how to use it, eight applied cards with illustrations, two AI cards, and sources. Every page exists in English, French, German, Swedish, Spanish, Japanese, and Chinese.
+1. **Know what a page is.** One idea, explained for product managers and designers: where it came from, what it says, when and how to use it, eight applied cards with illustrations, two AI cards, and sources. Every page exists in English, French, German, Swedish, Spanish, Japanese, Chinese, and Korean.
 2. **Check it is new.** Search the site, the Site Map, and the menus. If the idea is already a card on another page, or a close synonym of a page, tell the user and suggest extending that page instead.
 3. **Start from the examples.** `examples/` in this skill holds the scripts from a real batch (Trust Calibration through Variable Rewards): `content.py` with the full content of seven pages, `build.py` that writes and wires them in, and `merge.py` that merges the translations. Copy them to the scratchpad, replace the content and the per-page tables, and rerun. Both scripts skip work already done, so they are safe to run again after a fix.
 
@@ -57,7 +57,7 @@ Each of the ten cards has a small abstract drawing that follows the theme.
 1. **Format.** Inline SVG, `viewBox="0 0 220 120"`, inside `<div class="demo"><div class="shape-drawing">`, with `aria-hidden="true"`. No images, and no text longer than a word or two.
 2. **Shapes and colors.** Only the shared classes, so the drawing works in all four themes: `shape-accent` accent fill; `shape-muted` and `shape-faint` grey fills; `line-accent` and `line-muted` lines; `axis-line` axes; `outline` outlines; `outline-dashed-accent` and `outline-dashed` dashed lines; `label-muted` and `label-accent` short labels. A new class is named for what it is, in whole words, never an abbreviation. One accent element per drawing.
 3. **Look at them.** Open every new page in the browser in the light and dark themes. Shapes must not touch the edges or overlap.
-4. **Describe them.** Screen readers read one sentence for each drawing. Write `py/alts/<page>.json`, one object per drawing in page order: `{"card": "the card's English title", "en": "…", "fr": "…", "de": "…", "sv": "…", "es": "…", "ja": "…", "zh": "…"}`. Say what is drawn and what it shows, in 8 to 20 words. Say "highlighted" for the accent, because the color changes with the theme. No colons and no "Illustration of". Then run `py/gen_alts.py`. The preflight stops the deploy if a drawing has no description or a card was moved.
+4. **Describe them.** Screen readers read one sentence for each drawing. Write `py/alts/<page>.json`, one object per drawing in page order: `{"card": "the card's English title", "en": "…", "fr": "…", "de": "…", "sv": "…", "es": "…", "ja": "…", "zh": "…", "ko": "…"}`. Say what is drawn and what it shows, in 8 to 20 words. Say "highlighted" for the accent, because the color changes with the theme. No colons and no "Illustration of". Then run `py/gen_alts.py`. The preflight stops the deploy if a drawing has no description or a card was moved.
 
 ## Wire it into the site
 
@@ -74,12 +74,12 @@ Each of the ten cards has a small abstract drawing that follows the theme.
 
 ## Translate it
 
-French, German, Swedish, Spanish, Japanese, Chinese. A missing or misaligned translation silently falls back to English.
+French, German, Swedish, Spanish, Japanese, Chinese, Korean. A missing or misaligned translation silently falls back to English.
 
 1. **Snapshot, then extract.** Copy `i18n/src/` to the scratchpad as `src_old`, then run `py/extract.py`. It writes `i18n/src/<slug>.json` and rewrites the other source files; restore any that are JSON-equal to git HEAD, and restore `microsoft-ai-guidelines.json` and `power-law-of-practice.json` with git checkout (their committed versions are intentionally different).
 2. **Write an extras file.** `tr/extras_en.json` in the scratchpad: the new titles, home tags, glossary terms and definitions, and People bios, keyed by slug or person id.
 3. **Translate in parallel.** Start one subagent per language. Tell each to write `i18n/<lang>/<slug>.json` for every new page with exactly the source's keys, order, array lengths, HTML tags, and links, changing only the words; to translate `extras_en.json` into `tr/extras_<lang>.json`; to reuse the labels and terms the existing pages in that language use (read two or three of them first); to keep local number formats; to use no ampersands; and to verify all of that with a script before reporting.
-4. **Merge.** Run `merge.py` when all six are in. It adds each title to `TITLES` and each tagline and subtitle to the header table in `i18n.js`, updates the page count in every language, and inserts the new entries into the index, glossary, people, sitemap, and by-year overlays at the same positions as in English. If it fails partway, restore those overlays with `git checkout -- i18n/<lang>/{index,glossary,people,sitemap,by-year}.json` and rerun.
+4. **Merge.** Run `merge.py` when all seven are in. It adds each title to `TITLES` and each tagline and subtitle to the header table in `i18n.js`, updates the page count in every language, and inserts the new entries into the index, glossary, people, sitemap, and by-year overlays at the same positions as in English. If it fails partway, restore those overlays with `git checkout -- i18n/<lang>/{index,glossary,people,sitemap,by-year}.json` and rerun.
 
 ## Regenerate and check
 
@@ -88,7 +88,7 @@ French, German, Swedish, Spanish, Japanese, Chinese. A missing or misaligned tra
 3. **Preflight.** `python3 py/check.py` must print "Preflight clean". Fix the cause of any failure; there is no skip flag.
 4. **Every language.** `python3 py/check_live.py --base http://localhost:4178` must report every page found in every language.
 5. **Read the pages.** Open each new page in the browser, in English and at least one other language, and look at every illustration.
-6. **Release notes.** New pages appear on the Release Log by themselves, dated by the commit that added them. Add to `py/release_notes.py` only for improvements to the site itself, in all seven languages.
+6. **Release notes.** New pages appear on the Release Log by themselves, dated by the commit that added them. Add to `py/release_notes.py` only for improvements to the site itself, in all eight languages.
 
 ## Commit and report
 

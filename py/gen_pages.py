@@ -8,7 +8,7 @@ i18n/<lang>/<page>.json), so crawlers that never run a script get the page in
 its own language. It also localizes what the script never did: <html lang>,
 title, description, canonical, social tags, JSON-LD, and internal links.
 
-The output folders (fr/ de/ sv/ es/ ja/ zh/) are git-ignored and rebuilt by
+The output folders (fr/ de/ sv/ es/ ja/ zh/ ko/) are git-ignored and rebuilt by
 ftp_upload.py before every deploy. Never edit them; edit the English page or
 the overlay. For a local preview, run this after changing either.
 
@@ -29,12 +29,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content_dates as dates
 import gen_alts
 from extract import VOID, Node, matches
-from gen_meta import get_ld, people_list, public_pages, set_ld, set_meta, short_description, term_list, with_suffix
+from gen_meta import get_ld, people_list, public_pages, set_ld, set_meta, short_description, term_list, topic_id, with_suffix
 from slugs import build as build_slugs
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
-LANGS = ['fr', 'de', 'sv', 'es', 'ja', 'zh']
+LANGS = ['fr', 'de', 'sv', 'es', 'ja', 'zh', 'ko']
 CODE = {'zh': 'zh-Hans'}
 NODE = next((p for p in ('/opt/homebrew/bin/node', '/usr/local/bin/node') if os.path.exists(p)), 'node')
 
@@ -45,9 +45,10 @@ HOME_TITLE = {
     'es': 'UX Guidelines: leyes de UX, heurísticas y patrones de diseño',
     'ja': 'UX Guidelines: UXの法則、ヒューリスティクス、デザインパターン',
     'zh': 'UX Guidelines: UX法则、启发式原则与设计模式',
+    'ko': "UX Guidelines: UX 법칙, 휴리스틱, 디자인 패턴",
 }
 # A language's title and description fit fewer characters when each is twice as wide
-WIDTH = {'ja': (32, 90, 45), 'zh': (32, 90, 45)}
+WIDTH = {'ja': (32, 90, 45), 'zh': (32, 90, 45), 'ko': (32, 90, 45)}
 
 
 class Tree(HTMLParser):
@@ -175,6 +176,7 @@ UPDATED = {   # the footer's date, as each language writes one
     'es': ('Actualizado el {}', '{2}/{1}/{0}'),
     'ja': ('更新日: {}', '{0}/{1}/{2}'),
     'zh': ('更新于 {}', '{0}/{1}/{2}'),
+    'ko': ('최종 수정일: {}', '{0}. {1}. {2}.'),
 }
 
 
@@ -269,6 +271,7 @@ def render(page, lang, source):
             trail = ld['@graph'][1]['itemListElement']
             trail[0]['item'] = page_url(lang, 'index')
             for c in trail[1:-1]:
+                c['item'] = page_url(lang, 'index') + '#' + topic_id(c['name'])
                 c['name'] = chrome.get(norm(c['name']), c['name'])
             trail[-1].update({'name': name, 'item': url})
         elif kind == 'WebSite':

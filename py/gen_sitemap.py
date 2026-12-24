@@ -2,7 +2,7 @@
 """Regenerate sitemap.xml.
 
 One <url> entry per language variant of every public page, each carrying the page's full reciprocal hreflang cluster.
-Language URLs use the /fr|de|sv|es|ja|zh/ path prefixes served by .htaccess;
+Language URLs use the /fr|de|sv|es|ja|zh|ko/ path prefixes served by .htaccess;
 English and x-default are the bare URLs. Chinese is declared zh-Hans.
 """
 import glob
@@ -16,8 +16,8 @@ from slugs import build as build_slugs, local_file
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
 CODES = [('en', ''), ('es', 'es/'), ('de', 'de/'), ('sv', 'sv/'), ('fr', 'fr/'),
-         ('zh-Hans', 'zh/'), ('ja', 'ja/')]
-LANG_OF = {'en': None, 'es': 'es', 'de': 'de', 'sv': 'sv', 'fr': 'fr', 'zh-Hans': 'zh', 'ja': 'ja'}
+         ('zh-Hans', 'zh/'), ('ja', 'ja/'), ('ko', 'ko/')]
+LANG_OF = {'en': None, 'es': 'es', 'de': 'de', 'sv': 'sv', 'fr': 'fr', 'zh-Hans': 'zh', 'ja': 'ja', 'ko': 'ko'}
 SKIP = {'404.html'}
 
 

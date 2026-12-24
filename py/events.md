@@ -28,7 +28,7 @@ tab, or group is one row in the reports.
 ## Send with every event
 
 - **`page`** *Page.* The page it happened on, by its English address: `hicks-law`, `index` for the home page. Amplitude only: Google records the full address instead.
-- **`language`** *Language.* The language the page was read in: `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`. Amplitude only.
+- **`language`** *Language.* The language the page was read in: `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`, `ko`. Amplitude only.
 - **`ip`** *IP address.* The reader’s IP address, which Amplitude stores and turns into country, region, and city. Amplitude only: Google works out a location itself.
 - **`page_location`** *Page.* The full address of the page, in whatever language it was read. Google only.
 - **`page_title`** *Page title.* The title of the page, in that same language. Google only.
@@ -98,7 +98,7 @@ tab, or group is one row in the reports.
 - **`copy_png`** *Illustration copied as PNG.* An illustration is copied as PNG.
   - `content_id`: the page and the illustration’s number on it, such as `hicks-law-3`
 - **`copy_list`** *Page list copied.* The list of pages on the Site Map is copied.
-  - `content_id`: the language of the list, one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`
+  - `content_id`: the language of the list, one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`, `ko`
 
 ## Use settings and panels
 
@@ -109,7 +109,7 @@ tab, or group is one row in the reports.
   - `content_id`: one of `light`, `dark`, `beige`, `blue`
   - `method`: one of `home`, `settings`
 - **`change_language`** *Language changed.* A new language is chosen.
-  - `content_id`: one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`
+  - `content_id`: one of `en`, `fr`, `de`, `sv`, `es`, `ja`, `zh`, `ko`
   - `method`: one of `home`, `settings`
 - **`change_font`** *Font size changed.* A new font size is saved.
   - `content_id`: the size in percent, from `85` to `130` in steps of 5

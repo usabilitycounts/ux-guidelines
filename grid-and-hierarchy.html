@@ -2,7 +2,7 @@
 <html lang="en" data-page="grid">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=99','script');pl('i18n/'+eff+'/grid-and-hierarchy.json?v=59','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=100','script');pl(['i18n',eff,'grid-and-hierarchy'].join('/')+'.json?v=60','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -22,6 +22,7 @@
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (Svenska)" href="https://www.ux-guidelines.com/sv/feed.xml" hreflang="sv">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (한국어)" href="https://www.ux-guidelines.com/ko/feed.xml" hreflang="ko">
 <link rel="canonical" href="https://www.ux-guidelines.com/grid-and-hierarchy.html">
 <link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/grid-and-hierarchy.html">
 <link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/reticula-y-jerarquia.html">
@@ -30,6 +31,7 @@
 <link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/grille-et-hierarchie.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/grid-and-hierarchy.html">
 <link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/grid-and-hierarchy.html">
+<link rel="alternate" hreflang="ko" href="https://www.ux-guidelines.com/ko/grid-and-hierarchy.html">
 <link rel="alternate" hreflang="x-default" href="https://www.ux-guidelines.com/grid-and-hierarchy.html">
 <meta property="og:title" content="Grid and Hierarchy: The Scaffolding of Interface Design">
 <meta property="og:description" content="Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it&#x27;s right.">
@@ -43,8 +45,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Grid and Hierarchy: The Scaffolding of Interface Design">
 <meta name="twitter:description" content="Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it&#x27;s right.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Grid and Hierarchy: The Scaffolding of Interface Design", "description": "Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it's right.", "url": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "image": "https://www.ux-guidelines.com/og/en/grid-and-hierarchy.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Compose Pages"}, {"@type": "ListItem", "position": 3, "name": "Grid and Hierarchy: The Scaffolding of Interface Design", "item": "https://www.ux-guidelines.com/grid-and-hierarchy.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=190">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Grid and Hierarchy: The Scaffolding of Interface Design", "description": "Grids organize space and hierarchy directs attention. Together they form the silent layer beneath every well-resolved interface — the part users never notice when it's right.", "url": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/grid-and-hierarchy.html", "image": "https://www.ux-guidelines.com/og/en/grid-and-hierarchy.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Compose Pages", "item": "https://www.ux-guidelines.com/#compose-pages"}, {"@type": "ListItem", "position": 3, "name": "Grid and Hierarchy: The Scaffolding of Interface Design", "item": "https://www.ux-guidelines.com/grid-and-hierarchy.html"}]}]}</script>
+<link rel="stylesheet" href="tokens.css?v=191">
 <style>
   :root {
     --grid-l: #d8d1c0;
@@ -226,7 +228,7 @@
   .hierarchy-weights .subhead { height: 8px; width: 30%; border-radius: 4px; background: var(--skel-strong); opacity: 0.85; margin: 8px 0 2px; }
   .hierarchy-weights .caption-line { height: 5px; width: 22%; border-radius: 3px; background: var(--skel); opacity: 0.25; margin-top: 2px; }
 </style>
-<script defer src="tokens.js?v=163"></script>
+<script defer src="tokens.js?v=164"></script>
 </head>
 <body>
 

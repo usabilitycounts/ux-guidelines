@@ -18,7 +18,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['en', 'fr', 'de', 'sv', 'es', 'ja', 'zh']
+LANGS = ['en', 'fr', 'de', 'sv', 'es', 'ja', 'zh', 'ko']
 
 
 def load(page):

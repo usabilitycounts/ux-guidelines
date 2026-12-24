@@ -1,7 +1,7 @@
 """Localized URL slugs for the language paths.
 
 French, German, Spanish, and Swedish pages get slugs derived from their translated
-titles (/fr/loi-de-fitts.html); Japanese and Chinese keep the English slug
+titles (/fr/loi-de-fitts.html); Japanese, Chinese, and Korean keep the English slug
 under their prefix. The map is embedded into tokens.js, written into
 .htaccess, and used by the sitemap, hreflang, and share-stub generators so
 every surface agrees on the same address for a page.
@@ -12,9 +12,9 @@ import re
 import unicodedata
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv', 'ko']
 TRANSLATED = ['fr', 'de', 'es', 'sv']
-IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4, 'sv': 5}
+IDX = {'fr': 0, 'de': 1, 'es': 2, 'ja': 3, 'zh': 4, 'sv': 5, 'ko': 6}
 
 
 def slugify(title):
@@ -67,3 +67,68 @@ def local_file(slugs, lang, en_file):
         return '' if not en_file else 'index.html'
     en = en_file[:-5]
     return slugs[lang].get(en, en) + '.html'
+
+
+# Names pages used to have. Their addresses redirect to today's page in every
+# language; add the old name here whenever a page is renamed. (check.py stops a
+# deploy that would leave an address from an earlier sitemap leading nowhere.)
+MOVED = {
+    'aesthetic-usability': 'aesthetic-usability-effect',
+    'cognitive-load': 'cognitive-load-theory',
+    'contour': 'contour-bias',
+    'conways': 'conways-law',
+    'dataviz': 'data-visualization',
+    'doherty': 'doherty-threshold',
+    'eye-scanning': 'eye-scanning-patterns',
+    'fitts': 'fitts-law',
+    'fogg-behavior': 'fogg-behavior-model',
+    'galls': 'galls-law',
+    'gestalt': 'gestalt-principles',
+    'goodharts': 'goodharts-law',
+    'grid': 'grid-and-hierarchy',
+    'gutenberg': 'gutenberg-principle',
+    'hicks': 'hicks-law',
+    'hofstadters': 'hofstadters-law',
+    'hook': 'hook-model',
+    'icons': 'universal-icons',
+    'ikea': 'ikea-effect',
+    'jakobs': 'jakobs-law',
+    'millers': 'millers-law',
+    'navigation': 'navigation-patterns',
+    'nielsen': 'nielsens-heuristics',
+    'nielsens': 'nielsens-heuristics',
+    'norman': 'normans-principles',
+    'normans': 'normans-principles',
+    'pareto': 'pareto-principle',
+    'peak-end': 'peak-end-rule',
+    'postels': 'postels-law',
+    'rams': 'rams-principles',
+    'serial-position': 'serial-position-effect',
+    'shneiderman': 'shneiderman-eight-golden-rules',
+    'steering': 'steering-law',
+    'teslers': 'teslers-law',
+    'tognazzini': 'tognazzinis-first-principles',
+    'tognazzinis-first': 'tognazzinis-first-principles',
+    'uncanny': 'uncanny-valley',
+    'von-restorff': 'von-restorff-effect',
+    'wcag': 'wcag-pour',
+    'weber-fechner': 'weber-fechner-law',
+    'yerkes-dodson': 'yerkes-dodson-law',
+    'zeigarnik': 'zeigarnik-effect',
+    'privacy': 'privacy-policy',
+    'gall': 'galls-law',
+    'power-law': 'power-law-of-practice',
+    'tesler': 'teslers-law',
+}
+MOVED_LOCAL = {   # retired translated names
+    'fr/confidentialite': 'privacy-policy', 'de/datenschutz': 'privacy-policy',
+    'es/privacidad': 'privacy-policy', 'sv/integritet': 'privacy-policy',
+}
+
+
+def moved(slugs):
+    """[(old path, today's path)] for every retired name in every language."""
+    out = [(f'{old}.html', f'{new}.html') for old, new in sorted(MOVED.items())]
+    out += [(f'{lang}/{old}.html', f'{lang}/{slugs[lang].get(new, new)}.html') for lang in LANGS for old, new in sorted(MOVED.items())]
+    out += [(f'{old}.html', f'{old[:2]}/{slugs[old[:2]].get(new, new)}.html') for old, new in sorted(MOVED_LOCAL.items())]
+    return out

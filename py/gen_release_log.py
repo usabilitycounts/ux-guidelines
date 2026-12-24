@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from release_notes import HEADER, LABELS, NOTES  # noqa: E402
 
 GIT = next((g for g in ('/Applications/Xcode.app/Contents/Developer/usr/bin/git', '/usr/bin/git') if os.path.exists(g)), 'git')
-LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv', 'ko']
 PAGE = 'release-log'
 MONTHS = {
     'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
@@ -31,6 +31,8 @@ MONTHS = {
 def month_label(d, lang):
     if lang in ('ja', 'zh'):
         return f'{d.year}年{d.month}月'
+    if lang == 'ko':
+        return f'{d.year}년 {d.month}월'
     m = MONTHS[lang][d.month - 1]
     return {'en': f'{m} {d.year}', 'fr': f'{m.capitalize()} {d.year}', 'de': f'{m} {d.year}', 'es': f'{m.capitalize()} de {d.year}', 'sv': f'{m.capitalize()} {d.year}'}[lang]
 
@@ -38,6 +40,8 @@ def month_label(d, lang):
 def day_label(d, lang):
     if lang in ('ja', 'zh'):
         return f'{d.month}月{d.day}日'
+    if lang == 'ko':
+        return f'{d.month}월 {d.day}일'
     m = MONTHS[lang][d.month - 1]
     return {'en': f'{m} {d.day}', 'fr': f'{"1er" if d.day == 1 else d.day} {m}', 'de': f'{d.day}. {m}', 'es': f'{d.day} de {m}', 'sv': f'{d.day} {m}'}[lang]
 

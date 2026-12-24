@@ -5,7 +5,7 @@ import json, re, subprocess, os, sys
 SITE = "/Users/patrickneeman/Claude/UX Guidelines"
 SP = os.path.dirname(os.path.abspath(__file__))  # folder holding content.py, src_old/ and tr/
 GIT = '/Applications/Xcode.app/Contents/Developer/usr/bin/git'
-LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv', 'ko']
 os.chdir(SITE)
 sys.path.insert(0, SP)
 from content import PAGES

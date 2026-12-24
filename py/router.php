@@ -42,8 +42,21 @@ function slug_map($root) {
   return $map;
 }
 
+// Retired names redirect, by the rules gen_slugs.py writes into .htaccess
+if (preg_match('#^/((?:[a-z]{2}/)?[a-z0-9-]+\.html)$#', $uri, $m)
+    && preg_match('#^RewriteRule \^' . preg_quote(str_replace(['-', '.'], ['\\-', '\\.'], $m[1]), '#') . '\$ (/\S+) \[R=301,L\]$#m', file_get_contents($root . '/.htaccess'), $r)) {
+  header('Location: ' . $r[1], true, 301);
+  return true;
+}
+
+// /about.json was never a file: Google made it up from the pages' code
+if (preg_match('#^/((?:fr|de|sv|es|ja|zh|ko)/)?([a-z0-9-]+)\.json$#', $uri, $m) && !is_file($root . '/' . $m[2] . '.json')) {
+  $to = $m[2] === 'ui-tenets-and-traps' ? 'nielsens-heuristics' : $m[2];
+  if (is_file($root . '/' . $to . '.html')) { header('Location: /' . $m[1] . $to . '.html', true, 301); return true; }
+}
+
 // Language prefix: /fr, /fr/, /fr/<slug>.html, /fr/<slug>, /fr/<asset>
-if (preg_match('#^/(fr|de|sv|es|ja|zh)(?:/(.*))?$#', $uri, $m)) {
+if (preg_match('#^/(fr|de|sv|es|ja|zh|ko)(?:/(.*))?$#', $uri, $m)) {
   $lang = $m[1];
   $rest = isset($m[2]) ? $m[2] : '';
   if ($rest === '' || $rest === 'index') $rest = 'index.html';
@@ -72,8 +85,6 @@ if (preg_match('#^/(?:(admin)|admin-(amplitude-events)|(roadmap|design-system))\
   return true;
 }
 
-// The page's name before it was published
-if ($uri === '/privacy.html') { header('Location: /privacy-policy.html', true, 302); return true; }
 
 // Extensionless and trailing-slash English URLs: /fitts-law, /fitts-law/
 if (preg_match('#^/([a-z0-9-]+)/?$#', $uri, $m) && !is_file($root . $uri) && !is_dir($root . $uri)) {

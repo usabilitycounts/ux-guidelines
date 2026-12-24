@@ -24,10 +24,10 @@ SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://www.ux-guidelines.com/'
 SKIP = {'sitemap.html', '404.html'}
 GIT = next((g for g in ('/Applications/Xcode.app/Contents/Developer/usr/bin/git', '/usr/bin/git') if os.path.exists(g)), 'git')
-LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv']
-RSS_LANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-cn', 'sv': 'sv'}
-NAME = {'en': 'English', 'fr': 'Français', 'de': 'Deutsch', 'es': 'Español', 'ja': '日本語', 'zh': '中文', 'sv': 'Svenska'}
-HREFLANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-Hans', 'sv': 'sv'}
+LANGS = ['fr', 'de', 'es', 'ja', 'zh', 'sv', 'ko']
+RSS_LANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-cn', 'sv': 'sv', 'ko': 'ko'}
+NAME = {'en': 'English', 'fr': 'Français', 'de': 'Deutsch', 'es': 'Español', 'ja': '日本語', 'zh': '中文', 'sv': 'Svenska', 'ko': '한국어'}
+HREFLANG = {'en': 'en', 'fr': 'fr', 'de': 'de', 'es': 'es', 'ja': 'ja', 'zh': 'zh-Hans', 'sv': 'sv', 'ko': 'ko'}
 DESC = {
     'en': 'Research-backed laws, heuristics, and patterns of interface design, each explained with its origin, practice guidance, and what changes in the age of AI.',
     'fr': "Les lois, heuristiques et modèles de conception d'interface fondés sur la recherche, chacun expliqué avec son origine, des conseils pratiques et ce qui change à l'ère de l'IA.",
@@ -36,6 +36,7 @@ DESC = {
     'ja': '研究に基づくインターフェースデザインの法則、ヒューリスティクス、パターン。それぞれの起源、実践のための指針、AI時代に何が変わるかを解説。',
     'zh': '基于研究的界面设计定律、启发式原则和模式，每一项都附有起源、实践指导，以及在 AI 时代发生的变化。',
     'sv': "Forskningsbaserade lagar, heuristiker och mönster för gränssnittsdesign, var och en förklarad med sitt ursprung, praktiska råd och vad som förändras i AI-eran.",
+    'ko': "연구에 기반한 인터페이스 디자인의 법칙, 휴리스틱, 패턴. 저마다의 유래와 실무 지침, AI 시대에 달라지는 점을 함께 설명한다.",
 }
 FEED_URL = {lang: BASE + ('feed.xml' if lang == 'en' else f'{lang}/feed.xml') for lang in ['en'] + LANGS}
 LINK_BLOCK = '\n'.join(

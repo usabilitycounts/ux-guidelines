@@ -23,7 +23,7 @@ def main():
            '> A library of research-backed UX references — laws, heuristics, and design',
            '> patterns — each explained with its origin, practice guidance, and what',
            '> changes in the age of AI. Available in English, German, Swedish, Spanish,',
-           '> French, Chinese, and Japanese (language-prefixed URLs, e.g. /fr/).', '']
+           '> French, Chinese, Japanese, and Korean (language-prefixed URLs, e.g. /fr/).', '']
     for group, pages in GROUPS:
         out.append(f'## {group}')
         out.append('')

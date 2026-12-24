@@ -164,6 +164,11 @@ def footer_date(s, iso):
     return s
 
 
+def topic_id(name):
+    """'Design Controls' -> 'design-controls', the id of its section on the home page."""
+    return name.lower().replace(' ', '-')
+
+
 def main():
     changed = 0
     for page in public_pages():
@@ -181,7 +186,9 @@ def main():
         if ld and ld['@graph'][0]['@type'] == 'TechArticle':
             mod = dates.modified(page)
             crumbs = ld['@graph'][1]
-            crumbs['itemListElement'][-1]['name'] = core
+            home, topic, here = crumbs['itemListElement']
+            here['name'] = core
+            topic['item'] = f"{BASE}#{topic_id(topic['name'])}"   # Google wants an address on every step but the last
             ld['@graph'] = [{
                 '@type': 'TechArticle', 'headline': core, 'description': full, 'url': url, 'inLanguage': 'en',
                 'mainEntityOfPage': url, 'image': f'{BASE}og/en/{page}.png',

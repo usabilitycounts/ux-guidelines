@@ -2,7 +2,7 @@
 <html lang="en" data-page="tesler">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=99','script');pl('i18n/'+eff+'/teslers-law.json?v=59','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=100','script');pl(['i18n',eff,'teslers-law'].join('/')+'.json?v=60','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -22,6 +22,7 @@
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (Svenska)" href="https://www.ux-guidelines.com/sv/feed.xml" hreflang="sv">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (한국어)" href="https://www.ux-guidelines.com/ko/feed.xml" hreflang="ko">
 <link rel="canonical" href="https://www.ux-guidelines.com/teslers-law.html">
 <link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/teslers-law.html">
 <link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/ley-de-tesler.html">
@@ -30,6 +31,7 @@
 <link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/loi-de-tesler.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/teslers-law.html">
 <link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/teslers-law.html">
+<link rel="alternate" hreflang="ko" href="https://www.ux-guidelines.com/ko/teslers-law.html">
 <link rel="alternate" hreflang="x-default" href="https://www.ux-guidelines.com/teslers-law.html">
 <meta property="og:title" content="Tesler’s Law: The Conservation of Complexity — UX Guidelines">
 <meta property="og:description" content="Every system carries an irreducible amount of complexity. The only question is who absorbs it — the system or the user. Good design quietly takes on as much as it can.">
@@ -43,8 +45,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tesler’s Law: The Conservation of Complexity — UX Guidelines">
 <meta name="twitter:description" content="Every system carries an irreducible amount of complexity. The only question is who absorbs it — the system or the user. Good design quietly takes on as much as it can.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Tesler’s Law: The Conservation of Complexity", "description": "Every system carries an irreducible amount of complexity. The only question is who absorbs it — the system or the user. Good design quietly takes on as much as it can.", "url": "https://www.ux-guidelines.com/teslers-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/teslers-law.html", "image": "https://www.ux-guidelines.com/og/en/teslers-law.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems"}, {"@type": "ListItem", "position": 3, "name": "Tesler’s Law: The Conservation of Complexity", "item": "https://www.ux-guidelines.com/teslers-law.html"}]}]}</script>
-<link rel="stylesheet" href="tokens.css?v=190">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Tesler’s Law: The Conservation of Complexity", "description": "Every system carries an irreducible amount of complexity. The only question is who absorbs it — the system or the user. Good design quietly takes on as much as it can.", "url": "https://www.ux-guidelines.com/teslers-law.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/teslers-law.html", "image": "https://www.ux-guidelines.com/og/en/teslers-law.png", "datePublished": "2026-08-23", "dateModified": "2026-09-16", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Build Systems", "item": "https://www.ux-guidelines.com/#build-systems"}, {"@type": "ListItem", "position": 3, "name": "Tesler’s Law: The Conservation of Complexity", "item": "https://www.ux-guidelines.com/teslers-law.html"}]}]}</script>
+<link rel="stylesheet" href="tokens.css?v=191">
 <style>
   :root {
     --ai: #0d9488;
@@ -114,7 +116,7 @@
   .complexity-drawing .chip { height: 18px; border-radius: 9px; background: var(--skel); opacity: 0.15; padding: 0 14px; flex: none; }
   .complexity-drawing .is-error { width: 10px; height: 10px; border-radius: 50%; background: #111; flex: none; }
 </style>
-<script defer src="tokens.js?v=163"></script>
+<script defer src="tokens.js?v=164"></script>
 </head>
 <body>
 

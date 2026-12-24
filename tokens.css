@@ -13,6 +13,8 @@ html, body {
   line-height: var(--lh-base);
   -webkit-font-smoothing: antialiased;
 }
+/* Korean breaks a line between words, not inside one */
+html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 h1, h2, .card h3 { letter-spacing: -1px; }
 .ai-divider h2 { letter-spacing: normal; }
 :focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; }

@@ -5,7 +5,7 @@ window.UX_SLUGS = {"fr":{"teslers-law":"loi-de-tesler","galls-law":"loi-de-gall"
 // link, for code that looks pages up by that name. Pages in a language folder
 // arrive with localized links already in them.
 window.uxEnFile = href => {
-  const m = (href || '').match(/^\/(fr|de|sv|es|ja|zh)\/([a-z0-9-]*)(?:\.html)?$/);
+  const m = (href || '').match(/^\/(fr|de|sv|es|ja|zh|ko)\/([a-z0-9-]*)(?:\.html)?$/);
   if (!m) return href && href.replace(/^\/(?=[a-z0-9-]+\.html$)/, '');   // admin pages link from the top: '/fitts-law.html'
   const S = window.UX_SLUGS[m[1]] || {};
   return (Object.keys(S).find(en => S[en] === m[2]) || m[2] || 'index') + '.html';
@@ -92,7 +92,7 @@ window.uxAmplitude = (() => {
 // reports whatever language it was read in: '/sv/hicks-lag.html' -> 'hicks-law'
 window.uxAdmin = /^\/admin(\/|$)/.test(location.pathname);
 window.uxPageId = path => {
-  const home = /^\/(fr|de|sv|es|ja|zh)\/?$/.test(path || '');
+  const home = /^\/(fr|de|sv|es|ja|zh|ko)\/?$/.test(path || '');
   path = (path || '').replace(/^\/admin\/?$/, '/admin/index');
   return home ? 'index' : (window.uxEnFile(path || '').replace(/^\//, '').replace(/\.html$/, '') || 'index');
 };
@@ -148,7 +148,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const currentSlug = () => {
     if (window.uxAdmin) return '';   // internal pages are not in the reading order
     let en = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
-    const here = location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(?:\/|$)/);
+    const here = location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(?:\/|$)/);
     // /fr with no trailing slash leaves the language code as the last segment,
     // which would resolve to a page called "fr". That path is the home page.
     if (here && en === here[1]) en = 'index';
@@ -315,7 +315,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const topnav = document.querySelector('.topnav');
   if (!topnav) return;
   const THEMES = [['light','Light'],['dark','Dark'],['beige','Beige'],['blue','Blue']];
-  const LANGS = [['en','English'],['de','Deutsch'],['sv','Svenska'],['es','Espa\u00f1ol'],['fr','Fran\u00e7ais'],['zh','\u4e2d\u6587'],['ja','\u65e5\u672c\u8a9e']];
+  const LANGS = [['en','English'],['de','Deutsch'],['sv','Svenska'],['es','Espa\u00f1ol'],['fr','Fran\u00e7ais'],['zh','\u4e2d\u6587'],['ja','\u65e5\u672c\u8a9e'],['ko','\ud55c\uad6d\uc5b4']];
   const cur = () => ({
     theme: localStorage.getItem('ux-theme') || 'light',
     lang: localStorage.getItem('ux-lang') || 'en',
@@ -696,14 +696,14 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
 // and persist a language. The path prefix is the canonical form.
 (() => {
   try {
-    const pm = location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(?:\/|$)/);
+    const pm = location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(?:\/|$)/);
     const qm = location.search.match(/[?&]lang=([a-z]{2})\b/);
-    const code = pm ? pm[1] : (qm && ['en', 'es', 'de', 'sv', 'fr', 'zh', 'ja'].includes(qm[1]) ? qm[1] : null);
+    const code = pm ? pm[1] : (qm && ['en', 'es', 'de', 'sv', 'fr', 'zh', 'ja', 'ko'].includes(qm[1]) ? qm[1] : null);
     if (code) localStorage.setItem('ux-lang', code);
     // repair any corrupted stored language (e.g. the literal string "undefined")
-    if (!['en', 'es', 'de', 'sv', 'fr', 'zh', 'ja'].includes(localStorage.getItem('ux-lang') || 'en')) localStorage.setItem('ux-lang', 'en');
+    if (!['en', 'es', 'de', 'sv', 'fr', 'zh', 'ja', 'ko'].includes(localStorage.getItem('ux-lang') || 'en')) localStorage.setItem('ux-lang', 'en');
     if (pm) {
-      const page = location.pathname.replace(/^\/(fr|de|sv|es|ja|zh)\/?/, '');
+      const page = location.pathname.replace(/^\/(fr|de|sv|es|ja|zh|ko)\/?/, '');
       const self = 'https://www.ux-guidelines.com/' + pm[1] + '/' + page;
       const c = document.querySelector('link[rel="canonical"]');
       if (c) c.href = self;
@@ -719,7 +719,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   // never drops back to English. Links added later (search results, bookmarks,
   // home view clones) are caught by the observer.
   (() => {
-    const m = location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(?:\/|$)/);
+    const m = location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(?:\/|$)/);
     if (!m && !window.uxAdmin) { window.uxLocalHref = h => h; return; }
     const lang = m ? m[1] : '';
     const S = (window.UX_SLUGS && window.UX_SLUGS[lang]) || {};
@@ -750,7 +750,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     // and the URL are both keyed by the file name.
     const hash = location.hash || '';
     let en = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
-    const here = location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(?:\/|$)/);
+    const here = location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(?:\/|$)/);
     // /fr with no trailing slash leaves the language code as the last segment,
     // which would resolve to a page called "fr". That path is the home page.
     if (here && en === here[1]) en = 'index';
@@ -765,7 +765,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const lang = localStorage.getItem('ux-lang');
   if (!lang || lang === 'en' || window.uxAdmin) return;
   const s = document.createElement('script');
-  s.src = '/i18n.js?v=99';
+  s.src = '/i18n.js?v=100';
   document.head.appendChild(s);
 })();
 
@@ -1449,7 +1449,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     // showing), mapped to that language's localized slugs. Only the addresses
     // are copied, one per line, ready to paste into a list or a crawler.
     if (page === 'sitemap.html') {
-      const COPY_LANGS = [['en', 'English'], ['de', 'Deutsch'], ['sv', 'Svenska'], ['es', 'Español'], ['fr', 'Français'], ['zh', '中文'], ['ja', '日本語']];
+      const COPY_LANGS = [['en', 'English'], ['de', 'Deutsch'], ['sv', 'Svenska'], ['es', 'Español'], ['fr', 'Français'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어']];
       const SITE = 'https://www.ux-guidelines.com';
       const cw = document.createElement('div');
       cw.className = 'share-wrap';

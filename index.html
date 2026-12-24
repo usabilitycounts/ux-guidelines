@@ -2,7 +2,7 @@
 <html lang="en" data-page="index">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=99','script');pl('i18n/'+eff+'/index.json?v=59','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=100','script');pl(['i18n',eff,'index'].join('/')+'.json?v=60','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -22,6 +22,7 @@
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
 <link rel="alternate" type="application/rss+xml" title="UX Guidelines (Svenska)" href="https://www.ux-guidelines.com/sv/feed.xml" hreflang="sv">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (한국어)" href="https://www.ux-guidelines.com/ko/feed.xml" hreflang="ko">
 <link rel="canonical" href="https://www.ux-guidelines.com/">
 <link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/">
 <link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/">
@@ -30,6 +31,7 @@
 <link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/">
 <link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.ux-guidelines.com/ko/">
 <link rel="alternate" hreflang="x-default" href="https://www.ux-guidelines.com/">
 <meta property="og:title" content="UX Guidelines: Research-Backed UX Laws and Design Patterns">
 <meta property="og:description" content="A library of research-backed design references: eye-scanning patterns, cognitive laws, usability heuristics, grids, icons, and data visualization — each explained with origins, practice, and what changes in the age of AI.">
@@ -44,7 +46,7 @@
 <meta name="twitter:title" content="UX Guidelines: Research-Backed UX Laws and Design Patterns">
 <meta name="twitter:description" content="A library of research-backed design references: eye-scanning patterns, cognitive laws, usability heuristics, grids, icons, and data visualization — each explained with origins, practice, and what changes in the age of AI.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://www.ux-guidelines.com/?q={search_term_string}"}, "query-input": "required name=search_term_string"}, "@id": "https://www.ux-guidelines.com/#website", "inLanguage": "en", "description": "A library of research-backed design references: eye-scanning patterns, cognitive laws, usability heuristics, grids, icons, and data visualization — each explained with origins, practice, and what changes in the age of AI.", "publisher": {"@id": "https://www.ux-guidelines.com/#organization"}}, {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}]}</script>
-<link rel="stylesheet" href="tokens.css?v=190">
+<link rel="stylesheet" href="tokens.css?v=191">
 <style>
   
 
@@ -259,7 +261,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   .hero-dropdowns .dropdown { flex: 1 1 0; min-width: 0; }
 }
 </style>
-<script defer src="tokens.js?v=163"></script>
+<script defer src="tokens.js?v=164"></script>
 </head>
 <body>
 
@@ -419,6 +421,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     <button type="button" class="lang-tab" data-lang="fr" lang="fr"><span class="lang-full">Français</span><span class="lang-abbr" aria-hidden="true">FR</span></button>
     <button type="button" class="lang-tab" data-lang="zh" lang="zh"><span class="lang-full">中文</span><span class="lang-abbr" aria-hidden="true">中文</span></button>
     <button type="button" class="lang-tab" data-lang="ja" lang="ja"><span class="lang-full">日本語</span><span class="lang-abbr" aria-hidden="true">日本語</span></button>
+    <button type="button" class="lang-tab" data-lang="ko" lang="ko"><span class="lang-full">한국어</span><span class="lang-abbr" aria-hidden="true">한국어</span></button>
   </div>
   <div class="hero-title">
     <svg aria-hidden="true" class="landing-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V7"/><path d="m16 12 2 2 4-4"/><path d="M22 6V4a1 1 0 0 0-1-1h-5a4 4 0 0 0-4 4 4 4 0 0 0-4-4H3a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6a1 1 0 0 0 1-1v-2"/></svg>
@@ -597,9 +600,9 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 (function () {
   var cur = 'en';
   try {
-    var pm = location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(?:\/|$)/);
+    var pm = location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(?:\/|$)/);
     var m = location.search.match(/[?&]lang=([a-z]{2})\b/);
-    cur = pm ? pm[1] : ((m && ['en', 'es', 'de', 'sv', 'fr', 'zh', 'ja'].indexOf(m[1]) !== -1) ? m[1] : (localStorage.getItem('ux-lang') || 'en'));
+    cur = pm ? pm[1] : ((m && ['en', 'es', 'de', 'sv', 'fr', 'zh', 'ja', 'ko'].indexOf(m[1]) !== -1) ? m[1] : (localStorage.getItem('ux-lang') || 'en'));
   } catch (e) {}
   var goLang = function (code) {
     if (code === cur) return;
@@ -625,7 +628,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   <button type="button" class="lang-tab view-tab active" data-view="type" aria-pressed="true">Page Type</button>
   <button type="button" class="lang-tab view-tab" data-view="task" aria-pressed="false">Task Type</button>
 </div>
-<section class="section" data-name="build-systems">
+<section class="section" id="build-systems" data-name="build-systems">
   <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="14" y="3" rx="1"/><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"/></svg><h2 class="category-label">Build Systems</h2><span class="page-type-desc">The laws behind the architecture, governing how teams, systems, and estimates really behave.</span></div>
   <div class="cards-grid">
       <a class="card" href="teslers-law.html">
@@ -750,7 +753,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
       </a>
   </div>
 </section>
-<section class="section" data-name="apply-standards">
+<section class="section" id="apply-standards" data-name="apply-standards">
   <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><h2 class="category-label">Apply Standards</h2><span class="page-type-desc">The canonical checklists and standards that settle arguments and keep quality from drifting.</span></div>
   <div class="cards-grid">
       <a class="card" href="nielsens-heuristics.html">
@@ -828,7 +831,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   </div>
 </section>
 
-<section class="section" data-name="design-controls">
+<section class="section" id="design-controls" data-name="design-controls">
   <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg><h2 class="category-label">Design Controls</h2><span class="page-type-desc">Targets, feedback, and forgiving controls, tuned to how hands and attention actually behave.</span></div>
   <div class="cards-grid">
       <a class="card" href="fitts-law.html">
@@ -939,7 +942,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 </section>
 
 
-<section class="section" data-name="retain-users">
+<section class="section" id="retain-users" data-name="retain-users">
   <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><h2 class="category-label">Retain Users</h2><span class="page-type-desc">Delight, memory, and habit — the reasons people return long after the first visit.</span></div>
   <div class="cards-grid">
       <a class="card" href="aesthetic-usability-effect.html">
@@ -1033,7 +1036,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   </div>
 </section>
 
-<section class="section" data-name="compose-pages">
+<section class="section" id="compose-pages" data-name="compose-pages">
   <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg><h2 class="category-label">Compose Pages</h2><span class="page-type-desc">Where the eye goes and why, and how structure decides what gets seen first.</span></div>
   <div class="cards-grid">
       <a class="card" href="eye-scanning-patterns.html">
@@ -1183,7 +1186,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   </div>
 </section>
 
-<section class="section" data-name="explain-data">
+<section class="section" id="explain-data" data-name="explain-data">
   <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg><h2 class="category-label">Explain Data</h2><span class="page-type-desc">Making information effortless to absorb, so understanding costs the reader as little as possible.</span></div>
   <div class="cards-grid">
       <a class="card" href="data-visualization.html">
@@ -1285,7 +1288,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   </div>
 </section>
 
-<section class="section" data-name="shape-choices">
+<section class="section" id="shape-choices" data-name="shape-choices">
   <div class="section-head"><svg class="section-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg><h2 class="category-label">Shape Choices</h2><span class="page-type-desc">Shaping decisions people can actually make, without the paralysis that too many options bring.</span></div>
   <div class="cards-grid">
       <a class="card" href="hicks-law.html">
@@ -1463,7 +1466,7 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
 </main>
 
 <footer>
-  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · <time datetime="2026-12-20">Updated 12/20/26</time></div>
+  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · <time datetime="2026-12-23">Updated 12/23/26</time></div>
   <div class="meta-info">Updated 2026 · Research-backed · Open reference</div>
 </footer>
 
@@ -1646,7 +1649,32 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
     accSync();
     placeInd(animate);
   }
+  // Each topic has an address, /#design-controls, which breadcrumbs in search
+  // results point to. It opens that topic; once the reader picks another tab the
+  // address no longer describes the page, so it goes.
+  function topicInAddress() {
+    var id = location.hash.slice(1);
+    return taskSections.some(function (s) { return s.id === id; }) ? id : '';
+  }
+  function dropTopic() {
+    if (topicInAddress()) history.replaceState(null, '', location.pathname + location.search);
+  }
+  function openTopic() {
+    var id = topicInAddress();
+    if (!id) return false;
+    var view = null;
+    try { view = localStorage.getItem('ux-home-view'); } catch (e) {}
+    filters.task = id;
+    group.querySelectorAll('.view-tab').forEach(function (b) { b.classList.toggle('active', b.dataset.view === 'task'); });
+    setView('task');
+    // a link opens Task Type for this visit; the reader's own choice of view stays
+    try { if (view) localStorage.setItem('ux-home-view', view); else localStorage.removeItem('ux-home-view'); } catch (e) {}
+    var go = function () { document.getElementById(id).scrollIntoView({ block: 'start' }); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', function () { setTimeout(go, 0); });
+    return true;
+  }
   function select(id) {
+    dropTopic();
     filters[curView] = id;
     try { sessionStorage.setItem('ux-home-filter', JSON.stringify(filters)); } catch (e) {}
     applyFilter(true);
@@ -1795,9 +1823,10 @@ header .subtitle { font-size: 1rem; max-width: none; margin: 8px auto 0; line-he
   group.querySelectorAll('.view-tab').forEach(function (b) {
     b.classList.toggle('active', b.dataset.view === saved);
     b.setAttribute('aria-pressed', String(b.dataset.view === saved));
-    b.addEventListener('click', function () { setView(b.dataset.view); });
+    b.addEventListener('click', function () { dropTopic(); setView(b.dataset.view); });
   });
-  if (saved === 'type') { setView('type'); setTimeout(build, 1600); }
+  if (!openTopic() && saved === 'type') { setView('type'); setTimeout(build, 1600); }
+  window.addEventListener('hashchange', openTopic);
   if (window.__setupTabGroup) window.__setupTabGroup(group);
   setTimeout(function () {
     var active = group.querySelector('.view-tab.active');

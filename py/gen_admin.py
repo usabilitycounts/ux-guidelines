@@ -533,7 +533,7 @@ def counts():
         'pages': len(pages),
         'guidelines': sum('class="references"' in s for s in pages.values()),
         'cards': sum(s.count('<article class="card"') for s in pages.values()),
-        'languages': 1 + sum(os.path.isdir(f'{SITE}/{d}') for d in ('fr', 'de', 'sv', 'es', 'ja', 'zh')),
+        'languages': 1 + sum(os.path.isdir(f'{SITE}/{d}') for d in ('fr', 'de', 'sv', 'es', 'ja', 'zh', 'ko')),
         'search': len(json.loads(read('search-index.json'))),
         'people': pages['people.html'].count('class="person-entry" id="p-'),
         'terms': len(re.findall(r'"@type": ?"DefinedTerm"', pages['glossary.html'])),

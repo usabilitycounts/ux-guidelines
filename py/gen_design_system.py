@@ -343,11 +343,11 @@ def sections():
         ("Announce results", "Search tells screen readers which result is highlighted.")])
     access = f'<p>These apply to every new page and component.</p>\n  {access}'
 
-    languages = f'''<p>English, French, German, Swedish, Spanish, Japanese, and Chinese.</p>
+    languages = f'''<p>English, French, German, Swedish, Spanish, Japanese, Chinese, and Korean.</p>
   {bullets([
       ("Write", "The English page is the source. Its translations are in <code>i18n</code>, one file for each page and language."),
       ("Build", "<code>py/gen_pages.py</code> makes a finished page for each language, so nothing is translated in the browser as it loads."),
-      ("Address", "French, German, Swedish, and Spanish pages have translated addresses. Japanese and Chinese keep the English ones."),
+      ("Address", "French, German, Swedish, and Spanish pages have translated addresses. Japanese, Chinese, and Korean pages keep the English ones."),
       ("Leave room", "German and French run longer than English, so let labels wrap and never fix the width of a button.")])}'''
 
     return [('Choose colors', colors), ('Set type', kind), ('Use components', parts), ('Frame illustrations', frames),
