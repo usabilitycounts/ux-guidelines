@@ -50,6 +50,54 @@ Sections in page order. `build.py` produces this markup from `content.py`; match
 7. **Further Reading.** The link groups from research, each link opening in a new tab with the outbound arrow.
 8. **Headings and main area.** Everything between the header and the footer goes inside one `<main>`. Origin, the feature label, When to Use, How to Use, the AI divider, and Further Reading are `<h2>`; card titles are `<h3>`. A visually hidden `<h2>` "Examples" opens the card grid. The preflight stops the deploy if a heading level is skipped.
 
+## Write in Global English
+
+Every page is translated into seven languages, and many people read the English as a second language. Global English is plain English that means one thing only. The name comes from John R. Kohl's The Global English Style Guide; the rules here also draw on Google's and Microsoft's advice on [writing for translation](https://developers.google.com/style/translation).
+
+1. **Keep sentences short.** Aim for 20 words and stop at 25. One idea in each. If a sentence needs several commas, split it or make it a list.
+2. **Put the subject and verb first.** Use the active voice and the present tense: "People skip long menus", not "Long menus are often skipped". Use the past tense only for history.
+3. **Keep the small words.** Leave in "that", "who", "the", and "a", even where English lets you drop them. Write "Check that the label is visible", not "Check the label is visible".
+4. **Repeat a word to stay clear.** "Do not remove the label or the icon" is clearer than "the label or icon". Follow "this" or "these" with a noun: "this delay", not "this" alone.
+5. **Use one term for one idea.** Pick the word the site already uses, such as "menu" or "field", and keep it. A second word for the same thing gets a second translation. Check the Glossary first.
+6. **Leave out idioms, slang, and jokes.** No "low-hanging fruit" or "burns out fast". Avoid sports, holidays, and seasons as comparisons, because they do not mean the same thing everywhere.
+7. **Choose the plain verb.** Write "use", not "utilize" or "leverage"; "start", not "commence"; "remove", not "get rid of". Do not use one word as a noun and a verb close together.
+8. **Break up strings of nouns.** Two nouns before another noun is the limit. Write "the error message for the checkout form", not "the checkout form error message text".
+9. **Watch words that end in -ing.** Say who does what: "by using a default" or "a page that uses a default", not "using a default".
+10. **Use words with one meaning.** "Because", not "since" or "as", for a reason. "After", not "once", for time. "Although", not "while", for a contrast. "Can" for ability, "might" for possibility, and "may" only for permission.
+11. **Say what to do.** Prefer the positive: "Keep the menu short", not "Do not make the menu long". Never use two negatives in one sentence.
+12. **Go easy on contractions.** "Don't" and "it's" are fine. Avoid a noun with 's for "is" ("the menu's slow"), and 'd, which can mean "had" or "would".
+13. **Leave room for longer text.** Plan for translations about 25 percent longer, more in short labels. Keep words out of drawings.
+14. **Use examples from everywhere.** Vary names, countries, and currencies. Prefer products and situations that people in all eight languages would know.
+
+## Follow Associated Press style
+
+The Associated Press (AP) Stylebook settles spelling, numbers, names, and punctuation in English. These are the entries this site meets most, in our own words. They were written in December 2026 from published summaries and the changes announced for the 58th edition, not from the Stylebook itself. The [AP Stylebook](https://www.apstylebook.com) needs a subscription; it has the final word. Translations follow the norms of their own language instead.
+
+1. **Spell out one through nine.** Use figures from 10 up. Always use figures for ages, percentages, measurements, money, and versions: "a 5-second delay". Do not start a sentence with a figure, except a year.
+2. **Use the percent sign with a figure.** Write "20%", with no space, not "20 percent". Repeat it in a range: "20% to 30%". Many older pages still say "percent", so change them when you edit those pages.
+3. **Write years and decades plainly.** "The 1950s", with no apostrophe, and "the 20th century". Within a sentence, abbreviate a long month only when it comes with a day: "Dec. 20, 2026", but "December 2026".
+4. **Name people in full once.** Use the full name first and the last name after that. No "Mr.", "Ms.", or "Dr.". Give the person's role in lowercase after the name: "Don Norman, a cognitive scientist". Capitalize a formal title only directly before a name.
+5. **Use "they" for one person.** Do so when the person's pronouns are not known, or rewrite the sentence in the plural.
+6. **Introduce an abbreviation only if it earns its place.** Spell it out first, and use the short form after that. Add it in parentheses only when readers need it later on the page. "AI" needs no explanation here, because every page uses it.
+7. **Do not make AI human.** It has no thoughts, feelings, or intentions, so avoid "the model thinks" or "wants". Call it "it", never "he" or "she". Name what the tool does: "the model predicts", "the assistant suggests".
+8. **Say who said it.** Credit every finding, number, and quotation to a person, study, or organization. Use "said" or "found", not "claimed" or "admitted".
+9. **Quote exactly.** Never change the words inside quotation marks. Periods and commas go inside the closing mark. Other marks go inside only when they belong to the quotation.
+10. **Put a space on each side of a dash.** Use a dash for a sharp break only, one sentence at most in a paragraph. A comma, a colon, or a new sentence is usually better, and translates better.
+11. **Use the current spellings.** website, email, internet, online, smartphone, and healthcare, which became one word in 2026. Use American spelling throughout.
+12. **Describe people with respect.** Mention age, race, gender, or disability only when it matters to the point. Ask what a community calls itself, and avoid "suffers from" and "the disabled".
+
+## Settle conflicts between the guides
+
+The guides disagree in a few places. House rules come first, then Global English, then AP.
+
+1. **Serial comma: use it.** Write "menus, forms, and tables". AP leaves it out of a simple series unless it is needed for clarity. The site uses it everywhere, and it prevents misreading in translation.
+2. **Headings: title case.** Page titles, card titles, and section headings capitalize the main words. AP headlines and Global English capitalize only the first word and names.
+3. **Dates on their own: mm/dd/yy.** Labels, footers, and tables use 12/20/26. AP dates are for dates inside a sentence.
+4. **Titles of works: title case, no marks.** Write The Design of Everyday Things without quotation marks or italics. AP puts book titles in quotation marks.
+5. **"That": keep it.** AP allows it to be dropped after "said". Global English keeps it, and so does this site.
+6. **Quotation marks and apostrophes: curly.** Some advice on writing for translation prefers straight ones. The site uses curly marks in page copy.
+7. **"And", never an ampersand.** The exception is an ampersand inside a company's own name, which AP keeps. Here, write "and" there too.
+
 ## Draw the illustrations
 
 Each of the ten cards has a small abstract drawing that follows the theme.
@@ -87,7 +135,7 @@ French, German, Swedish, Spanish, Japanese, Chinese, Korean. A missing or misali
 2. **Run the generators.** `gen_slugs`, `gen_release_log`, `gen_meta` (titles, descriptions, author, and dates), `gen_alts` (illustration descriptions), `gen_pages` (every translated page as finished HTML), `gen_sitemap`, `gen_search`, `gen_llms`, `gen_rss`, `gen_admin`, each as `python3 py/<name>.py`, in that order. Start `gen_og` in the background; it is slow.
 3. **Preflight.** `python3 py/check.py` must print "Preflight clean". Fix the cause of any failure; there is no skip flag.
 4. **Every language.** `python3 py/check_live.py --base http://localhost:4178` must report every page found in every language.
-5. **Read the pages.** Open each new page in the browser, in English and at least one other language, and look at every illustration.
+5. **Read the pages.** Open each new page in the browser, in English and at least one other language, and look at every illustration. Read the English once more against Write in Global English and Follow Associated Press style.
 6. **Release notes.** New pages appear on the Release Log by themselves, dated by the commit that added them. Add to `py/release_notes.py` only for improvements to the site itself, in all eight languages.
 
 ## Commit and report

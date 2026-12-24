@@ -35,7 +35,7 @@ CLAUDE_PAGE = 'claude.html'
 DESIGN_PAGE = 'design-system.html'
 COMPARE_PAGE = 'compare-events.html'
 PAGES = [
-    (CLAUDE_PAGE, 'Claude', 'Add a guideline page: the skill Claude runs, from research to live.'),
+    (CLAUDE_PAGE, 'Claude', 'Add a guideline page: the skill Claude runs, from research to live, with the writing rules for Global English and Associated Press style.'),
     (EVENTS_PAGE, 'Amplitude Events', 'Every event the site sends to Amplitude, when it is sent, and the values that come with it.'),
     (GOOGLE_PAGE, 'Google Analytics Events', 'Every event the site sends to Google Analytics, the ones Google counts by itself, and how to see the values in reports.'),
     (COMPARE_PAGE, 'Compare Events', 'Amplitude and Google Analytics side by side: what differs, and where to find each value.'),
@@ -652,7 +652,7 @@ def main():
     head = rm[:head_end]
     head = head.replace('data-page="roadmap"', 'data-page="admin"')
     head = re.sub(r'<meta name="description" content="[^"]*">',
-                  '<meta name="description" content="Internal reference: the skill that adds a guideline page, from research to a checked page in seven languages.">', head)
+                  '<meta name="description" content="Internal reference: the skill that adds a guideline page, from research to a checked page in eight languages.">', head)
     head = re.sub(r'<title>[^<]*</title>', '<title>Claude: Add a Guideline Page — UX Guidelines</title>', head)
     head = head.replace('https://www.ux-guidelines.com/admin/roadmap.html', f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}')
     css = head[head.index('<style>') + 7:head.index('</style>')]
