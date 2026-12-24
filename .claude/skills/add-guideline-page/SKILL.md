@@ -71,20 +71,30 @@ Every page is translated into seven languages, and many people read the English 
 
 ## Follow Associated Press style
 
-The Associated Press (AP) Stylebook settles spelling, numbers, names, and punctuation in English. These are the entries this site meets most, in our own words. They were written in December 2026 from published summaries and the changes announced for the 58th edition, not from the Stylebook itself. The [AP Stylebook](https://www.apstylebook.com) needs a subscription; it has the final word. Translations follow the norms of their own language instead.
+The Associated Press (AP) Stylebook settles spelling, numbers, names, and punctuation in English. These are the entries this site meets most, in our own words. They come from Claude's knowledge of AP style, checked in part against published summaries and the changes announced for the 58th edition in 2026, not against the Stylebook itself. The [AP Stylebook](https://www.apstylebook.com) needs a subscription; it has the final word. Translations follow the norms of their own language instead.
 
-1. **Spell out one through nine.** Use figures from 10 up. Always use figures for ages, percentages, measurements, money, and versions: "a 5-second delay". Do not start a sentence with a figure, except a year.
-2. **Use the percent sign with a figure.** Write "20%", with no space, not "20 percent". Repeat it in a range: "20% to 30%". Many older pages still say "percent", so change them when you edit those pages.
-3. **Write years and decades plainly.** "The 1950s", with no apostrophe, and "the 20th century". Within a sentence, abbreviate a long month only when it comes with a day: "Dec. 20, 2026", but "December 2026".
-4. **Name people in full once.** Use the full name first and the last name after that. No "Mr.", "Ms.", or "Dr.". Give the person's role in lowercase after the name: "Don Norman, a cognitive scientist". Capitalize a formal title only directly before a name.
-5. **Use "they" for one person.** Do so when the person's pronouns are not known, or rewrite the sentence in the plural.
-6. **Introduce an abbreviation only if it earns its place.** Spell it out first, and use the short form after that. Add it in parentheses only when readers need it later on the page. "AI" needs no explanation here, because every page uses it.
-7. **Do not make AI human.** It has no thoughts, feelings, or intentions, so avoid "the model thinks" or "wants". Call it "it", never "he" or "she". Name what the tool does: "the model predicts", "the assistant suggests".
-8. **Say who said it.** Credit every finding, number, and quotation to a person, study, or organization. Use "said" or "found", not "claimed" or "admitted".
-9. **Quote exactly.** Never change the words inside quotation marks. Periods and commas go inside the closing mark. Other marks go inside only when they belong to the quotation.
-10. **Put a space on each side of a dash.** Use a dash for a sharp break only, one sentence at most in a paragraph. A comma, a colon, or a new sentence is usually better, and translates better.
-11. **Use the current spellings.** website, email, internet, online, smartphone, and healthcare, which became one word in 2026. Use American spelling throughout.
-12. **Describe people with respect.** Mention age, race, gender, or disability only when it matters to the point. Ask what a community calls itself, and avoid "suffers from" and "the disabled".
+1. **Spell out one through nine.** Use figures from 10 up. The same goes for order: "first" to "ninth", then "10th". Short lengths of time are spelled out too: "a five-second delay", "two weeks".
+2. **Always use figures for measurements.** That covers ages, percentages, money, sizes, distances, speeds, scores, ratios, and versions: "4 pixels", "8 years old", "$5", "a 2-to-1 ratio".
+3. **Start a sentence with a word.** Spell the number out or rewrite the sentence. A year is the one exception.
+4. **Write large numbers simply.** Use a comma from 1,000 up. Use a figure with "million" and "billion", with no more than two decimals: "2.5 million people".
+5. **Use the percent sign with a figure.** Write "20%", with no space, not "20 percent". Put a zero before a decimal below one: "0.6%". A rise from 20% to 30% is 10 percentage points, not 10%.
+6. **Write dates and decades plainly.** "The 1950s", with no apostrophe, and "the 20th century". With a day, shorten the month: "Dec. 20, 2026". Never shorten March, April, May, June, or July. Without a day, write it out, with no comma: "December 2026".
+7. **Name people in full once.** Use the full name first and the last name after that. No "Mr." or "Ms.", and "Dr." only for a medical doctor. Say what the person does instead of listing degrees.
+8. **Keep most job titles lowercase.** Titles after a name are lowercase, and so are descriptions before one: "psychologist Paul Fitts", "professor Barry Schwartz". Capitalize only a formal title directly before a name: "President Lincoln".
+9. **Use "they" for one person.** Do so when the person's pronouns are not known, or rewrite the sentence in the plural.
+10. **Introduce an abbreviation only if it earns its place.** Spell it out first, and use the short form after that. Add it in parentheses only when readers need it later on the page. Write "for example" and "that is", not "e.g." and "i.e.". Spell out "versus" in a sentence.
+11. **Do not make AI human.** It has no thoughts, feelings, or intentions, so avoid "the model thinks" or "wants". Call it "it", never "he" or "she". Name what the tool does: "the model predicts". When you mention an AI agent, say what it does.
+12. **Say who said it.** Credit every finding, number, and quotation to a person, study, or organization. Prefer "said", which takes no side, to "claimed", "admitted", or "noted".
+13. **Do not overstate a study.** One study suggests or finds; it does not prove. Say who was studied and how many when it matters. Two things that happen together do not show that one causes the other.
+14. **Quote exactly.** Never change the words inside quotation marks. Periods and commas go inside the closing mark. Other marks go inside only when they belong to the quotation. Use single marks for a quotation within a quotation.
+15. **Put a space on each side of a dash.** Use a dash for a sharp break only. A comma, a colon, or a new sentence is usually better, and translates better.
+16. **Capitalize after a colon only for a full sentence.** Otherwise start with a lowercase letter, unless the word is a name.
+17. **Hyphenate to prevent misreading.** Join two words that work as one description before a noun: "decision-making skills", "a one-page form". Use no hyphen after a word ending in -ly: "rarely used settings". Most prefixes need none: "preselected", "reorder".
+18. **Match the form to the job.** Two words for the action, one word or a hyphen for the thing: "log in" and "a login", "set up" and "a setup", "follow up" and "a follow-up".
+19. **Use "that" and "which" for different jobs.** "That" picks out which one, with no comma: "the button that saves". "Which" adds a detail, after a comma: "the Save button, which is blue".
+20. **Treat "data" as singular.** Write "the data shows". Use "fewer" for things you can count and "less" for an amount: "fewer steps", "less effort".
+21. **Use the current American spellings.** website, webpage, email, internet, online, smartphone, chatbot, gray, toward, judgment, canceled, and healthcare, which became one word in 2026. Write "OK", not "okay", and "U.S." with periods.
+22. **Describe people with respect.** Mention age, race, gender, or disability only when it matters to the point. Ask what a person or community prefers, and avoid "suffers from" and "the disabled". Capitalize Black and Indigenous when they describe people.
 
 ## Settle conflicts between the guides
 
@@ -94,16 +104,18 @@ The guides disagree in a few places. House rules come first, then Global English
 2. **Headings: title case.** Page titles, card titles, and section headings capitalize the main words. AP headlines and Global English capitalize only the first word and names.
 3. **Dates on their own: mm/dd/yy.** Labels, footers, and tables use 12/20/26. AP dates are for dates inside a sentence.
 4. **Titles of works: title case, no marks.** Write The Design of Everyday Things without quotation marks or italics. AP puts book titles in quotation marks.
-5. **"That": keep it.** AP allows it to be dropped after "said". Global English keeps it, and so does this site.
-6. **Quotation marks and apostrophes: curly.** Some advice on writing for translation prefers straight ones. The site uses curly marks in page copy.
-7. **"And", never an ampersand.** The exception is an ampersand inside a company's own name, which AP keeps. Here, write "and" there too.
+5. **Names ending in s: add 's.** Write "Fitts's Law", as the site does everywhere. AP adds only an apostrophe, "Fitts' Law". Rams' 10 Principles is the exception, because that is its usual name.
+6. **"AI": no introduction needed.** AP spells out "artificial intelligence" first. Every page here is partly about AI, so the short form is enough.
+7. **"That": keep it.** AP allows it to be dropped after "said". Global English keeps it, and so does this site.
+8. **Quotation marks and apostrophes: curly.** Some advice on writing for translation prefers straight ones. The site uses curly marks in page copy.
+9. **"And", never an ampersand.** The exception is an ampersand inside a company's own name, which AP keeps. Here, write "and" there too.
 
 ## Draw the illustrations
 
 Each of the ten cards has a small abstract drawing that follows the theme.
 
 1. **Format.** Inline SVG, `viewBox="0 0 220 120"`, inside `<div class="demo"><div class="shape-drawing">`, with `aria-hidden="true"`. No images, and no text longer than a word or two.
-2. **Shapes and colors.** Only the shared classes, so the drawing works in all four themes: `shape-accent` accent fill; `shape-muted` and `shape-faint` grey fills; `line-accent` and `line-muted` lines; `axis-line` axes; `outline` outlines; `outline-dashed-accent` and `outline-dashed` dashed lines; `label-muted` and `label-accent` short labels. A new class is named for what it is, in whole words, never an abbreviation. One accent element per drawing.
+2. **Shapes and colors.** Only the shared classes, so the drawing works in all four themes: `shape-accent` accent fill; `shape-muted` and `shape-faint` gray fills; `line-accent` and `line-muted` lines; `axis-line` axes; `outline` outlines; `outline-dashed-accent` and `outline-dashed` dashed lines; `label-muted` and `label-accent` short labels. A new class is named for what it is, in whole words, never an abbreviation. One accent element per drawing.
 3. **Look at them.** Open every new page in the browser in the light and dark themes. Shapes must not touch the edges or overlap.
 4. **Describe them.** Screen readers read one sentence for each drawing. Write `py/alts/<page>.json`, one object per drawing in page order: `{"card": "the card's English title", "en": "…", "fr": "…", "de": "…", "sv": "…", "es": "…", "ja": "…", "zh": "…", "ko": "…"}`. Say what is drawn and what it shows, in 8 to 20 words. Say "highlighted" for the accent, because the color changes with the theme. No colons and no "Illustration of". Then run `py/gen_alts.py`. The preflight stops the deploy if a drawing has no description or a card was moved.
 
