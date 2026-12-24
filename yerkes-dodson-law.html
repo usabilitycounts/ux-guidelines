@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-page="yerkes-dodson"><head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=102','script');pl(['i18n',eff,'yerkes-dodson-law'].join('/')+'.json?v=62','fetch');}}catch(e){}</script><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=103','script');pl(['i18n',eff,'yerkes-dodson-law'].join('/')+'.json?v=63','fetch');}}catch(e){}</script><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="images/app-icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -97,6 +97,7 @@
   <summary class="menu-group-label"><h3>Design Controls</h3></summary>
   <a href="fitts-law.html" class="menu-link">Fitts’s Law</a>
   <a href="steering-law.html" class="menu-link">Steering Law</a>
+  <a href="stimulus-response-compatibility.html" class="menu-link">Stimulus-Response Compatibility</a>
   <a href="contour-bias.html" class="menu-link">Contour Bias</a>
   <a href="stroop-effect.html" class="menu-link">Stroop Effect</a>
   <a href="navigation-patterns.html" class="menu-link">Navigation Patterns</a>
@@ -116,12 +117,16 @@
   <a href="peak-end-rule.html" class="menu-link">Peak-End Rule</a>
   <a href="uncanny-valley.html" class="menu-link">Uncanny Valley</a>
   <a href="zeigarnik-effect.html" class="menu-link">Zeigarnik Effect</a>
+  <a href="flow.html" class="menu-link">Flow</a>
   <a href="fogg-behavior-model.html" class="menu-link">Fogg Behavior Model</a>
+  <a href="self-determination-theory.html" class="menu-link">Self-Determination Theory</a>
   <a href="hook-model.html" class="menu-link">Hook Model</a>
   <a href="variable-rewards.html" class="menu-link">Variable Rewards</a>
   <a href="ikea-effect.html" class="menu-link">IKEA Effect</a>
   <a href="labor-illusion.html" class="menu-link">Labor Illusion</a>
   <a href="endowed-progress-effect.html" class="menu-link">Endowed Progress Effect</a>
+  <a href="goal-gradient-effect.html" class="menu-link">Goal-Gradient Effect</a>
+  <a href="spacing-effect.html" class="menu-link">Spacing Effect</a>
 </details>
 <details class="menu-group" data-name="compose-pages">
   <summary class="menu-group-label"><h3>Compose Pages</h3></summary>
@@ -245,7 +250,7 @@
 
 <article class="card"><div class="card-header"><span class="tag">Low side</span><h3>Under-Stimulation Drops Attention</h3><p class="desc">At the bottom left of the curve, the user is bored or under-engaged. Examples are sign-off pages, a task repeated for the fifth time in a month, and screens after a long auto-play. Performance drops because attention drops. The fix isn’t more friction. The fix is an active reason to be present.</p></div>
 <div class="demo"><div role="img" aria-label="A gray dot sits low on the left end of a faded inverted U curve." class="arousal-drawing"><div class="plot"><svg viewBox="0 0 200 120" preserveAspectRatio="none"><path d="M12,108 C 50,20 150,20 188,108" fill="none" stroke="#9a9a9a" stroke-width="3" opacity="0.45" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg><span class="plot-point" style="left:14%;top:78%;background:var(--skel-strong);opacity:0.7"></span></div></div></div>
-<div class="meta"><div><div class="label">Symptoms</div><div class="value">Skip · scroll past</div></div><div><div class="label">Fix</div><div class="value">A reason to be present</div></div><div class="related"><span class="related-label">Related</span><a href="inattentional-blindness.html">Inattentional Blindness</a></div></div>
+<div class="meta"><div><div class="label">Symptoms</div><div class="value">Skip · scroll past</div></div><div><div class="label">Fix</div><div class="value">A reason to be present</div></div><div class="related"><span class="related-label">Related</span><a href="inattentional-blindness.html">Inattentional Blindness</a><a href="stimulus-response-compatibility.html">Stimulus-Response Compatibility</a></div></div>
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">High side</span><h3>Over-Stimulation Collapses Performance</h3><p class="desc">At the far right of the curve are stress, urgency, and deadline pressure. The user freezes, clicks the wrong thing, or takes the visible path even when it is wrong. Examples are banking error messages, booking changes during a flight, and “your card has been declined.” The fix is to lower the stakes, not to add more dialogs.</p></div>
@@ -258,9 +263,9 @@
 <div class="meta"><div><div class="label">Simple task</div><div class="value">Tolerates pressure</div></div><div><div class="label">Complex task</div><div class="value">Needs lower arousal</div></div></div>
 </article>
 
-<article class="card"><div class="card-header"><span class="tag">Flow</span><h3>Flow Is the Sweet Spot</h3><p class="desc">Mihály Csíkszentmihályi’s flow state is a modern way to describe the Yerkes-Dodson peak. The challenge is just above the user’s ability, the feedback is immediate, and the goals are clear. The user becomes fully absorbed in the task. When you design for flow, you design for the top of the curve.</p></div>
+<article class="card"><div class="card-header"><span class="tag">Flow</span><h3>Flow Is the Sweet Spot</h3><p class="desc">Mihaly Csikszentmihalyi’s flow state is a modern way to describe the Yerkes-Dodson peak. The challenge is just above the user’s ability, the feedback is immediate, and the goals are clear. The user becomes fully absorbed in the task. When you design for flow, you design for the top of the curve.</p></div>
 <div class="demo"><div role="img" aria-label="A shaded band marks the zone around the top of an inverted U curve." class="arousal-drawing"><div class="plot"><svg viewBox="0 0 200 120" preserveAspectRatio="none"><rect x="74" y="8" width="52" height="104" rx="6" fill="var(--il-accent)" opacity="0.14"/><path d="M12,108 C 50,20 150,20 188,108" fill="none" stroke="var(--il-accent)" stroke-width="3.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg><span class="plot-point" style="left:50%;top:23%"></span></div></div></div>
-<div class="meta"><div><div class="label">Coined by</div><div class="value"><a href="people.html#p-mihaly-csikszentmihalyi">Csíkszentmihályi</a>, 1975</div></div><div><div class="label">Recipe</div><div class="value">Just above ability</div></div></div>
+<div class="meta"><div><div class="label">Coined by</div><div class="value"><a href="people.html#p-mihaly-csikszentmihalyi">Csikszentmihalyi</a>, 1975</div></div><div><div class="label">Recipe</div><div class="value">Just above ability</div></div><div class="related"><span class="related-label">Related</span><a href="flow.html">Flow</a></div></div>
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Design</span><h3>Calm UI for Hard Tasks</h3><p class="desc">When the task is complex, the UI should feel calm. Examples are an annual review, a tax filing, and a codebase audit. Use plenty of whitespace, clear progress, and no animations that follow the cursor. If you raise arousal when users already carry a heavy load, you push them over the peak. Spreadsheets and IDEs get this right, but most consumer apps do not.</p></div>

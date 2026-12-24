@@ -1,4 +1,4 @@
-"""EXAMPLE from the batch that added Trust Calibration through Variable Rewards (12/17/26).
+"""EXAMPLE from the batch that added Goal-Gradient Effect through Stimulus-Response Compatibility (12/23/26).
 Copy to the scratchpad, replace the content and the per-page tables, and rerun.
 Add the four new pages and wire them into the site. Idempotent where practical."""
 import re, glob, os, sys, json
@@ -10,14 +10,11 @@ os.chdir(SITE)
 ARROW_REF = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>'
 ARROW_CARD = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>'
 
-AFTER = {'trust-calibration': 'explainability', 'algorithm-aversion': 'automation-bias', 'psychological-reactance': 'nudge-theory',
-         'scarcity-effect': 'social-proof', 'hyperbolic-discounting': 'ambiguity-effect', 'mere-exposure-effect': 'aesthetic-usability-effect',
-         'variable-rewards': 'hook-model'}
-TYPE = {'trust-calibration': 'Chat', 'algorithm-aversion': 'Chat', 'psychological-reactance': 'Flows', 'scarcity-effect': 'Landing Pages',
-        'hyperbolic-discounting': 'Flows', 'mere-exposure-effect': 'Landing Pages', 'variable-rewards': 'Flows'}
-HOME_TAG = {'trust-calibration': 'Lee and See, 2004', 'algorithm-aversion': 'Dietvorst, Simmons and Massey, 2015', 'psychological-reactance': 'Brehm, 1966',
-            'scarcity-effect': 'Worchel, Lee and Adewole, 1975', 'hyperbolic-discounting': 'Ainslie, 1975', 'mere-exposure-effect': 'Zajonc, 1968',
-            'variable-rewards': 'Ferster and Skinner, 1957'}
+AFTER = {'goal-gradient-effect': 'endowed-progress-effect', 'spacing-effect': 'goal-gradient-effect', 'self-determination-theory': 'fogg-behavior-model',
+         'flow': 'zeigarnik-effect', 'stimulus-response-compatibility': 'steering-law'}
+TYPE = {'goal-gradient-effect': 'Flows', 'spacing-effect': 'Flows', 'self-determination-theory': 'Flows', 'flow': 'Every Page', 'stimulus-response-compatibility': 'Navigation'}
+HOME_TAG = {'goal-gradient-effect': 'Hull, 1932', 'spacing-effect': 'Ebbinghaus, 1885', 'self-determination-theory': 'Deci and Ryan, 1985',
+            'flow': 'Csikszentmihalyi, 1975', 'stimulus-response-compatibility': 'Fitts and Seeger, 1953'}
 TITLE = {p['slug']: p['title'] for p in PAGES}
 strip = lambda h: re.sub(r'<[^>]+>', '', h)
 
@@ -43,6 +40,7 @@ for f in sorted(glob.glob('*.html')):
 T = read('decision-fatigue.html')
 OLD_HEAD_TITLE = 'Decision Fatigue: Why Choices Get Worse as They Pile Up'
 OLD_DESC = re.search(r'<meta name="description" content="([^"]*)"', T).group(1)
+OLD_OG = re.search(r'<meta property="og:description" content="([^"]*)"', T).group(1)
 head_end = T.index('<header>')
 foot = T[T.index('<footer>'):]
 
@@ -77,9 +75,9 @@ def page_html(p):
     desc = strip(p['subtitle'])
     he = T.index('</head>')
     h = T[:he]
-    h = h.replace(OLD_HEAD_TITLE, p['head_title']).replace(OLD_DESC, desc)
+    h = h.replace(OLD_HEAD_TITLE, p['head_title']).replace(OLD_OG, desc).replace(OLD_DESC, desc)
     h = h.replace('"name": "Shape Choices"', f'"name": "{p["section"]}"')
-    for loc in ('es/fatiga-de-decision', 'de/entscheidungsmudigkeit', 'fr/fatigue-decisionnelle'):
+    for loc in ('es/fatiga-de-decision', 'de/entscheidungsmudigkeit', 'fr/fatigue-decisionnelle', 'sv/beslutstrotthet'):
         h = h.replace(loc + '.html', loc[:3] + slug + '.html')
     h = h.replace('decision-fatigue', slug)
     assert 'Decision Fatigue' not in h and OLD_DESC not in h, slug
@@ -186,10 +184,6 @@ write('tokens.js', add_types(tj, 'const MENU_TYPES = window.UX_MENU_TYPES'))
 print('home cards:', n)
 
 # ---- D. roadmap, llms groups
-rm = read('roadmap.html')
-rm = re.sub(r'all \d+ references', f'all {n} references', rm)
-rm = re.sub(r'The \d+ law, effect', f'The {n} law, effect', rm)
-write('roadmap.html', rm)
 ll = read('py/gen_llms.py')
 for slug, nb in AFTER.items():
     if f"'{slug}'" not in ll:
@@ -198,8 +192,7 @@ write('py/gen_llms.py', ll)
 
 # ---- E. sitemap.html
 sm = read('sitemap.html')
-SM_AFTER = {'algorithm-aversion': 'alarm-fatigue', 'hyperbolic-discounting': 'human-in-the-loop', 'mere-exposure-effect': 'mental-models',
-            'psychological-reactance': 'processing-fluency', 'scarcity-effect': 'satisficing', 'trust-calibration': 'teslers-law', 'variable-rewards': 'uncanny-valley'}
+SM_AFTER = {'goal-gradient-effect': 'gestalt-principles', 'spacing-effect': 'social-proof', 'self-determination-theory': 'scarcity-effect', 'flow': 'fitts-law', 'stimulus-response-compatibility': 'steering-law'}
 for slug, nb in SM_AFTER.items():
     if f'<li><a href="{slug}.html">' in sm:
         continue
@@ -209,8 +202,7 @@ write('sitemap.html', sm)
 
 # ---- F. by-year
 by = read('by-year.html')
-YEAR = {'trust-calibration': 2004, 'algorithm-aversion': 2015, 'psychological-reactance': 1966, 'scarcity-effect': 1975,
-        'hyperbolic-discounting': 1975, 'mere-exposure-effect': 1968, 'variable-rewards': 1957}
+YEAR = {'goal-gradient-effect': 1932, 'spacing-effect': 1885, 'self-determination-theory': 1985, 'flow': 1975, 'stimulus-response-compatibility': 1953}
 for slug, y in YEAR.items():
     if f'<a href="{slug}.html">' in by:
         continue
@@ -229,13 +221,11 @@ write('by-year.html', by)
 
 # ---- G. glossary
 gl = read('glossary.html')
-GL = [('Algorithm Aversion', 'algorithm-aversion', 'The tendency to abandon an algorithm after seeing it make a mistake, even when it outperforms human judgment.'),
-      ('Hyperbolic Discounting', 'hyperbolic-discounting', 'Valuing rewards steeply less as they move into the future, so a small reward now beats a larger one later.'),
-      ('Mere-Exposure Effect', 'mere-exposure-effect', 'The tendency to like things more simply because they have been seen before.'),
-      ('Psychological Reactance', 'psychological-reactance', 'The urge to resist or do the opposite when people feel their freedom to choose is threatened.'),
-      ('Scarcity Effect', 'scarcity-effect', 'The tendency to value things more when they seem rare, limited, or about to run out.'),
-      ('Trust Calibration', 'trust-calibration', 'Matching how much people trust an automated system to what it can actually do.'),
-      ('Variable Rewards', 'variable-rewards', 'Rewards that arrive unpredictably, which drive more persistent behavior than rewards that arrive every time.')]
+GL = [('Flow', 'flow', 'A state of deep focus that is most likely when the challenge of a task matches a person’s skill.'),
+      ('Goal-Gradient Effect', 'goal-gradient-effect', 'The increase in effort as people get closer to a goal.'),
+      ('Self-Determination Theory', 'self-determination-theory', 'The theory that motivation lasts when people have autonomy, competence, and relatedness.'),
+      ('Spacing Effect', 'spacing-effect', 'The tendency to remember more when learning is spread over several sessions instead of one.'),
+      ('Stimulus-Response Compatibility', 'stimulus-response-compatibility', 'How well the position, direction, or meaning of a control matches what people see and what it changes.')]
 for term, slug, d in GL:
     if f'>{term}</a></div>' in gl:
         continue
@@ -258,26 +248,12 @@ write('glossary.html', gl)
 # ---- H. people
 pp = read('people.html')
 NEW_PEOPLE = [
-    ('john-d-lee', 'John D. Lee', 'lee', 'https://experts.news.wisc.edu/experts/john-lee',
-     'University of Wisconsin–Madison engineer who studies trust in automation and, with Katrina See, defined trust calibration in 2004.', ['trust-calibration']),
-    ('berkeley-dietvorst', 'Berkeley Dietvorst', 'dietvorst', 'https://www.chicagobooth.edu/faculty/directory/d/berkeley-j-dietvorst',
-     'Chicago Booth behavioral scientist whose research with Joseph Simmons and Cade Massey named algorithm aversion.', ['algorithm-aversion']),
-    ('joseph-simmons', 'Joseph Simmons', 'simmons', 'https://knowledge.wharton.upenn.edu/faculty/joseph-simmons/',
-     'Wharton professor of decision making and research methods, and coauthor of the algorithm aversion studies.', ['algorithm-aversion']),
-    ('cade-massey', 'Cade Massey', 'massey', 'https://faculty.wharton.upenn.edu/profile/cadem',
-     'Wharton professor who studies judgment and people analytics, and coauthor of the algorithm aversion studies.', ['algorithm-aversion']),
-    ('jack-brehm', 'Jack Brehm', 'brehm', 'https://spsp.org/awards/heritage-wall-of-fame/brehm',
-     'Social psychologist who proposed reactance theory in 1966: people push back when their freedom to choose is threatened.', ['psychological-reactance']),
-    ('george-ainslie', 'George Ainslie', 'ainslie', 'https://en.wikipedia.org/wiki/George_Ainslie_(psychologist)',
-     'Psychiatrist who showed in 1975 that people discount future rewards hyperbolically, explaining impulsive choices.', ['hyperbolic-discounting']),
-    ('shlomo-benartzi', 'Shlomo Benartzi', 'benartzi', 'https://en.wikipedia.org/wiki/Shlomo_Benartzi',
-     'Behavioral economist who designed Save More Tomorrow with Richard Thaler, using commitment to raise retirement saving.', ['hyperbolic-discounting']),
-    ('robert-zajonc', 'Robert Zajonc', 'zajonc', 'https://en.wikipedia.org/wiki/Robert_Zajonc',
-     'Social psychologist who showed in 1968 that repeated exposure alone makes people like things more.', ['mere-exposure-effect']),
-    ('charles-ferster', 'Charles Ferster', 'ferster', 'https://en.wikipedia.org/wiki/Charles_Ferster',
-     'Behavioral psychologist who, with B. F. Skinner, catalogued schedules of reinforcement in 1957.', ['variable-rewards']),
-    ('b-f-skinner', 'B. F. Skinner', 'skinner', 'https://en.wikipedia.org/wiki/B._F._Skinner',
-     'Behaviorist whose research on reinforcement showed that unpredictable rewards drive the most persistent behavior.', ['variable-rewards']),
+    ('clark-l-hull', 'Clark L. Hull', 'hull', 'https://en.wikipedia.org/wiki/Clark_L._Hull',
+     'Psychologist who proposed the goal-gradient hypothesis in 1932: Effort increases as a goal gets closer.', ['goal-gradient-effect']),
+    ('edward-l-deci', 'Edward L. Deci', 'deci', 'https://en.wikipedia.org/wiki/Edward_L._Deci',
+     'Psychologist who showed that pay can reduce interest in an enjoyable activity, and who developed self-determination theory with Richard M. Ryan.', ['self-determination-theory']),
+    ('richard-m-ryan', 'Richard M. Ryan', 'ryan', 'https://en.wikipedia.org/wiki/Richard_M._Ryan',
+     'Clinical psychologist who developed self-determination theory with Edward L. Deci.', ['self-determination-theory']),
 ]
 for pid, name, sur, url, bio, where in NEW_PEOPLE:
     if f'id="p-{pid}"' in pp:
@@ -295,13 +271,28 @@ for pid, name, sur, url, bio, where in NEW_PEOPLE:
             f'<p>{bio}</p><p class="where">Appears in {w}</p></div>\n')
     pos = sec_start + (prev[-1].end() if prev else items[0].start())
     pp = pp[:pos] + line + pp[pos:]
-ADD_WHERE = {'robert-cialdini': 'scarcity-effect', 'richard-thaler': 'hyperbolic-discounting', 'nir-eyal': 'variable-rewards'}
+ADD_WHERE = {'mihaly-csikszentmihalyi': 'flow', 'hermann-ebbinghaus': 'spacing-effect', 'paul-fitts': 'stimulus-response-compatibility', 'don-norman': 'stimulus-response-compatibility'}
 for pid, slug in ADD_WHERE.items():
     m = re.search(rf'(<div class="person-entry" id="p-{pid}">.*?<p class="where">Appears in .*?)(</p></div>)', pp)
     if f'href="{slug}.html"' in m.group(1):
         continue
     pp = pp[:m.end(1)] + f' · <a href="{slug}.html">{TITLE[slug]}</a>' + pp[m.end(1):]
 write('people.html', pp)
+
+# ---- H2. chips that belong on one particular card
+def chip_on(f, heading, slug):
+    s = read(f)
+    if f'<a href="{slug}.html">{TITLE[slug]}</a></div>' in s: return
+    i = s.index(f'<h3>{heading}</h3>'); end = s.index('</article>', i); card = s[i:end]
+    chip = f'<a href="{slug}.html">{TITLE[slug]}</a>'
+    m = re.search(r'<div class="related">.*?(</div>)', card)
+    if m: card = card[:m.start(1)] + chip + card[m.start(1):]
+    else:
+        k = card.rindex('</div>'); card = card[:k].rstrip() + f'<div class="related"><span class="related-label">Related</span>{chip}</div>' + card[k:]
+    write(f, s[:i] + card + s[end:])
+chip_on('endowed-progress-effect.html', 'Effort Speeds Up Near the Goal', 'goal-gradient-effect')
+chip_on('yerkes-dodson-law.html', 'Flow Is the Sweet Spot', 'flow')
+chip_on('normans-principles.html', 'Mapping', 'stimulus-response-compatibility')
 
 # ---- I. return chips for related links
 for p in PAGES:

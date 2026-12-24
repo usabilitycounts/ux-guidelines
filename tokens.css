@@ -1391,6 +1391,17 @@ html.i18n-wait .card .tag { background-image: none; background: var(--skel-fill-
 /* On a phone the title needs the room, and both buttons are back at the top */
 @media (max-width: 600px) { .sticky-title .cite-btn, .sticky-title .markdown-btn { display: none; } }
 
+/* ---------- Tooltips ---------- */
+/* White on black in every theme. The thin ring is for the dark ones, where
+   black would run into the page. tokens.js sets the place. */
+.tooltip { position: fixed; z-index: 1100; max-width: min(260px, calc(100vw - 16px)); padding: 6px 10px; border-radius: 6px; background: #000000; color: #ffffff; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28); font-size: var(--fs-caption); font-weight: 500; line-height: 1.35; overflow-wrap: anywhere; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.12s ease; }
+.tooltip.show { opacity: 1; visibility: visible; pointer-events: auto; }
+.tooltip::after { content: ""; position: absolute; left: var(--pointer-x, 50%); bottom: -4px; width: 8px; height: 8px; background: #000000; transform: translateX(-50%) rotate(45deg); }
+.tooltip.is-below::after { bottom: auto; top: -4px; }
+@media (forced-colors: active) { .tooltip { border: 1px solid CanvasText; } }
+@media (prefers-reduced-motion: reduce) { .tooltip { transition: none; } }
+@media print { .tooltip { display: none; } }
+
 /* ---------- Cite this page ---------- */
 .cite-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; padding: 0 14px; }
 @media (max-width: 800px) { .cite-columns { grid-template-columns: minmax(0, 1fr); } }

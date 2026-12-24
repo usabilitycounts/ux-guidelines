@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-page="spacing-effect">
+<head>
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=103','script');pl(['i18n',eff,'spacing-effect'].join('/')+'.json?v=63','fetch');}}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="images/app-icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RYQWVH971M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RYQWVH971M');
+</script>
+<meta name="description" content="The spacing effect means that people remember more when they learn in several sessions with time between them.">
+<title>Spacing Effect: Why Spread-Out Learning Lasts Longer</title>
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines" href="https://www.ux-guidelines.com/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Français)" href="https://www.ux-guidelines.com/fr/feed.xml" hreflang="fr">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Deutsch)" href="https://www.ux-guidelines.com/de/feed.xml" hreflang="de">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Español)" href="https://www.ux-guidelines.com/es/feed.xml" hreflang="es">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Svenska)" href="https://www.ux-guidelines.com/sv/feed.xml" hreflang="sv">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (한국어)" href="https://www.ux-guidelines.com/ko/feed.xml" hreflang="ko">
+<link rel="canonical" href="https://www.ux-guidelines.com/spacing-effect.html">
+<link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/spacing-effect.html">
+<link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/efecto-de-espaciamiento.html">
+<link rel="alternate" hreflang="de" href="https://www.ux-guidelines.com/de/spacing-effekt.html">
+<link rel="alternate" hreflang="sv" href="https://www.ux-guidelines.com/sv/spacingeffekten.html">
+<link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/effet-d-espacement.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/spacing-effect.html">
+<link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/spacing-effect.html">
+<link rel="alternate" hreflang="ko" href="https://www.ux-guidelines.com/ko/spacing-effect.html">
+<link rel="alternate" hreflang="x-default" href="https://www.ux-guidelines.com/spacing-effect.html">
+<meta property="og:title" content="Spacing Effect: Why Spread-Out Learning Lasts Longer">
+<meta property="og:description" content="The spacing effect means that people remember more when they learn in several sessions with time between them. It applies to lessons, onboarding, and features that people rarely use.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.ux-guidelines.com/spacing-effect.html">
+<meta property="og:site_name" content="UX Guidelines">
+<meta property="og:image" content="https://www.ux-guidelines.com/og/en/spacing-effect.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.ux-guidelines.com/og/en/spacing-effect.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spacing Effect: Why Spread-Out Learning Lasts Longer">
+<meta name="twitter:description" content="The spacing effect means that people remember more when they learn in several sessions with time between them. It applies to lessons, onboarding, and features that people rarely use.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Spacing Effect: Why Spread-Out Learning Lasts Longer", "description": "The spacing effect means that people remember more when they learn in several sessions with time between them. It applies to lessons, onboarding, and features that people rarely use.", "url": "https://www.ux-guidelines.com/spacing-effect.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/spacing-effect.html", "image": "https://www.ux-guidelines.com/og/en/spacing-effect.png", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Retain Users", "item": "https://www.ux-guidelines.com/#retain-users"}, {"@type": "ListItem", "position": 3, "name": "Spacing Effect: Why Spread-Out Learning Lasts Longer", "item": "https://www.ux-guidelines.com/spacing-effect.html"}]}]}</script>
+<link rel="stylesheet" href="tokens.css?v=193">
+<style>
+  .shape-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 8px 14px; }
+  .shape-drawing svg { width: 100%; height: 100%; display: block; }
+  .shape-drawing .shape-accent { fill: var(--il-accent); }
+  .shape-drawing .shape-faint { fill: var(--skel-strong); opacity: 0.22; }
+  .shape-drawing .shape-muted { fill: var(--skel-strong); opacity: 0.45; }
+  .shape-drawing .outline-dashed { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; stroke-dasharray: 3 3; opacity: 0.55; }
+  .shape-drawing .outline-dashed-accent { fill: none; stroke: var(--il-accent); stroke-width: 2; stroke-dasharray: 3 3; }
+  .shape-drawing .axis-line { stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.35; fill: none; }
+  .shape-drawing .outline { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.5; }
+  .shape-drawing .line-accent { fill: none; stroke: var(--il-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .shape-drawing .line-muted { fill: none; stroke: var(--skel-strong); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.45; }
+  .shape-drawing .label-muted { fill: var(--skel-strong); opacity: 0.7; font: 600 9px/1 var(--font-sans, system-ui, sans-serif); }
+  .shape-drawing .label-accent { fill: var(--il-accent); font: 700 10px/1 var(--font-sans, system-ui, sans-serif); }
+</style>
+<script defer src="tokens.js?v=167"></script>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="brand-row">
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="menu-panel">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+    <a href="index.html" class="brand">UX Guidelines</a>
+  </div>
+</nav>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+<aside class="menu-panel" id="menu-panel" aria-hidden="true">
+  <button class="menu-close" aria-label="Close menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+  </button>
+  <h2 class="menu-label">Navigate</h2>
+  <div class="menu-links">
+<a href="index.html" class="menu-link">Home</a>
+<details class="menu-group" data-name="build-systems">
+  <summary class="menu-group-label"><h3>Build Systems</h3></summary>
+  <a href="teslers-law.html" class="menu-link">Tesler’s Law</a>
+  <a href="galls-law.html" class="menu-link">Gall’s Law</a>
+  <a href="conways-law.html" class="menu-link">Conway’s Law</a>
+  <a href="postels-law.html" class="menu-link">Postel’s Law</a>
+  <a href="goodharts-law.html" class="menu-link">Goodhart’s Law</a>
+  <a href="survivorship-bias.html" class="menu-link">Survivorship Bias</a>
+  <a href="lindy-effect.html" class="menu-link">Lindy Effect</a>
+  <a href="hofstadters-law.html" class="menu-link">Hofstadter’s Law</a>
+  <a href="pareto-principle.html" class="menu-link">Pareto Principle</a>
+  <a href="zipfs-law.html" class="menu-link">Zipf’s Law</a>
+  <a href="human-in-the-loop.html" class="menu-link">Human-in-the-Loop</a>
+  <a href="out-of-the-loop-problem.html" class="menu-link">Out-of-the-Loop Problem</a>
+  <a href="explainability.html" class="menu-link">Explainability</a>
+  <a href="trust-calibration.html" class="menu-link">Trust Calibration</a>
+  <a href="principle-of-least-privilege.html" class="menu-link">Principle of Least Privilege</a>
+</details>
+<details class="menu-group" data-name="apply-standards">
+  <summary class="menu-group-label"><h3>Apply Standards</h3></summary>
+  <a href="nielsens-heuristics.html" class="menu-link">Nielsen’s 10 Heuristics</a>
+  <a href="normans-principles.html" class="menu-link">Norman’s Principles</a>
+  <a href="rams-principles.html" class="menu-link">Rams’ 10 Principles</a>
+  <a href="shneiderman-eight-golden-rules.html" class="menu-link">Shneiderman’s Eight Golden Rules</a>
+  <a href="tognazzinis-first-principles.html" class="menu-link">Tognazzini’s First Principles</a>
+  <a href="wcag-pour.html" class="menu-link">WCAG and POUR</a>
+  <a href="curb-cut-effect.html" class="menu-link">Curb Cut Effect</a>
+  <a href="chestertons-fence.html" class="menu-link">Chesterton’s Fence</a>
+  <a href="microsoft-ai-guidelines.html" class="menu-link">Microsoft’s 18 AI Guidelines</a>
+</details>
+<details class="menu-group" data-name="design-controls">
+  <summary class="menu-group-label"><h3>Design Controls</h3></summary>
+  <a href="fitts-law.html" class="menu-link">Fitts’s Law</a>
+  <a href="steering-law.html" class="menu-link">Steering Law</a>
+  <a href="stimulus-response-compatibility.html" class="menu-link">Stimulus-Response Compatibility</a>
+  <a href="contour-bias.html" class="menu-link">Contour Bias</a>
+  <a href="stroop-effect.html" class="menu-link">Stroop Effect</a>
+  <a href="navigation-patterns.html" class="menu-link">Navigation Patterns</a>
+  <a href="cognitive-models-of-information-retrieval.html" class="menu-link">Cognitive Models of Information Retrieval</a>
+  <a href="information-foraging-theory.html" class="menu-link">Information Foraging Theory</a>
+  <a href="doherty-threshold.html" class="menu-link">Doherty Threshold</a>
+  <a href="change-blindness.html" class="menu-link">Change Blindness</a>
+  <a href="inattentional-blindness.html" class="menu-link">Inattentional Blindness</a>
+  <a href="alarm-fatigue.html" class="menu-link">Alarm Fatigue</a>
+  <a href="power-law-of-practice.html" class="menu-link">Power Law of Practice</a>
+  <a href="yerkes-dodson-law.html" class="menu-link">Yerkes-Dodson Law</a>
+</details>
+<details class="menu-group" data-name="retain-users">
+  <summary class="menu-group-label"><h3>Retain Users</h3></summary>
+  <a href="aesthetic-usability-effect.html" class="menu-link">Aesthetic-Usability Effect</a>
+  <a href="mere-exposure-effect.html" class="menu-link">Mere-Exposure Effect</a>
+  <a href="peak-end-rule.html" class="menu-link">Peak-End Rule</a>
+  <a href="uncanny-valley.html" class="menu-link">Uncanny Valley</a>
+  <a href="zeigarnik-effect.html" class="menu-link">Zeigarnik Effect</a>
+  <a href="flow.html" class="menu-link">Flow</a>
+  <a href="fogg-behavior-model.html" class="menu-link">Fogg Behavior Model</a>
+  <a href="self-determination-theory.html" class="menu-link">Self-Determination Theory</a>
+  <a href="hook-model.html" class="menu-link">Hook Model</a>
+  <a href="variable-rewards.html" class="menu-link">Variable Rewards</a>
+  <a href="ikea-effect.html" class="menu-link">IKEA Effect</a>
+  <a href="labor-illusion.html" class="menu-link">Labor Illusion</a>
+  <a href="endowed-progress-effect.html" class="menu-link">Endowed Progress Effect</a>
+  <a href="goal-gradient-effect.html" class="menu-link">Goal-Gradient Effect</a>
+  <a href="spacing-effect.html" class="menu-link active">Spacing Effect</a>
+</details>
+<details class="menu-group" data-name="compose-pages">
+  <summary class="menu-group-label"><h3>Compose Pages</h3></summary>
+  <a href="eye-scanning-patterns.html" class="menu-link">Eye Scanning Patterns</a>
+  <a href="visual-search.html" class="menu-link">Visual Search</a>
+  <a href="banner-blindness.html" class="menu-link">Banner Blindness</a>
+  <a href="gutenberg-principle.html" class="menu-link">Gutenberg Principle</a>
+  <a href="grid-and-hierarchy.html" class="menu-link">Grid and Hierarchy</a>
+  <a href="golden-ratio.html" class="menu-link">Golden Ratio</a>
+  <a href="silver-ratio.html" class="menu-link">Silver Ratio</a>
+  <a href="aspect-ratio.html" class="menu-link">Aspect Ratio</a>
+  <a href="rule-of-thirds.html" class="menu-link">Rule of Thirds</a>
+  <a href="rule-of-odds.html" class="menu-link">Rule of Odds</a>
+  <a href="canons-of-page-construction.html" class="menu-link">Canons of Page Construction</a>
+  <a href="line-length.html" class="menu-link">Line Length</a>
+  <a href="gestalt-principles.html" class="menu-link">Gestalt Principles</a>
+  <a href="negative-space.html" class="menu-link">Negative Space</a>
+  <a href="von-restorff-effect.html" class="menu-link">Von Restorff Effect</a>
+  <a href="weber-fechner-law.html" class="menu-link">Weber-Fechner Law</a>
+  <a href="ebbinghaus-illusion.html" class="menu-link">Ebbinghaus Illusion</a>
+  <a href="muller-lyer-illusion.html" class="menu-link">Müller-Lyer Illusion</a>
+</details>
+<details class="menu-group" data-name="explain-data">
+  <summary class="menu-group-label"><h3>Explain Data</h3></summary>
+  <a href="data-visualization.html" class="menu-link">Data Visualization</a>
+  <a href="chartjunk.html" class="menu-link">Chartjunk</a>
+  <a href="universal-icons.html" class="menu-link">Universal Icons</a>
+  <a href="picture-superiority-effect.html" class="menu-link">Picture Superiority Effect</a>
+  <a href="processing-fluency.html" class="menu-link">Processing Fluency</a>
+  <a href="progressive-disclosure.html" class="menu-link">Progressive Disclosure</a>
+  <a href="cognitive-load-theory.html" class="menu-link">Cognitive Load Theory</a>
+  <a href="millers-law.html" class="menu-link">Miller’s Law</a>
+  <a href="recognition-over-recall.html" class="menu-link">Recognition Over Recall</a>
+  <a href="serial-position-effect.html" class="menu-link">Serial Position Effect</a>
+  <a href="curse-of-knowledge.html" class="menu-link">Curse of Knowledge</a>
+  <a href="mental-models.html" class="menu-link">Mental Models</a>
+</details>
+<details class="menu-group" data-name="shape-choices">
+  <summary class="menu-group-label"><h3>Shape Choices</h3></summary>
+  <a href="hicks-law.html" class="menu-link">Hick’s Law</a>
+  <a href="jakobs-law.html" class="menu-link">Jakob’s Law</a>
+  <a href="principle-of-least-astonishment.html" class="menu-link">Principle of Least Astonishment</a>
+  <a href="paradox-of-choice.html" class="menu-link">Paradox of Choice</a>
+  <a href="decision-fatigue.html" class="menu-link">Decision Fatigue</a>
+  <a href="satisficing.html" class="menu-link">Satisficing</a>
+  <a href="choice-architecture.html" class="menu-link">Choice Architecture</a>
+  <a href="nudge-theory.html" class="menu-link">Nudge Theory</a>
+  <a href="psychological-reactance.html" class="menu-link">Psychological Reactance</a>
+  <a href="default-effect.html" class="menu-link">Default Effect</a>
+  <a href="social-proof.html" class="menu-link">Social Proof</a>
+  <a href="scarcity-effect.html" class="menu-link">Scarcity Effect</a>
+  <a href="anchoring-effect.html" class="menu-link">Anchoring Effect</a>
+  <a href="decoy-effect.html" class="menu-link">Decoy Effect</a>
+  <a href="framing-effect.html" class="menu-link">Framing Effect</a>
+  <a href="denomination-effect.html" class="menu-link">Denomination Effect</a>
+  <a href="ambiguity-effect.html" class="menu-link">Ambiguity Effect</a>
+  <a href="hyperbolic-discounting.html" class="menu-link">Hyperbolic Discounting</a>
+  <a href="automation-bias.html" class="menu-link">Automation Bias</a>
+  <a href="algorithm-aversion.html" class="menu-link">Algorithm Aversion</a>
+  <a href="dark-patterns.html" class="menu-link">Dark Patterns</a>
+</details>
+<a href="about.html" class="menu-link">About</a>
+<a href="glossary.html" class="menu-link">Glossary</a>
+<a href="people.html" class="menu-link">People</a>
+<a href="by-year.html" class="menu-link">By Year</a>
+<a href="release-log.html" class="menu-link">Release Log</a>
+<a href="privacy-policy.html" class="menu-link">Privacy Policy</a>
+<a href="sitemap.html" class="menu-link">Site Map</a>
+</div>
+</aside>
+
+<header>
+  <h1><em>Spacing Effect</em></h1>
+  <p class="tagline">A little often <em>beats a lot at once</em>.</p>
+  <p class="subtitle">The spacing effect means that people remember more when they learn in several sessions with time between them. It applies to lessons, onboarding, and features that people rarely use.</p>
+</header>
+<main>
+<section class="law-feature">
+  <div class="law-origin">
+    <h2 class="feature-label">Origin</h2>
+    <p class="body-text">Psychologist <a href="people.html#p-hermann-ebbinghaus">Hermann Ebbinghaus</a> tested his own memory with lists of meaningless syllables. In 1885, he reported that repetitions spread over several days worked better than many repetitions in one day. For one kind of list, 38 repetitions over three days had the same effect as 68 repetitions on a single day.</p>
+    <p class="body-text">Later research supports the finding. In 2006, Nicholas Cepeda and colleagues reviewed 317 experiments on the timing of practice. In 2008, the team taught facts to more than 1,350 people. The best gap between two sessions became longer as the time until the test became longer.</p>
+  </div>
+  <div class="law-content">
+    <h2 class="feature-label">The Effect</h2>
+    <p class="body-text law-desc">People remember information longer when they study it in sessions that are spread over time. The same amount of study in one session fades faster. The longer people need to remember, the longer the gap between sessions should be.</p>
+    <div class="law-meta">
+      <div><div class="label">Coined by</div><div class="value"><a href="people.html#p-hermann-ebbinghaus">Ebbinghaus</a> (1885)</div></div>
+      <div><div class="label">Also called</div><div class="value">Distributed practice</div></div>
+      <div><div class="label">Source</div><div class="value">Memory: A Contribution to Experimental Psychology</div></div>
+      <div><div class="label">In practice</div><div class="value">Teach a little, then return to it</div></div>
+    </div>
+  </div>
+</section>
+<section class="apply-feature">
+  <div class="apply-when">
+    <h2 class="feature-label">When to Use</h2>
+    <ul class="apply-list">
+      <li>People must learn something and remember it weeks later.</li>
+      <li>Onboarding tries to explain every feature on the first day.</li>
+      <li>People use an important feature so rarely that they forget it.</li>
+    </ul>
+  </div>
+  <div class="apply-how">
+    <h2 class="feature-label">How to Use</h2>
+    <ul class="apply-list">
+      <li>Divide a long lesson into short sessions, with time between them.</li>
+      <li>Return to the key points later, and ask people to recall them instead of reading them again.</li>
+      <li>Make the gaps longer as people remember better.</li>
+    </ul>
+  </div>
+</section>
+
+
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
+
+  <!-- 1. 68 in One Day, 38 Over Three -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">The classic</span>
+      <span class="card-number">01 / 10</span>
+      <h3>68 in One Day, 38 Over Three</h3>
+      <p class="desc">Ebbinghaus needed 68 repetitions in one day to reach the result that 38 repetitions reached over three days. The spread-out plan needed over 40% fewer repetitions.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="One tall bar beside three short highlighted bars." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M20 100L200 100" class="axis-line"/><rect x="40" y="24" width="36" height="76" rx="4" class="shape-muted"/><rect x="112" y="82" width="20" height="18" rx="4" class="shape-accent"/><rect x="140" y="86" width="20" height="14" rx="4" class="shape-accent"/><rect x="168" y="90" width="20" height="10" rx="4" class="shape-accent"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Explaining the effect</div></div>
+      <div><div class="label">Use when</div><div class="value">You plan any training</div></div>
+      <div><div class="label">Avoid when</div><div class="value">People need the fact only once</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="serial-position-effect.html">Serial Position Effect</a></div>
+    </div>
+  </article>
+  <!-- 2. Teach Features Over Several Days -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Onboarding</span>
+      <span class="card-number">02 / 10</span>
+      <h3>Teach Features Over Several Days</h3>
+      <p class="desc">A long tour on the first day is easy to forget. Introduce one feature at the moment that it helps, and return to it a few days later.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Three lessons spread along a line, with the first one highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M20 60L200 60" class="axis-line"/><rect x="28" y="42" width="36" height="36" rx="8" class="shape-accent"/><rect x="92" y="42" width="36" height="36" rx="8" class="shape-muted"/><rect x="156" y="42" width="36" height="36" rx="8" class="shape-faint"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Product onboarding</div></div>
+      <div><div class="label">Use when</div><div class="value">The product has many features</div></div>
+      <div><div class="label">Avoid when</div><div class="value">People need everything on the first day</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="progressive-disclosure.html">Progressive Disclosure</a></div>
+    </div>
+  </article>
+  <!-- 3. Match the Gap to the Goal -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Gaps</span>
+      <span class="card-number">03 / 10</span>
+      <h3>Match the Gap to the Goal</h3>
+      <p class="desc">For a test after one week, the best gap in the 2008 study was about one to three days. For a test after one year, the best gap was about three to five weeks.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Two timelines, a short one with a small gap and a long one with a larger gap." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M20 40L200 40" class="axis-line"/><circle cx="30" cy="40" r="7" class="shape-muted"/><circle cx="56" cy="40" r="7" class="shape-accent"/><circle cx="112" cy="40" r="7" class="outline"/><path d="M20 84L200 84" class="axis-line"/><circle cx="30" cy="84" r="7" class="shape-muted"/><circle cx="92" cy="84" r="7" class="shape-accent"/><circle cx="190" cy="84" r="7" class="outline"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Courses and certification</div></div>
+      <div><div class="label">Use when</div><div class="value">You know when people need the skill</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The date is not known</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="power-law-of-practice.html">Power Law of Practice</a></div>
+    </div>
+  </article>
+  <!-- 4. Ask Instead of Repeating -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Recall</span>
+      <span class="card-number">04 / 10</span>
+      <h3>Ask Instead of Repeating</h3>
+      <p class="desc">Spacing works well with recall. A short question makes people find the answer in memory, which helps them more than a second reading.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="A page of text beside a card with one highlighted blank to fill in." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="24" width="84" height="72" rx="8" class="shape-faint"/><rect x="34" y="42" width="56" height="6" rx="3" class="shape-muted"/><rect x="34" y="56" width="56" height="6" rx="3" class="shape-muted"/><rect x="34" y="70" width="36" height="6" rx="3" class="shape-muted"/><rect x="116" y="24" width="84" height="72" rx="8" class="outline"/><rect x="130" y="52" width="56" height="16" rx="8" class="outline-dashed-accent"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Lessons and quizzes</div></div>
+      <div><div class="label">Use when</div><div class="value">People must know it without help</div></div>
+      <div><div class="label">Avoid when</div><div class="value">People can look up the answer</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="recognition-over-recall.html">Recognition Over Recall</a></div>
+    </div>
+  </article>
+  <!-- 5. Spread the Reminders -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Reminders</span>
+      <span class="card-number">05 / 10</span>
+      <h3>Spread the Reminders</h3>
+      <p class="desc">Three reminders in one hour repeat the same moment. Spread them over days, let people choose the time, and stop when the reminder is no longer needed.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Three reminders along a timeline, far apart, with the last one highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M20 80L200 80" class="axis-line"/><path d="M36 80L36 54" class="axis-line"/><circle cx="36" cy="46" r="8" class="shape-muted"/><path d="M102 80L102 54" class="axis-line"/><circle cx="102" cy="46" r="8" class="shape-muted"/><path d="M178 80L178 54" class="axis-line"/><circle cx="178" cy="46" r="8" class="shape-accent"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Learning and health apps</div></div>
+      <div><div class="label">Use when</div><div class="value">People practice a new habit</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The message is urgent</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="alarm-fatigue.html">Alarm Fatigue</a></div>
+    </div>
+  </article>
+  <!-- 6. Refresh Skills Before They Are Needed -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Rare tasks</span>
+      <span class="card-number">06 / 10</span>
+      <h3>Refresh Skills Before They Are Needed</h3>
+      <p class="desc">People forget a task that they do once a year, such as a tax form or a safety check. Give a short refresher inside the task, just before the difficult part.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="A form with a highlighted reminder above its fields." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="20" width="180" height="80" rx="8" class="shape-faint"/><rect x="34" y="34" width="152" height="22" rx="6" class="shape-accent"/><rect x="34" y="68" width="100" height="6" rx="3" class="shape-muted"/><rect x="34" y="82" width="130" height="6" rx="3" class="shape-muted"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Yearly and emergency tasks</div></div>
+      <div><div class="label">Use when</div><div class="value">Mistakes are costly</div></div>
+      <div><div class="label">Avoid when</div><div class="value">People do the task every day</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="mental-models.html">Mental Models</a></div>
+    </div>
+  </article>
+  <!-- 7. Widen the Gap After Each Success -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Flashcards</span>
+      <span class="card-number">07 / 10</span>
+      <h3>Widen the Gap After Each Success</h3>
+      <p class="desc">Flashcard systems show difficult cards often and easy cards rarely. In the 1970s, Sebastian Leitner described a version that sorts paper cards into boxes.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Four boxes of growing size with cards that move from left to right, the first card highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="22" y="64" width="36" height="36" rx="6" class="outline"/><rect x="70" y="56" width="36" height="44" rx="6" class="outline"/><rect x="118" y="48" width="36" height="52" rx="6" class="outline"/><rect x="166" y="40" width="32" height="60" rx="6" class="outline"/><rect x="28" y="40" width="24" height="16" rx="3" class="shape-accent"/><rect x="76" y="32" width="24" height="16" rx="3" class="shape-muted"/><rect x="124" y="24" width="24" height="16" rx="3" class="shape-muted"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Vocabulary and facts</div></div>
+      <div><div class="label">Use when</div><div class="value">There are many small items</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The skill needs long practice</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="millers-law.html">Miller’s Law</a></div>
+    </div>
+  </article>
+  <!-- 8. Say Why It Feels Slower -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Patience</span>
+      <span class="card-number">08 / 10</span>
+      <h3>Say Why It Feels Slower</h3>
+      <p class="desc">Study in one long session can feel more productive, because the material is still fresh. Explain why the product spreads the work, so that people trust the plan.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Two curves, one that starts high and falls, and a highlighted one that slowly rises." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M24 100L200 100" class="axis-line"/><path d="M24 100L24 16" class="axis-line"/><path d="M28 28C60 34 80 88 196 92" class="axis-line"/><path d="M28 74C80 70 140 52 196 34" class="line-accent"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Learning products</div></div>
+      <div><div class="label">Use when</div><div class="value">People ask to skip ahead</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The test is tomorrow</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="processing-fluency.html">Processing Fluency</a></div>
+    </div>
+  </article>
+
+  <div class="ai-divider">
+    <span class="spark">✦</span>
+    <h2>Spacing Effect in the Age of AI</h2>
+    <p>AI can choose the right moment for each person to review. It can also make learning seem unnecessary, because an answer is always available.</p>
+  </div>
+
+  <!-- 9. Reviews That Fit Each Person -->
+  <article class="card">
+    <div class="demo"><div role="img" aria-label="A memory curve that falls and is raised again by each review, with the latest review highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M20 100L200 100" class="axis-line"/><path d="M24 28C40 60 60 74 80 78" class="axis-line"/><path d="M80 30C104 52 124 62 144 66" class="axis-line"/><path d="M144 30C164 42 180 48 196 50" class="axis-line"/><circle cx="80" cy="30" r="6" class="shape-muted"/><circle cx="144" cy="30" r="7" class="shape-accent"/></svg></div></div>
+    <div class="card-header">
+      <span class="tag ai-tag">✦ AI Era</span>
+      <span class="card-number">09 / 10</span>
+      <h3>Reviews That Fit Each Person</h3>
+      <p class="desc">In 2016, Duolingo researchers described a model that estimates how soon a learner will forget a word. A review can then arrive close to that moment instead of on a fixed schedule.</p>
+    </div>
+    <div class="meta">
+      <div><div class="label">Shift</div><div class="value">Fixed schedule → predicted schedule</div></div>
+      <div><div class="label">Use when</div><div class="value">You have a record of past practice</div></div>
+      <div><div class="label">Watch for</div><div class="value">Predictions that people cannot correct</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="explainability.html">Explainability</a></div>
+    </div>
+  </article>
+  <!-- 10. An Answer Is Not a Lesson -->
+  <article class="card">
+    <div class="demo"><div role="img" aria-label="A chat with a question on the left and a highlighted reply on the right." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="22" width="110" height="26" rx="10" class="shape-faint"/><rect x="90" y="60" width="110" height="26" rx="10" class="shape-accent"/><rect x="104" y="70" width="60" height="6" rx="3" class="shape-faint"/><rect x="34" y="32" width="70" height="6" rx="3" class="shape-muted"/></svg></div></div>
+    <div class="card-header">
+      <span class="tag ai-tag">✦ AI Era</span>
+      <span class="card-number">10 / 10</span>
+      <h3>An Answer Is Not a Lesson</h3>
+      <p class="desc">A chatbot gives the same answer as often as people ask, and they might never remember it. When the goal is to learn, ask a question first, and return to the topic later.</p>
+    </div>
+    <div class="meta">
+      <div><div class="label">Shift</div><div class="value">Instant answer → spaced practice</div></div>
+      <div><div class="label">Use when</div><div class="value">People want to build a skill</div></div>
+      <div><div class="label">Watch for</div><div class="value">Help that replaces practice</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="cognitive-load-theory.html">Cognitive Load Theory</a></div>
+    </div>
+  </article>
+</div>
+
+<section class="references">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Books</h3>
+      <ul class="reference-list">
+        <li><a href="https://psychclassics.yorku.ca/Ebbinghaus/index.htm" target="_blank" rel="noopener"><span class="title">Memory: A Contribution to Experimental Psychology — Ebbinghaus, 1885</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="reference-group">
+      <h3 class="label reference-source">Research</h3>
+      <ul class="reference-list">
+        <li><a href="https://doi.org/10.1037/0033-2909.132.3.354" target="_blank" rel="noopener"><span class="title">Distributed Practice in Verbal Recall Tasks — Cepeda and colleagues, 2006</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://doi.org/10.1111/j.1467-9280.2008.02209.x" target="_blank" rel="noopener"><span class="title">Spacing Effects in Learning — Cepeda and colleagues, 2008</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x" target="_blank" rel="noopener"><span class="title">Test-Enhanced Learning — Roediger and Karpicke, 2006</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://doi.org/10.18653/v1/P16-1174" target="_blank" rel="noopener"><span class="title">A Trainable Spaced Repetition Model for Language Learning — Settles and Meeder, 2016</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
+        <li><a href="https://en.wikipedia.org/wiki/Spacing_effect" target="_blank" rel="noopener"><span class="title">Spacing Effect</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Spaced_repetition" target="_blank" rel="noopener"><span class="title">Spaced Repetition</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Spacing Effect · <time datetime="2026-12-23">Updated 12/23/26</time></div>
+</footer>
+
+</body>
+</html>

@@ -1,4 +1,4 @@
-"""EXAMPLE from the batch that added Trust Calibration through Variable Rewards (12/17/26).
+"""EXAMPLE from the batch that added Goal-Gradient Effect through Stimulus-Response Compatibility (12/23/26).
 Copy to the scratchpad, replace the content and the per-page tables, and rerun.
 Merge the translations: i18n.js TITLES/HEAD, and realign the shared overlays."""
 import json, re, subprocess, os, sys
@@ -11,9 +11,7 @@ sys.path.insert(0, SP)
 from content import PAGES
 SLUGS = [p['slug'] for p in PAGES]
 EN_TITLE = {p['slug']: p['title'] for p in PAGES}
-AFTER_TITLE = {'trust-calibration': 'Explainability', 'algorithm-aversion': 'Automation Bias', 'psychological-reactance': 'Nudge Theory',
-               'scarcity-effect': 'Social Proof', 'hyperbolic-discounting': 'Ambiguity Effect', 'mere-exposure-effect': 'Aesthetic-Usability Effect',
-               'variable-rewards': 'Hook Model'}
+AFTER_TITLE = {'goal-gradient-effect': 'Endowed Progress Effect', 'spacing-effect': 'Goal-Gradient Effect', 'self-determination-theory': 'Fogg Behavior Model', 'flow': 'Zeigarnik Effect', 'stimulus-response-compatibility': 'Steering Law'}
 strip = lambda h: re.sub(r'<[^>]+>', '', h)
 X = {l: json.load(open(f'{SP}/tr/extras_{l}.json')) for l in LANGS}
 OV = {(l, s): json.load(open(f'i18n/{l}/{s}.json')) for l in LANGS for s in SLUGS}
@@ -97,7 +95,7 @@ for l in LANGS:
             return f'<a href="{href}">{x["glossary"][text]["term"]}</a>'
         if key == '.glossary-term p':
             en = json.load(open(f'{SP}/tr/extras_en.json'))['glossary']
-            term = [k for k, v in en.items() if v == u][0]
+            term = [k for k, v in en.items() if v['def'] == u][0]
             return x['glossary'][term]['def']
         raise KeyError((key, u))
     realign('glossary', l, fill_gl)
@@ -141,3 +139,15 @@ for l in LANGS:
     ov['.year-item a'] = [old_tr[s] if s in old_tr else loc_title(s, l) for s in new_order]
     json.dump(ov, open(f'i18n/{l}/by-year.json', 'w'), ensure_ascii=False, indent=1)
 print('merged', OLD, '->', NEW)
+
+# ---- descriptions of the drawings
+EN = json.load(open(f'{SP}/tr/extras_en.json'))['alts']
+for s in SLUGS:
+    rows = []
+    for i, e in enumerate(EN[s]):
+        row = {'card': e['card'], 'en': e['text']}
+        for l in ['fr', 'de', 'sv', 'es', 'ja', 'zh', 'ko']:
+            row[l] = X[l]['alts'][s][i]['text']
+        rows.append('  ' + json.dumps(row, ensure_ascii=False))
+    open(f'py/alts/{s}.json', 'w', encoding='utf-8').write('[\n' + ',\n'.join(rows) + '\n]\n')
+print('alts done')

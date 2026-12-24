@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-page="hook"><head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=102','script');pl(['i18n',eff,'hook-model'].join('/')+'.json?v=62','fetch');}}catch(e){}</script><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=103','script');pl(['i18n',eff,'hook-model'].join('/')+'.json?v=63','fetch');}}catch(e){}</script><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="images/app-icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -111,6 +111,7 @@
   <summary class="menu-group-label"><h3>Design Controls</h3></summary>
   <a href="fitts-law.html" class="menu-link">Fitts’s Law</a>
   <a href="steering-law.html" class="menu-link">Steering Law</a>
+  <a href="stimulus-response-compatibility.html" class="menu-link">Stimulus-Response Compatibility</a>
   <a href="contour-bias.html" class="menu-link">Contour Bias</a>
   <a href="stroop-effect.html" class="menu-link">Stroop Effect</a>
   <a href="navigation-patterns.html" class="menu-link">Navigation Patterns</a>
@@ -130,12 +131,16 @@
   <a href="peak-end-rule.html" class="menu-link">Peak-End Rule</a>
   <a href="uncanny-valley.html" class="menu-link">Uncanny Valley</a>
   <a href="zeigarnik-effect.html" class="menu-link">Zeigarnik Effect</a>
+  <a href="flow.html" class="menu-link">Flow</a>
   <a href="fogg-behavior-model.html" class="menu-link">Fogg Behavior Model</a>
+  <a href="self-determination-theory.html" class="menu-link">Self-Determination Theory</a>
   <a href="hook-model.html" class="menu-link active">Hook Model</a>
   <a href="variable-rewards.html" class="menu-link">Variable Rewards</a>
   <a href="ikea-effect.html" class="menu-link">IKEA Effect</a>
   <a href="labor-illusion.html" class="menu-link">Labor Illusion</a>
   <a href="endowed-progress-effect.html" class="menu-link">Endowed Progress Effect</a>
+  <a href="goal-gradient-effect.html" class="menu-link">Goal-Gradient Effect</a>
+  <a href="spacing-effect.html" class="menu-link">Spacing Effect</a>
 </details>
 <details class="menu-group" data-name="compose-pages">
   <summary class="menu-group-label"><h3>Compose Pages</h3></summary>
@@ -273,7 +278,7 @@
 
 <article class="card"><div class="card-header"><span class="tag">Action</span><h3>Make It Trivially Easy</h3><p class="desc">The effort of the action has to be smaller than the motivation. Open the app, pull down, tap, type one word. Any more effort than that breaks the loop. Stories, swipes, double-taps, and infinite scroll are all engineered to keep the effort below the motivation that the trigger supplies.</p></div>
 <div class="demo"><div role="img" aria-label="One large highlighted button under a short line makes the next action obvious." class="hook-drawing gap-14"><span class="text-line" style="width:52%;align-self:center"></span><div class="bigbtn"></div></div></div>
-<div class="meta"><div><div class="label">Rule</div><div class="value">Action ≪ motivation</div></div><div><div class="label">Pairs with</div><div class="value"><a href="fogg-behavior-model.html">Fogg Behavior Model</a></div></div><div class="related"><span class="related-label">Related</span><a href="fogg-behavior-model.html">Fogg Behavior Model</a><a href="endowed-progress-effect.html">Endowed Progress Effect</a></div></div>
+<div class="meta"><div><div class="label">Rule</div><div class="value">Action ≪ motivation</div></div><div><div class="label">Pairs with</div><div class="value"><a href="fogg-behavior-model.html">Fogg Behavior Model</a></div></div><div class="related"><span class="related-label">Related</span><a href="fogg-behavior-model.html">Fogg Behavior Model</a><a href="endowed-progress-effect.html">Endowed Progress Effect</a><a href="goal-gradient-effect.html">Goal-Gradient Effect</a></div></div>
   </article>
 
 <article class="card"><div class="card-header"><span class="tag">Reward</span><h3>Variable Rewards Hook</h3><p class="desc">The third step is the addictive one. If every refresh gave the same content, the loop would die. The reward is variable: usually dull, occasionally great. Slot machines, Twitter feeds, dating apps, and inboxes all share this pattern. The unpredictability is what drives the loop.</p></div>
@@ -283,7 +288,7 @@
 
 <article class="card"><div class="card-header"><span class="tag">Invest</span><h3>Make Them Invest</h3><p class="desc">The fourth step is what builds the next trigger. Posting, following, customizing, uploading, rating, and adding friends are all user investments that store value in the product. The more the user has invested, the harder the product is to replace. Switch cost compounds with each turn.</p></div>
 <div class="demo"><div role="img" aria-label="A filled text field above rows of blocks, with the latest addition highlighted." class="hook-drawing gap-10"><div class="field"><i class="width-44"></i></div><div class="stackrow"><i></i><i></i><i></i></div><div class="stackrow"><i></i><i></i><i></i><i class="fill-accent"></i></div></div></div>
-<div class="meta"><div><div class="label">Examples</div><div class="value">Posts · follows · customizations</div></div><div><div class="label">Effect</div><div class="value">Switch cost ↑</div></div><div class="related"><span class="related-label">Related</span><a href="ikea-effect.html">IKEA Effect</a><a href="variable-rewards.html">Variable Rewards</a></div></div>
+<div class="meta"><div><div class="label">Examples</div><div class="value">Posts · follows · customizations</div></div><div><div class="label">Effect</div><div class="value">Switch cost ↑</div></div><div class="related"><span class="related-label">Related</span><a href="ikea-effect.html">IKEA Effect</a><a href="variable-rewards.html">Variable Rewards</a><a href="self-determination-theory.html">Self-Determination Theory</a></div></div>
 </article>
 
 <article class="card"><div class="card-header"><span class="tag">Ethics</span><h3>Persuasion vs. Manipulation</h3><p class="desc">In Hooked’s chapter on the ethics of manipulation, Eyal separates two kinds of hooks. Some are for things that users will be glad they did (Duolingo, language learning). Others are for things that they regret (slot apps, doomscrolling). The model itself is neutral. The test is whether the user would thank you for the loop in a calm moment.</p></div>

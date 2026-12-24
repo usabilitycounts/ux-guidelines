@@ -15,7 +15,7 @@ The decisions that keep a page from duplicating or contradicting the rest of the
 
 1. **Know what a page is.** One idea, explained for product managers and designers: where it came from, what it says, when and how to use it, eight applied cards with illustrations, two AI cards, and sources. Every page exists in English, French, German, Swedish, Spanish, Japanese, Chinese, and Korean.
 2. **Check it is new.** Search the site, the Site Map, and the menus. If the idea is already a card on another page, or a close synonym of a page, tell the user and suggest extending that page instead.
-3. **Start from the examples.** `examples/` in this skill holds the scripts from a real batch (Trust Calibration through Variable Rewards): `content.py` with the full content of seven pages, `build.py` that writes and wires them in, and `merge.py` that merges the translations. Copy them to the scratchpad, replace the content and the per-page tables, and rerun. Both scripts skip work already done, so they are safe to run again after a fix.
+3. **Start from the examples.** `examples/` in this skill holds the scripts from a real batch (Goal-Gradient Effect through Stimulus-Response Compatibility): `content.py` with the full content of five pages, `build.py` that writes and wires them in, and `merge.py` that merges the translations. Copy them to the scratchpad, replace the content and the per-page tables, and rerun. Both scripts skip work already done, so they are safe to run again after a fix.
 
 ## Research the idea
 
@@ -138,7 +138,7 @@ Each of the ten cards has a small abstract drawing that follows the theme.
 French, German, Swedish, Spanish, Japanese, Chinese, Korean. A missing or misaligned translation silently falls back to English.
 
 1. **Snapshot, then extract.** Copy `i18n/src/` to the scratchpad as `src_old`, then run `py/extract.py`. It writes `i18n/src/<slug>.json` and rewrites the other source files; restore any that are JSON-equal to git HEAD, and restore `microsoft-ai-guidelines.json` and `power-law-of-practice.json` with git checkout (their committed versions are intentionally different).
-2. **Write an extras file.** `tr/extras_en.json` in the scratchpad: the new titles, home tags, glossary terms and definitions, and People bios, keyed by slug or person id.
+2. **Write an extras file.** `tr/extras_en.json` in the scratchpad: the new titles, home tags, glossary terms and definitions, People bios, and the descriptions of the drawings, keyed by slug or person id. `merge.py` writes the descriptions to `py/alts/`.
 3. **Translate in parallel.** Start one subagent per language. Tell each to write `i18n/<lang>/<slug>.json` for every new page with exactly the source's keys, order, array lengths, HTML tags, and links, changing only the words; to translate `extras_en.json` into `tr/extras_<lang>.json`; to reuse the labels and terms the existing pages in that language use (read two or three of them first); to keep local number formats; to use no ampersands; and to verify all of that with a script before reporting.
 4. **Merge.** Run `merge.py` when all seven are in. It adds each title to `TITLES` and each tagline and subtitle to the header table in `i18n.js`, updates the page count in every language, and inserts the new entries into the index, glossary, people, sitemap, and by-year overlays at the same positions as in English. If it fails partway, restore those overlays with `git checkout -- i18n/<lang>/{index,glossary,people,sitemap,by-year}.json` and rerun.
 

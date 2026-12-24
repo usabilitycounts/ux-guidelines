@@ -282,6 +282,8 @@
     "IKEA Effect": ["Effet IKEA", "IKEA-Effekt", "Efecto IKEA", "イケア効果", "宜家效应", "IKEA-effekten", "이케아 효과"],
     "Labor Illusion": ["Illusion du travail", "Arbeitsillusion", "Ilusión del esfuerzo", "労働の錯覚", "劳动错觉", "Arbetsillusionen", "노동 착각"],
     "Endowed Progress Effect": ["Effet de progression offerte", "Endowed-Progress-Effekt", "Efecto del progreso dotado", "エンダウド・プログレス効果", "禀赋进度效应", "Effekten av givet framsteg", "부여된 진행 효과"],
+    "Goal-Gradient Effect": ["Effet de gradient d’objectif", "Zielgradienteneffekt", "Efecto del gradiente de meta", "目標勾配効果", "目标梯度效应", "Målgradienteffekten", "목표 기울기 효과"],
+    "Spacing Effect": ["Effet d’espacement", "Spacing-Effekt", "Efecto de espaciamiento", "間隔効果", "间隔效应", "Spacingeffekten", "간격 효과"],
     "Contour Bias": ["Biais des contours", "Kontur-Bias", "Sesgo de contorno", "輪郭バイアス", "轮廓偏好", "Konturbias", "윤곽 편향"],
     "Automation Bias": ["Biais d’automatisation", "Automation Bias", "Sesgo de automatización", "自動化バイアス", "自动化偏差", "Automationsbias", "자동화 편향"],
     "Algorithm Aversion": ["Aversion aux algorithmes", "Algorithmus-Aversion", "Aversión a los algoritmos", "アルゴリズム嫌悪", "算法厌恶", "Algoritmaversion", "알고리즘 회피"],
@@ -290,12 +292,14 @@
     "Uncanny Valley": ["Vallée de l’étrange", "Uncanny Valley", "Valle inquietante", "不気味の谷", "恐怖谷", "Kusliga dalen", "불쾌한 골짜기"],
     "Von Restorff Effect": ["Effet von Restorff", "Von-Restorff-Effekt", "Efecto von Restorff", "フォン・レストルフ効果", "冯·雷斯托夫效应", "Von Restorff-effekten", "폰 레스토프 효과"],
     "Zeigarnik Effect": ["Effet Zeigarnik", "Zeigarnik-Effekt", "Efecto Zeigarnik", "ツァイガルニク効果", "蔡格尼克效应", "Zeigarnikeffekten", "자이가르닉 효과"],
+    "Flow": ["Flow", "Flow", "Flow", "フロー", "心流", "Flow", "몰입"],
     "Peak-End Rule": ["Règle pic-fin", "Peak-End-Regel", "Regla del pico y final", "ピーク・エンドの法則", "峰终定律", "Peak-end-regeln", "피크엔드 법칙"],
     "Aesthetic-Usability Effect": ["Effet esthétique-utilisabilité", "Ästhetik-Usability-Effekt", "Efecto estética-usabilidad", "美的ユーザビリティ効果", "美即好用效应", "Estetik-användbarhetseffekten", "심미적 사용성 효과"],
     "Mere-Exposure Effect": ["Effet de simple exposition", "Mere-Exposure-Effekt", "Efecto de mera exposición", "単純接触効果", "单纯曝光效应", "Exponeringseffekten", "단순 노출 효과"],
     "Shneiderman's Eight Golden Rules": ["Les huit règles d’or de Shneiderman", "Shneidermans acht goldene Regeln", "Las ocho reglas de oro de Shneiderman", "シュナイダーマンの8つの黄金律", "施耐德曼八大黄金法则", "Shneidermans åtta gyllene regler", "슈나이더만의 8가지 황금률"],
     "Progressive Disclosure": ["Divulgation progressive", "Progressive Offenlegung", "Divulgación progresiva", "段階的開示", "渐进式披露", "Stegvis visning", "점진적 공개"],
     "Steering Law": ["Loi du pilotage", "Steering-Gesetz", "Ley de conducción", "ステアリングの法則", "转向定律", "Styrningslagen", "조향 법칙"],
+    "Stimulus-Response Compatibility": ["Compatibilité stimulus-réponse", "Reiz-Reaktions-Kompatibilität", "Compatibilidad estímulo-respuesta", "刺激反応適合性", "刺激-反应相容性", "Stimulus-respons-kompatibilitet", "자극-반응 양립성"],
     "Cognitive Load Theory": ["Théorie de la charge cognitive", "Cognitive-Load-Theorie", "Teoría de la carga cognitiva", "認知負荷理論", "认知负荷理论", "Teorin om kognitiv belastning", "인지 부하 이론"],
     "Chesterton's Fence": ["La clôture de Chesterton", "Chestertons Zaun", "La valla de Chesterton", "チェスタトンのフェンス", "切斯特顿的栅栏", "Chestertons staket", "체스터턴의 울타리"],
     "Curse of Knowledge": ["Malédiction du savoir", "Fluch des Wissens", "Maldición del conocimiento", "知識の呪い", "知识的诅咒", "Kunskapens förbannelse", "지식의 저주"],
@@ -360,6 +364,7 @@
     "Paradox of Choice": ["Paradoxe du choix", "Paradox der Wahl", "Paradoja de la elección", "選択のパラドックス", "选择悖论", "Valets paradox", "선택의 역설"],
     "Power Law of Practice": ["Loi de puissance de la pratique", "Potenzgesetz der Übung", "Ley de potencia de la práctica", "練習の冪法則", "练习幂定律", "Övningens potenslag", "연습의 멱법칙"],
     "Fogg Behavior Model": ["Modèle comportemental de Fogg", "Fogg-Verhaltensmodell", "Modelo de conducta de Fogg", "フォッグ行動モデル", "福格行为模型", "Foggs beteendemodell", "포그 행동 모델"],
+    "Self-Determination Theory": ["Théorie de l’autodétermination", "Selbstbestimmungstheorie", "Teoría de la autodeterminación", "自己決定理論", "自我决定理论", "Självbestämmandeteorin", "자기결정성 이론"],
     "Hook Model": ["Modèle Hook", "Hook-Modell", "Modelo Hook", "フックモデル", "上瘾模型", "Hook-modellen", "훅 모델"],
     "Variable Rewards": ["Récompenses variables", "Variable Belohnungen", "Recompensas variables", "変動報酬", "多变奖励", "Variabla belöningar", "가변적 보상"],
     "Gestalt Principles": ["Principes de la Gestalt", "Gestaltprinzipien", "Principios de la Gestalt", "ゲシュタルトの原則", "格式塔原则", "Gestaltprinciperna", "게슈탈트 원리"],
@@ -394,13 +399,13 @@
   // per-page tagline and subtitle: PAGE[data-page or filename] = { tag: {...}, sub: {...} }
   const HEAD = {
     "index": { sub: {
-      fr: "Une bibliothèque grandissante de 99 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
-      de: "Eine wachsende Bibliothek von 99 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
-      es: "Una biblioteca creciente de 99 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
-      ja: "研究に裏付けられた99件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
-      zh: "一个不断成长的资料库，收录99篇以研究为依据的UX参考，为设计师、研究者和工程师而建。",
-      sv: "Ett växande bibliotek med 99 forskningsbaserade UX-referenser för designer, forskare och utvecklare.",
-      ko: "디자이너, 리서처, 엔지니어를 위해 연구로 뒷받침된 UX 레퍼런스 99가지를 모은, 계속 늘어나는 라이브러리." } },
+      fr: "Une bibliothèque grandissante de 104 références UX fondées sur la recherche, pour les designers, chercheurs et ingénieurs.",
+      de: "Eine wachsende Bibliothek von 104 forschungsbasierten UX-Referenzen für Designer, Forschende und Entwickler.",
+      es: "Una biblioteca creciente de 104 referencias de UX basadas en la investigación para diseñadores, investigadores e ingenieros.",
+      ja: "研究に裏付けられた104件のUXリファレンスからなる、デザイナー、リサーチャー、エンジニアのための成長し続けるライブラリ。",
+      zh: "一个不断成长的资料库，收录104篇以研究为依据的UX参考，为设计师、研究者和工程师而建。",
+      sv: "Ett växande bibliotek med 104 forskningsbaserade UX-referenser för designer, forskare och utvecklare.",
+      ko: "디자이너, 리서처, 엔지니어를 위해 연구로 뒷받침된 UX 레퍼런스 104가지를 모은, 계속 늘어나는 라이브러리." } },
     "hick": { tag: {
       fr: "Plus de choix, des décisions plus longues.", de: "Mehr Auswahl, längere Entscheidungen.", es: "Más opciones, decisiones más largas.", ja: "選択肢が増えるほど、決定は遅くなる。", zh: "选择越多，决定越慢。",
       sv: "Fler val, längre beslut.",
@@ -1068,6 +1073,51 @@
       zh: "人们很少输入一个完美的查询就得到一个完美的答案。他们从模糊的需求出发，从找到的内容中学习，调整用词，并在途中收集零散的信息。搜索设计只有支持这条路径，才能真正奏效。",
       sv: "Människor skriver sällan en perfekt sökfråga och får ett perfekt svar. De börjar med ett vagt behov, lär sig av det de hittar, byter ord och samlar ihop bitar på vägen. Sökdesign fungerar när den stöder den vägen.",
       ko: "완벽한 검색어 하나로 완벽한 답 하나를 얻는 일은 드물다. 사람들은 막연한 필요에서 출발해 찾은 것에서 배우고, 검색어를 바꾸고, 가는 길에 조각을 모은다. 검색 디자인은 이 여정을 뒷받침할 때 제 역할을 한다." } },
+    "goal-gradient-effect": { tag: {
+      fr: "Plus l’arrivée est proche, plus on fait d’efforts.", de: "Je näher das Ziel, desto größer der Einsatz.", es: "Cuanto más cerca está la meta, más se esfuerza la gente.", ja: "ゴールが近いほど、人は頑張る。", zh: "离终点越近，人们越努力。", sv: "Ju närmare målet, desto större ansträngning.", ko: "끝이 가까울수록 더 애쓴다." }, sub: {
+      fr: "L’effet de gradient d’objectif est l’augmentation de l’effort à mesure qu’on approche d’un objectif. Une progression visible rapproche l’arrivée et aide les gens à terminer la tâche.",
+      de: "Der Zielgradienteneffekt beschreibt, dass der Einsatz steigt, je näher Menschen einem Ziel kommen. Sichtbarer Fortschritt rückt das Ziel näher und hilft Menschen, die Aufgabe abzuschließen.",
+      es: "El efecto del gradiente de meta es el aumento del esfuerzo a medida que la gente se acerca a un objetivo. El progreso que la gente puede ver acerca la meta y la ayuda a completar la tarea.",
+      ja: "目標勾配効果とは、目標に近づくにつれて人の努力が増すことだ。進捗が目に見えると、ゴールが近づき、人は作業を終えやすくなる。",
+      zh: "目标梯度效应是指人们越接近目标，付出的努力就越多。看得见的进度会拉近终点，帮助人们完成任务。",
+      sv: "Målgradienteffekten är den ökade ansträngningen när människor kommer närmare ett mål. Framsteg som människor kan se för slutet närmare och hjälper dem att slutföra uppgiften.",
+      ko: "목표 기울기 효과란 목표에 가까워질수록 더 많이 노력하는 현상이다. 진행 상황이 눈에 보이면 끝이 더 가까워지고 과제를 마치기도 쉬워진다." } },
+    "self-determination-theory": { tag: {
+      fr: "La motivation dure quand elle vient de l’intérieur.", de: "Motivation hält an, wenn sie von innen kommt.", es: "La motivación dura cuando viene de dentro.", ja: "意欲は内側から生まれるとき、長続きする。", zh: "发自内心的动机会持久。", sv: "Motivation varar när den kommer inifrån.", ko: "동기는 안에서 나올 때 오래간다." }, sub: {
+      fr: "Selon la théorie de l’autodétermination, les gens ont besoin d’autonomie, de compétence et d’appartenance sociale. Les produits qui soutiennent ces trois besoins entretiennent la motivation sans pression.",
+      de: "Die Selbstbestimmungstheorie besagt, dass Menschen Autonomie, Kompetenz und soziale Eingebundenheit brauchen. Produkte, die diese drei Bedürfnisse unterstützen, halten Menschen ohne Druck motiviert.",
+      es: "La teoría de la autodeterminación dice que las personas necesitan autonomía, competencia y vinculación. Los productos que apoyan estas tres necesidades mantienen motivada a la gente sin presión.",
+      ja: "自己決定理論は、人には自律性、有能感、関係性が必要だとする。この3つの欲求を支える製品は、圧力をかけずに人の意欲を保つ。",
+      zh: "自我决定理论认为，人们需要自主、胜任和归属。支持这三种需要的产品，不用施加压力就能让人们保持动机。",
+      sv: "Självbestämmandeteorin säger att människor behöver autonomi, kompetens och samhörighet. Produkter som stöder de tre behoven håller människor motiverade utan press.",
+      ko: "자기결정성 이론에 따르면 사람에게는 자율성, 유능감, 관계성이 필요하다. 이 세 가지 욕구를 뒷받침하는 제품은 압박 없이도 동기를 유지하게 한다." } },
+    "flow": { tag: {
+      fr: "La concentration totale, quand défi et compétence s’accordent.", de: "Voller Fokus, wenn Herausforderung und Können zusammenpassen.", es: "Concentración total, cuando el reto encaja con la habilidad.", ja: "挑戦が技能に見合うとき、完全に集中できる。", zh: "全神贯注，当挑战与能力相匹配。", sv: "Fullt fokus, när utmaningen matchar förmågan.", ko: "도전과 실력이 맞을 때 온전히 집중한다." }, sub: {
+      fr: "Le flow est un état de concentration profonde dans lequel on perd la notion du temps. Il est le plus probable quand une tâche est assez difficile pour être intéressante et assez claire pour être suivie.",
+      de: "Flow ist ein Zustand tiefer Konzentration, in dem Menschen das Zeitgefühl verlieren. Er ist am wahrscheinlichsten, wenn eine Aufgabe schwer genug ist, um interessant zu sein, und klar genug, um ihr zu folgen.",
+      es: "El flow es un estado de concentración profunda en el que la gente pierde la noción del tiempo. Es más probable cuando una tarea es lo bastante difícil para interesar y lo bastante clara para seguirla.",
+      ja: "フローとは、時間がたつのを忘れるほど深く集中した状態だ。タスクが興味を引くだけの難しさと、迷わず進められる明確さを備えているときに、最も起こりやすい。",
+      zh: "心流是一种高度专注的状态，人们会在其中忘记时间。当任务的难度足以引起兴趣，又清晰得足以让人跟上时，心流最可能出现。",
+      sv: "Flow är ett tillstånd av djupt fokus där människor tappar tidsuppfattningen. Det är mest sannolikt när en uppgift är svår nog att vara intressant och tydlig nog att följa.",
+      ko: "몰입은 시간 가는 줄 모를 만큼 깊이 집중한 상태다. 과제가 흥미로울 만큼 어렵고 따라가기 쉬울 만큼 분명할 때 일어날 가능성이 가장 높다." } },
+    "spacing-effect": { tag: {
+      fr: "Un peu, souvent, vaut mieux que beaucoup d’un coup.", de: "Oft ein wenig schlägt viel auf einmal.", es: "Un poco a menudo supera a mucho de una vez.", ja: "少しずつ何度も学ぶほうが、一度に詰め込むより効く。", zh: "少量多次，胜过一次学很多。", sv: "Lite och ofta slår mycket på en gång.", ko: "조금씩 자주가 한꺼번에 많이보다 낫다." }, sub: {
+      fr: "L’effet d’espacement signifie qu’on retient mieux quand on apprend en plusieurs séances séparées dans le temps. Il s’applique aux leçons, à l’onboarding et aux fonctionnalités que les gens utilisent rarement.",
+      de: "Der Spacing-Effekt bedeutet, dass Menschen mehr behalten, wenn sie in mehreren Einheiten mit zeitlichem Abstand lernen. Er gilt für Lektionen, Onboarding und Funktionen, die Menschen selten nutzen.",
+      es: "El efecto de espaciamiento significa que la gente recuerda más cuando aprende en varias sesiones separadas en el tiempo. Se aplica a las lecciones, al onboarding y a las funciones que la gente usa pocas veces.",
+      ja: "間隔効果とは、間を空けて何回かに分けて学ぶと、人はより多くを覚えているというものだ。レッスン、オンボーディング、めったに使わない機能に当てはまる。",
+      zh: "间隔效应是指人们分几次学习、每次之间留出时间时，会记住更多内容。它适用于课程、新手引导和人们很少使用的功能。",
+      sv: "Spacingeffekten innebär att människor minns mer när de lär sig i flera pass med tid emellan. Den gäller lektioner, onboarding och funktioner som människor sällan använder.",
+      ko: "간격 효과란 시간 간격을 두고 여러 번에 나누어 배우면 더 많이 기억하는 현상이다. 수업과 온보딩, 드물게 쓰는 기능에 적용된다." } },
+    "stimulus-response-compatibility": { tag: {
+      fr: "Placez la commande là où se produit l’effet.", de: "Das Bedienelement gehört dorthin, wo die Wirkung ist.", es: "Pon el control donde está el efecto.", ja: "コントロールは効果が現れる場所に置く。", zh: "把控件放在效果发生的地方。", sv: "Placera reglaget där effekten är.", ko: "조작부는 효과가 나타나는 곳에 둔다." }, sub: {
+      fr: "La compatibilité stimulus-réponse décrit à quel point une commande correspond à ce que les gens voient et à ce qu’elle modifie. Une bonne correspondance rend les gens plus rapides et les erreurs plus rares.",
+      de: "Reiz-Reaktions-Kompatibilität beschreibt, wie gut ein Bedienelement zu dem passt, was Menschen sehen, und zu dem, was es ändert. Passt es gut, werden Menschen schneller und Fehler seltener.",
+      es: "La compatibilidad estímulo-respuesta describe hasta qué punto un control se corresponde con lo que la gente ve y con lo que cambia. Una buena correspondencia hace que la gente sea más rápida y que los errores sean menos frecuentes.",
+      ja: "刺激反応適合性とは、コントロールが、人の見ているものやそれが変えるものとどれだけ合っているかを表す。よく合っていれば、人は速くなり、ミスは少なくなる。",
+      zh: "刺激-反应相容性描述一个控件与人们看到的内容、与它所改变的内容有多匹配。匹配得好，人们会更快，错误也更少。",
+      sv: "Stimulus-respons-kompatibilitet beskriver hur väl ett reglage matchar det människor ser och det reglaget ändrar. En bra matchning gör människor snabbare och misstagen färre.",
+      ko: "자극-반응 양립성은 조작부가 눈에 보이는 것, 그리고 조작부가 바꾸는 것과 얼마나 잘 맞는지를 나타낸다. 잘 맞으면 더 빨라지고 실수가 줄어든다." } },
     "trust-calibration": { tag: {
       fr: "S’y fier exactement autant qu’il le mérite.", de: "Vertrauen Sie ihm genau so viel, wie es verdient.", es: "Confiar exactamente lo que se merece.", ja: "信頼はそれに見合うぶんだけ。", zh: "信任它，恰如它应得的程度。",
       sv: "Lita på den precis så mycket som den förtjänar.",
@@ -1431,7 +1481,7 @@
       document.documentElement.classList.remove('i18n-wait');
       if (window.uxNewTabs) window.uxNewTabs();   // the overlay just replaced some of the links
     };
-    fetch('i18n/' + lang + '/' + page + '.json?v=62')
+    fetch('i18n/' + lang + '/' + page + '.json?v=63')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);

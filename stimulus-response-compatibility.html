@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" data-page="stimulus-response-compatibility">
+<head>
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh|ko)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh|ko)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh|ko)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=103','script');pl(['i18n',eff,'stimulus-response-compatibility'].join('/')+'.json?v=63','fetch');}}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="images/app-icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RYQWVH971M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RYQWVH971M');
+</script>
+<meta name="description" content="Stimulus-response compatibility describes how well a control matches what people see and what it changes. A good match makes people faster and mistakes rarer.">
+<title>Stimulus-Response Compatibility: Match Controls to Effects</title>
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines" href="https://www.ux-guidelines.com/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Français)" href="https://www.ux-guidelines.com/fr/feed.xml" hreflang="fr">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Deutsch)" href="https://www.ux-guidelines.com/de/feed.xml" hreflang="de">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Español)" href="https://www.ux-guidelines.com/es/feed.xml" hreflang="es">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (日本語)" href="https://www.ux-guidelines.com/ja/feed.xml" hreflang="ja">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (中文)" href="https://www.ux-guidelines.com/zh/feed.xml" hreflang="zh-Hans">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (Svenska)" href="https://www.ux-guidelines.com/sv/feed.xml" hreflang="sv">
+<link rel="alternate" type="application/rss+xml" title="UX Guidelines (한국어)" href="https://www.ux-guidelines.com/ko/feed.xml" hreflang="ko">
+<link rel="canonical" href="https://www.ux-guidelines.com/stimulus-response-compatibility.html">
+<link rel="alternate" hreflang="en" href="https://www.ux-guidelines.com/stimulus-response-compatibility.html">
+<link rel="alternate" hreflang="es" href="https://www.ux-guidelines.com/es/compatibilidad-estimulo-respuesta.html">
+<link rel="alternate" hreflang="de" href="https://www.ux-guidelines.com/de/reiz-reaktions-kompatibilitat.html">
+<link rel="alternate" hreflang="sv" href="https://www.ux-guidelines.com/sv/stimulus-respons-kompatibilitet.html">
+<link rel="alternate" hreflang="fr" href="https://www.ux-guidelines.com/fr/compatibilite-stimulus-reponse.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.ux-guidelines.com/zh/stimulus-response-compatibility.html">
+<link rel="alternate" hreflang="ja" href="https://www.ux-guidelines.com/ja/stimulus-response-compatibility.html">
+<link rel="alternate" hreflang="ko" href="https://www.ux-guidelines.com/ko/stimulus-response-compatibility.html">
+<link rel="alternate" hreflang="x-default" href="https://www.ux-guidelines.com/stimulus-response-compatibility.html">
+<meta property="og:title" content="Stimulus-Response Compatibility: Match Controls to Effects">
+<meta property="og:description" content="Stimulus-response compatibility describes how well a control matches what people see and what it changes. A good match makes people faster and mistakes rarer.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.ux-guidelines.com/stimulus-response-compatibility.html">
+<meta property="og:site_name" content="UX Guidelines">
+<meta property="og:image" content="https://www.ux-guidelines.com/og/en/stimulus-response-compatibility.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.ux-guidelines.com/og/en/stimulus-response-compatibility.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stimulus-Response Compatibility: Match Controls to Effects">
+<meta name="twitter:description" content="Stimulus-response compatibility describes how well a control matches what people see and what it changes. A good match makes people faster and mistakes rarer.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Stimulus-Response Compatibility: Match Controls to Effects", "description": "Stimulus-response compatibility describes how well a control matches what people see and what it changes. A good match makes people faster and mistakes rarer.", "url": "https://www.ux-guidelines.com/stimulus-response-compatibility.html", "inLanguage": "en", "mainEntityOfPage": "https://www.ux-guidelines.com/stimulus-response-compatibility.html", "image": "https://www.ux-guidelines.com/og/en/stimulus-response-compatibility.png", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "@id": "https://www.ux-guidelines.com/about.html#patrick-neeman", "name": "Patrick Neeman", "url": "https://www.ux-guidelines.com/about.html", "sameAs": ["https://www.linkedin.com/in/patrick-neeman-ux/", "https://medium.com/@usabilitycounts", "https://substack.com/@patrickneeman", "https://x.com/usabilitycounts", "https://bsky.app/profile/usabilitycounts.bsky.social"]}, "publisher": {"@type": "Organization", "@id": "https://www.ux-guidelines.com/#organization", "name": "UX Guidelines", "url": "https://www.ux-guidelines.com/", "logo": {"@type": "ImageObject", "url": "https://www.ux-guidelines.com/og-image.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UX Guidelines", "item": "https://www.ux-guidelines.com/"}, {"@type": "ListItem", "position": 2, "name": "Design Controls", "item": "https://www.ux-guidelines.com/#design-controls"}, {"@type": "ListItem", "position": 3, "name": "Stimulus-Response Compatibility: Match Controls to Effects", "item": "https://www.ux-guidelines.com/stimulus-response-compatibility.html"}]}]}</script>
+<link rel="stylesheet" href="tokens.css?v=193">
+<style>
+  .shape-drawing { position: absolute; top: 30px; left: 0; right: 0; bottom: 0; padding: 8px 14px; }
+  .shape-drawing svg { width: 100%; height: 100%; display: block; }
+  .shape-drawing .shape-accent { fill: var(--il-accent); }
+  .shape-drawing .shape-faint { fill: var(--skel-strong); opacity: 0.22; }
+  .shape-drawing .shape-muted { fill: var(--skel-strong); opacity: 0.45; }
+  .shape-drawing .outline-dashed { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; stroke-dasharray: 3 3; opacity: 0.55; }
+  .shape-drawing .outline-dashed-accent { fill: none; stroke: var(--il-accent); stroke-width: 2; stroke-dasharray: 3 3; }
+  .shape-drawing .axis-line { stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.35; fill: none; }
+  .shape-drawing .outline { fill: none; stroke: var(--skel-strong); stroke-width: 1.5; opacity: 0.5; }
+  .shape-drawing .line-accent { fill: none; stroke: var(--il-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .shape-drawing .line-muted { fill: none; stroke: var(--skel-strong); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.45; }
+  .shape-drawing .label-muted { fill: var(--skel-strong); opacity: 0.7; font: 600 9px/1 var(--font-sans, system-ui, sans-serif); }
+  .shape-drawing .label-accent { fill: var(--il-accent); font: 700 10px/1 var(--font-sans, system-ui, sans-serif); }
+</style>
+<script defer src="tokens.js?v=167"></script>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="brand-row">
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="menu-panel">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+    <a href="index.html" class="brand">UX Guidelines</a>
+  </div>
+</nav>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+<aside class="menu-panel" id="menu-panel" aria-hidden="true">
+  <button class="menu-close" aria-label="Close menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+  </button>
+  <h2 class="menu-label">Navigate</h2>
+  <div class="menu-links">
+<a href="index.html" class="menu-link">Home</a>
+<details class="menu-group" data-name="build-systems">
+  <summary class="menu-group-label"><h3>Build Systems</h3></summary>
+  <a href="teslers-law.html" class="menu-link">Tesler’s Law</a>
+  <a href="galls-law.html" class="menu-link">Gall’s Law</a>
+  <a href="conways-law.html" class="menu-link">Conway’s Law</a>
+  <a href="postels-law.html" class="menu-link">Postel’s Law</a>
+  <a href="goodharts-law.html" class="menu-link">Goodhart’s Law</a>
+  <a href="survivorship-bias.html" class="menu-link">Survivorship Bias</a>
+  <a href="lindy-effect.html" class="menu-link">Lindy Effect</a>
+  <a href="hofstadters-law.html" class="menu-link">Hofstadter’s Law</a>
+  <a href="pareto-principle.html" class="menu-link">Pareto Principle</a>
+  <a href="zipfs-law.html" class="menu-link">Zipf’s Law</a>
+  <a href="human-in-the-loop.html" class="menu-link">Human-in-the-Loop</a>
+  <a href="out-of-the-loop-problem.html" class="menu-link">Out-of-the-Loop Problem</a>
+  <a href="explainability.html" class="menu-link">Explainability</a>
+  <a href="trust-calibration.html" class="menu-link">Trust Calibration</a>
+  <a href="principle-of-least-privilege.html" class="menu-link">Principle of Least Privilege</a>
+</details>
+<details class="menu-group" data-name="apply-standards">
+  <summary class="menu-group-label"><h3>Apply Standards</h3></summary>
+  <a href="nielsens-heuristics.html" class="menu-link">Nielsen’s 10 Heuristics</a>
+  <a href="normans-principles.html" class="menu-link">Norman’s Principles</a>
+  <a href="rams-principles.html" class="menu-link">Rams’ 10 Principles</a>
+  <a href="shneiderman-eight-golden-rules.html" class="menu-link">Shneiderman’s Eight Golden Rules</a>
+  <a href="tognazzinis-first-principles.html" class="menu-link">Tognazzini’s First Principles</a>
+  <a href="wcag-pour.html" class="menu-link">WCAG and POUR</a>
+  <a href="curb-cut-effect.html" class="menu-link">Curb Cut Effect</a>
+  <a href="chestertons-fence.html" class="menu-link">Chesterton’s Fence</a>
+  <a href="microsoft-ai-guidelines.html" class="menu-link">Microsoft’s 18 AI Guidelines</a>
+</details>
+<details class="menu-group" data-name="design-controls">
+  <summary class="menu-group-label"><h3>Design Controls</h3></summary>
+  <a href="fitts-law.html" class="menu-link">Fitts’s Law</a>
+  <a href="steering-law.html" class="menu-link">Steering Law</a>
+  <a href="stimulus-response-compatibility.html" class="menu-link active">Stimulus-Response Compatibility</a>
+  <a href="contour-bias.html" class="menu-link">Contour Bias</a>
+  <a href="stroop-effect.html" class="menu-link">Stroop Effect</a>
+  <a href="navigation-patterns.html" class="menu-link">Navigation Patterns</a>
+  <a href="cognitive-models-of-information-retrieval.html" class="menu-link">Cognitive Models of Information Retrieval</a>
+  <a href="information-foraging-theory.html" class="menu-link">Information Foraging Theory</a>
+  <a href="doherty-threshold.html" class="menu-link">Doherty Threshold</a>
+  <a href="change-blindness.html" class="menu-link">Change Blindness</a>
+  <a href="inattentional-blindness.html" class="menu-link">Inattentional Blindness</a>
+  <a href="alarm-fatigue.html" class="menu-link">Alarm Fatigue</a>
+  <a href="power-law-of-practice.html" class="menu-link">Power Law of Practice</a>
+  <a href="yerkes-dodson-law.html" class="menu-link">Yerkes-Dodson Law</a>
+</details>
+<details class="menu-group" data-name="retain-users">
+  <summary class="menu-group-label"><h3>Retain Users</h3></summary>
+  <a href="aesthetic-usability-effect.html" class="menu-link">Aesthetic-Usability Effect</a>
+  <a href="mere-exposure-effect.html" class="menu-link">Mere-Exposure Effect</a>
+  <a href="peak-end-rule.html" class="menu-link">Peak-End Rule</a>
+  <a href="uncanny-valley.html" class="menu-link">Uncanny Valley</a>
+  <a href="zeigarnik-effect.html" class="menu-link">Zeigarnik Effect</a>
+  <a href="flow.html" class="menu-link">Flow</a>
+  <a href="fogg-behavior-model.html" class="menu-link">Fogg Behavior Model</a>
+  <a href="self-determination-theory.html" class="menu-link">Self-Determination Theory</a>
+  <a href="hook-model.html" class="menu-link">Hook Model</a>
+  <a href="variable-rewards.html" class="menu-link">Variable Rewards</a>
+  <a href="ikea-effect.html" class="menu-link">IKEA Effect</a>
+  <a href="labor-illusion.html" class="menu-link">Labor Illusion</a>
+  <a href="endowed-progress-effect.html" class="menu-link">Endowed Progress Effect</a>
+  <a href="goal-gradient-effect.html" class="menu-link">Goal-Gradient Effect</a>
+  <a href="spacing-effect.html" class="menu-link">Spacing Effect</a>
+</details>
+<details class="menu-group" data-name="compose-pages">
+  <summary class="menu-group-label"><h3>Compose Pages</h3></summary>
+  <a href="eye-scanning-patterns.html" class="menu-link">Eye Scanning Patterns</a>
+  <a href="visual-search.html" class="menu-link">Visual Search</a>
+  <a href="banner-blindness.html" class="menu-link">Banner Blindness</a>
+  <a href="gutenberg-principle.html" class="menu-link">Gutenberg Principle</a>
+  <a href="grid-and-hierarchy.html" class="menu-link">Grid and Hierarchy</a>
+  <a href="golden-ratio.html" class="menu-link">Golden Ratio</a>
+  <a href="silver-ratio.html" class="menu-link">Silver Ratio</a>
+  <a href="aspect-ratio.html" class="menu-link">Aspect Ratio</a>
+  <a href="rule-of-thirds.html" class="menu-link">Rule of Thirds</a>
+  <a href="rule-of-odds.html" class="menu-link">Rule of Odds</a>
+  <a href="canons-of-page-construction.html" class="menu-link">Canons of Page Construction</a>
+  <a href="line-length.html" class="menu-link">Line Length</a>
+  <a href="gestalt-principles.html" class="menu-link">Gestalt Principles</a>
+  <a href="negative-space.html" class="menu-link">Negative Space</a>
+  <a href="von-restorff-effect.html" class="menu-link">Von Restorff Effect</a>
+  <a href="weber-fechner-law.html" class="menu-link">Weber-Fechner Law</a>
+  <a href="ebbinghaus-illusion.html" class="menu-link">Ebbinghaus Illusion</a>
+  <a href="muller-lyer-illusion.html" class="menu-link">Müller-Lyer Illusion</a>
+</details>
+<details class="menu-group" data-name="explain-data">
+  <summary class="menu-group-label"><h3>Explain Data</h3></summary>
+  <a href="data-visualization.html" class="menu-link">Data Visualization</a>
+  <a href="chartjunk.html" class="menu-link">Chartjunk</a>
+  <a href="universal-icons.html" class="menu-link">Universal Icons</a>
+  <a href="picture-superiority-effect.html" class="menu-link">Picture Superiority Effect</a>
+  <a href="processing-fluency.html" class="menu-link">Processing Fluency</a>
+  <a href="progressive-disclosure.html" class="menu-link">Progressive Disclosure</a>
+  <a href="cognitive-load-theory.html" class="menu-link">Cognitive Load Theory</a>
+  <a href="millers-law.html" class="menu-link">Miller’s Law</a>
+  <a href="recognition-over-recall.html" class="menu-link">Recognition Over Recall</a>
+  <a href="serial-position-effect.html" class="menu-link">Serial Position Effect</a>
+  <a href="curse-of-knowledge.html" class="menu-link">Curse of Knowledge</a>
+  <a href="mental-models.html" class="menu-link">Mental Models</a>
+</details>
+<details class="menu-group" data-name="shape-choices">
+  <summary class="menu-group-label"><h3>Shape Choices</h3></summary>
+  <a href="hicks-law.html" class="menu-link">Hick’s Law</a>
+  <a href="jakobs-law.html" class="menu-link">Jakob’s Law</a>
+  <a href="principle-of-least-astonishment.html" class="menu-link">Principle of Least Astonishment</a>
+  <a href="paradox-of-choice.html" class="menu-link">Paradox of Choice</a>
+  <a href="decision-fatigue.html" class="menu-link">Decision Fatigue</a>
+  <a href="satisficing.html" class="menu-link">Satisficing</a>
+  <a href="choice-architecture.html" class="menu-link">Choice Architecture</a>
+  <a href="nudge-theory.html" class="menu-link">Nudge Theory</a>
+  <a href="psychological-reactance.html" class="menu-link">Psychological Reactance</a>
+  <a href="default-effect.html" class="menu-link">Default Effect</a>
+  <a href="social-proof.html" class="menu-link">Social Proof</a>
+  <a href="scarcity-effect.html" class="menu-link">Scarcity Effect</a>
+  <a href="anchoring-effect.html" class="menu-link">Anchoring Effect</a>
+  <a href="decoy-effect.html" class="menu-link">Decoy Effect</a>
+  <a href="framing-effect.html" class="menu-link">Framing Effect</a>
+  <a href="denomination-effect.html" class="menu-link">Denomination Effect</a>
+  <a href="ambiguity-effect.html" class="menu-link">Ambiguity Effect</a>
+  <a href="hyperbolic-discounting.html" class="menu-link">Hyperbolic Discounting</a>
+  <a href="automation-bias.html" class="menu-link">Automation Bias</a>
+  <a href="algorithm-aversion.html" class="menu-link">Algorithm Aversion</a>
+  <a href="dark-patterns.html" class="menu-link">Dark Patterns</a>
+</details>
+<a href="about.html" class="menu-link">About</a>
+<a href="glossary.html" class="menu-link">Glossary</a>
+<a href="people.html" class="menu-link">People</a>
+<a href="by-year.html" class="menu-link">By Year</a>
+<a href="release-log.html" class="menu-link">Release Log</a>
+<a href="privacy-policy.html" class="menu-link">Privacy Policy</a>
+<a href="sitemap.html" class="menu-link">Site Map</a>
+</div>
+</aside>
+
+<header>
+  <h1><em>Stimulus-Response Compatibility</em></h1>
+  <p class="tagline">Put the control <em>where the effect is</em>.</p>
+  <p class="subtitle">Stimulus-response compatibility describes how well a control matches what people see and what it changes. A good match makes people faster and mistakes rarer.</p>
+</header>
+<main>
+<section class="law-feature">
+  <div class="law-origin">
+    <h2 class="feature-label">Origin</h2>
+    <p class="body-text">Arnold Small used the term in a presentation in 1951. Two years later, psychologists <a href="people.html#p-paul-fitts">Paul Fitts</a> and Charles M. Seeger tested the idea. People responded to lights by using different kinds of controls. They performed best when the layout of the controls matched the layout of the lights.</p>
+    <p class="body-text">In 1959, Alphonse Chapanis and Lionel Lindenbaum tested four arrangements of burners and controls on model stoves. One arrangement led to better results than all the others. <a href="people.html#p-don-norman">Don Norman</a> later used stoves and light switches to explain the idea to designers, under the name natural mapping.</p>
+  </div>
+  <div class="law-content">
+    <h2 class="feature-label">The Principle</h2>
+    <p class="body-text law-desc">People respond faster and make fewer errors when the position, the direction, or the meaning of a control matches its effect. A mismatch adds a mental step, because people must translate what they see before they act.</p>
+    <div class="law-meta">
+      <div><div class="label">Coined by</div><div class="value">Arnold Small (1951)</div></div>
+      <div><div class="label">Also called</div><div class="value">S-R compatibility</div></div>
+      <div><div class="label">Source</div><div class="value">Journal of Experimental Psychology</div></div>
+      <div><div class="label">In practice</div><div class="value">Match each control to its effect</div></div>
+    </div>
+  </div>
+</section>
+<section class="apply-feature">
+  <div class="apply-when">
+    <h2 class="feature-label">When to Use</h2>
+    <ul class="apply-list">
+      <li>You are placing controls that change something else on the screen.</li>
+      <li>You are choosing the direction of a slider, a gesture, an arrow, or a switch.</li>
+      <li>People often press the wrong one of two similar buttons.</li>
+    </ul>
+  </div>
+  <div class="apply-how">
+    <h2 class="feature-label">How to Use</h2>
+    <ul class="apply-list">
+      <li>Place controls in the same order as the things that they change.</li>
+      <li>Match the direction: up for more, down for less, and forward for the next item.</li>
+      <li>Put each control next to its object, so that people can connect them without a label.</li>
+    </ul>
+  </div>
+</section>
+
+
+<div class="grid">
+<h2 class="visually-hidden examples-head">Examples</h2>
+
+  <!-- 1. Four Burners, Four Controls -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">The classic</span>
+      <span class="card-number">01 / 10</span>
+      <h3>Four Burners, Four Controls</h3>
+      <p class="desc">When stove controls stand in a row and the burners form a square, people must read the labels. When the controls repeat the pattern of the burners, the connection is clear.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Four burners in a square and four controls in the same pattern, with one matching pair highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="16" width="104" height="88" rx="8" class="shape-faint"/><circle cx="50" cy="40" r="13" class="shape-muted"/><circle cx="94" cy="40" r="13" class="shape-accent"/><circle cx="50" cy="80" r="13" class="shape-muted"/><circle cx="94" cy="80" r="13" class="shape-muted"/><circle cx="152" cy="48" r="7" class="shape-muted"/><circle cx="180" cy="48" r="7" class="shape-accent"/><circle cx="152" cy="74" r="7" class="shape-muted"/><circle cx="180" cy="74" r="7" class="shape-muted"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Explaining the idea</div></div>
+      <div><div class="label">Use when</div><div class="value">Controls and objects form a set</div></div>
+      <div><div class="label">Avoid when</div><div class="value">There is only one control</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="normans-principles.html">Norman’s Principles</a></div>
+    </div>
+  </article>
+  <!-- 2. Left Goes With Left -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Position</span>
+      <span class="card-number">02 / 10</span>
+      <h3>Left Goes With Left</h3>
+      <p class="desc">People answer a signal on the left faster with a control on the left. Researchers call this pattern the Simon effect. It appears even when the position has no meaning for the task.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="A highlighted signal and a highlighted button on the same left side of a dashed line." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M110 16L110 104" class="outline-dashed"/><circle cx="56" cy="38" r="12" class="shape-accent"/><circle cx="164" cy="38" r="12" class="shape-faint"/><rect x="32" y="72" width="48" height="20" rx="8" class="shape-accent"/><rect x="140" y="72" width="48" height="20" rx="8" class="shape-faint"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Paired buttons and panels</div></div>
+      <div><div class="label">Use when</div><div class="value">The options have a side</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The reading direction changes by language</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="stroop-effect.html">Stroop Effect</a></div>
+    </div>
+  </article>
+  <!-- 3. Up Means More -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Direction</span>
+      <span class="card-number">03 / 10</span>
+      <h3>Up Means More</h3>
+      <p class="desc">A vertical slider that goes up to increase the volume matches what most people expect. If the direction is reversed, many people move it the wrong way first.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="A vertical slider with a highlighted handle beside three bars that grow." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="60" y="16" width="12" height="88" rx="6" class="shape-faint"/><rect x="60" y="46" width="12" height="58" rx="6" class="shape-muted"/><circle cx="66" cy="46" r="11" class="shape-accent"/><rect x="120" y="80" width="14" height="24" rx="3" class="shape-muted"/><rect x="142" y="60" width="14" height="44" rx="3" class="shape-muted"/><rect x="164" y="36" width="14" height="68" rx="3" class="shape-muted"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Sliders and steppers</div></div>
+      <div><div class="label">Use when</div><div class="value">A control changes an amount</div></div>
+      <div><div class="label">Avoid when</div><div class="value">A standard sets another direction</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="jakobs-law.html">Jakob’s Law</a></div>
+    </div>
+  </article>
+  <!-- 4. Put the Control Beside Its Object -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Proximity</span>
+      <span class="card-number">04 / 10</span>
+      <h3>Put the Control Beside Its Object</h3>
+      <p class="desc">An edit button inside a table row changes that row. A shared button above the table makes people check which row is selected.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Three table rows, each with its own button, and the middle button highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="18" width="180" height="22" rx="6" class="shape-faint"/><rect x="30" y="26" width="80" height="6" rx="3" class="shape-muted"/><rect x="168" y="23" width="22" height="12" rx="5" class="shape-muted"/><rect x="20" y="48" width="180" height="22" rx="6" class="shape-faint"/><rect x="30" y="56" width="80" height="6" rx="3" class="shape-muted"/><rect x="168" y="53" width="22" height="12" rx="5" class="shape-accent"/><rect x="20" y="78" width="180" height="22" rx="6" class="shape-faint"/><rect x="30" y="86" width="80" height="6" rx="3" class="shape-muted"/><rect x="168" y="83" width="22" height="12" rx="5" class="shape-muted"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Tables and lists</div></div>
+      <div><div class="label">Use when</div><div class="value">Each item has its own actions</div></div>
+      <div><div class="label">Avoid when</div><div class="value">One action applies to many items</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="gestalt-principles.html">Gestalt Principles</a></div>
+    </div>
+  </article>
+  <!-- 5. Let the Content Follow the Finger -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Gestures</span>
+      <span class="card-number">05 / 10</span>
+      <h3>Let the Content Follow the Finger</h3>
+      <p class="desc">When a finger drags to the left, the page should move to the left. The movement of the hand and the movement on the screen then match.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="A screen with a highlighted finger that drags to the left while the page moves the same way." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="70" y="18" width="80" height="84" rx="8" class="outline"/><rect x="30" y="30" width="52" height="60" rx="6" class="shape-faint"/><circle cx="116" cy="66" r="9" class="shape-accent"/><path d="M104 66L84 66" class="line-accent"/><path d="M50 104L34 104" class="axis-line"/><path d="M40 98L34 104L40 110" class="axis-line"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Touch screens and maps</div></div>
+      <div><div class="label">Use when</div><div class="value">People move the content directly</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The gesture is the only way to act</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="principle-of-least-astonishment.html">Principle of Least Astonishment</a></div>
+    </div>
+  </article>
+  <!-- 6. Keep the Same Order Everywhere -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Order</span>
+      <span class="card-number">06 / 10</span>
+      <h3>Keep the Same Order Everywhere</h3>
+      <p class="desc">If a chart shows January first, its filters should too. When the order changes between two views, people must match each item again.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="A list of four labels beside four bars in the same order, with the second pair highlighted." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="26" y="20" width="60" height="12" rx="6" class="shape-muted"/><rect x="108" y="20" width="84" height="12" rx="3" class="shape-faint"/><rect x="26" y="42" width="60" height="12" rx="6" class="shape-accent"/><rect x="108" y="42" width="58" height="12" rx="3" class="shape-accent"/><rect x="26" y="64" width="60" height="12" rx="6" class="shape-muted"/><rect x="108" y="64" width="70" height="12" rx="3" class="shape-faint"/><rect x="26" y="86" width="60" height="12" rx="6" class="shape-muted"/><rect x="108" y="86" width="40" height="12" rx="3" class="shape-faint"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Legends, filters, and charts</div></div>
+      <div><div class="label">Use when</div><div class="value">Two views show the same items</div></div>
+      <div><div class="label">Avoid when</div><div class="value">Each view needs its own ranking</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="data-visualization.html">Data Visualization</a></div>
+    </div>
+  </article>
+  <!-- 7. Match the Icon, the Color, and the Word -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Meaning</span>
+      <span class="card-number">07 / 10</span>
+      <h3>Match the Icon, the Color, and the Word</h3>
+      <p class="desc">A trash icon beside the word “Archive” sends two different signals. The icon, the color, and the label should all describe the same result.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Two buttons, one highlighted with a matching icon and one dashed with an icon of another shape." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="24" y="24" width="172" height="28" rx="8" class="shape-accent"/><circle cx="42" cy="38" r="6" class="shape-faint"/><rect x="56" y="34" width="80" height="8" rx="4" class="shape-faint"/><rect x="24" y="66" width="172" height="28" rx="8" class="outline-dashed"/><rect x="36" y="74" width="12" height="12" rx="2" class="shape-muted"/><rect x="56" y="76" width="80" height="8" rx="4" class="shape-muted"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Buttons and menus</div></div>
+      <div><div class="label">Use when</div><div class="value">An action has serious results</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The icon has no clear meaning</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="universal-icons.html">Universal Icons</a></div>
+    </div>
+  </article>
+  <!-- 8. Test the Controls Under Pressure -->
+  <article class="card">
+    <div class="card-header">
+      <span class="tag">Pressure</span>
+      <span class="card-number">08 / 10</span>
+      <h3>Test the Controls Under Pressure</h3>
+      <p class="desc">Practice makes a poor layout easier to use, but the cost of the mismatch can remain. Test critical controls with people who are in a hurry or tired.</p>
+    </div>
+    <div class="demo"><div role="img" aria-label="Two curves of response time that fall with practice, with the highlighted one always lower." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M24 100L200 100" class="axis-line"/><path d="M24 100L24 16" class="axis-line"/><path d="M28 24C60 60 110 64 196 66" class="axis-line"/><path d="M28 50C60 82 110 88 196 90" class="line-accent"/></svg></div></div>
+    <div class="meta">
+      <div><div class="label">Best for</div><div class="value">Medical, vehicle, and safety controls</div></div>
+      <div><div class="label">Use when</div><div class="value">A few seconds matter</div></div>
+      <div><div class="label">Avoid when</div><div class="value">The test includes only calm experts</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="yerkes-dodson-law.html">Yerkes-Dodson Law</a></div>
+    </div>
+  </article>
+
+  <div class="ai-divider">
+    <span class="spark">✦</span>
+    <h2>Stimulus-Response Compatibility in the Age of AI</h2>
+    <p>Chat replaces visible controls with words, so the match between an action and its effect can disappear. People need to see what a request will change.</p>
+  </div>
+
+  <!-- 9. Show What the Request Will Change -->
+  <article class="card">
+    <div class="demo"><div role="img" aria-label="A document with one paragraph marked by a highlighted dashed box." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="14" width="180" height="92" rx="8" class="shape-faint"/><rect x="34" y="28" width="140" height="6" rx="3" class="shape-muted"/><rect x="30" y="42" width="160" height="22" rx="6" class="outline-dashed-accent"/><rect x="38" y="50" width="110" height="6" rx="3" class="shape-muted"/><rect x="34" y="74" width="120" height="6" rx="3" class="shape-muted"/><rect x="34" y="88" width="90" height="6" rx="3" class="shape-muted"/></svg></div></div>
+    <div class="card-header">
+      <span class="tag ai-tag">✦ AI Era</span>
+      <span class="card-number">09 / 10</span>
+      <h3>Show What the Request Will Change</h3>
+      <p class="desc">A text request does not show where it will act. Highlight the part of the page that the AI feature will change, and put the result in the same place.</p>
+    </div>
+    <div class="meta">
+      <div><div class="label">Shift</div><div class="value">Hidden target → visible target</div></div>
+      <div><div class="label">Use when</div><div class="value">AI edits part of a document</div></div>
+      <div><div class="label">Watch for</div><div class="value">Changes outside the selected text</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="change-blindness.html">Change Blindness</a></div>
+    </div>
+  </article>
+  <!-- 10. Add Controls Beside the Chat -->
+  <article class="card">
+    <div class="demo"><div role="img" aria-label="A text box above a slider with a highlighted handle." class="shape-drawing"><svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><rect x="20" y="22" width="180" height="26" rx="10" class="outline"/><rect x="34" y="32" width="90" height="6" rx="3" class="shape-muted"/><rect x="20" y="74" width="180" height="10" rx="5" class="shape-faint"/><rect x="20" y="74" width="112" height="10" rx="5" class="shape-muted"/><circle cx="132" cy="79" r="11" class="shape-accent"/></svg></div></div>
+    <div class="card-header">
+      <span class="tag ai-tag">✦ AI Era</span>
+      <span class="card-number">10 / 10</span>
+      <h3>Add Controls Beside the Chat</h3>
+      <p class="desc">People find it hard to describe “slightly warmer” in words, but they can set it with a slider. Offer direct controls for amounts, positions, and colors beside the text box.</p>
+    </div>
+    <div class="meta">
+      <div><div class="label">Shift</div><div class="value">Words only → words and controls</div></div>
+      <div><div class="label">Use when</div><div class="value">People adjust a result many times</div></div>
+      <div><div class="label">Watch for</div><div class="value">Sliders with an unclear effect</div></div>
+      <div class="related"><span class="related-label">Related</span><a href="fitts-law.html">Fitts’s Law</a></div>
+    </div>
+  </article>
+</div>
+
+<section class="references">
+  <h2 class="references-heading">Further Reading</h2>
+  <div class="reference-groups">
+    <div class="reference-group">
+      <h3 class="label reference-source">Research</h3>
+      <ul class="reference-list">
+        <li><a href="https://doi.org/10.1037/h0062827" target="_blank" rel="noopener"><span class="title">S-R Compatibility: Spatial Characteristics of Stimulus and Response Codes — Fitts and Seeger, 1953</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://doi.org/10.1177/001872085900100401" target="_blank" rel="noopener"><span class="title">A Reaction Time Study of Four Control-Display Linkages — Chapanis and Lindenbaum, 1959</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="reference-group">
+      <h3 class="label reference-source">Wikipedia</h3>
+      <ul class="reference-list">
+        <li><a href="https://en.wikipedia.org/wiki/Stimulus%E2%80%93response_compatibility" target="_blank" rel="noopener"><span class="title">Stimulus-Response Compatibility</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Simon_effect" target="_blank" rel="noopener"><span class="title">Simon Effect</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="reference-group">
+      <h3 class="label reference-source">Nielsen Norman Group</h3>
+      <ul class="reference-list">
+        <li><a href="https://www.nngroup.com/articles/natural-mappings/" target="_blank" rel="noopener"><span class="title">Natural Mappings and Stimulus-Response Compatibility in User Interface Design</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Stimulus-Response Compatibility · <time datetime="2026-12-23">Updated 12/23/26</time></div>
+</footer>
+
+</body>
+</html>
