@@ -137,7 +137,10 @@ PAGE_CSS = '''  .admin-example { display: flex; flex-wrap: wrap; align-items: ce
   .comparison-table tbody th { font-weight: 600; color: var(--text-primary); }
   .comparison-table td { color: var(--text-secondary); }
   .comparison-table td a { color: var(--text-primary); }
-  .comparison-table .table-group { padding-top: 28px; }
+  .comparison-table .table-group { padding-top: 32px; font-size: var(--fs-ui); color: var(--text-secondary); }
+  .table-description { display: block; margin-top: 2px; font-weight: 400; font-size: var(--fs-ui); color: var(--text-secondary); }
+  .event-values { list-style: none; margin: 8px 0 0; padding: 0; }
+  .event-values li + li { margin-top: 8px; }
   .comparison-table code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; font-weight: 400; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
   @media (max-width: 600px) {   /* phones: each row stacks, and each cell says which service it is */
     .comparison-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -192,7 +195,7 @@ def events(service, other):
         items = []
         keep = True
         for line in text.split('\n'):
-            m = re.match(r'- \*\*`(\w+)`\*\* (.*)', line)
+            m = re.match(r'- \*\*`(\w+)`\*\* \*[^*]+\.\* (.*)', line)
             if m:
                 keep = f'{other} only' not in m.group(2)
                 if keep:
@@ -203,6 +206,11 @@ def events(service, other):
         if items:
             out.append((title.strip(), items))
     return out
+
+
+def plain_names():
+    """{event: its name in plain words} from py/events.md."""
+    return dict(re.findall(r'^- \*\*`(\w+)`\*\* \*([^*]+)\.\*', open(f'{SITE}/py/events.md', encoding='utf-8').read(), re.M))
 
 
 SERVICES = {
@@ -342,10 +350,13 @@ def compare_page(head, menu):
                 out += f'      <tr><th class="table-group" scope="colgroup" colspan="3">{name}</th></tr>\n'
         return out + '    </tbody>\n  </table>\n'
 
+    plain = plain_names()
+    titled = lambda name, text: f'{name}<span class="table-description">{text}</span>'
+
     def rows_of(left, right):
-        """One row per name, with what each service does with it."""
-        left, right = ({n: inline(when) for n, when, _ in items} for items in (left, right))
-        return [(code(n), left.get(n, 'Not sent'), right.get(n, 'Not sent')) for n in dict.fromkeys([*left, *right])]
+        """One row per plain name, with the name each service uses and what it holds."""
+        cell = lambda items, name: '<br>'.join(f'{code(n)} {inline(when)}' for n, when, _ in items if plain[n] == name) or 'Not sent'
+        return [(name, cell(left, name), cell(right, name)) for name in dict.fromkeys(plain[n] for n, _, _ in [*left, *right])]
 
     differences = []
     for item in source.split('\n## Compare the services\n')[1].split('\n## ')[0].strip()[2:].split('\n- '):
@@ -356,6 +367,8 @@ def compare_page(head, menu):
     # where each value appears: registered names come from the Register section
     registered = {p: d for d, p in re.findall(r'Dimension name: `([^`]+)`\n  - Event parameter: `([^`]+)`', source)}
     built_in = {'content_id': 'Content ID', 'content_type': 'Content type'}
+    about = {p: t for t, p in re.findall(r'- \*\*([^*]+)\*\*\n  - Dimension name: `[^`]+`\n  - Event parameter: `([^`]+)`', source)}
+    about.update(content_id='What it was about', content_type='What kind of result it was', link_url='Where the link led')
     used = {}
     for title, items in google.items():
         for name, _, values in items:
@@ -370,26 +383,49 @@ def compare_page(head, menu):
         else:
             assert v == 'link_url', f'say where Google shows {v} in gen_admin.py'
             place = 'Link URL, if Enhanced measurement fills it, or Link address once you register it'
-        values.append((code(v), f'The event property {code(v)}', place))
+        values.append((titled(about[v], f'Sent by {len(names)} event{"s" * (len(names) > 1)}'), f'The event property {code(v)}', place))
 
     every, auto = 'Send with every event', 'Count automatically'
     names = lambda groups: {n for t, items in groups.items() if t != every for n, _, _ in items}
     both = names(amplitude) & names(google)
     only = lambda groups: [i for t, items in groups.items() if t != every for i in items if i[0] not in both]
-    shared = []
-    for title, items in amplitude.items():
-        items = [i for i in items if i[0] in both]
-        if items:
-            shared.append((title,))
-            for n, when, vals in items:
-                sent = ', '.join(code(re.match(r'`(.+?)`', v)[1]) for v in vals) or 'None of its own'
-                shared.append((code(n), inline(when), sent))
+
+    def cell(event, service):
+        """The event's own name in one service, then each value it sends."""
+        if not event:
+            return 'Not sent'
+        name, _, vals = event
+        if not vals:
+            return f'{code(name)}<span class="table-description">No values of its own</span>'
+        out = ''
+        for v in vals:
+            key = re.match(r'`(\w+)`', v)[1]
+            shown = ''
+            if service == 'Google':
+                shown = (f'Shown as {built_in[key]}' if key in built_in else
+                         f'Shown as {registered[key]}, once registered' if key in registered else 'Shown as Link URL or Link address')
+                shown = f'<span class="table-description">{shown}</span>'
+            out += f'<li>{inline(v)}{shown}</li>'
+        return f'{code(name)}<ul class="event-values">{out}</ul>'
+
+    # one row per plain name: view_page and page_view are the same thing, so they share a row
+    rows, done = [], set()
+    in_google = {plain[n]: (n, when, vals) for t, items in google.items() if t != every for n, when, vals in items}
+    for groups in (amplitude, google):
+        for title, items in groups.items():
+            new = [i for i in items if plain[i[0]] not in done] if title != every else []
+            if new:
+                rows.append((title,))
+            for i in new:
+                name = plain[i[0]]
+                done.add(name)
+                rows.append((titled(name, inline(i[1])), cell(i if groups is amplitude else None, 'Amplitude'), cell(in_google.get(name), 'Google')))
+    assert done == {plain[n] for n in names(amplitude) | names(google)}
     secs = [
+        ('Compare every event', '  <p>Each event’s name and values, as each service receives them. Every event also carries <a href="#check-what-comes-with-every-event">what comes with every event</a>.</p>\n' + table('Event', rows)),
         ('See the differences', table('What to compare', differences)),
         ('Find each value', '  <p>The two services receive the same values and show them under different names.</p>\n' + table('Value', values)),
         ('Check what comes with every event', table('Value', rows_of(amplitude[every], google[every]))),
-        ('Spot events in only one', table('Event', rows_of(only(amplitude), only(google)))),
-        ('Look up events in both', f'  <p>These {len(both)} events reach both services with the same names and values.</p>\n' + table('Event', shared, ('When it is sent', 'Values it sends'))),
     ]
     head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{COMPARE_PAGE}')
     head = re.sub(r'<title>[^<]*</title>', '<title>Compare Events: Admin — UX Guidelines</title>', head)
