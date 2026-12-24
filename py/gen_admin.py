@@ -138,6 +138,8 @@ PAGE_CSS = '''  .admin-example { display: flex; flex-wrap: wrap; align-items: ce
   .comparison-table td { color: var(--text-secondary); }
   .comparison-table td a { color: var(--text-primary); }
   .comparison-table .table-group { padding-top: 32px; font-size: var(--fs-ui); color: var(--text-secondary); }
+  .same-in-both { color: #15703a; }
+  :root.dark .same-in-both, :root.blue .same-in-both { color: #5fd38d; }
   .table-description { display: block; margin-top: 2px; font-weight: 400; font-size: var(--fs-ui); color: var(--text-secondary); }
   .event-values { list-style: none; margin: 8px 0 0; padding: 0; }
   .event-values li + li { margin-top: 8px; }
@@ -419,10 +421,11 @@ def compare_page(head, menu):
             for i in new:
                 name = plain[i[0]]
                 done.add(name)
-                rows.append((titled(name, inline(i[1])), cell(i if groups is amplitude else None, 'Amplitude'), cell(in_google.get(name), 'Google')))
+                label = f'<span class="same-in-both">{name}</span>' if i[0] in both else name
+                rows.append((titled(label, inline(i[1])), cell(i if groups is amplitude else None, 'Amplitude'), cell(in_google.get(name), 'Google')))
     assert done == {plain[n] for n in names(amplitude) | names(google)}
     secs = [
-        ('Compare every event', '  <p>Each event’s name and values, as each service receives them. Every event also carries <a href="#check-what-comes-with-every-event">what comes with every event</a>.</p>\n' + table('Event', rows)),
+        ('Compare every event', '  <p>Each event’s name and values, as each service receives them. Every event also carries <a href="#check-what-comes-with-every-event">what comes with every event</a>. A name in <span class="same-in-both">green</span> means both services get the same event.</p>\n' + table('Event', rows)),
         ('See the differences', table('What to compare', differences)),
         ('Find each value', '  <p>The two services receive the same values and show them under different names.</p>\n' + table('Value', values)),
         ('Check what comes with every event', table('Value', rows_of(amplitude[every], google[every]))),
