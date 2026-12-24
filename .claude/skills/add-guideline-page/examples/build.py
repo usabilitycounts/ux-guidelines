@@ -32,7 +32,7 @@ for f in sorted(glob.glob('*.html')):
     for slug, nb in AFTER.items():
         if f'<a href="{slug}.html" class="menu-link' in s:
             continue
-        margin-line = re.search(rf'^([ \t]*)<a href="{nb}\.html" class="menu-link(?: active)?">[^<]*</a>\n', s, re.M)
+        m = re.search(rf'^([ \t]*)<a href="{nb}\.html" class="menu-link(?: active)?">[^<]*</a>\n', s, re.M)
         if not m:
             continue
         s = s[:m.end()] + f'{m.group(1)}<a href="{slug}.html" class="menu-link">{TITLE[slug]}</a>\n' + s[m.end():]
