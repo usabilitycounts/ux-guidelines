@@ -8,6 +8,10 @@ marked as only for the other, and `py/check.py` stops the deploy if the code sen
 an event that is not here.
 
 Every event goes to Google Analytics and to Amplitude, search words included.
+Amplitude's unified package (`amplitude-unified-1.3.8.js`, started once in `tokens.js`)
+also collects events of its own and records visits for Session Replay. Settings made in
+Amplitude under Autocapture and Session Replay win over the ones in the code. What is
+typed in the search field, and the results heading that repeats it, are masked in recordings.
 `privacy-policy.html` describes all of this to readers, so change it when this changes.
 
 Events are only sent from ux-guidelines.com. Anywhere else they collect in
@@ -139,9 +143,20 @@ tab, or group is one row in the reports.
 ## Count automatically
 
 - **`page_view`** *Page viewed.* A page opens. Google only.
-- **`session_start`** *Visit started.* A visit begins. Google only.
+- **`session_start`** *Visit started.* A visit begins.
+- **`session_end`** *Visit ended.* A visit ends, after 30 minutes without activity. Amplitude only.
 - **`first_visit`** *First visit.* A browser opens the site for the first time. Google only.
 - **`user_engagement`** *Page engagement.* A page has been in view for at least a second when the reader leaves it. Google only.
+- **`[Amplitude] Page Viewed`** *Page address viewed.* A page opens. It repeats `view_page` with the full address and title, so count one or the other. Amplitude only.
+- **`[Amplitude] Viewport Content Updated`** *Content seen.* The part of the page on screen changes, or the page closes. Amplitude only.
+- **`[Amplitude] Element Clicked`** *Anything clicked.* Any link, button, or field is clicked, including ones with an event of their own. Amplitude only.
+- **`[Amplitude] Element Changed`** *Field changed.* A field or menu changes. What was typed is not sent. Amplitude only.
+- **`[Amplitude] Rage Click`** *Clicked repeatedly.* The same thing is clicked several times quickly. Amplitude only.
+- **`[Amplitude] Dead Click`** *Clicked with no effect.* A click changes nothing on the page. Amplitude only.
+- **`[Amplitude] Network Request`** *Request failed.* Something the page asks a server for fails. Amplitude only.
+- **`[Amplitude] Web Vitals`** *Page speed measured.* The page is left, with how fast it loaded and responded. Amplitude only.
+- **`[Amplitude] File Downloaded`** *File downloaded.* A link to a file is used. Amplitude only.
+- **`[Guides-Surveys] Engagement Booted`** *Guides ready.* Amplitude’s guides and surveys, which come with the package, have loaded. Amplitude only.
 
 ## Compare the services
 
@@ -149,7 +164,7 @@ tab, or group is one row in the reports.
   - Amplitude: the same names, sent at the same moment
   - Google Analytics: the same names, sent at the same moment
 - **A page opening**
-  - Amplitude: `view_page`, sent by the site
+  - Amplitude: `view_page`, sent by the site, and `[Amplitude] Page Viewed`, counted by Amplitude
   - Google Analytics: `page_view`, counted by Google
 - **Which page it was**
   - Amplitude: `page`, the English name, such as `hicks-law`. All seven languages are one row.
@@ -170,8 +185,11 @@ tab, or group is one row in the reports.
   - Amplitude: usually within minutes
   - Google Analytics: Realtime shows the last 30 minutes; other reports can take 24 to 48 hours
 - **Events the service adds itself**
-  - Amplitude: none, because the site turns them off
+  - Amplitude: `session_start`, `session_end`, and the ones whose names begin with `[Amplitude]`
   - Google Analytics: `page_view`, `session_start`, `first_visit`, and `user_engagement`, plus more if Enhanced measurement is on
+- **Watching a visit**
+  - Amplitude: Session Replay records every visit, with typed words masked
+  - Google Analytics: not available
 - **Totals**
   - Amplitude: will not match Google exactly, because each counts visitors its own way and a browser can block one and not the other
   - Google Analytics: will not match Amplitude exactly, for the same reasons

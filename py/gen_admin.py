@@ -199,7 +199,7 @@ def events(service, other):
         items = []
         keep = True
         for line in text.split('\n'):
-            m = re.match(r'- \*\*`(\w+)`\*\* \*[^*]+\.\* (.*)', line)
+            m = re.match(r'- \*\*`([^`]+)`\*\* \*[^*]+\.\* (.*)', line)
             if m:
                 keep = f'{other} only' not in m.group(2)
                 if keep:
@@ -214,12 +214,13 @@ def events(service, other):
 
 def plain_names():
     """{event: its name in plain words} from py/events.md."""
-    return dict(re.findall(r'^- \*\*`(\w+)`\*\* \*([^*]+)\.\*', open(f'{SITE}/py/events.md', encoding='utf-8').read(), re.M))
+    return dict(re.findall(r'^- \*\*`([^`]+)`\*\* \*([^*]+)\.\*', open(f'{SITE}/py/events.md', encoding='utf-8').read(), re.M))
 
 
 SERVICES = {
     'Amplitude': (EVENTS_PAGE, 'Amplitude Events', [
-        'An event appears in Amplitude the first time it is sent; nothing has to be created there first.']),
+        'An event appears in Amplitude the first time it is sent; nothing has to be created there first.',
+        'Amplitude also records every visit for Session Replay. Settings made in Amplitude under Autocapture and Session Replay win over the ones in the code.']),
     'Google': (GOOGLE_PAGE, 'Google Analytics Events', [
         'Event names appear in Google Analytics under Reports, Engagement, Events, a day or so after they start. Most of the values stay hidden in reports until they are registered: see <a href="#register-the-values">Register the values</a>.',
         'If Enhanced measurement is on in Google Analytics, Google may add events of its own, such as <code>scroll</code> and <code>click</code>, that repeat some of these.']),
@@ -290,7 +291,7 @@ def service_page(service, head, menu):
     head = re.sub(r'<title>[^<]*</title>', f'<title>{name}: Admin — UX Guidelines</title>', head)
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="Internal reference: every event the site sends to {name[:-7]}.">', head)
     nav = ''.join(f'      <li><a href="#{slug(t)}">{html.escape(t)}</a></li>\n' for t in [*count] + (['Register the values'] if google else []))
-    tagline = f'All {own} events the site sends, with the <em>values</em> each one sends' + (f', and the {count["Count automatically"]} Google counts by itself.' if google else '.')
+    tagline = f'All {own} events the site sends, with the <em>values</em> each one sends' + f', and the {count["Count automatically"]} {"Google" if google else "Amplitude"} counts by itself.'
     body = f'''<header>
   <h1>{name}</h1>
   <p class="tagline">{tagline}</p>
@@ -392,6 +393,8 @@ def compare_page(head, menu):
     every, auto = 'Send with every event', 'Count automatically'
     names = lambda groups: {n for t, items in groups.items() if t != every for n, _, _ in items}
     both = names(amplitude) & names(google)
+    sent = {n for t, items in amplitude.items() if t not in (every, auto) for n, _, _ in items}
+    by_itself = lambda groups: len(groups[auto])
     only = lambda groups: [i for t, items in groups.items() if t != every for i in items if i[0] not in both]
 
     def cell(event, service):
@@ -400,7 +403,8 @@ def compare_page(head, menu):
             return 'Not sent'
         name, _, vals = event
         if not vals:
-            return f'{code(name)}<span class="table-description">No values of its own</span>'
+            note = 'Details Amplitude adds itself' if name.startswith('[') else 'No values of its own'
+            return f'{code(name)}<span class="table-description">{note}</span>'
         out = ''
         for v in vals:
             key = re.match(r'`(\w+)`', v)[1]
@@ -419,7 +423,7 @@ def compare_page(head, menu):
         for title, items in groups.items():
             new = [i for i in items if plain[i[0]] not in done] if title != every else []
             if new:
-                rows.append((title,))
+                rows.append((title if groups is amplitude else f'{title}, Google Analytics only',))
             for i in new:
                 name = plain[i[0]]
                 done.add(name)
@@ -453,7 +457,7 @@ def compare_page(head, menu):
 </nav>
 <div class="admin-content">
 <div class="admin-intro">
-  <p>The site sends {len(both)} events to both services. Amplitude gets {len(only(amplitude))} more, and Google counts {len(only(google))} by itself.</p>
+  <p>The site sends {len(sent & names(google))} events to both services, and {len(sent - names(google))} only to Amplitude. Amplitude counts {by_itself(amplitude)} more by itself, and Google counts {by_itself(google)}.</p>
 </div>
 ''' + ''.join(f'\n<section class="admin-section" id="{slug(t)}">\n  <h2 class="section-heading">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
 <section class="admin-section" id="see-admin-pages">

@@ -2,7 +2,7 @@
 <html lang="en" data-page="privacy-policy">
 <head>
 <meta charset="UTF-8">
-<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=98','script');pl('i18n/'+eff+'/privacy-policy.json?v=58','fetch');}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ux-theme');if(t&&t!=='light')document.documentElement.classList.add(t);var qm=location.search.match(/[?&]lang=([a-z]{2})\b/);var l=qm?qm[1]:localStorage.getItem('ux-lang');if(/^(fr|de|sv|es|ja|zh)$/.test(l)&&!/^\/(fr|de|sv|es|ja|zh)(\/|$)/.test(location.pathname)){var p=location.pathname.replace(/^\//,'');if(/^([a-z0-9-]+\.html)?$/.test(p)&&p!=='roadmap.html'&&p!=='design-system.html'&&!/^admin(-|\.)/.test(p))location.replace('/'+l+'/'+p+location.search+location.hash);}var pre=location.pathname.match(/^\/(fr|de|sv|es|ja|zh)(\/|$)/);var eff=pre?pre[1]:l;if(/^(fr|de|sv|es|ja|zh)$/.test(eff)){var r=document.documentElement;r.classList.add('i18n-wait');setTimeout(function(){r.classList.remove('i18n-wait');},1800);var hd=document.head;function pl(u,a){var k=document.createElement('link');k.rel='preload';k.as=a;k.href=u;hd.appendChild(k);}pl('i18n.js?v=99','script');pl('i18n/'+eff+'/privacy-policy.json?v=59','fetch');}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!-- Google tag (gtag.js) -->
@@ -71,7 +71,7 @@
   .about-section a:hover { text-decoration-color: rgba(17,17,17,0.6); }
   @media (max-width: 980px) { .side-nav { margin-bottom: 28px; } }
 </style>
-<script defer src="tokens.js?v=162"></script>
+<script defer src="tokens.js?v=163"></script>
 </head>
 <body>
 
@@ -245,12 +245,13 @@
 <div class="side-nav-content">
   <section class="about-section" id="short-version">
     <h2>The Short Version</h2>
-    <p>There are no accounts, forms, or ads here, and the site never asks for your name or email address. It uses two services, Google Analytics and Amplitude, to count which pages and features people use, so it can be improved.</p>
+    <p>There are no accounts, forms, or ads here, and the site never asks for your name or email address. It uses two services, Google Analytics and Amplitude, to see which pages and features people use, so it can be improved. Amplitude also records visits so they can be replayed.</p>
   </section>
 
   <section class="about-section" id="recorded">
     <h2>What Is Recorded</h2>
-    <p>Both services receive the pages you open and what you do on them: the links, tabs, and panels you use, the settings you change, the pages you bookmark, copy, or share, and how far you scroll. They also receive your language, the type of browser and device you have, and your approximate location. Google Analytics also records the site that sent you here.</p>
+    <p>Both services receive the pages you open and what you do on them: the links, tabs, and panels you use, the settings you change, the pages you bookmark, copy, or share, and how far you scroll. They also receive your language, the type of browser and device you have, and your approximate location. Both also record the site that sent you here.</p>
+    <p>Amplitude also records each visit so it can be replayed: the page as it looked on your screen, what you clicked or tapped, where your pointer moved, and how you scrolled. What you type in the search field is hidden in these recordings. It also notes how fast pages load and when something fails.</p>
     <p>Your browser shows its IP address to every server it contacts. Google says that Analytics uses it to estimate a location and does not store it. Amplitude uses it to estimate your country, region, and city, and does store it. The company that hosts this site may keep it in its server logs.</p>
   </section>
 
@@ -261,8 +262,8 @@
 
   <section class="about-section" id="cookies">
     <h2>Cookies and Storage</h2>
-    <p>Google Analytics sets cookies with names that begin with _ga, which last up to two years. Amplitude sets one with a name that begins with AMP_, which lasts up to one year. Each holds a random number that tells a returning browser from a new one.</p>
-    <p>Your theme, language, font, bookmarks, and recently viewed pages are saved in your own browser, and the lists stay there. The analytics services are only told that a page was bookmarked or a setting was changed.</p>
+    <p>Google Analytics sets cookies with names that begin with _ga, which last up to two years. Amplitude sets two with names that begin with AMP_, which last up to one year, and keeps some working data in your browser’s storage. The cookies hold a random number that tells a returning browser from a new one, and one of Amplitude’s notes the site that sent you here.</p>
+    <p>Your theme, language, font, bookmarks, and recently viewed pages are saved in your own browser. The analytics services are told that a page was bookmarked or a setting was changed, and a recording shows your lists if you open them.</p>
   </section>
 
   <section class="about-section" id="recipients">

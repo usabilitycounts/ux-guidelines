@@ -43,10 +43,12 @@ window.uxTrack = (name, params) => {
   if (!live) (window.uxEvents = window.uxEvents || []).push([name, p]);
   if (live || window.uxAmplitudeTest) window.uxAmplitude(name, p);
 };
-// The same events go to Amplitude, search words included. Its
-// library loads once the page has settled; events wait in line until then. The
-// key is the project's public one: it can add events, not read them. Everything
-// Amplitude would collect by itself is off, so uxTrack is the only source.
+// The same events go to Amplitude, search words included. Its unified package
+// (@amplitude/unified from npm, served from this site because there is no build
+// step) loads once the page has settled; events wait in line until then. It also
+// collects its own [Amplitude] events and records visits for Session Replay. This
+// is the only place it is started. The key is the project's public one: it can
+// add events, not read them. privacy-policy.html tells readers all of this.
 // To try it from this computer: localStorage.setItem('ux-amplitude-test', '1')
 try { window.uxAmplitudeTest = localStorage.getItem('ux-amplitude-test') === '1'; } catch (e) {}
 window.uxAmplitude = (() => {
@@ -55,15 +57,20 @@ window.uxAmplitude = (() => {
   const send = ([name, p, time]) => window.amplitude.track(name, p, { time });
   const start = () => {
     const s = document.createElement('script');
-    s.src = 'https://cdn.amplitude.com/libs/analytics-browser-2.55.3-min.js.gz';
-    s.integrity = 'sha384-NsxcwctAMHV35UrmZv7z+8LMDviKOORmS8mW3WjN8SkKgiDUt7qHqzx05ELBgzDM';
-    s.crossOrigin = 'anonymous';
+    s.src = '/amplitude-unified-1.3.8.js?v=1';
     s.async = true;
     s.onload = () => {
-      window.amplitude.init(KEY, {
-        autocapture: false,
-        remoteConfig: { fetchRemoteConfig: false },
-        trackingOptions: { ipAddress: true }   // for country, region, and city; privacy-policy.html says so
+      // initAll reads analytics settings only from analytics: beside it, they are ignored
+      window.amplitude.initAll(KEY, {
+        analytics: {
+          remoteConfig: { fetchRemoteConfig: true },   // settings made in Amplitude win over these
+          autocapture: {
+            attribution: true, fileDownloads: true, formInteractions: true, pageViews: true, sessions: true,
+            elementInteractions: true, networkTracking: true, webVitals: true, frustrationInteractions: true
+          },
+          trackingOptions: { ipAddress: true }   // for country, region, and city
+        },
+        sessionReplay: { sampleRate: 1 }   // every visit; what is typed in a field is masked
       });
       waiting.forEach(send);
       waiting = null;
@@ -758,7 +765,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const lang = localStorage.getItem('ux-lang');
   if (!lang || lang === 'en' || window.uxAdmin) return;
   const s = document.createElement('script');
-  s.src = '/i18n.js?v=98';
+  s.src = '/i18n.js?v=99';
   document.head.appendChild(s);
 })();
 
@@ -1128,7 +1135,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     }
   };
   const shell = (title, body) =>
-    '<div class="sheet-head"><h2 class="sheet-title">' + title + '</h2>' +
+    '<div class="sheet-head"><h2 class="sheet-title amp-mask">' + title + '</h2>' +
     '<button class="sheet-close" type="button" data-ta-close aria-label="' + esc(T('Clear search')) + '"><svg aria-hidden="true" ' + LUCIDE + '>' + CLOSE_ICO + '</svg></button></div>' +
     '<div class="menu-links"><div class="menu-groups" id="search-listbox" role="listbox" aria-label="' + esc(T('Results')) + '">' + body + '</div></div>';
   const group = (label, rows) => rows.length
