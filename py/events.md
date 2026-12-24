@@ -140,6 +140,39 @@ tab, or group is one row in the reports.
 - **`first_visit`** A browser opens the site for the first time. Google only.
 - **`user_engagement`** A page has been in view for at least a second when the reader leaves it. Google only.
 
+## Compare the services
+
+- **Event names**
+  - Amplitude: the same names, sent at the same moment
+  - Google Analytics: the same names, sent at the same moment
+- **A page opening**
+  - Amplitude: `view_page`, sent by the site
+  - Google Analytics: `page_view`, counted by Google
+- **Which page it was**
+  - Amplitude: `page`, the English name, such as `hicks-law`. All seven languages are one row.
+  - Google Analytics: `page_location`, the full address. Each language is its own row.
+- **Which language**
+  - Amplitude: `language` is the language the page was read in
+  - Google Analytics: `language` is the language the browser is set to
+- **Where the reader is**
+  - Amplitude: country, region, and city, worked out from the IP address, which it stores
+  - Google Analytics: a location it estimates from the IP address, which it says it does not store
+- **Values in reports**
+  - Amplitude: every value is there as an event property, with nothing to set up
+  - Google Analytics: a value shows only if Google has a dimension for it or you register one
+- **How far back values go**
+  - Amplitude: to the first time the event was sent
+  - Google Analytics: for a registered value, to the day it was registered
+- **When new data shows**
+  - Amplitude: usually within minutes
+  - Google Analytics: Realtime shows the last 30 minutes; other reports can take 24 to 48 hours
+- **Events the service adds itself**
+  - Amplitude: none, because the site turns them off
+  - Google Analytics: `page_view`, `session_start`, `first_visit`, and `user_engagement`, plus more if Enhanced measurement is on
+- **Totals**
+  - Amplitude: will not match Google exactly, because each counts visitors its own way and a browser can block one and not the other
+  - Google Analytics: will not match Amplitude exactly, for the same reasons
+
 ## Register the values in Google Analytics
 
 In Google Analytics, open Admin, then Data display, then Custom definitions, and choose Create custom dimension. Add each of these five, with the scope set to Event. The dimension name is what you will see in reports, and can be changed later. Type the event parameter exactly as shown: it and the scope cannot be changed after saving. Values appear 24 to 48 hours later, and only from that day on.

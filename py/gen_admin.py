@@ -5,7 +5,8 @@ admin/index.html links to every other page, from the PAGES list below: add a new
 page there. admin/claude.html comes from the add-guideline-page skill
 (.claude/skills/add-guideline-page/SKILL.md): Claude runs that file to add pages, and
 this renders the same text, so the two never drift. admin/amplitude-events.html and
-admin/google-analytics-events.html come from py/events.md. admin/design-system.html comes from
+admin/google-analytics-events.html come from py/events.md, and so does
+admin/compare-events.html, which sets the two side by side. admin/design-system.html comes from
 gen_design_system.py and tokens.css. admin/roadmap.html comes from
 admin/roadmap.md, which stays off GitHub like the rest of that folder;
 this keeps its menu, theme script, and file versions the same as the rest of the site,
@@ -32,10 +33,12 @@ EVENTS_PAGE = 'amplitude-events.html'
 GOOGLE_PAGE = 'google-analytics-events.html'
 CLAUDE_PAGE = 'claude.html'
 DESIGN_PAGE = 'design-system.html'
+COMPARE_PAGE = 'compare-events.html'
 PAGES = [
     (CLAUDE_PAGE, 'Claude', 'Add a guideline page: the skill Claude runs, from research to live.'),
     (EVENTS_PAGE, 'Amplitude Events', 'Every event the site sends to Amplitude, when it is sent, and the values that come with it.'),
     (GOOGLE_PAGE, 'Google Analytics Events', 'Every event the site sends to Google Analytics, the ones Google counts by itself, and how to see the values in reports.'),
+    (COMPARE_PAGE, 'Compare Events', 'Amplitude and Google Analytics side by side: what differs, and where to find each value.'),
     ('roadmap.html', 'Roadmap', 'Everything the site does, where it lives, and ideas for what comes next.'),
     (DESIGN_PAGE, 'Design System', 'Colors, type, components, and drawings, taken from the site itself.'),
 ]
@@ -101,7 +104,7 @@ def parse(md):
 
 PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 14px 0 6px; }
   .ad-run code { font-size: 0.95em; padding: 6px 10px; }
-  .ad-list { margin: 0; padding-left: 22px; max-width: 80ch; list-style: disc; }
+  .ad-list { margin: 0; padding-left: 22px; list-style: disc; }
   .ad-list li { color: var(--text-secondary); line-height: var(--lh-base); padding-left: 4px; }
   .ad-list li + li { margin-top: 10px; }
   .ad-list li::marker { color: var(--text-faint); }
@@ -109,7 +112,7 @@ PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; g
   .ad-list code, .rm-intro code, .rm-group > p code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
   .ad-values { list-style: none; margin: 6px 0 0; padding: 0; }
   .ad-values li + li { margin-top: 4px; }
-  .ad-front { max-width: 1320px; padding: 8px 32px 72px; }
+  .ad-front { padding: 8px 32px 72px; }
   @media (max-width: 600px) { .ad-front { padding: 8px 20px 48px; } }
   .ad-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
   .ad-links a { display: block; padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text-primary); }
@@ -127,6 +130,15 @@ PAGE_CSS = '''  .ad-run { display: flex; flex-wrap: wrap; align-items: center; g
   .rm-content > .rm-group { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
   .rm-content > .rm-group h2 { margin-top: 0; }
   @media (max-width: 980px) { .rm-layout { grid-template-columns: minmax(0, 1fr); } }
+  .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 40px; padding: 18px 0; border-top: 1px solid var(--border); }
+  .comparison:first-of-type { border-top: 0; padding-top: 4px; }
+  .comparison h3 { grid-column: 1 / -1; font-size: var(--fs-body); font-weight: 600; margin: 0 0 4px; }
+  .comparison-service { font-size: var(--fs-tag); color: var(--text-secondary); }
+  .comparison p, .comparison ul { margin: 2px 0 0; padding: 0; list-style: none; color: var(--text-secondary); line-height: var(--lh-base); }
+  .comparison li + li { margin-top: 8px; }
+  .comparison code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; color: var(--text-primary); overflow-wrap: anywhere; }
+  .event-group { font-size: var(--fs-body); font-weight: 600; margin: 24px 0 8px; }
+  @media (max-width: 600px) { .comparison { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
 '''
 
 NAV_SCRIPT = '''<script>
@@ -300,6 +312,101 @@ def service_page(service, head, menu):
     footer = f'\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · {name}</div>\n</footer>\n\n</body>\n</html>\n'
     open(f'{ADMIN}/{page}', 'w', encoding='utf-8').write(head + menu + body + (COPY_SCRIPT if google else '') + NAV_SCRIPT + footer)
     print(f'admin/{page}: {own} events')
+
+
+def compare_page(head, menu):
+    """Amplitude and Google Analytics side by side, from the same py/events.md."""
+    source = open(f'{SITE}/py/events.md', encoding='utf-8').read()
+    amplitude, google = dict(events('Amplitude', 'Google')), dict(events('Google', 'Amplitude'))
+    code = lambda v: f'<code>{v}</code>'
+
+    def pair(title, left, right):
+        cell = lambda name, body: f'<div><span class="comparison-service">{name}</span>{body}</div>'
+        return f'  <div class="comparison">\n    <h3>{title}</h3>\n    {cell("Amplitude", left)}\n    {cell("Google Analytics", right)}\n  </div>\n'
+
+    def listed(items):
+        return '<ul>' + ''.join(f'<li>{code(n)} {inline(when)}</li>' for n, when, _ in items) + '</ul>'
+
+    differences = ''
+    for item in source.split('\n## Compare the services\n')[1].split('\n## ')[0].strip()[2:].split('\n- '):
+        title, left, right = item.split('\n  - ')
+        side = lambda s: '<p>' + (lambda t: t[0].upper() + t[1:])(inline(s.split(': ', 1)[1])) + '</p>'
+        differences += pair(title.strip('*'), side(left), side(right))
+
+    # where each value appears: registered names come from the Register section
+    registered = {p: d for d, p in re.findall(r'Dimension name: `([^`]+)`\n  - Event parameter: `([^`]+)`', source)}
+    built_in = {'content_id': 'Content ID', 'content_type': 'Content type'}
+    used = {}
+    for title, items in google.items():
+        for name, _, values in items:
+            for v in values:
+                used.setdefault(re.match(r'`(\w+)`', v)[1], []).append(name)
+    values = ''
+    for v, names in sorted(used.items(), key=lambda x: -len(x[1])):
+        if v in built_in:
+            place = f'<p>{built_in[v]}, which Google already has</p>'
+        elif v in registered:
+            place = f'<p>{registered[v]}, once you <a href="/admin/{GOOGLE_PAGE}#register-the-values">register it</a></p>'
+        else:
+            assert v == 'link_url', f'say where Google shows {v} in gen_admin.py'
+            place = '<p>Link URL, if Enhanced measurement fills it, or Link address once you register it</p>'
+        values += pair(f'{code(v)}, sent by {len(names)} event{"s" * (len(names) > 1)}', f'<p>The event property {code(v)}</p>', place)
+
+    every, auto = 'Send with every event', 'Count automatically'
+    names = lambda groups: {n for t, items in groups.items() if t != every for n, _, _ in items}
+    both = names(amplitude) & names(google)
+    only = lambda groups: [i for t, items in groups.items() if t != every for i in items if i[0] not in both]
+    shared = ''
+    for title, items in amplitude.items():
+        items = [i for i in items if i[0] in both]
+        if items:
+            shared += f'  <h3 class="event-group">{title}</h3>\n  <ul class="ad-list">\n' + ''.join(
+                f'    <li><strong>{code(n)}</strong> {inline(when)}'
+                + (f' Sends {", ".join(code(re.match(r"`(.+?)`", v)[1]) for v in vals)}.' if vals else '') + '</li>\n'
+                for n, when, vals in items) + '  </ul>\n'
+    secs = [
+        ('See the differences', differences),
+        ('Find each value', '  <p>The two services receive the same values and show them under different names.</p>\n' + values),
+        ('Check what comes with every event', pair('Sent every time', listed(amplitude[every]), listed(google[every]))),
+        ('Spot events in only one', pair('Not in the other service', listed(only(amplitude)), listed(only(google)))),
+        ('Look up events in both', f'  <p>These {len(both)} events reach both services with the same names and values.</p>\n' + shared),
+    ]
+    head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{COMPARE_PAGE}')
+    head = re.sub(r'<title>[^<]*</title>', '<title>Compare Events: Admin — UX Guidelines</title>', head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: how the events in Amplitude and Google Analytics differ.">', head)
+    nav = ''.join(f'      <li><a href="#{slug(t)}">{t}</a></li>\n' for t, _ in secs)
+    body = f'''<header>
+  <h1>Compare Events</h1>
+  <p class="tagline">Amplitude and Google Analytics, <em>side by side</em>.</p>
+  <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
+</header>
+
+<main>
+<div class="rm-layout">
+<nav class="rm-nav" aria-label="On this page">
+  <div class="rm-nav-sticky">
+    <ul>
+{nav}      <li><a href="#see-admin-pages">See other admin pages</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="rm-content">
+<div class="rm-intro">
+  <p>The site sends {len(both)} events to both services. Amplitude gets {len(only(amplitude))} more, and Google counts {len(only(google))} by itself.</p>
+</div>
+''' + ''.join(f'\n<section class="rm-group" id="{slug(t)}">\n  <h2 class="cat-label">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
+<section class="rm-group" id="see-admin-pages">
+  <h2 class="cat-label">See other admin pages</h2>
+  <p>Generated from <code>py/events.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
+{page_links(COMPARE_PAGE)}
+</section>
+</div>
+</div>
+</main>
+'''
+    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Compare Events</div>\n</footer>\n\n</body>\n</html>\n'
+    open(f'{ADMIN}/{COMPARE_PAGE}', 'w', encoding='utf-8').write(head + menu + body + NAV_SCRIPT + footer)
+    print(f'admin/{COMPARE_PAGE}: {len(both)} events in both, {len(used)} values')
 
 
 def page_links(but=None):
@@ -539,6 +646,7 @@ def main():
 
     for service in SERVICES:
         service_page(service, head, menu)
+    compare_page(head, menu)
     roadmap_page()
     design_page(head, menu)
     front_page(head, menu)
