@@ -119,10 +119,13 @@ MOVED = {
     'gall': 'galls-law',
     'power-law': 'power-law-of-practice',
     'tesler': 'teslers-law',
+    'ui-tenets-and-traps': 'nielsens-heuristics',   # removed page, sent to the closest one
 }
 MOVED_LOCAL = {   # retired translated names
     'fr/confidentialite': 'privacy-policy', 'de/datenschutz': 'privacy-policy',
     'es/privacidad': 'privacy-policy', 'sv/integritet': 'privacy-policy',
+    'fr/principes-et-pieges-de-l-ui': 'nielsens-heuristics', 'de/ui-grundsatze-und-fallen': 'nielsens-heuristics',
+    'es/principios-y-trampas-de-la-ui': 'nielsens-heuristics',
 }
 
 

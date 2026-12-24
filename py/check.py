@@ -245,6 +245,10 @@ def check_old_addresses():
             to = re.sub(r'\$(\d)', lambda d: hit[0].group(int(d.group(1))), hit[1])
         if to not in now:
             fail(f'old address: /{u} was in the sitemap and now leads nowhere (add the old name to MOVED in slugs.py)')
+    block = re.search(r'# BEGIN localized slug.*?# END localized slug', open(f'{SITE}/.htaccess').read(), re.S).group(0)
+    for a, b in re.findall(r'^RewriteRule (\S+) /(\S*) \[R=301,L\]', block, re.M):
+        if b not in now:
+            fail(f'old address: {a} redirects to /{b}, which is not a current address (redirect straight to the final page)')
 
 
 def check_metadata():

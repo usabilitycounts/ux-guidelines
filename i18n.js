@@ -1375,7 +1375,7 @@
       document.documentElement.classList.remove('i18n-wait');
       if (window.uxNewTabs) window.uxNewTabs();   // the overlay just replaced some of the links
     };
-    fetch('i18n/' + lang + '/' + page + '.json?v=60')
+    fetch('i18n/' + lang + '/' + page + '.json?v=61')
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) applyOverlay(d); done(); })
       .catch(done);

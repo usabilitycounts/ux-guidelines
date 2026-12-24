@@ -66,7 +66,7 @@
   "A reviewer who approves nine hundred correct suggestions will approve the next one without reading it. Review that is never wrong has stopped being review.",
   "A person in every loop sets the ceiling on throughput. Measure seconds per review and queue depth before promising a human check on everything.",
   "Log what the system proposed, who approved it, and what they could see at the time. Without that trail the loop cannot be audited and nobody can answer for the result.",
-  "An agent that can send, buy, delete, or deploy should stop at those steps and ask. Gate on the consequence rather than the model's confidence, and make each pause cheap to clear.",
+  "An agent that can send, buy, delete, or deploy should stop at those steps and ask. Gate on the consequence rather than the model’s confidence, and make each pause cheap to clear.",
   "When volume outgrows review, move from in the loop to on the loop: sample the stream, watch the error rate, and pull the thread the moment it moves."
  ],
  ".meta .label": [

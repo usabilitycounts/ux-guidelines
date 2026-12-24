@@ -703,7 +703,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
     // repair any corrupted stored language (e.g. the literal string "undefined")
     if (!['en', 'es', 'de', 'sv', 'fr', 'zh', 'ja', 'ko'].includes(localStorage.getItem('ux-lang') || 'en')) localStorage.setItem('ux-lang', 'en');
     if (pm) {
-      const page = location.pathname.replace(/^\/(fr|de|sv|es|ja|zh|ko)\/?/, '');
+      const page = location.pathname.replace(/^\/(fr|de|sv|es|ja|zh|ko)\/?/, '').replace(/^index\.html$/, '');   // the home page is /fr/
       const self = 'https://www.ux-guidelines.com/' + pm[1] + '/' + page;
       const c = document.querySelector('link[rel="canonical"]');
       if (c) c.href = self;
@@ -765,7 +765,7 @@ window.uxKeysOn = () => { try { return localStorage.getItem('ux-keys') !== 'off'
   const lang = localStorage.getItem('ux-lang');
   if (!lang || lang === 'en' || window.uxAdmin) return;
   const s = document.createElement('script');
-  s.src = '/i18n.js?v=100';
+  s.src = '/i18n.js?v=101';
   document.head.appendChild(s);
 })();
 
