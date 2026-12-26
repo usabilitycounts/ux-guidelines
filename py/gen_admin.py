@@ -129,6 +129,10 @@ PAGE_CSS = '''  .admin-example { display: flex; flex-wrap: wrap; align-items: ce
   .copy-value.done .done-icon { display: block; }
   .copy-value.done { color: var(--text-primary); }
   .copy-message { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .admin-section .code-title { font-size: var(--fs-body); font-weight: 600; color: var(--text-primary); margin: 28px 0 4px; }
+  .code-example { position: relative; margin: 12px 0 0; }
+  .code-example pre { margin: 0; padding: 16px 52px 16px 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text-primary); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8125rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 2; }
+  .code-example .copy-value { position: absolute; top: 12px; right: 12px; margin: 0; }
   .admin-content > .admin-section, .admin-content > .admin-intro { padding-left: 0; padding-right: 0; }
   .admin-content > .admin-section { padding-top: 28px; margin-top: 4px; border-top: 1px solid var(--border); }
   .admin-content > .admin-section h2 { margin-top: 0; }
@@ -233,10 +237,14 @@ SERVICES = {
 def copy_button(line):
     """A copy icon after the lines that are typed into Google Analytics."""
     m = re.match(r'(Dimension name|Event parameter): `([^`]+)`$', line)
-    if not m:
-        return ''
+    return copy_icon(f'Copy {m[1].lower()} {m[2]}', m[2]) if m else ''
+
+
+def copy_icon(label, value=None):
+    """A copy button for a value, or, without one, for the code just before it."""
     icon = '<svg class="{}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
-    return (f'<button type="button" class="copy-value" data-copy="{m[2]}" aria-label="Copy {m[1].lower()} {m[2]}" title="Copy">'
+    data = f' data-copy="{value}"' if value else ''
+    return (f'<button type="button" class="copy-value"{data} aria-label="{label}" title="Copy">'
             + icon.format('copy-icon', '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>')
             + icon.format('done-icon', '<path d="M20 6 9 17l-5-5"/>') + '</button>')
 
@@ -247,9 +255,9 @@ COPY_SCRIPT = '''<script>
   document.querySelectorAll('.copy-value').forEach(function (b) {
     var timer;
     b.addEventListener('click', function () {
-      navigator.clipboard.writeText(b.dataset.copy).then(function () {
+      navigator.clipboard.writeText(b.dataset.copy || b.previousElementSibling.textContent).then(function () {
         b.classList.add('done');
-        status.textContent = 'Copied ' + b.dataset.copy;
+        status.textContent = 'Copied ' + (b.dataset.copy || 'the code');
         clearTimeout(timer);
         timer = setTimeout(function () { b.classList.remove('done'); status.textContent = ''; }, 1600);
       }, function () {   // copying is blocked: select the text instead
@@ -581,9 +589,35 @@ def search_counts():
     }
 
 
-def notes_page(name, head, tagline, n):
+def code_examples():
+    """The code of one guideline, for {code:...} in admin/seo-and-aeo.md, as it is in the site's files."""
+    import gen_meta as gm
+    import textwrap
+    page = open(f'{SITE}/fitts-law.html', encoding='utf-8').read()
+    url = 'https://www.ux-guidelines.com/fitts-law.html'
+    def lines(*patterns):
+        return '\n'.join(m for p in patterns for m in re.findall(p, page))
+    def part(start, end):
+        i = page.index(start)
+        i = page.rindex('\n', 0, i) + 1
+        return textwrap.dedent(page[i:page.index(end, i)].rstrip())   # up to `end`, without it
+    entry = next(u for u in re.findall(r'  <url>.*?</url>', open(f'{SITE}/sitemap.xml', encoding='utf-8').read(), re.S) if f'<loc>{url}</loc>' in u)
+    return {
+        'head': lines(r'<title>.*?</title>', r'<meta name="description"[^>]*>', r'<link rel="canonical"[^>]*>',
+                      r'<meta property="og:[^>]*>', r'<meta name="twitter:[^>]*>'),
+        'languages': lines(r'<link rel="alternate" hreflang=[^>]*>'),
+        'facts': '<script type="application/ld+json">\n' + json.dumps(gm.get_ld(page), indent=2, ensure_ascii=False) + '\n</script>',
+        'answer': part('<h1>', '</div>') + '\n\n' + part('<div class="law-content">', '</section>'),
+        'drawing': re.search(r'<div role="img"[^>]*>', page)[0],
+        'sitemap': textwrap.dedent(entry),
+        'robots': open(f'{SITE}/robots.txt', encoding='utf-8').read().strip(),
+        'llms': next(l for l in open(f'{SITE}/llms.txt', encoding='utf-8') if f'({url})' in l).strip(),
+    }
+
+
+def notes_page(name, head, tagline, n, code=None):
     """admin/<name>.html from admin/<name>.md: sections of paragraphs and bullets,
-    with {counts} filled in and [Small], [Medium], or [Large] after an idea's name."""
+    with {counts} filled in, ### headings, {code:name} for a block of code, and [Small], [Medium], or [Large] after an idea's name."""
     file = f'{name}.html'
     label = next(l for p, l, _ in PAGES if p == file)
     intro, *parts = open(f'{ADMIN}/{name}.md', encoding='utf-8').read().strip().split('\n## ')
@@ -599,7 +633,14 @@ def notes_page(name, head, tagline, n):
         title, _, rest = part.partition('\n')
         body = ''
         for block in rest.strip().split('\n\n'):
-            if block.startswith('- '):
+            shown = re.match(r'\{code:(\w+)\}$', block)
+            if shown:
+                body += (f'  <div class="code-example"><pre>{html.escape(code[shown[1]], quote=False)}</pre>'
+                         + copy_icon(f'Copy the code: {heading.lower()}') + '</div>\n')
+            elif block.startswith('### '):
+                heading = block[4:]
+                body += f'  <h3 class="code-title">{heading}</h3>\n'
+            elif block.startswith('- '):
                 body += '  <ul class="admin-list">\n' + ''.join(f'    <li>{cap(text(i))}</li>\n' for i in block[2:].split('\n- ')) + '  </ul>\n'
             else:
                 body += f'  <p>{text(block)}</p>\n'
@@ -634,7 +675,9 @@ def notes_page(name, head, tagline, n):
 </main>
 '''
     footer = f'\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · {label}</div>\n</footer>\n\n</body>\n</html>\n'
-    assert '&' not in html.unescape(re.sub(r'<[^>]+>', '', main)), 'ampersand in admin copy: write "and"'
+    assert '&' not in html.unescape(re.sub(r'<pre>.*?</pre>|<[^>]+>', '', main, flags=re.S)), 'ampersand in admin copy: write "and"'
+    if code:
+        main += '<span id="copy-status" class="copy-message" role="status"></span>\n' + COPY_SCRIPT
     open(f'{ADMIN}/{file}', 'w', encoding='utf-8').write(head + main + NAV_SCRIPT + footer)
     print(f'admin/{file}: {len(secs)} sections')
 
@@ -648,7 +691,7 @@ def search_page(head, menu):
     head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{SEARCH_PAGE}')
     head = re.sub(r'<title>[^<]*</title>', '<title>SEO and AEO: Admin — UX Guidelines</title>', head)
     head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: how UX Guidelines handles search engines and answer engines.">', head)
-    notes_page('seo-and-aeo', head + menu, 'How search engines and AI tools find, read, and <em>quote</em> the site.', {**counts(), **search_counts()})
+    notes_page('seo-and-aeo', head + menu, 'How search engines and AI tools find, read, and <em>quote</em> the site.', {**counts(), **search_counts()}, code_examples())
 
 
 def design_page(head, menu):
