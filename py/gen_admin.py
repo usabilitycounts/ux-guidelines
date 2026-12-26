@@ -8,7 +8,8 @@ this renders the same text, so the two never drift. admin/amplitude-events.html 
 admin/google-analytics-events.html come from py/events.md, and so does
 admin/compare-events.html, which sets the two side by side. admin/design-system.html comes from
 gen_design_system.py and tokens.css. admin/roadmap.html comes from
-admin/roadmap.md, which stays off GitHub like the rest of that folder;
+admin/roadmap.md, and admin/seo-and-aeo.html from admin/seo-and-aeo.md, which stay off GitHub
+like the rest of that folder;
 this keeps its menu, theme script, and file versions the same as the rest of the site,
 taking them from about.html.
 
@@ -34,11 +35,13 @@ GOOGLE_PAGE = 'google-analytics-events.html'
 CLAUDE_PAGE = 'claude.html'
 DESIGN_PAGE = 'design-system.html'
 COMPARE_PAGE = 'compare-events.html'
+SEARCH_PAGE = 'seo-and-aeo.html'
 PAGES = [
     (CLAUDE_PAGE, 'Claude', 'Add a guideline page: the skill Claude runs, from research to live, with the writing rules for Global English and Associated Press style.'),
     (EVENTS_PAGE, 'Amplitude Events', 'Every event the site sends to Amplitude, when it is sent, and the values that come with it.'),
     (GOOGLE_PAGE, 'Google Analytics Events', 'Every event the site sends to Google Analytics, the ones Google counts by itself, and how to see the values in reports.'),
     (COMPARE_PAGE, 'Compare Events', 'Amplitude and Google Analytics side by side: what differs, and where to find each value.'),
+    (SEARCH_PAGE, 'SEO and AEO', 'How search engines and AI tools find, read, and quote the site, what checks it, and what is still missing.'),
     ('roadmap.html', 'Roadmap', 'Everything the site does, where it lives, and ideas for what comes next.'),
     (DESIGN_PAGE, 'Design System', 'Colors, type, components, and drawings, taken from the site itself.'),
 ]
@@ -546,11 +549,44 @@ def counts():
     return {k: words[n] if n <= 10 else f'{n:,}' for k, n in out.items()}
 
 
-def roadmap_page():
-    path = f'{ADMIN}/roadmap.html'
-    page = open(path, encoding='utf-8').read()
-    n = counts()
-    intro, *parts = open(f'{ADMIN}/roadmap.md', encoding='utf-8').read().strip().split('\n## ')
+def search_counts():
+    """The numbers and the example in admin/seo-and-aeo.md, read from the site."""
+    import gen_meta as gm
+    pages = {p: open(f'{SITE}/{p}.html', encoding='utf-8').read() for p in gm.public_pages()}
+    plain = lambda s: html.unescape(re.sub(r'<[^>]+>', '', s)).strip()
+    day = lambda iso: f'{iso[5:7]}/{iso[8:]}/{iso[2:4]}'
+    page = pages['fitts-law']
+    article, crumbs = gm.get_ld(page)['@graph']
+    bare = [p for p, s in pages.items() if not gm.get_ld(s)]
+    rules = open(f'{SITE}/.htaccess', encoding='utf-8').read()
+    rules = rules[rules.index('# BEGIN localized'):rules.index('# END localized')]
+    names = [plain(re.search(r'<h1[^>]*>(.*?)</h1>', pages[p], re.S)[1]) for p in bare]
+    return {
+        'title': plain(re.search(r'<title>(.*?)</title>', page)[1]),
+        'description': gm.meta(page, 'description'),
+        'canonical': re.search(r'<link rel="canonical" href="([^"]+)"', page)[1],
+        'alternates': 'zero one two three four five six seven eight nine ten'.split()[len(re.findall(r'<link rel="alternate" hreflang="(?!en"|x-default)', page))],
+        'type': article['@type'], 'author': article['author']['name'], 'image': article['image'],
+        'published': day(article['datePublished']), 'modified': day(article['dateModified']),
+        'breadcrumb': ' › '.join(i['name'] for i in crumbs['itemListElement']),
+        'redirects': f"{len(re.findall(r'^RewriteRule .*R=301', rules, re.M)):,}",
+        'longest': str(max(len(plain(re.search(r'<title>(.*?)</title>', open(p, encoding='utf-8').read())[1]))
+                           for p in glob.glob(f'{SITE}/*.html') + glob.glob(f'{SITE}/??/*.html') if not p.endswith('/404.html'))),
+        'limit': str(gm.LIMIT),
+        'long': str(sum(len(gm.meta(s, 'description')) > 160 for s in pages.values())),
+        'images': f"{len(glob.glob(f'{SITE}/og/*/*.png')):,}",
+        'drawings': f"{sum(len(json.load(open(p, encoding='utf-8'))) for p in glob.glob(f'{SITE}/py/alts/*.json')):,}",
+        'citations': str(sum(bool(c.get('apa')) for c in json.load(open(f'{SITE}/citations.json', encoding='utf-8')).values())),
+        'unlabeled_names': ', '.join(names[:-1]) + ', and ' + names[-1] if len(names) > 1 else ''.join(names),
+    }
+
+
+def notes_page(name, head, tagline, n):
+    """admin/<name>.html from admin/<name>.md: sections of paragraphs and bullets,
+    with {counts} filled in and [Small], [Medium], or [Large] after an idea's name."""
+    file = f'{name}.html'
+    label = next(l for p, l, _ in PAGES if p == file)
+    intro, *parts = open(f'{ADMIN}/{name}.md', encoding='utf-8').read().strip().split('\n## ')
 
     def text(s):
         s = re.sub(r'\{(\w+)\}', lambda m: n[m[1]], s)
@@ -570,8 +606,8 @@ def roadmap_page():
         secs.append((title.strip(), body))
     nav = ''.join(f'      <li><a href="#{slug(t)}">{t}</a></li>\n' for t, _ in secs)
     main = f'''<header>
-  <h1>Roadmap</h1>
-  <p class="tagline">Everything the site does, where it lives, and what could come <em>next</em>.</p>
+  <h1>{label}</h1>
+  <p class="tagline">{tagline}</p>
   <p class="subtitle">An internal reference. This page is not linked from the site and is hidden from search engines.</p>
 </header>
 
@@ -590,16 +626,29 @@ def roadmap_page():
 ''' + ''.join(f'\n<section class="admin-section" id="{slug(t)}">\n  <h2 class="section-heading">{t}</h2>\n{b}</section>\n' for t, b in secs) + f'''
 <section class="admin-section" id="see-admin-pages">
   <h2 class="section-heading">See other admin pages</h2>
-  <p>Generated from <code>admin/roadmap.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
-{page_links('roadmap.html')}
+  <p>Generated from <code>admin/{name}.md</code> by <code>py/gen_admin.py</code>. Other internal pages, none linked from the site:</p>
+{page_links(file)}
 </section>
 </div>
 </div>
 </main>
 '''
-    footer = '\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · Roadmap</div>\n</footer>\n\n</body>\n</html>\n'
-    open(path, 'w', encoding='utf-8').write(page[:page.index('<header>')] + main + NAV_SCRIPT + footer)
-    print(f'admin/roadmap.html: {len(secs)} sections, {n["guidelines"]} guidelines')
+    footer = f'\n<footer>\n  <div class="copyright">© Patrick Neeman 2026 • UX Guidelines · {label}</div>\n</footer>\n\n</body>\n</html>\n'
+    assert '&' not in html.unescape(re.sub(r'<[^>]+>', '', main)), 'ampersand in admin copy: write "and"'
+    open(f'{ADMIN}/{file}', 'w', encoding='utf-8').write(head + main + NAV_SCRIPT + footer)
+    print(f'admin/{file}: {len(secs)} sections')
+
+
+def roadmap_page():
+    page = open(f'{ADMIN}/roadmap.html', encoding='utf-8').read()
+    notes_page('roadmap', page[:page.index('<header>')], 'Everything the site does, where it lives, and what could come <em>next</em>.', counts())
+
+
+def search_page(head, menu):
+    head = head.replace(f'https://www.ux-guidelines.com/admin/{CLAUDE_PAGE}', f'https://www.ux-guidelines.com/admin/{SEARCH_PAGE}')
+    head = re.sub(r'<title>[^<]*</title>', '<title>SEO and AEO: Admin — UX Guidelines</title>', head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Internal reference: how UX Guidelines handles search engines and answer engines.">', head)
+    notes_page('seo-and-aeo', head + menu, 'How search engines and AI tools find, read, and <em>quote</em> the site.', {**counts(), **search_counts()})
 
 
 def design_page(head, menu):
@@ -714,6 +763,7 @@ def main():
         service_page(service, head, menu)
     compare_page(head, menu)
     roadmap_page()
+    search_page(head, menu)
     design_page(head, menu)
     front_page(head, menu)
 
